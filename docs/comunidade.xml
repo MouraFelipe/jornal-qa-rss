@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Jornal QA - Comunidade</title>
+<description>r/QualityAssurance e TestGuild</description>
+<link>https://github.com</link>
+<lastBuildDate>Tue, 01 Dec 2026 15:07:15 -0000</lastBuildDate>
+<item>
+<title>AI Testing, Why Passing Once Is Not Enough with Imran Ali</title>
+<link>https://testguild.com/podcast/a614-imran/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a614-imran/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Tue, 01 Dec 2026 15:07:15 -0000</pubDate>
+</item>
+<item>
+<title>Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady</title>
+<link>https://testguild.com/podcast/a613-donovan/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a613-donovan/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Tue, 24 Nov 2026 21:17:30 -0000</pubDate>
+</item>
+<item>
+<title>Robot Framework Test Automation: Automate Web, Desktop, Mobile, and Embedded Systems</title>
+<link>https://testguild.com/podcast/a612-robocon2027/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a612-robocon2027/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: What makes Robot Framework flexible enough to test medical devices, low code bots, monitoring systems, and embedded [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Tue, 17 Nov 2026 15:43:23 -0000</pubDate>
+</item>
+<item>
+<title>AI Tests You Can’t Trust? Flaky Agents, Playwright MCP, Google EGM TGNS</title>
+<link>https://testguild.com/podcast/n200-nov16/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/n200-nov16/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: What’s new with Playwright MCP? Can you trust tests that AI keeps rewriting? Have you seen the [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Mon, 16 Nov 2026 19:36:18 -0000</pubDate>
+</item>
+<item>
+<title>12 BEST AI Test Automation Tools for 2026 The Third Wave</title>
+<link>https://testguild.com/7-innovative-ai-test-automation-tools-future-third-wave/</link>
+<guid isPermaLink="true">https://testguild.com/7-innovative-ai-test-automation-tools-future-third-wave/</guid>
+<description>[Test Guild - Automation Testing Tools Community] The Bottom Line for 2026: The best AI test automation tools for 2026, by category: agentic testing with no script [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Fri, 13 Nov 2026 13:57:20 -0000</pubDate>
+</item>
+<item>
+<title>Playwright at Scale: Run 500 Tests in Minutes with Oliver Stenbom</title>
+<link>https://testguild.com/podcast/a611-oliver/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a611-oliver/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: Is your Playwright suite slowing you down instead of speeding you up? In this episode, Oliver Stenbom, [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Tue, 10 Nov 2026 21:28:15 -0000</pubDate>
+</item>
+<item>
+<title>Playwright Testing Framework: A Practitioner’s Guide for 2026</title>
+<link>https://testguild.com/playwright-testing/</link>
+<guid isPermaLink="true">https://testguild.com/playwright-testing/</guid>
+<description>[Test Guild - Automation Testing Tools Community] Last updated: October 2026. Quick answer: Playwright is Microsoft&amp;#8217;s open-source browser automation framework. One API drives Chromium, Firefox, and WebKit, [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Wed, 14 Oct 2026 11:48:33 -0000</pubDate>
+</item>
+<item>
+<title>Selenium Testing: A Practitioner’s Guide for 2026</title>
+<link>https://testguild.com/selenium-testing/</link>
+<guid isPermaLink="true">https://testguild.com/selenium-testing/</guid>
+<description>[Test Guild - Automation Testing Tools Community] Last updated: October 2026. Quick answer: Selenium testing means driving a real browser, Chrome, Firefox, Edge, Safari, through a standard [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Wed, 14 Oct 2026 11:48:33 -0000</pubDate>
+</item>
+<item>
+<title>Cypress Testing: A Practitioner’s Guide for 2026</title>
+<link>https://testguild.com/cypress-testing/</link>
+<guid isPermaLink="true">https://testguild.com/cypress-testing/</guid>
+<description>[Test Guild - Automation Testing Tools Community] Last updated: October 2026. Quick answer: Cypress testing means end-to-end testing for the browser, written in JavaScript or TypeScript, where [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Wed, 14 Oct 2026 11:48:33 -0000</pubDate>
+</item>
+<item>
+<title>Browser-Based Load Testing vs. JMeter: When Real Browsers Are Worth the Cost</title>
+<link>https://testguild.com/browser-based-load-testing-vs-jmeter/</link>
+<guid isPermaLink="true">https://testguild.com/browser-based-load-testing-vs-jmeter/</guid>
+<description>[Test Guild - Automation Testing Tools Community] Quick Answer Browser-based load testing (also called real-browser load testing) drives real browser sessions through your critical user journeys under [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Thu, 17 Sep 2026 12:39:28 -0000</pubDate>
+</item>
+</channel></rss>

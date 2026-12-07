@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Jornal QA - DEV e TI</title>
+<description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
+<link>https://github.com</link>
+<lastBuildDate>Sun, 06 Dec 2026 22:53:09 -0000</lastBuildDate>
+<item>
+<title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
+<link>https://twitter.com/game00dev/status/2129709935953076495</link>
+<guid isPermaLink="true">https://twitter.com/game00dev/status/2129709935953076495</guid>
+<description>[Hacker News: Front Page] Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 51 # Comments: 8</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 06 Dec 2026 22:53:09 -0000</pubDate>
+</item>
+<item>
+<title>O que quebrou quando construí um agregador de preços de streaming: decisões, falhas e custos do StreamingDB</title>
+<link>https://www.tabnews.com.br/IamThiagoIT/o-que-quebrou-quando-construi-um-agregador-de-precos-de-streaming-decisoes-falhas-e-custos-do-streamingdb</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/IamThiagoIT/o-que-quebrou-quando-construi-um-agregador-de-precos-de-streaming-decisoes-falhas-e-custos-do-streamingdb</guid>
+<description>[TabNews] Um estudo de caso sobre web scraping, processamento assíncrono, PostgreSQL e os desafios de manter dados de diferentes plataformas consistentes. 1. Introdução: o problema não era apenas e...</description>
+<category>TabNews</category>
+<pubDate>Sun, 06 Dec 2026 20:55:01 -0000</pubDate>
+</item>
+<item>
+<title>Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens</title>
+<link>https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</link>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 161 # Comments: 67</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 06 Dec 2026 20:48:15 -0000</pubDate>
+</item>
+<item>
+<title>Learnings from running an LLM honeypot network</title>
+<link>https://vectoral.com/blog/llm-honeypot-network</link>
+<guid isPermaLink="true">https://vectoral.com/blog/llm-honeypot-network</guid>
+<description>[Hacker News: Front Page] Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 53 # Comments: 11</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 06 Dec 2026 20:02:17 -0000</pubDate>
+</item>
+<item>
+<title>LLM UI smells and how to avoid them</title>
+<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+<guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+<description>[Hacker News: Front Page] Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 631 # Comments: 270</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 06 Dec 2026 13:36:11 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: December  5</title>
+<link>https://martinfowler.com/fragments/2026-12-05.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
+<description>[Martin Fowler] I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’...</description>
+<category>Martin Fowler</category>
+<pubDate>Sat, 05 Dec 2026 14:40:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: November 20</title>
+<link>https://martinfowler.com/fragments/2026-11-20.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-11-20.html</guid>
+<description>[Martin Fowler] Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review . Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%. The measures of health come from CodeScene. The experiment looked at three LLMs, 465 pull requests on 246 open source repositories. Each pull request was put through a review and fi...</description>
+<category>Martin Fowler</category>
+<pubDate>Fri, 20 Nov 2026 18:38:00 -0000</pubDate>
+</item>
+<item>
+<title>Data Contracts</title>
+<link>https://martinfowler.com/articles/data-contracts.html</link>
+<guid isPermaLink="true">https://martinfowler.com/articles/data-contracts.html</guid>
+<description>[Martin Fowler] Data contracts are a way to describe the contents and guarantees of datasets. Simon Harrer and Arif Wider describe in detail what they are and how to use them. They apply practices from API design to data by treating them as data-providing services - such as data products - whose interfaces we want to define as clearly as possible. This approach significantly increases the robustness of large-scal...</description>
+<category>Martin Fowler</category>
+<pubDate>Wed, 18 Nov 2026 14:02:00 -0000</pubDate>
+</item>
+<item>
+<title>Deterministic Simulation Testing</title>
+<link>https://martinfowler.com/articles/deterministic-simulation-testing.html</link>
+<guid isPermaLink="true">https://martinfowler.com/articles/deterministic-simulation-testing.html</guid>
+<description>[Martin Fowler] Distributed systems are hard to test because partial failures overlap with live traffic and the same fault can produce different execution traces on different runs. Unmesh Joshi describes how deterministic simulation testing addresses this by replacing real clocks, networks, and storage with simulated components driven by a single-threaded execution loop. This allows simulating both hard failures ...</description>
+<category>Martin Fowler</category>
+<pubDate>Tue, 17 Nov 2026 14:33:00 -0000</pubDate>
+</item>
+<item>
+<title>Bliki: Generated Glossary</title>
+<link>https://martinfowler.com/bliki/GeneratedGlossary.html</link>
+<guid isPermaLink="true">https://martinfowler.com/bliki/GeneratedGlossary.html</guid>
+<description>[Martin Fowler] When we use LLMs in a specialized domain, such as the operations of any reasonably-large organization, there is a lot of specialized vocabulary. Such words and specialized meanings will be foreign to an LLM because they aren't in its training set, making it harder for the LLM to be effective when doing tasks in that domain. One technique to aid this is to use an LLM to generate a glossary of the t...</description>
+<category>Martin Fowler</category>
+<pubDate>Thu, 12 Nov 2026 14:15:00 -0000</pubDate>
+</item>
+<item>
+<title>Tests as data: ensuring AI-generated code does what we want</title>
+<link>https://martinfowler.com/articles/tests-as-data.html</link>
+<guid isPermaLink="true">https://martinfowler.com/articles/tests-as-data.html</guid>
+<description>[Martin Fowler] Automated testing in the age of AI coding assistants is problematic: when AI agents write both production and test code, developers risk losing the assurance that automated tests protect against functional errors. Matteo Vaccari makes three claims: (1) when AI writes the code, developers become its customers; (2) therefore customer tests, not developer tests, become the primary contract between hu...</description>
+<category>Martin Fowler</category>
+<pubDate>Wed, 11 Nov 2026 15:17:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: November 10</title>
+<link>https://martinfowler.com/fragments/2026-11-10.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-11-10.html</guid>
+<description>[Martin Fowler] It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that our teams have used in the field, and pulled together a summary of what’s popped up in the last six months. It’s been a busy half-year, one that again has been dominated by AI, and that’s reflected in the many AI blips on the radar. The mass of blips m...</description>
+<category>Martin Fowler</category>
+<pubDate>Tue, 10 Nov 2026 14:30:00 -0000</pubDate>
+</item>
+<item>
+<title>Bliki: LLM Voice</title>
+<link>https://martinfowler.com/bliki/LLM-Voice.html</link>
+<guid isPermaLink="true">https://martinfowler.com/bliki/LLM-Voice.html</guid>
+<description>[Martin Fowler] Sometimes when I read a post, I get the growing feeling that I'm reading the output of an LLM. I can't necessarily define why, although there are the common tells (it's not the em-dashes, it's the load-bearing tapestries). As I do this my desire to read on atrophies, sometimes to the point of revulsion There are tools out there that claim to be able to tell the difference between LLM-written prose...</description>
+<category>Martin Fowler</category>
+<pubDate>Thu, 29 Oct 2026 14:28:00 -0000</pubDate>
+</item>
+<item>
+<title>Why are good developers so wary of agentic development?</title>
+<link>https://martinfowler.com/rachels-ramblings/good-devs-wary.html</link>
+<guid isPermaLink="true">https://martinfowler.com/rachels-ramblings/good-devs-wary.html</guid>
+<description>[Martin Fowler] TL;DR Good developers’ caution about agentic development comes from knowing that built isn’t the same as working in production. I’ve been surprised by how many excellent developers have been hesitant to go all in on coding agents. These are people who usually try new ways of working before anyone else and in many cases invent new tools and practices that support building the application well. So w...</description>
+<category>Martin Fowler</category>
+<pubDate>Thu, 29 Oct 2026 13:50:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: October 28</title>
+<link>https://martinfowler.com/fragments/2026-10-28.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-10-28.html</guid>
+<description>[Martin Fowler] Andrej Karpathy sees a widening gap in how people see LLM capabilities. The general public has mostly not interacted with these systems. When they have, it looks like a derpy chatbot. The majority of professionals still see only a modest uplift. And a small sliver of professionals are experiencing the vertigo of the curve going vertical. And it is all happening at the same time. Many of my colleag...</description>
+<category>Martin Fowler</category>
+<pubDate>Wed, 28 Oct 2026 12:55:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: October 21</title>
+<link>https://martinfowler.com/fragments/2026-10-21.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-10-21.html</guid>
+<description>[Martin Fowler] Gergely Orosz is frustrated at those that entered his explicitly “No AI” essay competition and used AI. He goes on to say: When I start to suspect some part is AI about someone I don’t know: how can I tell how much of it is? And how much time and effort do I want to invest to figure out? I fear most people do not realize this last part: that when it takes time and effort from others to figure out ...</description>
+<category>Martin Fowler</category>
+<pubDate>Wed, 21 Oct 2026 07:21:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: October  4</title>
+<link>https://martinfowler.com/fragments/2026-10-04.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-10-04.html</guid>
+<description>[Martin Fowler] In response to my last fragments (probably the bit about us worrying if LLMs have consciousness when we when we should be wondering why they don’t have a conscience) “Metalanguage” replied : we shipped the id and forgot the superego. classic software lifecycle. I don’t know what was on their mind, but their post immediately made me think of the classic 1956 movie Forbidden Planet. Plenty of sci-fi...</description>
+<category>Martin Fowler</category>
+<pubDate>Mon, 05 Oct 2026 04:28:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: September 29</title>
+<link>https://martinfowler.com/fragments/2026-09-29.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-09-29.html</guid>
+<description>[Martin Fowler] Simon Willison: The more time I spend working with coding agents, the more convinced I am that they make software engineering even harder We can do amazing things with them, but unlocking their full potential requires extraordinary discipline and knowledge This has been a constant impression I get from following Willison’s writing. While things like vibe coding get a lot of attention, the real str...</description>
+<category>Martin Fowler</category>
+<pubDate>Tue, 29 Sep 2026 12:41:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: September 24</title>
+<link>https://martinfowler.com/fragments/2026-09-24.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-09-24.html</guid>
+<description>[Martin Fowler] Rob Bowley is “flipping tables in his head” with anger at the current media coverage of the danger of AI killing us all The risk I’m worried about isn’t a future machine deciding to wipe us out. It’s today’s AI, being wired into everything, carelessly and fast. Cyber attacks have already cost millions of dollars in lost economic output, often without AI being involved at all. Bowley feels the push...</description>
+<category>Martin Fowler</category>
+<pubDate>Thu, 24 Sep 2026 15:35:00 -0000</pubDate>
+</item>
+<item>
+<title>I don't like LLMs</title>
+<link>https://martinfowler.com/articles/2026-dont-like-llms.html</link>
+<guid isPermaLink="true">https://martinfowler.com/articles/2026-dont-like-llms.html</guid>
+<description>[Martin Fowler] I have a lot of mixed feelings about AI and LLM technology. I’m fascinated by its effect on our profession, excited by the potential gains in productivity - and thus the products we could rapidly build. On the other hand, I’m fearful of the damage AI might cause: agent swarms taking over our virtual and physical infrastructure, designing bio weapons. But, back on my first hand, LLMs might also des...</description>
+<category>Martin Fowler</category>
+<pubDate>Thu, 17 Sep 2026 13:50:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: September 16</title>
+<link>https://martinfowler.com/fragments/2026-09-16.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-09-16.html</guid>
+<description>[Martin Fowler] Reports of agentic hacking continue, in this case it happened back in May and it seems OpenAI did not disclose that they were responsible. Simon Willison sees two options: After the Hugging Face and Wiki attacks OpenAI were still unable to review their previous logs and determine that they had previously attacked RubyGems. They knew about the attack on RubyGems and made the decision not to reach o...</description>
+<category>Martin Fowler</category>
+<pubDate>Wed, 16 Sep 2026 20:05:00 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: September  8</title>
+<link>https://martinfowler.com/fragments/2026-09-08.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-09-08.html</guid>
+<description>[Martin Fowler] Christian Catalini says we’re in a situation where we are vastly reducing the cost of generating things, but not the cost of verifying them: . This explains why the first major AI products appeared in chat, image generation, and code assistance. Not because these were the hardest human problems, but because their outputs were relatively easy to inspect. A user can judge the tone of a message, look...</description>
+<category>Martin Fowler</category>
+<pubDate>Tue, 08 Sep 2026 15:22:00 -0000</pubDate>
+</item>
+</channel></rss>

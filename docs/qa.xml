@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Jornal QA - Radar de Testes</title>
+<description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
+<link>https://github.com</link>
+<lastBuildDate>Sun, 06 Dec 2026 23:32:27 -0000</lastBuildDate>
+<item>
+<title>When HTTP 200 means no match: testing a JSON API client</title>
+<link>https://dev.to/ipapiio/when-http-200-means-no-match-testing-a-json-api-client-2ah7</link>
+<guid isPermaLink="true">https://dev.to/ipapiio/when-http-200-means-no-match-testing-a-json-api-client-2ah7</guid>
+<description>[DEV Community: testing] A status code tells you how an HTTP exchange ended. The JSON body tells you what your application can do with the response. A search or lookup client usually needs both answers. If it treats every HTTP 200 as a match, it can mark an empty result as success and hand a missing value to downstream code. GimmeProxy’s response documentation gives a concrete example. A filtered lookup with no matching e...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 23:32:27 -0000</pubDate>
+</item>
+<item>
+<title>OAuth Email Tests Need Evidence, Not Trust</title>
+<link>https://dev.to/sophiax99/oauth-email-tests-need-evidence-not-trust-2kd</link>
+<guid isPermaLink="true">https://dev.to/sophiax99/oauth-email-tests-need-evidence-not-trust-2kd</guid>
+<description>[DEV Community: testing] OAuth email verification tests often fail in a confusing way. The browser says a code was sent, the test inbox contains something, and the assertion still cannot prove that the message belongs to the current flow. Teams then add longer waits, broader selectors, or a burner email generator and call the test reliable. That approach treats a security decision as a timing problem. A better model is to...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 23:23:29 -0000</pubDate>
+</item>
+<item>
+<title>Testing Currency Display with Playwright: Locales, Intl Formatting and Mocked Rates</title>
+<link>https://dev.to/john_william_london/testing-currency-display-with-playwright-locales-intl-formatting-and-mocked-rates-3jdc</link>
+<guid isPermaLink="true">https://dev.to/john_william_london/testing-currency-display-with-playwright-locales-intl-formatting-and-mocked-rates-3jdc</guid>
+<description>[DEV Community: testing] Currency bugs on websites are rarely in the math. They are in the display: 49,99 € rendered as €49.99 for German users, yen shown with decimals, a blank price when the rates call fails. Unit tests miss these because they never run a real browser with a real locale. Playwright does. This post tests a page that fetches rates from its own backend at /api/rates and formats prices with Intl.NumberForma...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 23:22:48 -0000</pubDate>
+</item>
+<item>
+<title>My memory server returned nothing for real questions. Here is the fix.</title>
+<link>https://dev.to/zaydmulani09/my-memory-server-returned-nothing-for-real-questions-here-is-the-fix-1270</link>
+<guid isPermaLink="true">https://dev.to/zaydmulani09/my-memory-server-returned-nothing-for-real-questions-here-is-the-fix-1270</guid>
+<description>[DEV Community: testing] mnemo is a memory server for LLM apps that I wrote in Rust. You POST text to it, your own LLM pulls out the entities and relations, mnemo stores them in SQLite, and later you ask it a question and get back a context block for your next prompt. For months the README said retrieval took "under 50ms". That was true. It was also true that for most questions a person would actually type, it returned no...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 23:20:50 -0000</pubDate>
+</item>
+<item>
+<title>A Saved CPU Sample Cannot Tell You Today’s Quota</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-saved-cpu-sample-cannot-tell-you-todays-quota-1ha4</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-saved-cpu-sample-cannot-tell-you-todays-quota-1ha4</guid>
+<description>[DEV Community: testing] A counter can be historical while the configuration around it keeps changing. We added a check for CPU throttling in a Linux cgroup by comparing cpu.stat counters across two samples. That comparison can show how often the group hit its quota during the interval. But the quota itself comes from cpu.max , and it can change independently of the saved counter history. Our first version let the inciden...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 23:07:01 -0000</pubDate>
+</item>
+<item>
+<title>UD100 review pipelines: distinguish dependency cycles from blocked descendants</title>
+<link>https://dev.to/united_uav/ud100-review-pipelines-distinguish-dependency-cycles-from-blocked-descendants-p3j</link>
+<guid isPermaLink="true">https://dev.to/united_uav/ud100-review-pipelines-distinguish-dependency-cycles-from-blocked-descendants-p3j</guid>
+<description>[DEV Community: testing] When a dependency sorter stalls, labeling every remaining task “cyclic” can send people to repair the wrong part of a workflow. A task may have no path back to itself and still be blocked because one of its prerequisites belongs to a cycle upstream. Commercial disclosure: UNITED UAV sells the UD100 delivery aircraft . Its listing supplies the aircraft context and product image below. The software ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 22:27:22 -0000</pubDate>
+</item>
+<item>
+<title>Free test data for Italian e-invoices (FatturaPA), with 13 broken ones on purpose</title>
+<link>https://dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f</link>
+<guid isPermaLink="true">https://dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f</guid>
+<description>[DEV Community: testing] A while ago I started looking at Italian electronic invoices (FatturaPA) and needed test files. It turned out to be harder than I expected. Real invoices are out. They're full of names, tax codes and IBANs, so you can't just drop them in a repo or a CI job. Writing the XML by hand works for two or three files, but then you're only testing the cases you already had in mind. So I wrote a generator, ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 22:10:21 -0000</pubDate>
+</item>
+<item>
+<title>Something had to give: why we ditched PRs</title>
+<link>https://dev.to/trytex/something-had-to-give-why-we-ditched-prs-4mpj</link>
+<guid isPermaLink="true">https://dev.to/trytex/something-had-to-give-why-we-ditched-prs-4mpj</guid>
+<description>[DEV Community: testing] Pull requests make sense when a human opens one or two a day. Once we had a handful of coding agents working in parallel, opening a PR for every change turned CI into a parking lot. This first ran on the Tex (trytex.ai) blog. I'm posting it here too. We did it the standard way at first. Every change waited in line, ran the whole test suite, merged to main, and then ran the whole test suite all ove...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 21:49:53 -0000</pubDate>
+</item>
+<item>
+<title>40 Tests Failed Overnight. Group Them by Reason Before You Read One.</title>
+<link>https://dev.to/krish_pavuluri/40-tests-failed-overnight-group-them-by-reason-before-you-read-one-3b1h</link>
+<guid isPermaLink="true">https://dev.to/krish_pavuluri/40-tests-failed-overnight-group-them-by-reason-before-you-read-one-3b1h</guid>
+<description>[DEV Community: testing] Short answer: when a nightly run comes back with 40 red tests, don't open the first one. Group the failures by their error message first, after stripping the parts that change on every run (session ids, timeouts, coordinates, timestamps). Forty failures usually collapse into a handful of reasons. Then label each test from its history (new failure, flaky, never passed), and you know which group to ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 21:38:04 -0000</pubDate>
+</item>
+<item>
+<title>My leaked-key agent told me to give the attacker the new key</title>
+<link>https://dev.to/dannyamah/my-leaked-key-agent-told-me-to-give-the-attacker-the-new-key-4kfa</link>
+<guid isPermaLink="true">https://dev.to/dannyamah/my-leaked-key-agent-told-me-to-give-the-attacker-the-new-key-4kfa</guid>
+<description>[DEV Community: testing] Here is the to-do item my security agent writes after handling a leaked payments key, verbatim from the version I had on the first evening of the hackathon: ## Follow-ups - Migrate 203.0.113.7 to payments/key v2; re-run quietkey to revoke. 203.0.113.7 is the attacker. v2 is the new key, the one the agent had just issued because the attacker had the old one. Nothing had malfunctioned. No prompt inj...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 21:19:56 -0000</pubDate>
+</item>
+<item>
+<title>A card number can pass the check and still not be a card</title>
+<link>https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp</link>
+<guid isPermaLink="true">https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp</guid>
+<description>[DEV Community: testing] you type a card number into a form and it goes red before you even hit submit. no server call, nothing. that is the luhn check, and it is a much smaller thing than people think, so here is what it actually does. start from the rightmost digit, that one is the check digit, leave it alone. moving left double every second digit. if a doubled digit is above 9 take 9 off it. add everything up. if the t...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 21:18:19 -0000</pubDate>
+</item>
+<item>
+<title>A green checkmark has a half-life.</title>
+<link>https://dev.to/omer_hochman/a-green-checkmark-has-a-half-life-2ia7</link>
+<guid isPermaLink="true">https://dev.to/omer_hochman/a-green-checkmark-has-a-half-life-2ia7</guid>
+<description>[DEV Community: testing] Originally published at nlqdb.com/blog Our end-to-end suites are manual-dispatch-only, on purpose. Every run burns free-tier quota — a fresh Neon branch, a Workers preview deploy, LLM tokens — so running e2e is a deliberate operator action. We explicitly rejected a cron: a suite that fails at 3 a.m. has no triggering author to catch the red, and the bill still arrives. That trade-off is defensible...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 06 Dec 2026 20:41:58 -0000</pubDate>
+</item>
+<item>
+<title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
+<link>http://testing.googleblog.com/2026/10/two-way-doors-dont-code-yourself-into.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/10/two-way-doors-dont-code-yourself-into.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Nimit Khandelwal and Chris Kennelly On large software projects, even seemingly trivial choices can set assumptions that the codebase naturally evolves around, making them incredibly expensive to fix later. To help achieve decision...</description>
+<category>Google Testing Blog</category>
+<pubDate>Mon, 05 Oct 2026 12:47:12 -0000</pubDate>
+</item>
+<item>
+<title>Quern - Jerimiah Ham | Show 033</title>
+<link>https://www.eviltester.com/show/033-quern-jerimiah-ham/</link>
+<guid isPermaLink="true">https://www.eviltester.com/show/033-quern-jerimiah-ham/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] Alan Richardson speaks to Jerimiah Ham about Software Testing with AI and his new Free AI enabled Mobile Automating and Testing Tool Quern. Join Alan Richardson and guest Jerimiah Ham, developer of Quern, as they discuss testing tools, AI in software testing, and Jermiah&amp;rsquo;s new AI mobile tool designed with AI Agents as primary user. Quern, an open-source, local API and MCP server for working ...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Thu, 03 Sep 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>How to write an API From Hell or how to send a bad HTTP Response</title>
+<link>https://www.eviltester.com/blog/eviltester/apichallenges/2026-08-20-how-i-coded-api-from-hell/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/apichallenges/2026-08-20-how-i-coded-api-from-hell/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; the API From Hell has multiple implementations each of which required bypassing the language and frameworks used in different ways and now I can stress test REST Clients and I&amp;rsquo;ve found some error conditions in HTTP Proxies. One of the interesting aspects of building the API From Hell over on API Challenges was having to bypass default library and framework HTTP processing. What is the ...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Thu, 20 Aug 2026 07:00:00 -0000</pubDate>
+</item>
+<item>
+<title>A Trail of Code - Boomstash</title>
+<link>https://www.eviltester.com/blog/eviltester/trailofcode/boomstash-initial-architecture/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/trailofcode/boomstash-initial-architecture/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; When we use AI we don&amp;rsquo;t need to be as precious about architecture decisions as we used to. The principles we implement are important, the technology, less so, provided we have thought about exit strategies. I wrote BoomStash.com as a spin off project from an internal tool I created to help me keep up to date with podcasts and videos. This post describes the thought processes involved i...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Mon, 03 Aug 2026 12:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Trowser - Rikard Edgren | Show 032</title>
+<link>https://www.eviltester.com/show/032-trowser-rikard-edgren/</link>
+<guid isPermaLink="true">https://www.eviltester.com/show/032-trowser-rikard-edgren/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] Alan Richardson speaks to Rikard Edgren about Software Testing with AI and his new Free AI enabled Web Browser designed for software testers called Trowser. Join Alan Richardson and guest Rikard Edgren, author of &amp;ldquo;The Little Black Book of Test Design&amp;rdquo;, as they discuss testing tools, AI in software testing, and Rikard Edgren&amp;rsquo;s innovative browser tool, Trowser. Discover insights on...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Tue, 28 Jul 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>API From Hell Shows Your API Client is Lying to you</title>
+<link>https://www.eviltester.com/blog/eviltester/apichallenges/api-from-hell-overview/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/apichallenges/api-from-hell-overview/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; the API From Hell has endpoints for stressful HTTP conditions to expose the observation and interrogation issues in REST clients. Testers need to understand the limitations of their tools and infrastructure. Who knew that creating an Evil API would be difficult? Not me, but the creation of the API From Hell was an interesting experience. I learned that HTTP Infrastructure tries to prevent so...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Sun, 26 Jul 2026 07:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Prefactoring: Clear the Way for Your New Feature</title>
+<link>http://testing.googleblog.com/2026/07/prefactoring-clear-way-for-your-new.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/07/prefactoring-clear-way-for-your-new.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Rahul Singal “First make the change easy, then make the easy change.” - paraphrased from Kent Beck &amp;nbsp; You're working on a new feature, but the existing code wasn't written with future changes in mind. Trying to force the featu...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 21 Jul 2026 18:52:05 -0000</pubDate>
+</item>
+<item>
+<title>Testing Exercises for an AI Chat Bot</title>
+<link>https://www.eviltester.com/blog/eviltester/testpages/ai-chat-bot/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/testpages/ai-chat-bot/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; You can use the AI Shopping Cart Chat Bot on Test Pages to practice testing. Testing AI Chat Bot Chat Bot The AI Chat Bot on Test Pages is a Chrome AI API powered chat bot, built using RAG to provide information about the Test Pages Shopping Cart. chat bot shopping cart I&amp;rsquo;m using the Chrome AI Prompt API so that the AI runs locally on your local machine. It installs models itself. No d...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Mon, 20 Jul 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>API Challenges with Swagger UI and Simulator Requests</title>
+<link>https://www.eviltester.com/blog/eviltester/apichallenges/2026-07-17-api-challenges-updates/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/apichallenges/2026-07-17-api-challenges-updates/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; API Challenges can now be used without installing any REST Clients. A few things that changed for the API Challenges recently. new repo In Situ Requests for the Simulator Swagger UI My aim with the API Challenges was always to make API Testing easy to learn and experiment with. Hopefully all of this makes the API Challenges easier to use and work through. API Challenges Repo API Challenges w...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Fri, 17 Jul 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>How I AI - Automated AI Interactive Review</title>
+<link>https://www.eviltester.com/blog/eviltester/ai/how-i-ai/2026-06-30-ai-automated-interactive-review/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/ai/how-i-ai/2026-06-30-ai-automated-interactive-review/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; I&amp;rsquo;ve been using AI to interact with a web application and find defects. And it does interact with the application, keep focus on the specific story context, then finds and raises defects. The experiment is: how much value can I get from a single Goal oriented prompt in Codex which spins up sub-agents to review a story, and associated PR, to try various interactions on the the deployed ...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Tue, 30 Jun 2026 11:01:00 -0000</pubDate>
+</item>
+<item>
+<title>How I AI - A Working Position on 20260626</title>
+<link>https://www.eviltester.com/blog/eviltester/ai/how-i-ai/2026-06-26-how-i-use-ai-today/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/ai/how-i-ai/2026-06-26-how-i-use-ai-today/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; I&amp;rsquo;ve been using AI. I&amp;rsquo;ve changed my approach a lot as I&amp;rsquo;ve gained experience. AI has allowed me to experiment with more tools and process, and build more, than I could possibly have done without it. I&amp;rsquo;m experimenting to find new ways to use it better. My use of AI evolves. Every day. I use AI. I learn what worked and what didn&amp;rsquo;t. I change the way I work. How I u...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Fri, 26 Jun 2026 11:01:00 -0000</pubDate>
+</item>
+<item>
+<title>Choosing Values for Robust Tests</title>
+<link>http://testing.googleblog.com/2026/06/choosing-values-for-robust-tests.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/06/choosing-values-for-robust-tests.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Radion Khait A test passes. Great! But does it really mean your code is working as expected? Not necessarily.Sometimes the values you choose in your tests can create a false sense of security, especially when dealing with default ...</description>
+<category>Google Testing Blog</category>
+<pubDate>Thu, 04 Jun 2026 12:47:00 -0000</pubDate>
+</item>
+<item>
+<title>Code Review Responses: Add Context When It Counts</title>
+<link>http://testing.googleblog.com/2026/05/code-review-responses-add-context-when.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/05/code-review-responses-add-context-when.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Saicharan Nimmala When responding to code review comments, responses like “Done,” “Updated,” or “Fixed” are commonly used to indicate addressing a suggestion. However, sometimes, a little extra context adds a lot of clarity. Next ...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 12 May 2026 12:30:00 -0000</pubDate>
+</item>
+<item>
+<title>Construct with Collaborators, Call with Work</title>
+<link>http://testing.googleblog.com/2026/05/construct-with-collaborators-call-with.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/05/construct-with-collaborators-call-with.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Shahar Roth&amp;nbsp; Classes require various objects and parameters to function. The "Construct with Collaborators, Call with Work" guideline can help you construct effective inputs:&amp;nbsp; Use the constructor for collaborators—the de...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 05 May 2026 12:28:00 -0000</pubDate>
+</item>
+<item>
+<title>One Map Key, One Lookup</title>
+<link>http://testing.googleblog.com/2026/04/one-map-key-one-lookup.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/04/one-map-key-one-lookup.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Roman Govsheev Can you spot the wasted CPU cycles in the map usage? if employee_id in employees: &amp;nbsp;&amp;nbsp;mail_to(employees[employee_id].email_address) The redundant lookup caused the waste by performing a check ( in ) and a fe...</description>
+<category>Google Testing Blog</category>
+<pubDate>Wed, 29 Apr 2026 12:26:00 -0000</pubDate>
+</item>
+<item>
+<title>BDD Gherkin Guidelines for AI Coding and Testing</title>
+<link>https://automationpanda.com/2026/04/27/bdd-gherkin-guidelines-for-ai-coding-and-testing/</link>
+<guid isPermaLink="true">https://automationpanda.com/2026/04/27/bdd-gherkin-guidelines-for-ai-coding-and-testing/</guid>
+<description>[Automation Panda] AI coding agents can create effective Gherkin scenarios using Behavior-Driven Development principles when provided clear rules. My open-source Gherkin Guidelines context file for AI serve as a default reference for improving AI-assisted scenario writing and test automation. Download it from GitHub to enhance project clarity.</description>
+<category>Automation Panda</category>
+<pubDate>Mon, 27 Apr 2026 13:00:00 -0000</pubDate>
+</item>
+<item>
+<title>API Spector Open Source API Testing Tool</title>
+<link>https://www.eviltester.com/blog/eviltester/apichallenges/2026-04-14-api-spector-first-look/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/apichallenges/2026-04-14-api-spector-first-look/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; API Spector is a new free HTTP and WebSocket Testing Tool. New Tool for HTTP Testing I haven&amp;rsquo;t added this to the API Challenges site yet but I spent a bit of time looking at the API Spector tool. A new Open Source REST and WebSocket testing tool. Instructions for getting it running are in the read me. It&amp;rsquo;s pretty good. https://github.com/testsmith-io/api-spector Docs are here: ht...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Tue, 14 Apr 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>AI and Software Testing with the Tech League | Show 031</title>
+<link>https://www.eviltester.com/show/031-eviltester-tech-league-teamup/</link>
+<guid isPermaLink="true">https://www.eviltester.com/show/031-eviltester-tech-league-teamup/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] This podcast episode is a Podcast team up - a chat with The Tech League podcast Toby Sears and Krisztian Fischer. This time Alan was the interview subject and the topic was AI in Software Testing and Development. AI and Software Testing Krisztian Fischer &amp;amp; Toby Sears are the hosts of The Tech League podcast https://techleaguepodcast.com/episodes/17-testing-in-the-ai-era/ Tech League YouTube vi...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Fri, 10 Apr 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>The Way of TDD</title>
+<link>http://testing.googleblog.com/2026/03/the-way-of-tdd.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/03/the-way-of-tdd.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Bartosz Papis Test-Driven Development (TDD) is the practice of working in a structured cycle where writing tests comes before writing production code . The process involves three steps, sometimes called the red-green-refactor cycl...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 10 Mar 2026 12:24:00 -0000</pubDate>
+</item>
+<item>
+<title>Set Safe Defaults for Flags</title>
+<link>http://testing.googleblog.com/2026/03/set-safe-defaults-for-flags.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2026/03/set-safe-defaults-for-flags.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Zhe Lu We all make mistakes. But big mistakes can cause big headaches! Suppose you're writing a utility to update production data for a launch. Before making changes to production data, you want to perform a dry run to validate th...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 03 Mar 2026 14:47:00 -0000</pubDate>
+</item>
+<item>
+<title>Free Selenium WebDriver Course</title>
+<link>https://www.eviltester.com/blog/eviltester/news/free-selenium-webdriver-course/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/news/free-selenium-webdriver-course/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; Selenium WebDriver Course course has been released to YouTube as a 16 hour video. And split into 8 smaller 1-4 hour video chunks Free Selenium WebDriver Courses Playlist and Resources The Playlist with 9 videos The Course Page with embedded videos and more instructions . Course Page course page The course page has been updated to have the videos embedded, with some text description to make i...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Thu, 19 Feb 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Agentic AI Quality Engineering | Show 030</title>
+<link>https://www.eviltester.com/show/030-agentic-ai-quality-engineering/</link>
+<guid isPermaLink="true">https://www.eviltester.com/show/030-agentic-ai-quality-engineering/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] This podcast episode is a chat with Dragan Spiridonov who created the Agentic QE fleet. Agentic AI for Quality Engineering. It can work with code, or websites. We will explore Agentic AI, what it means, and how to use it to improve your Software Development and Testing. Also introduce the Agentic QE Fleet and how it augments Claude Code and Claude Flow. Agentic AI Quality Engineering Dragan Spirid...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Thu, 12 Feb 2026 09:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Web Testing Automating Tooling Masterclass</title>
+<link>https://www.eviltester.com/blog/eviltester/technical_testing/2026-02-5-web-testing-automating-tooling-masterclass/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/technical_testing/2026-02-5-web-testing-automating-tooling-masterclass/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] TLDR; We can only test to the level supported by our Ability, and the degree to which we are supported by tooling to Observe, Interrogate and Manipulate the System. Video 00:00 Introduction 00:26 Application Under Test 02:51 Live Testing 03:41 Testing vs Automating 06:03 Testability vs Automatability 09:25 Workarounds 10:55 Technical Knowledge 15:44 Test Approach - JavaScript 17:02 Exercise - Test...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Thu, 05 Feb 2026 08:30:00 -0000</pubDate>
+</item>
+<item>
+<title>How to Test This - Selenium WebDriver</title>
+<link>https://www.eviltester.com/blog/eviltester/podcasts/how-to-test-this-jan-2026/</link>
+<guid isPermaLink="true">https://www.eviltester.com/blog/eviltester/podcasts/how-to-test-this-jan-2026/</guid>
+<description>[EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)] In January 2026, I was guest on the &amp;ldquo;How to Test This?&amp;rdquo; Podcast. Mamadou N&amp;rsquo;diaye invited me on his podcast to talk about Automating and other topics. About This Post All the notes below, and the transcript, are AI generated. I feel it is only fair to release the summary like this because this is actually how I initially decide if a podcast episode is one that I will listen to. I ...</description>
+<category>EvilTester.com - Software Testing, Automation, and Development Resources on EvilTester.com - Exploratory Testing, Automation, Development (Agile + Web)</category>
+<pubDate>Thu, 05 Feb 2026 08:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Prioritizing Small Things</title>
+<link>https://automationpanda.com/2025/12/17/prioritizing-small-things/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/12/17/prioritizing-small-things/</guid>
+<description>[Automation Panda] The author resolved a persistent oil leak in their car, initially diagnosed by the previous owner’s mechanic but left unfixed. Identifying failed expansion plugs as the cause, the author completed the repair in about half an hour. This experience highlighted the importance of prioritizing small tasks that can significantly enhance quality of life.</description>
+<category>Automation Panda</category>
+<pubDate>Thu, 18 Dec 2025 04:06:50 -0000</pubDate>
+</item>
+<item>
+<title>Simplify Your Code: Functional Core, Imperative Shell</title>
+<link>http://testing.googleblog.com/2025/10/simplify-your-code-functional-core.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2025/10/simplify-your-code-functional-core.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Arham Jain Is your code a tangled mess of business logic and side effects? Mixing database calls, network requests, and other external interactions directly with your core logic can lead to code that’s difficult to test, reuse, an...</description>
+<category>Google Testing Blog</category>
+<pubDate>Mon, 20 Oct 2025 13:53:00 -0000</pubDate>
+</item>
+<item>
+<title>The Testing Skyscraper: A Modern Alternative to the Testing Pyramid</title>
+<link>https://automationpanda.com/2025/09/29/the-testing-skyscraper-a-modern-alternative-to-the-testing-pyramid/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/09/29/the-testing-skyscraper-a-modern-alternative-to-the-testing-pyramid/</guid>
+<description>[Automation Panda] The Testing Pyramid, once a foundational model in software testing, is now deemed outdated. The emergence of advanced tools and continuous testing feedback necessitates a shift to a more flexible model, the Testing Skyscraper. This new approach allows testers to customize strategies according to specific needs, promoting a balanced mix of test types for effective risk management.</description>
+<category>Automation Panda</category>
+<pubDate>Mon, 29 Sep 2025 14:26:15 -0000</pubDate>
+</item>
+<item>
+<title>Sort Lines in Source Code</title>
+<link>http://testing.googleblog.com/2025/09/sort-lines-in-source-code.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2025/09/sort-lines-in-source-code.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Kyle Freeman Imagine you're adding a two-player mode to a game. When testing the feature, you launch the game but don't see the option to add a second player. The configuration looks correct; you enabled two-player mode on the las...</description>
+<category>Google Testing Blog</category>
+<pubDate>Mon, 15 Sep 2025 13:45:00 -0000</pubDate>
+</item>
+<item>
+<title>Fixing a Bug</title>
+<link>https://automationpanda.com/2025/09/09/fixing-a-bug/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/09/09/fixing-a-bug/</guid>
+<description>[Automation Panda] The author shares their experience owning a 1970 Volkswagen Beetle as a daily driver, comparing its challenges to software testing. They detail learning repairs and lessons that bridge both worlds, having shared their story at events and now publicly on YouTube.</description>
+<category>Automation Panda</category>
+<pubDate>Wed, 10 Sep 2025 02:21:28 -0000</pubDate>
+</item>
+<item>
+<title>Vibe coding while live streaming</title>
+<link>https://automationpanda.com/2025/08/20/vibe-coding-while-live-streaming/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/08/20/vibe-coding-while-live-streaming/</guid>
+<description>[Automation Panda] The author reflects on a Playwright workshop at Testµ 2025, where they attempted innovative coding but faced challenges with a messy app. Despite mixed results, attendees found value in discussions about AI-assisted coding tools, fostering engagement and learning for both participants and the presenter.</description>
+<category>Automation Panda</category>
+<pubDate>Wed, 20 Aug 2025 21:00:10 -0000</pubDate>
+</item>
+<item>
+<title>Mercedes-Benz W203 Rear Subframe Rust</title>
+<link>https://automationpanda.com/2025/07/24/mercedes-benz-w203-rear-subframe-rust/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/07/24/mercedes-benz-w203-rear-subframe-rust/</guid>
+<description>[Automation Panda] The author shares a personal experience regarding significant rust failure in their 2006 Mercedes-Benz C-Class rear subframe, a common issue in many models. They detail the diagnostic process, expensive repair estimates, and their decision to undertake repairs themselves while expressing disappointment in Mercedes-Benz's warranty coverage.</description>
+<category>Automation Panda</category>
+<pubDate>Thu, 24 Jul 2025 04:50:36 -0000</pubDate>
+</item>
+<item>
+<title>Boa Constrictor Update (May 2025)</title>
+<link>https://automationpanda.com/2025/05/04/boa-constrictor-update-may-2025/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/05/04/boa-constrictor-update-may-2025/</guid>
+<description>[Automation Panda] Boa Constrictor, a .NET Screenplay Pattern, remains active with over half a million downloads. Despite project slowdowns due to maintainers' lack of daily use, new maintainers are invited, and the community is encouraged to create and share packages for ongoing development.</description>
+<category>Automation Panda</category>
+<pubDate>Sun, 04 May 2025 15:20:42 -0000</pubDate>
+</item>
+<item>
+<title>5 Dev Hacks For Your Software Work Life</title>
+<link>https://automationpanda.com/2025/04/12/5-dev-hacks-for-your-software-work-life/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/04/12/5-dev-hacks-for-your-software-work-life/</guid>
+<description>[Automation Panda] The post outlines helpful dev hacks for software professionals, emphasizing practical tips like using laptop cases for stickers, utilizing Excalidraw for diagrams, investing in audio/video equipment for virtual meetings, keeping snacks nearby, and engaging with tech communities for skill enhancement.</description>
+<category>Automation Panda</category>
+<pubDate>Sat, 12 Apr 2025 19:47:50 -0000</pubDate>
+</item>
+<item>
+<title>Is BDD Dying?</title>
+<link>https://automationpanda.com/2025/03/06/is-bdd-dying/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/03/06/is-bdd-dying/</guid>
+<description>[Automation Panda] People keep asking me if BDD is dead. It's not, but I sincerely believe that it needs to evolve. Let's explore what that could look like.</description>
+<category>Automation Panda</category>
+<pubDate>Thu, 06 Mar 2025 16:15:00 -0000</pubDate>
+</item>
+<item>
+<title>1974 VW Karmann Ghia Convertible For Sale</title>
+<link>https://automationpanda.com/2025/02/21/1974-vw-karmann-ghia-convertible-for-sale/</link>
+<guid isPermaLink="true">https://automationpanda.com/2025/02/21/1974-vw-karmann-ghia-convertible-for-sale/</guid>
+<description>[Automation Panda] I'm selling my 1974 Volkswagen Karmann Ghia Convertible! It's a great little car, but it's time to let it go. Here are all the details about my restoration work. Contact me if you're interested in buying it!</description>
+<category>Automation Panda</category>
+<pubDate>Sat, 22 Feb 2025 01:31:02 -0000</pubDate>
+</item>
+<item>
+<title>Arrange Your Code to Communicate Data Flow</title>
+<link>http://testing.googleblog.com/2025/01/arrange-your-code-to-communicate-data.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2025/01/arrange-your-code-to-communicate-data.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Tech on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Sebastian Dörner We often read code linearly, from one line to the next. To make code easier to understand and to reduce cognitive load for your readers, make sure that adjacent lines of code are coherent.&amp;nbsp; One way to achieve...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 07 Jan 2025 13:59:00 -0000</pubDate>
+</item>
+<item>
+<title>Tech on the Toilet: Driving Software Excellence, One Bathroom Break at a Time</title>
+<link>http://testing.googleblog.com/2024/12/tech-on-toilet-driving-software.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/12/tech-on-toilet-driving-software.html</guid>
+<description>[Google Testing Blog] By Kanu Tewary and Andrew Trenk Tech on the Toilet (TotT) is a weekly one-page publication about software development that is posted in bathrooms in Google offices worldwide. At Google, TotT is a trusted source for high quality technical content and software engineering best practices. TotT episodes relevant outside Google are posted to this blog . We have been posting TotT to this blog since 2007...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 03 Dec 2024 13:34:00 -0000</pubDate>
+</item>
+<item>
+<title>SMURF: Beyond the Test Pyramid</title>
+<link>http://testing.googleblog.com/2024/10/smurf-beyond-test-pyramid.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/10/smurf-beyond-test-pyramid.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Adam Bender The test pyramid is the canonical heuristic for guiding test suite evolution. It conveys a simple message - prefer more unit tests than integration tests, and prefer more integration tests than end-to-end tests . Wh...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 15 Oct 2024 12:22:00 -0000</pubDate>
+</item>
+</channel></rss>
