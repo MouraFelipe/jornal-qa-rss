@@ -1,0 +1,36 @@
+{
+  "qa": {
+    "title": "Jornal QA - Radar de Testes",
+    "description": "DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda",
+    "feeds": [
+      "https://dev.to/feed/tag/testing",
+      "https://testing.googleblog.com/feeds/posts/default",
+      "https://www.eviltester.com/index.xml",
+      "https://automationpanda.com/feed/"
+    ],
+    "keywords": []
+  },
+  "comunidade": {
+    "title": "Jornal QA - Comunidade",
+    "description": "r/QualityAssurance e TestGuild",
+    "feeds": [
+      "https://www.reddit.com/r/QualityAssurance/.rss",
+      "https://testguild.com/feed/"
+    ],
+    "keywords": []
+  },
+  "dev-ti": {
+    "title": "Jornal QA - DEV e TI",
+    "description": "Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)",
+    "feeds": [
+      "https://hnrss.org/frontpage",
+      "https://www.tabnews.com.br/recentes/rss",
+      "https://martinfowler.com/feed.atom"
+    ],
+    "keywords": [
+      "bug", "outage", "postmortem", "post-mortem", "incident", "testing", "test", "teste",
+      "QA", "quality", "qualidade", "fuzzing", "mutation", "playwright", "selenium", "cypress",
+      "flaky", "AI agent", "LLM", "security", "segurança", "vulnerab", "falha", "refactor"
+    ]
+  }
+}
