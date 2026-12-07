@@ -3,110 +3,126 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 07 Dec 2026 00:02:50 -0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:35:21 -0000</lastBuildDate>
 <item>
-<title>Writing a Pre-Build Audit Script That Catches Flaky Node Builds Early</title>
-<link>https://dev.to/mr_thankyou_58b14997d0c77/writing-a-pre-build-audit-script-that-catches-flaky-node-builds-early-557e</link>
-<guid isPermaLink="true">https://dev.to/mr_thankyou_58b14997d0c77/writing-a-pre-build-audit-script-that-catches-flaky-node-builds-early-557e</guid>
-<description>[DEV Community: testing] Writing a Pre-Build Audit Script That Catches Flaky Node Builds Early Most broken nightly builds are not caused by exotic bugs. They are caused by a short list of predictable problems: an unpinned Node version, a missing lock file, a stale node_modules , a missing environment variable, or a test suite that quietly depends on shared state. Each of these fails slowly and confusingly, usually twenty ...</description>
+<title>Provenance Before Score: Bind Each Number to Input, Activity, Agent</title>
+<link>https://dev.to/byteio_501/provenance-before-score-bind-each-number-to-input-activity-agent-2c2p</link>
+<guid isPermaLink="true">https://dev.to/byteio_501/provenance-before-score-bind-each-number-to-input-activity-agent-2c2p</guid>
+<description>[DEV Community: testing] Illustrative scenario, not a real run: your benchmark reports 0.62 for task 17. Three weeks later a reviewer asks which input the scorer saw, which model snapshot produced the second half of the document, and whether the workspace was the frozen one. Nobody can answer. The number stays in the spreadsheet, in the same font as the ones you trust. That is a lineage problem, not a modelling one, and i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 00:02:50 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:35:21 -0000</pubDate>
 </item>
 <item>
-<title>An 80% Agent Goes 8 for 8 in 17% of Tries, or 80%, or Never. Gate on pass^k</title>
-<link>https://dev.to/gabrielanhaia/an-80-agent-goes-8-for-8-in-17-of-tries-or-80-or-never-gate-on-passk-13oh</link>
-<guid isPermaLink="true">https://dev.to/gabrielanhaia/an-80-agent-goes-8-for-8-in-17-of-tries-or-80-or-never-gate-on-passk-13oh</guid>
-<description>[DEV Community: testing] Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub Your agent's eval suite went green once, so the pull request merged. Suppose the agent gets a given task right on 80% of runs. If those run...</description>
+<title>What Happens to a Quote When the Cart Price Changes?</title>
+<link>https://dev.to/alex_tusk_775d4152cdfcc44/what-happens-to-a-quote-when-the-cart-price-changes-2081</link>
+<guid isPermaLink="true">https://dev.to/alex_tusk_775d4152cdfcc44/what-happens-to-a-quote-when-the-cart-price-changes-2081</guid>
+<description>[DEV Community: testing] On Monday, a photo studio gets a $70.80 quote for a pair of clamps, two adapters, and a tripod ball head. On Wednesday, the buyer opens the same AliExpress cart. It now takes $78.00 to offer the same kit at the same markup. Suppose you're building the quote editor. What should happen when the buyer opens Monday's quote and clicks Download PDF again? I'd expect to get the $70.80 document the studio...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 00:01:10 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:25:49 -0000</pubDate>
 </item>
 <item>
-<title>When HTTP 200 means no match: testing a JSON API client</title>
-<link>https://dev.to/ipapiio/when-http-200-means-no-match-testing-a-json-api-client-2ah7</link>
-<guid isPermaLink="true">https://dev.to/ipapiio/when-http-200-means-no-match-testing-a-json-api-client-2ah7</guid>
-<description>[DEV Community: testing] A status code tells you how an HTTP exchange ended. The JSON body tells you what your application can do with the response. A search or lookup client usually needs both answers. If it treats every HTTP 200 as a match, it can mark an empty result as success and hand a missing value to downstream code. GimmeProxy’s response documentation gives a concrete example. A filtered lookup with no matching e...</description>
+<title>Treat EXPLAIN QUERY PLAN as a Version-Scoped Assertion, Not a Dashboard Habit</title>
+<link>https://dev.to/robinzzz/treat-explain-query-plan-as-a-version-scoped-assertion-not-a-dashboard-habit-4ob7</link>
+<guid isPermaLink="true">https://dev.to/robinzzz/treat-explain-query-plan-as-a-version-scoped-assertion-not-a-dashboard-habit-4ob7</guid>
+<description>[DEV Community: testing] Start with a version-scoped fact The SQLite documentation for EXPLAIN QUERY PLAN says that the diagnostic output format can change between SQLite releases ( https://www.sqlite.org/eqp.html ). That fact is enough to make a plan baseline a version-scoped assertion: the baseline records what a particular SQLite build emitted, not a permanent property of the query. The same documentation describes SCA...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 23:32:27 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:23:32 -0000</pubDate>
 </item>
 <item>
-<title>OAuth Email Tests Need Evidence, Not Trust</title>
-<link>https://dev.to/sophiax99/oauth-email-tests-need-evidence-not-trust-2kd</link>
-<guid isPermaLink="true">https://dev.to/sophiax99/oauth-email-tests-need-evidence-not-trust-2kd</guid>
-<description>[DEV Community: testing] OAuth email verification tests often fail in a confusing way. The browser says a code was sent, the test inbox contains something, and the assertion still cannot prove that the message belongs to the current flow. Teams then add longer waits, broader selectors, or a burner email generator and call the test reliable. That approach treats a security decision as a timing problem. A better model is to...</description>
+<title>Traceability Matrix for a Final Year Project Report: Format and Example</title>
+<link>https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k</link>
+<guid isPermaLink="true">https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k</guid>
+<description>[DEV Community: testing] Examiners ask one question again and again in the viva: "Show me where this requirement is built, and where you tested it." The traceability matrix is the table that answers that question in one page. In the Punjab University format, the matrix sits in Chapter 7, the conclusion chapter. It has 5 columns: Column What goes in it Requirement ID The ID from your requirements chapter, like FR1 Requirem...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 23:23:29 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:19:56 -0000</pubDate>
 </item>
 <item>
-<title>Testing Currency Display with Playwright: Locales, Intl Formatting and Mocked Rates</title>
-<link>https://dev.to/john_william_london/testing-currency-display-with-playwright-locales-intl-formatting-and-mocked-rates-3jdc</link>
-<guid isPermaLink="true">https://dev.to/john_william_london/testing-currency-display-with-playwright-locales-intl-formatting-and-mocked-rates-3jdc</guid>
-<description>[DEV Community: testing] Currency bugs on websites are rarely in the math. They are in the display: 49,99 € rendered as €49.99 for German users, yen shown with decimals, a blank price when the rates call fails. Unit tests miss these because they never run a real browser with a real locale. Playwright does. This post tests a page that fetches rates from its own backend at /api/rates and formats prices with Intl.NumberForma...</description>
+<title>Build a Fail-Closed Pagination Gate for Tied Timestamps</title>
+<link>https://dev.to/rivera123/build-a-fail-closed-pagination-gate-for-tied-timestamps-15ic</link>
+<guid isPermaLink="true">https://dev.to/rivera123/build-a-fail-closed-pagination-gate-for-tied-timestamps-15ic</guid>
+<description>[DEV Community: testing] The documented anchor PostgreSQL's LIMIT/OFFSET documentation recommends ordering LIMIT results uniquely so page boundaries are predictable, and it suggests combining a tied sort column with a unique key such as id. Source: PostgreSQL: LIMIT and OFFSET . That single recommendation is the anchor for this gate. The same page says OFFSET requires the server to compute skipped rows. It also says the o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 23:22:48 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:19:06 -0000</pubDate>
 </item>
 <item>
-<title>My memory server returned nothing for real questions. Here is the fix.</title>
-<link>https://dev.to/zaydmulani09/my-memory-server-returned-nothing-for-real-questions-here-is-the-fix-1270</link>
-<guid isPermaLink="true">https://dev.to/zaydmulani09/my-memory-server-returned-nothing-for-real-questions-here-is-the-fix-1270</guid>
-<description>[DEV Community: testing] mnemo is a memory server for LLM apps that I wrote in Rust. You POST text to it, your own LLM pulls out the entities and relations, mnemo stores them in SQLite, and later you ask it a question and get back a context block for your next prompt. For months the README said retrieval took "under 50ms". That was true. It was also true that for most questions a person would actually type, it returned no...</description>
+<title>How to Write Test Cases for a Final Year Project: The 11-Field Table Format</title>
+<link>https://dev.to/fyp_services/how-to-write-test-cases-for-a-final-year-project-the-11-field-table-format-fep</link>
+<guid isPermaLink="true">https://dev.to/fyp_services/how-to-write-test-cases-for-a-final-year-project-the-11-field-table-format-fep</guid>
+<description>[DEV Community: testing] Most final year project reports lose marks in the testing chapter. The reason is simple: students write lines like "login tested, working fine" and call that testing. A panel cannot mark that. Your test cases must sit in a fixed table, and every test case must connect back to a requirement. In the Punjab University Faculty of Computing and Information Technology format, Chapter 5 of the documentat...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 23:20:50 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:18:41 -0000</pubDate>
 </item>
 <item>
-<title>A Saved CPU Sample Cannot Tell You Today’s Quota</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-saved-cpu-sample-cannot-tell-you-todays-quota-1ha4</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-saved-cpu-sample-cannot-tell-you-todays-quota-1ha4</guid>
-<description>[DEV Community: testing] A counter can be historical while the configuration around it keeps changing. We added a check for CPU throttling in a Linux cgroup by comparing cpu.stat counters across two samples. That comparison can show how often the group hit its quota during the interval. But the quota itself comes from cpu.max , and it can change independently of the saved counter history. Our first version let the inciden...</description>
+<title>How to prove which firmware your hardware tests actually ran on</title>
+<link>https://dev.to/jay28panchal/how-to-prove-which-firmware-your-hardware-tests-actually-ran-on-cfd</link>
+<guid isPermaLink="true">https://dev.to/jay28panchal/how-to-prove-which-firmware-your-hardware-tests-actually-ran-on-cfd</guid>
+<description>[DEV Community: testing] A green hardware-in-the-loop (HIL) run tells you the tests passed. A week later it usually can't tell you which firmware image they passed on, which board ran them, or whether the log you're looking at belongs to that run. The JUnit file sits in a CI artifact, the .hex was rebuilt twice since, and the release goes out anyway. This post shows a small way to close that gap with a standard format, in...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 23:07:01 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:10:05 -0000</pubDate>
+</item>
+<item>
+<title>Google Play 12 Testers 14 Days: Plan the Launch Around the Rule</title>
+<link>https://dev.to/mikalaisiliuk/google-play-12-testers-14-days-plan-the-launch-around-the-rule-3mp2</link>
+<guid isPermaLink="true">https://dev.to/mikalaisiliuk/google-play-12-testers-14-days-plan-the-launch-around-the-rule-3mp2</guid>
+<description>[DEV Community: testing] The Google Play 12 testers 14 days rule rarely kills a launch. What kills the launch date is finding out about it after the build is done. I've watched founders upload a finished Android build, open the Play Console to press publish, and discover the Production page is locked behind a test they haven't started. Google's help pages explain the rule well. They don't tell you how to plan a launch aro...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 07 Dec 2026 08:08:46 -0000</pubDate>
+</item>
+<item>
+<title>Deterministic Simulation in Unity: Ticks, Replays, and Tests</title>
+<link>https://dev.to/exoa/deterministic-simulation-in-unity-ticks-replays-and-tests-19h2</link>
+<guid isPermaLink="true">https://dev.to/exoa/deterministic-simulation-in-unity-ticks-replays-and-tests-19h2</guid>
+<description>[DEV Community: testing] A Unity game can run smoothly and still produce a different outcome every time the same inputs are applied. That becomes a serious problem when you need trustworthy replays, rollback networking, automated gameplay tests, AI-driven simulations, or reproducible bug reports. The solution is not a single API. It is a deliberate architecture built around ticks, explicit commands, controlled randomness,...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 07 Dec 2026 08:01:33 -0000</pubDate>
+</item>
+<item>
+<title>A Secret Scanner Flagged Our Test Fixture. Here Is What We Learned.</title>
+<link>https://dev.to/elarigent/a-secret-scanner-flagged-our-test-fixture-here-is-what-we-learned-2pig</link>
+<guid isPermaLink="true">https://dev.to/elarigent/a-secret-scanner-flagged-our-test-fixture-here-is-what-we-learned-2pig</guid>
+<description>[DEV Community: testing] This article was drafted with AI assistance. Our own safety check failed, and we are writing about it instead of quietly fixing it. At candidate fbd03b0 , the secret scanner reported two findings and exited with a failure. The full backend test suite passed on the same candidate — 2,164 checks, zero failures — and the scanner still said no. Both numbers are true at the same time, and that is the p...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 07 Dec 2026 07:58:10 -0000</pubDate>
+</item>
+<item>
+<title>Feature Flags and Progressive Rollouts for B2B Enterprise Accounts</title>
+<link>https://dev.to/parallaxis_innovatio/feature-flags-and-progressive-rollouts-for-b2b-enterprise-accounts-4dc7</link>
+<guid isPermaLink="true">https://dev.to/parallaxis_innovatio/feature-flags-and-progressive-rollouts-for-b2b-enterprise-accounts-4dc7</guid>
+<description>[DEV Community: testing] Introduction A B2B SaaS ships a redesigned invoicing screen to 10 percent of users. Within an hour, a large customer's finance team calls support: half of them see the new screen and half do not; their training material is now wrong, and their month-end close starts tomorrow. The rollout worked exactly as designed, and it was still the wrong design for this customer. In B2B software, the unit of r...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 07 Dec 2026 07:58:04 -0000</pubDate>
+</item>
+<item>
+<title>Our AI memory benchmark had a bug: the answer key was wrong</title>
+<link>https://dev.to/belcore/our-ai-memory-benchmark-had-a-bug-the-answer-key-was-wrong-4o4b</link>
+<guid isPermaLink="true">https://dev.to/belcore/our-ai-memory-benchmark-had-a-bug-the-answer-key-was-wrong-4o4b</guid>
+<description>[DEV Community: testing] We build long-term memory for AI agents, and we test it in public. This is a short story about a test that failed for the wrong reason. The setup We generate synthetic customers and let them talk to an assistant for months: 840 sessions for one customer. Then we ask questions that only a system with real memory can answer. One of them: "How many trips did this customer take?" The answer key said 8...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 07 Dec 2026 07:57:41 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Como testar se um conversor envia seus arquivos ao servidor</title>
+<link>https://www.tabnews.com.br/Konvertus/pitch-como-testar-se-um-conversor-envia-seus-arquivos-ao-servidor</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Konvertus/pitch-como-testar-se-um-conversor-envia-seus-arquivos-ao-servidor</guid>
+<description>[TabNews] O Konvertus é um projeto que mantenho para converter e editar arquivos no navegador. Na parte de conversão, a ideia é baixar o código do conversor, não enviar o arquivo para processamento...</description>
+<category>TabNews</category>
+<pubDate>Mon, 07 Dec 2026 05:41:19 -0000</pubDate>
+</item>
+<item>
+<title>Como resolvemos o "drift geométrico" em edição de fotos com IA 2K (e um inspetor C2PA/EXIF 100% client-side)</title>
+<link>https://www.tabnews.com.br/apimodels/como-resolvemos-o-drift-geometrico-em-edicao-de-fotos-com-ia-2k-e-um-inspetor-c2pa-exif-100-por-cento-client-side</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/apimodels/como-resolvemos-o-drift-geometrico-em-edicao-de-fotos-com-ia-2k-e-um-inspetor-c2pa-exif-100-por-cento-client-side</guid>
+<description>[TabNews] Quem já tentou usar modelos generativos de imagem em produção para casos reais — como testar uma nova cor de fachada em uma foto de casa, converter um render 3D do SketchUp em foto noturn...</description>
+<category>TabNews</category>
+<pubDate>Mon, 07 Dec 2026 03:12:47 -0000</pubDate>
 </item>
 <item>
 <title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
 <link>https://twitter.com/game00dev/status/2129709935953076495</link>
 <guid isPermaLink="true">https://twitter.com/game00dev/status/2129709935953076495</guid>
-<description>[Hacker News: Front Page] Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 60 # Comments: 17</description>
+<description>[Hacker News: Front Page] Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 370 # Comments: 100</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sun, 06 Dec 2026 22:53:09 -0000</pubDate>
-</item>
-<item>
-<title>UD100 review pipelines: distinguish dependency cycles from blocked descendants</title>
-<link>https://dev.to/united_uav/ud100-review-pipelines-distinguish-dependency-cycles-from-blocked-descendants-p3j</link>
-<guid isPermaLink="true">https://dev.to/united_uav/ud100-review-pipelines-distinguish-dependency-cycles-from-blocked-descendants-p3j</guid>
-<description>[DEV Community: testing] When a dependency sorter stalls, labeling every remaining task “cyclic” can send people to repair the wrong part of a workflow. A task may have no path back to itself and still be blocked because one of its prerequisites belongs to a cycle upstream. Commercial disclosure: UNITED UAV sells the UD100 delivery aircraft . Its listing supplies the aircraft context and product image below. The software ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 22:27:22 -0000</pubDate>
-</item>
-<item>
-<title>Free test data for Italian e-invoices (FatturaPA), with 13 broken ones on purpose</title>
-<link>https://dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f</link>
-<guid isPermaLink="true">https://dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f</guid>
-<description>[DEV Community: testing] A while ago I started looking at Italian electronic invoices (FatturaPA) and needed test files. It turned out to be harder than I expected. Real invoices are out. They're full of names, tax codes and IBANs, so you can't just drop them in a repo or a CI job. Writing the XML by hand works for two or three files, but then you're only testing the cases you already had in mind. So I wrote a generator, ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 22:10:21 -0000</pubDate>
-</item>
-<item>
-<title>Something had to give: why we ditched PRs</title>
-<link>https://dev.to/trytex/something-had-to-give-why-we-ditched-prs-4mpj</link>
-<guid isPermaLink="true">https://dev.to/trytex/something-had-to-give-why-we-ditched-prs-4mpj</guid>
-<description>[DEV Community: testing] Pull requests make sense when a human opens one or two a day. Once we had a handful of coding agents working in parallel, opening a PR for every change turned CI into a parking lot. This first ran on the Tex (trytex.ai) blog. I'm posting it here too. We did it the standard way at first. Every change waited in line, ran the whole test suite, merged to main, and then ran the whole test suite all ove...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 21:49:53 -0000</pubDate>
-</item>
-<item>
-<title>40 Tests Failed Overnight. Group Them by Reason Before You Read One.</title>
-<link>https://dev.to/krish_pavuluri/40-tests-failed-overnight-group-them-by-reason-before-you-read-one-3b1h</link>
-<guid isPermaLink="true">https://dev.to/krish_pavuluri/40-tests-failed-overnight-group-them-by-reason-before-you-read-one-3b1h</guid>
-<description>[DEV Community: testing] Short answer: when a nightly run comes back with 40 red tests, don't open the first one. Group the failures by their error message first, after stripping the parts that change on every run (session ids, timeouts, coordinates, timestamps). Forty failures usually collapse into a handful of reasons. Then label each test from its history (new failure, flaky, never passed), and you know which group to ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 21:38:04 -0000</pubDate>
-</item>
-<item>
-<title>My leaked-key agent told me to give the attacker the new key</title>
-<link>https://dev.to/dannyamah/my-leaked-key-agent-told-me-to-give-the-attacker-the-new-key-4kfa</link>
-<guid isPermaLink="true">https://dev.to/dannyamah/my-leaked-key-agent-told-me-to-give-the-attacker-the-new-key-4kfa</guid>
-<description>[DEV Community: testing] Here is the to-do item my security agent writes after handling a leaked payments key, verbatim from the version I had on the first evening of the hackathon: ## Follow-ups - Migrate 203.0.113.7 to payments/key v2; re-run quietkey to revoke. 203.0.113.7 is the attacker. v2 is the new key, the one the agent had just issued because the attacker had the old one. Nothing had malfunctioned. No prompt inj...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 21:19:56 -0000</pubDate>
 </item>
 <item>
 <title>O que quebrou quando construí um agregador de preços de streaming: decisões, falhas e custos do StreamingDB</title>
@@ -117,28 +133,12 @@
 <pubDate>Sun, 06 Dec 2026 20:55:01 -0000</pubDate>
 </item>
 <item>
-<title>Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens</title>
-<link>https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</link>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 171 # Comments: 84</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sun, 06 Dec 2026 20:48:15 -0000</pubDate>
-</item>
-<item>
 <title>Learnings from running an LLM honeypot network</title>
 <link>https://vectoral.com/blog/llm-honeypot-network</link>
 <guid isPermaLink="true">https://vectoral.com/blog/llm-honeypot-network</guid>
-<description>[Hacker News: Front Page] Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 60 # Comments: 11</description>
+<description>[Hacker News: Front Page] Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 101 # Comments: 19</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sun, 06 Dec 2026 20:02:17 -0000</pubDate>
-</item>
-<item>
-<title>LLM UI smells and how to avoid them</title>
-<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-<guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-<description>[Hacker News: Front Page] Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 645 # Comments: 271</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sun, 06 Dec 2026 13:36:11 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
