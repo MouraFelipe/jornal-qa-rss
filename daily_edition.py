@@ -21,7 +21,7 @@ SECOES = [
     # (arquivo, titulo, quantidade, cor, janela em horas)
     ("qa.xml", "🔎 Radar QA", 3, 0x8B5CF6, 24),
     ("dev-ti.xml", "💻 DEV & TI Hoje", 2, 0x3B82F6, 24),
-    ("comunidade.xml", "👥 Comunidade", 1, 0x10B981, 72),  # posta menos, janela maior
+    ("comunidade.xml", "👥 Comunidade", 1, 0x10B981, 168),  # posta menos: olha a última semana
 ]
 
 
