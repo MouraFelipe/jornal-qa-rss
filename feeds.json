@@ -28,9 +28,50 @@
       "https://martinfowler.com/feed.atom"
     ],
     "keywords": [
-      "bug", "outage", "postmortem", "post-mortem", "incident", "testing", "test", "teste",
-      "QA", "quality", "qualidade", "fuzzing", "mutation", "playwright", "selenium", "cypress",
-      "flaky", "AI agent", "LLM", "security", "segurança", "vulnerab", "falha", "refactor"
+      "bug",
+      "outage",
+      "postmortem",
+      "post-mortem",
+      "incident",
+      "testing",
+      "test",
+      "teste",
+      "QA",
+      "quality",
+      "qualidade",
+      "fuzzing",
+      "mutation",
+      "playwright",
+      "selenium",
+      "cypress",
+      "flaky",
+      "AI agent",
+      "LLM",
+      "security",
+      "segurança",
+      "vulnerab",
+      "falha",
+      "refactor"
     ]
+  },
+  "jornal": {
+    "title": "Jornal QA - Edição completa",
+    "description": "Radar de testes, comunidade e DEV/TI juntos",
+    "groups": [
+      "qa",
+      "comunidade",
+      "dev-ti"
+    ],
+    "max_items": 100
+  },
+  "tars": {
+    "title": "TARS - Python, PyInstaller e Robot Framework",
+    "description": "Python Insider e releases do PyInstaller e do Robot Framework",
+    "feeds": [
+      "https://blog.python.org/feeds/posts/default",
+      "https://github.com/pyinstaller/pyinstaller/releases.atom",
+      "https://github.com/robotframework/robotframework/releases.atom"
+    ],
+    "keywords": []
   }
 }

@@ -40,7 +40,7 @@ def matches(entry, patterns):
     return any(p.search(haystack) for p in patterns)
 
 
-def build_group(name, cfg):
+def collect(cfg):
     patterns = [re.compile(r"\b" + re.escape(k), re.IGNORECASE) for k in cfg.get("keywords", [])]
     items, seen = [], set()
 
@@ -65,13 +65,16 @@ def build_group(name, cfg):
                 "time": entry_time(entry),
             })
         print(f"  {url}: {count} itens")
+    return items
 
+
+def write_group(name, cfg, items):
     if not items:
         print(f"=> nenhum item em '{name}', mantendo o arquivo anterior")
         return
 
     items.sort(key=lambda i: i["time"], reverse=True)
-    items = items[:MAX_ITEMS]
+    items = items[:cfg.get("max_items", MAX_ITEMS)]
     newest = items[0]["time"] if items and items[0]["time"] else 0
 
     parts = [
@@ -102,9 +105,23 @@ def build_group(name, cfg):
 
 def main():
     config = json.loads((ROOT / "feeds.json").read_text(encoding="utf-8"))
+    collected = {}
     for name, cfg in config.items():
-        print(f"[{name}]")
-        build_group(name, cfg)
+        if "feeds" in cfg:
+            print(f"[{name}]")
+            collected[name] = collect(cfg)
+            write_group(name, cfg, collected[name])
+    # grupos que juntam outros grupos (ex.: "jornal" = qa + comunidade + dev-ti)
+    for name, cfg in config.items():
+        if "groups" in cfg:
+            print(f"[{name}] = {' + '.join(cfg['groups'])}")
+            items, seen = [], set()
+            for g in cfg["groups"]:
+                for i in collected.get(g, []):
+                    if i["link"] not in seen:
+                        seen.add(i["link"])
+                        items.append(i)
+            write_group(name, cfg, items)
     (OUT_DIR / ".nojekyll").touch()
 
 
