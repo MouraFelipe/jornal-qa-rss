@@ -3,7 +3,23 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 06 Dec 2026 23:32:27 -0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:02:50 -0000</lastBuildDate>
+<item>
+<title>Writing a Pre-Build Audit Script That Catches Flaky Node Builds Early</title>
+<link>https://dev.to/mr_thankyou_58b14997d0c77/writing-a-pre-build-audit-script-that-catches-flaky-node-builds-early-557e</link>
+<guid isPermaLink="true">https://dev.to/mr_thankyou_58b14997d0c77/writing-a-pre-build-audit-script-that-catches-flaky-node-builds-early-557e</guid>
+<description>[DEV Community: testing] Writing a Pre-Build Audit Script That Catches Flaky Node Builds Early Most broken nightly builds are not caused by exotic bugs. They are caused by a short list of predictable problems: an unpinned Node version, a missing lock file, a stale node_modules , a missing environment variable, or a test suite that quietly depends on shared state. Each of these fails slowly and confusingly, usually twenty ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 07 Dec 2026 00:02:50 -0000</pubDate>
+</item>
+<item>
+<title>An 80% Agent Goes 8 for 8 in 17% of Tries, or 80%, or Never. Gate on pass^k</title>
+<link>https://dev.to/gabrielanhaia/an-80-agent-goes-8-for-8-in-17-of-tries-or-80-or-never-gate-on-passk-13oh</link>
+<guid isPermaLink="true">https://dev.to/gabrielanhaia/an-80-agent-goes-8-for-8-in-17-of-tries-or-80-or-never-gate-on-passk-13oh</guid>
+<description>[DEV Community: testing] Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub Your agent's eval suite went green once, so the pull request merged. Suppose the agent gets a given task right on 80% of runs. If those run...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 07 Dec 2026 00:01:10 -0000</pubDate>
+</item>
 <item>
 <title>When HTTP 200 means no match: testing a JSON API client</title>
 <link>https://dev.to/ipapiio/when-http-200-means-no-match-testing-a-json-api-client-2ah7</link>
@@ -83,22 +99,6 @@
 <description>[DEV Community: testing] Here is the to-do item my security agent writes after handling a leaked payments key, verbatim from the version I had on the first evening of the hackathon: ## Follow-ups - Migrate 203.0.113.7 to payments/key v2; re-run quietkey to revoke. 203.0.113.7 is the attacker. v2 is the new key, the one the agent had just issued because the attacker had the old one. Nothing had malfunctioned. No prompt inj...</description>
 <category>DEV Community: testing</category>
 <pubDate>Sun, 06 Dec 2026 21:19:56 -0000</pubDate>
-</item>
-<item>
-<title>A card number can pass the check and still not be a card</title>
-<link>https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp</link>
-<guid isPermaLink="true">https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp</guid>
-<description>[DEV Community: testing] you type a card number into a form and it goes red before you even hit submit. no server call, nothing. that is the luhn check, and it is a much smaller thing than people think, so here is what it actually does. start from the rightmost digit, that one is the check digit, leave it alone. moving left double every second digit. if a doubled digit is above 9 take 9 off it. add everything up. if the t...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 21:18:19 -0000</pubDate>
-</item>
-<item>
-<title>A green checkmark has a half-life.</title>
-<link>https://dev.to/omer_hochman/a-green-checkmark-has-a-half-life-2ia7</link>
-<guid isPermaLink="true">https://dev.to/omer_hochman/a-green-checkmark-has-a-half-life-2ia7</guid>
-<description>[DEV Community: testing] Originally published at nlqdb.com/blog Our end-to-end suites are manual-dispatch-only, on purpose. Every run burns free-tier quota — a fresh Neon branch, a Workers preview deploy, LLM tokens — so running e2e is a deliberate operator action. We explicitly rejected a cron: a suite that fails at 3 a.m. has no triggering author to catch the red, and the bill still arrives. That trade-off is defensible...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 06 Dec 2026 20:41:58 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

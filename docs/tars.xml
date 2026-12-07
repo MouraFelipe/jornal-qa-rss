@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>TARS - Python, PyInstaller e Robot Framework</title>
+<description>Python Insider e releases do PyInstaller e do Robot Framework</description>
+<link>https://github.com</link>
+<lastBuildDate>Mon, 16 Nov 2026 00:00:00 -0000</lastBuildDate>
+<item>
+<title>XTM Transifex sponsors Python’s documentation translations</title>
+<link>https://blog.python.org/2026/11/transifex-sponsors-python-docs/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/11/transifex-sponsors-python-docs/</guid>
+<description>[Python Insider] XTM Transifex is supporting Python’s documentation translation teams with a year of free access to its Growth plan.</description>
+<category>Python Insider</category>
+<pubDate>Mon, 16 Nov 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.16.0 alpha 2 is now available</title>
+<link>https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/</guid>
+<description>[Python Insider] The second developer preview of Python 3.16 is ready for testing.</description>
+<category>Python Insider</category>
+<pubDate>Tue, 10 Nov 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Robot Framework 7.5.1</title>
+<link>https://github.com/robotframework/robotframework/releases/tag/v7.5.1</link>
+<guid isPermaLink="true">https://github.com/robotframework/robotframework/releases/tag/v7.5.1</guid>
+<description>[Release notes from robotframework] Robot Framework 7.5.1 is the first bug fix release in the Robot Framework 7.5.x series. It fixes some regressions as well as various issues affecting also earlier releases. For more details, see the full release notes .</description>
+<category>Release notes from robotframework</category>
+<pubDate>Mon, 02 Nov 2026 21:48:10 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out</title>
+<link>https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/</guid>
+<description>[Python Insider] Five expedited security releases to distrust the compromised eMudhra intermediate CA keys.</description>
+<category>Python Insider</category>
+<pubDate>Mon, 26 Oct 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.1, 3.14.9 and 3.13.17 are out</title>
+<link>https://blog.python.org/2026/10/python-3151-3149-31317/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/10/python-3151-3149-31317/</guid>
+<description>[Python Insider] Three certified security releases for 3.15, 3.14 and 3.13.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 21 Oct 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.16.0 alpha 1 is now available</title>
+<link>https://blog.python.org/2026/10/python-3160-alpha-1-is-now-available/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/10/python-3160-alpha-1-is-now-available/</guid>
+<description>[Python Insider] The first developer preview of Python 3.16 is ready for testing.</description>
+<category>Python Insider</category>
+<pubDate>Tue, 13 Oct 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 (final) is here!</title>
+<link>https://blog.python.org/2026/10/python-3150-final-is-here/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/10/python-3150-final-is-here/</guid>
+<description>[Python Insider] A brand new Python here for you to enjoy!</description>
+<category>Python Insider</category>
+<pubDate>Fri, 09 Oct 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 candidate 3 is here!</title>
+<link>https://blog.python.org/2026/10/python-3150-rc3/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/10/python-3150-rc3/</guid>
+<description>[Python Insider] Following tradition, a surprise rc3!</description>
+<category>Python Insider</category>
+<pubDate>Fri, 02 Oct 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.10.22, 3.11.17, 3.12.15, 3.13.16 and 3.14.8 are now available!</title>
+<link>https://blog.python.org/2026/10/python-31022-31117/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/10/python-31022-31117/</guid>
+<description>[Python Insider] Security updates across Python 3.10–3.14, the final maintenance release of 3.13, and a farewell to Python 3.10.</description>
+<category>Python Insider</category>
+<pubDate>Thu, 01 Oct 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python Language Summit 2026</title>
+<link>https://blog.python.org/2026/09/language-summit-2026/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026/</guid>
+<description>[Python Insider] The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type annotations, and more.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:11 -0000</pubDate>
+</item>
+<item>
+<title>Lightning Talks (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-lightning-talks/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-lightning-talks/</guid>
+<description>[Python Insider] Lightning talks on a one-time ABI break, safer interruptions, EktuPy (Scratch but Python), an AGENTS.md file for CPython, and a call to read PEP 836.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:10 -0000</pubDate>
+</item>
+<item>
+<title>PEP 827: Type Manipulation (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-pep-827-type-manipulation/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-pep-827-type-manipulation/</guid>
+<description>[Python Insider] Michael J. Sullivan presents PEP 827 and discusses a key design decision: how to store type annotations?</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:09 -0000</pubDate>
+</item>
+<item>
+<title>Free-Threaded Python Post-Era (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-free-threading-post-era/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-free-threading-post-era/</guid>
+<description>[Python Insider] Tobias Wrigstad, Fridtjof Stoldt, and Donghee Na propose a safe and performant, high-level concurrency model for free-threaded Python</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:08 -0000</pubDate>
+</item>
+<item>
+<title>Developer-in-Residence Update &amp; Future (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-developer-in-residence-update-and-future/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-developer-in-residence-update-and-future/</guid>
+<description>[Python Insider] Petr Viktorin gives an update on the Developer-in-Residence role and asks Python core developers for projects to prioritize</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:07 -0000</pubDate>
+</item>
+<item>
+<title>Spicycrab (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-spicycrab/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-spicycrab/</guid>
+<description>[Python Insider] Kushal Das shows off Spicycrab, a Python-to-Rust transpiler for Python users who need performance without learning Rust or leaving Python</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:06 -0000</pubDate>
+</item>
+<item>
+<title>Rust for CPython (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/</guid>
+<description>[Python Insider] David Hewitt shares a status update, first module, and potential acceptance criteria for the Rust for CPython project</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:05 -0000</pubDate>
+</item>
+<item>
+<title>Memory Snapshots for CPython (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-memory-snapshots/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-memory-snapshots/</guid>
+<description>[Python Insider] Hood Chatham proposes memory snapshots and an initialization phase for speedier Python startups</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:04 -0000</pubDate>
+</item>
+<item>
+<title>Memory Buffer Protocol (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-memory-buffer-protocol/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-memory-buffer-protocol/</guid>
+<description>[Python Insider] Nathan Goldbaum proposes safe concurrent access through buffer leases and custom data types for the Python Buffer Protocol.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:03 -0000</pubDate>
+</item>
+<item>
+<title>Garbage Collection: Generational? Incremental? Both! (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-garbage-collection-generational-incremental-both/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-garbage-collection-generational-incremental-both/</guid>
+<description>[Python Insider] Mark Shannon proposes a future garbage collection strategy for Python following the revert of the incremental garbage collector in Python 3.14</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:02 -0000</pubDate>
+</item>
+<item>
+<title>macOS and Python (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-macos-python/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-macos-python/</guid>
+<description>[Python Insider] Ned Deily weighs whether Python should continue shipping macOS installers</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:01 -0000</pubDate>
+</item>
+<item>
+<title>One namespace to namespace them all (Python Language Summit 2026)</title>
+<link>https://blog.python.org/2026/09/language-summit-2026-namespaces/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/language-summit-2026-namespaces/</guid>
+<description>[Python Insider] Pablo Galindo Salgado proposes a top-level `std` namespace for the Python standard library to prevent module shadowing and free up module names.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 30 Sep 2026 12:00:00 -0000</pubDate>
+</item>
+<item>
+<title>The Python documentation is now available in German</title>
+<link>https://blog.python.org/2026/09/python-docs-in-german/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/python-docs-in-german/</guid>
+<description>[Python Insider] You can now read the Python documentation online in German!</description>
+<category>Python Insider</category>
+<pubDate>Sat, 26 Sep 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>The Python documentation is now available in Persian</title>
+<link>https://blog.python.org/2026/09/the-python-documentation-is-now-available-in-persian/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/the-python-documentation-is-now-available-in-persian/</guid>
+<description>[Python Insider] </description>
+<category>Python Insider</category>
+<pubDate>Wed, 23 Sep 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Robot Framework 7.5</title>
+<link>https://github.com/robotframework/robotframework/releases/tag/v7.5</link>
+<guid isPermaLink="true">https://github.com/robotframework/robotframework/releases/tag/v7.5</guid>
+<description>[Release notes from robotframework] Robot Framework 7.5 is a new feature release with major enhancements to the library documentation tool Libdoc, support for test/task metadata, enhanced console logging configuration and several other enhancements and bug fixes. For more details, see the full release notes .</description>
+<category>Release notes from robotframework</category>
+<pubDate>Mon, 14 Sep 2026 13:32:35 -0000</pubDate>
+</item>
+<item>
+<title>v6.22.3</title>
+<link>https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.3</link>
+<guid isPermaLink="true">https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.3</guid>
+<description>[Release notes from pyinstaller] Please see the v6.22.3 section of the changelog for a list of the changes since v6.22.2.</description>
+<category>Release notes from pyinstaller</category>
+<pubDate>Sat, 12 Sep 2026 21:55:20 -0000</pubDate>
+</item>
+<item>
+<title>Robot Framework 7.5 release candidate 1</title>
+<link>https://github.com/robotframework/robotframework/releases/tag/v7.5rc1</link>
+<guid isPermaLink="true">https://github.com/robotframework/robotframework/releases/tag/v7.5rc1</guid>
+<description>[Release notes from robotframework] Robot Framework 7.5 is a new feature release with major enhancements to the library documentation tool Libdoc, support for test/task metadata, enhanced console logging configuration and several other enhancements and bug fixes. This release candidate contains all planned features and fixes. For more details, see the full release notes .</description>
+<category>Release notes from robotframework</category>
+<pubDate>Fri, 04 Sep 2026 08:28:54 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 candidate 2 is here!</title>
+<link>https://blog.python.org/2026/09/python-3150-rc2/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/09/python-3150-rc2/</guid>
+<description>[Python Insider] Last chance to test before the big day!</description>
+<category>Python Insider</category>
+<pubDate>Tue, 01 Sep 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>RISC-V is now officially supported by CPython!</title>
+<link>https://blog.python.org/2026/08/riscv-now-officially-supported/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/08/riscv-now-officially-supported/</guid>
+<description>[Python Insider] I’m happy to announce that RISC-V platforms are now officially supported by CPython. 🎉 🚀</description>
+<category>Python Insider</category>
+<pubDate>Mon, 24 Aug 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>The Python documentation is now available in Russian!</title>
+<link>https://blog.python.org/2026/08/the-python-documentation-is-now-available-in-russian/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/08/the-python-documentation-is-now-available-in-russian/</guid>
+<description>[Python Insider] </description>
+<category>Python Insider</category>
+<pubDate>Sat, 22 Aug 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>v6.22.2</title>
+<link>https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.2</link>
+<guid isPermaLink="true">https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.2</guid>
+<description>[Release notes from pyinstaller] Please see the v6.22.2 section of the changelog for a list of the changes since v6.22.1.</description>
+<category>Release notes from pyinstaller</category>
+<pubDate>Mon, 17 Aug 2026 20:54:30 -0000</pubDate>
+</item>
+<item>
+<title>v6.22.1</title>
+<link>https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.1</link>
+<guid isPermaLink="true">https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.1</guid>
+<description>[Release notes from pyinstaller] Please see the v6.22.1 section of the changelog for a list of the changes since v6.22.0.</description>
+<category>Release notes from pyinstaller</category>
+<pubDate>Sat, 15 Aug 2026 14:50:57 -0000</pubDate>
+</item>
+<item>
+<title>Announcing the Packaging Council Election Candidates for 2026!</title>
+<link>https://blog.python.org/2026/08/2026-packaging-council-nominees/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/08/2026-packaging-council-nominees/</guid>
+<description>[Python Insider] Announcing the 17 nominees for the inaugural Python Packaging Council election, and how to vote in the election.</description>
+<category>Python Insider</category>
+<pubDate>Thu, 13 Aug 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.12.14, 3.11.16 and 3.10.21 are now available!</title>
+<link>https://blog.python.org/2026/08/python-31214-31116-31021/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/08/python-31214-31116-31021/</guid>
+<description>[Python Insider] [Python Releases Eclipse Your Security!](https://discuss.python.org/t/python-3-12-14-3-11-16-and-3-10-21-are-now-available/108537) New security releases for 3.10, 3.11 and 3.12 are now available.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 12 Aug 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>v6.22.0</title>
+<link>https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.0</link>
+<guid isPermaLink="true">https://github.com/pyinstaller/pyinstaller/releases/tag/v6.22.0</guid>
+<description>[Release notes from pyinstaller] Please see the v6.22.0 section of the changelog for a list of the changes since v6.21.0.</description>
+<category>Release notes from pyinstaller</category>
+<pubDate>Sat, 08 Aug 2026 13:36:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.14.7 and 3.13.15 are now available!</title>
+<link>https://blog.python.org/2026/08/python-3147-31315/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/08/python-3147-31315/</guid>
+<description>[Python Insider] A pair of bug fix releases await your upgrade.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 05 Aug 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 candidate 1 is here!</title>
+<link>https://blog.python.org/2026/08/python-3150-rc1/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/08/python-3150-rc1/</guid>
+<description>[Python Insider] Get those wheels rolling!</description>
+<category>Python Insider</category>
+<pubDate>Tue, 04 Aug 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Get Ready: 2026 Python Packaging Council Nominations Opening Soon!</title>
+<link>https://blog.python.org/2026/07/2026-packaging-council-nominations/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/07/2026-packaging-council-nominations/</guid>
+<description>[Python Insider] The inaugural Python Packaging Council election nomination period opens on Tuesday, July 28th, 2:00 pm UTC and closes on Tuesday, August 11th, 2:00 pm UTC.</description>
+<category>Python Insider</category>
+<pubDate>Thu, 23 Jul 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 beta 4 is here!</title>
+<link>https://blog.python.org/2026/07/python-3150-beta-4/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/07/python-3150-beta-4/</guid>
+<description>[Python Insider] The final 3.15 beta is out!</description>
+<category>Python Insider</category>
+<pubDate>Sat, 18 Jul 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Robot Framework 7.5 beta 1</title>
+<link>https://github.com/robotframework/robotframework/releases/tag/v7.5b1</link>
+<guid isPermaLink="true">https://github.com/robotframework/robotframework/releases/tag/v7.5b1</guid>
+<description>[Release notes from robotframework] Robot Framework 7.5 is a new feature release with major enhancements to the library documentation tool Libdoc , enhanced console logging configuration , several other enhancements and various bug fixes. This beta release contains most of the planned features, but some new functionality will still be added before the final release targeted for end of July, 2026. For more details, see the full relea...</description>
+<category>Release notes from robotframework</category>
+<pubDate>Fri, 17 Jul 2026 16:21:06 -0000</pubDate>
+</item>
+<item>
+<title>Packaging Council Inaugural Election Dates</title>
+<link>https://blog.python.org/2026/06/2026-packaging-council-election-dates/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/06/2026-packaging-council-election-dates/</guid>
+<description>[Python Insider] A new Python Packaging Council (PPC) is being established, with their election of the inaugural PPC will be held in parallel to the 2026 PSF Board election.</description>
+<category>Python Insider</category>
+<pubDate>Sun, 28 Jun 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Mitigated API authentication bypass for python.org download metadata</title>
+<link>https://blog.python.org/2026/06/mitigated-api-bypass-for-download-metadata-python-dot-org/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/06/mitigated-api-bypass-for-download-metadata-python-dot-org/</guid>
+<description>[Python Insider] Vulnerability mitigated in python.org with follow-up third-party audit from Trail of Bits</description>
+<category>Python Insider</category>
+<pubDate>Tue, 23 Jun 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 beta 3 is here!</title>
+<link>https://blog.python.org/2026/06/python-3150-beta-3/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/06/python-3150-beta-3/</guid>
+<description>[Python Insider] The penultimate 3.15 beta is out!</description>
+<category>Python Insider</category>
+<pubDate>Tue, 23 Jun 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>v6.21.0</title>
+<link>https://github.com/pyinstaller/pyinstaller/releases/tag/v6.21.0</link>
+<guid isPermaLink="true">https://github.com/pyinstaller/pyinstaller/releases/tag/v6.21.0</guid>
+<description>[Release notes from pyinstaller] Please see the v6.21.0 section of the changelog for a list of the changes since v6.20.0.</description>
+<category>Release notes from pyinstaller</category>
+<pubDate>Sat, 13 Jun 2026 14:19:32 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.14.6 and 3.13.14 are now available!</title>
+<link>https://blog.python.org/2026/06/python-3146-31314/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/06/python-3146-31314/</guid>
+<description>[Python Insider] A pair of bug fix releases await your upgrade.</description>
+<category>Python Insider</category>
+<pubDate>Wed, 10 Jun 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 beta 2 is here!</title>
+<link>https://blog.python.org/2026/06/python-3150-beta-2/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/06/python-3150-beta-2/</guid>
+<description>[Python Insider] The antepenultimate 3.15 beta is out!</description>
+<category>Python Insider</category>
+<pubDate>Tue, 02 Jun 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.14.5 is out!</title>
+<link>https://blog.python.org/2026/05/python-3145-is-out/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/05/python-3145-is-out/</guid>
+<description>[Python Insider] A special release with a new (old) garbage collector.</description>
+<category>Python Insider</category>
+<pubDate>Sun, 10 May 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.15.0 beta 1 is here!</title>
+<link>https://blog.python.org/2026/05/python-3150-beta-1/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/05/python-3150-beta-1/</guid>
+<description>[Python Insider] The propreantepenultimate 3.15 beta is out!</description>
+<category>Python Insider</category>
+<pubDate>Thu, 07 May 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>Python 3.14.5 release candidate</title>
+<link>https://blog.python.org/2026/05/python-3145rc1/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/05/python-3145rc1/</guid>
+<description>[Python Insider] A special release candidate with a new (old) garbage collector.</description>
+<category>Python Insider</category>
+<pubDate>Mon, 04 May 2026 00:00:00 -0000</pubDate>
+</item>
+<item>
+<title>v6.20.0</title>
+<link>https://github.com/pyinstaller/pyinstaller/releases/tag/v6.20.0</link>
+<guid isPermaLink="true">https://github.com/pyinstaller/pyinstaller/releases/tag/v6.20.0</guid>
+<description>[Release notes from pyinstaller] Please see the v6.20.0 section of the changelog for a list of the changes since v6.19.0.</description>
+<category>Release notes from pyinstaller</category>
+<pubDate>Wed, 22 Apr 2026 21:00:44 -0000</pubDate>
+</item>
+<item>
+<title>Rust for CPython Progress Update April 2026</title>
+<link>https://blog.python.org/2026/04/rust-for-cpython-2026-04/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/04/rust-for-cpython-2026-04/</guid>
+<description>[Python Insider] Rust for CPython project status update April 2026</description>
+<category>Python Insider</category>
+<pubDate>Wed, 08 Apr 2026 00:00:00 -0000</pubDate>
+</item>
+</channel></rss>
