@@ -1,0 +1,29 @@
+name: Edição diária
+
+on:
+  schedule:
+    - cron: "45 10 * * *"   # 10:45 UTC = 7:45 em Brasília
+  workflow_dispatch:          # botão "Run workflow" para mandar na hora
+
+permissions:
+  contents: read
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install feedparser
+
+      - name: Atualizar feeds
+        run: python merge_feeds.py
+
+      - name: Enviar edição para o Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python daily_edition.py
