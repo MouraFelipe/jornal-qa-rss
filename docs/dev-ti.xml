@@ -3,46 +3,78 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 07 Dec 2026 05:41:19 -0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:20:41 -0000</lastBuildDate>
 <item>
-<title>Pitch: Como testar se um conversor envia seus arquivos ao servidor</title>
-<link>https://www.tabnews.com.br/Konvertus/pitch-como-testar-se-um-conversor-envia-seus-arquivos-ao-servidor</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Konvertus/pitch-como-testar-se-um-conversor-envia-seus-arquivos-ao-servidor</guid>
-<description>[TabNews] O Konvertus é um projeto que mantenho para converter e editar arquivos no navegador. Na parte de conversão, a ideia é baixar o código do conversor, não enviar o arquivo para processamento...</description>
-<category>TabNews</category>
-<pubDate>Mon, 07 Dec 2026 05:41:19 -0000</pubDate>
-</item>
-<item>
-<title>Como resolvemos o "drift geométrico" em edição de fotos com IA 2K (e um inspetor C2PA/EXIF 100% client-side)</title>
-<link>https://www.tabnews.com.br/apimodels/como-resolvemos-o-drift-geometrico-em-edicao-de-fotos-com-ia-2k-e-um-inspetor-c2pa-exif-100-por-cento-client-side</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/apimodels/como-resolvemos-o-drift-geometrico-em-edicao-de-fotos-com-ia-2k-e-um-inspetor-c2pa-exif-100-por-cento-client-side</guid>
-<description>[TabNews] Quem já tentou usar modelos generativos de imagem em produção para casos reais — como testar uma nova cor de fachada em uma foto de casa, converter um render 3D do SketchUp em foto noturn...</description>
-<category>TabNews</category>
-<pubDate>Mon, 07 Dec 2026 03:12:47 -0000</pubDate>
-</item>
-<item>
-<title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
-<link>https://twitter.com/game00dev/status/2129709935953076495</link>
-<guid isPermaLink="true">https://twitter.com/game00dev/status/2129709935953076495</guid>
-<description>[Hacker News: Front Page] Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 370 # Comments: 100</description>
+<title>21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets</title>
+<link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
+<guid isPermaLink="true">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
+<description>[Hacker News: Front Page] Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 30 # Comments: 8</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Sun, 06 Dec 2026 22:53:09 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:20:41 -0000</pubDate>
 </item>
 <item>
-<title>O que quebrou quando construí um agregador de preços de streaming: decisões, falhas e custos do StreamingDB</title>
-<link>https://www.tabnews.com.br/IamThiagoIT/o-que-quebrou-quando-construi-um-agregador-de-precos-de-streaming-decisoes-falhas-e-custos-do-streamingdb</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/IamThiagoIT/o-que-quebrou-quando-construi-um-agregador-de-precos-de-streaming-decisoes-falhas-e-custos-do-streamingdb</guid>
-<description>[TabNews] Um estudo de caso sobre web scraping, processamento assíncrono, PostgreSQL e os desafios de manter dados de diferentes plataformas consistentes. 1. Introdução: o problema não era apenas e...</description>
-<category>TabNews</category>
-<pubDate>Sun, 06 Dec 2026 20:55:01 -0000</pubDate>
-</item>
-<item>
-<title>Learnings from running an LLM honeypot network</title>
-<link>https://vectoral.com/blog/llm-honeypot-network</link>
-<guid isPermaLink="true">https://vectoral.com/blog/llm-honeypot-network</guid>
-<description>[Hacker News: Front Page] Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 101 # Comments: 19</description>
+<title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
+<link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
+<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 146 # Comments: 13</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Sun, 06 Dec 2026 20:02:17 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:06:26 -0000</pubDate>
+</item>
+<item>
+<title>Disruption with GitHub Actions</title>
+<link>https://www.githubstatus.com/incidents/53t083fsgv4t</link>
+<guid isPermaLink="true">https://www.githubstatus.com/incidents/53t083fsgv4t</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 75 # Comments: 38</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 07 Dec 2026 19:30:37 -0000</pubDate>
+</item>
+<item>
+<title>Testando o onboarding do seu próprio app Android em vários países: o checklist que eu uso</title>
+<link>https://www.tabnews.com.br/growthmktg/testando-o-onboarding-do-seu-proprio-app-android-em-varios-paises-o-checklist-que-eu-uso</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/growthmktg/testando-o-onboarding-do-seu-proprio-app-android-em-varios-paises-o-checklist-que-eu-uso</guid>
+<description>[TabNews] Trabalho com a DuoPlus, então já aviso que tenho um lado nessa história. Mas o checklist abaixo vale para qualquer setup, inclusive com aparelhos físicos na mesa. Nos últimos meses ajudei...</description>
+<category>TabNews</category>
+<pubDate>Mon, 07 Dec 2026 18:50:36 -0000</pubDate>
+</item>
+<item>
+<title>Ask HN: Is AI "Skill" Irrelevant?</title>
+<link>https://news.ycombinator.com/item?id=50796504</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50796504</guid>
+<description>[Hacker News: Front Page] Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (f...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 07 Dec 2026 15:39:06 -0000</pubDate>
+</item>
+<item>
+<title>Lawmakers Probe Data Security at ID Verification Firms</title>
+<link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
+<guid isPermaLink="true">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</guid>
+<description>[Hacker News: Front Page] Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 148 # Comments: 55</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 07 Dec 2026 15:19:41 -0000</pubDate>
+</item>
+<item>
+<title>"Address already in use" no Linux: o que ler antes de matar o PID</title>
+<link>https://www.tabnews.com.br/labdeinfra/address-already-in-use-no-linux-o-que-ler-antes-de-matar-o-pid</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/labdeinfra/address-already-in-use-no-linux-o-que-ler-antes-de-matar-o-pid</guid>
+<description>[TabNews] Um serviço falha ao iniciar com a mensagem "Address already in use". A reação apressada é encerrar o primeiro PID encontrado na porta. Três consultas rápidas evitam derrubar outra aplicaç...</description>
+<category>TabNews</category>
+<pubDate>Mon, 07 Dec 2026 13:01:43 -0000</pubDate>
+</item>
+<item>
+<title>[Filosofia] Como a IA tem afetado sua identidade?</title>
+<link>https://www.tabnews.com.br/ApoloRodrigues/filosofia-como-a-ia-tem-afetado-sua-identidade</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ApoloRodrigues/filosofia-como-a-ia-tem-afetado-sua-identidade</guid>
+<description>[TabNews] Faz quase um ano que eu não escrevo código para entregar software na empresa. Pra ser justo, eu ainda faço refactor beeem eventualmente por esporte só por que o código da IA é mais merda...</description>
+<category>TabNews</category>
+<pubDate>Mon, 07 Dec 2026 11:55:12 -0000</pubDate>
+</item>
+<item>
+<title>Critical Vulnerability Chain in TeamViewer Clients</title>
+<link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
+<guid isPermaLink="true">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 494 # Comments: 135</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 07 Dec 2026 11:35:17 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>

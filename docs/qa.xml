@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 07 Dec 2026 08:35:21 -0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 22:04:23 -0000</lastBuildDate>
 <item>
-<title>Provenance Before Score: Bind Each Number to Input, Activity, Agent</title>
-<link>https://dev.to/byteio_501/provenance-before-score-bind-each-number-to-input-activity-agent-2c2p</link>
-<guid isPermaLink="true">https://dev.to/byteio_501/provenance-before-score-bind-each-number-to-input-activity-agent-2c2p</guid>
-<description>[DEV Community: testing] Illustrative scenario, not a real run: your benchmark reports 0.62 for task 17. Three weeks later a reviewer asks which input the scorer saw, which model snapshot produced the second half of the document, and whether the workspace was the frozen one. Nobody can answer. The number stays in the spreadsheet, in the same font as the ones you trust. That is a lineage problem, not a modelling one, and i...</description>
+<title>What is an AI agent eval? Grade the record, not the claim</title>
+<link>https://dev.to/rambozambo/what-is-an-ai-agent-eval-grade-the-record-not-the-claim-36oo</link>
+<guid isPermaLink="true">https://dev.to/rambozambo/what-is-an-ai-agent-eval-grade-the-record-not-the-claim-36oo</guid>
+<description>[DEV Community: testing] An AI agent eval is a set of cases you run an agent against, with a grader that scores what happened, repeated enough times that the score means something. That is the whole definition. Everything else is packaging: the case list, the grader, the number of runs per case, and the score you track across versions to tell whether a change made the agent better or quietly broke it. People ask how an ev...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:35:21 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 22:04:23 -0000</pubDate>
 </item>
 <item>
-<title>What Happens to a Quote When the Cart Price Changes?</title>
-<link>https://dev.to/alex_tusk_775d4152cdfcc44/what-happens-to-a-quote-when-the-cart-price-changes-2081</link>
-<guid isPermaLink="true">https://dev.to/alex_tusk_775d4152cdfcc44/what-happens-to-a-quote-when-the-cart-price-changes-2081</guid>
-<description>[DEV Community: testing] On Monday, a photo studio gets a $70.80 quote for a pair of clamps, two adapters, and a tripod ball head. On Wednesday, the buyer opens the same AliExpress cart. It now takes $78.00 to offer the same kit at the same markup. Suppose you're building the quote editor. What should happen when the buyer opens Monday's quote and clicks Download PDF again? I'd expect to get the $70.80 document the studio...</description>
+<title>Valid JSON, Wrong Answer: How We Score LLM Extraction</title>
+<link>https://dev.to/harryfloyd/valid-json-wrong-answer-how-we-score-llm-extraction-3fdo</link>
+<guid isPermaLink="true">https://dev.to/harryfloyd/valid-json-wrong-answer-how-we-score-llm-extraction-3fdo</guid>
+<description>[DEV Community: testing] We asked Gemini to pull six fields from 20 US Federal Register notices, with a JSON Schema enforced. Every reply was valid JSON. 116 of the 120 values were right. It still failed our test. Four values sat in fields that should have been empty. All four came from two correction notices, and each one was real text from the document. One IRS notice exists only to change a date in another document, fr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:25:49 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 22:01:26 -0000</pubDate>
 </item>
 <item>
-<title>Treat EXPLAIN QUERY PLAN as a Version-Scoped Assertion, Not a Dashboard Habit</title>
-<link>https://dev.to/robinzzz/treat-explain-query-plan-as-a-version-scoped-assertion-not-a-dashboard-habit-4ob7</link>
-<guid isPermaLink="true">https://dev.to/robinzzz/treat-explain-query-plan-as-a-version-scoped-assertion-not-a-dashboard-habit-4ob7</guid>
-<description>[DEV Community: testing] Start with a version-scoped fact The SQLite documentation for EXPLAIN QUERY PLAN says that the diagnostic output format can change between SQLite releases ( https://www.sqlite.org/eqp.html ). That fact is enough to make a plan baseline a version-scoped assertion: the baseline records what a particular SQLite build emitted, not a permanent property of the query. The same documentation describes SCA...</description>
+<title>AI Wrote 3 Tests for My Rate Limiter. All Passed. Then I Broke Them.</title>
+<link>https://dev.to/shipstackai/ai-wrote-3-tests-for-my-rate-limiter-all-passed-then-i-broke-them-3dj4</link>
+<guid isPermaLink="true">https://dev.to/shipstackai/ai-wrote-3-tests-for-my-rate-limiter-all-passed-then-i-broke-them-3dj4</guid>
+<description>[DEV Community: testing] An AI wrote three tests for my rate limiter. All three passed on the first try. So I tried to break them, and found something the suite cannot see at all, plus one real bug it happily waved through. The setup The limiter is a fixed-window counter: at most N requests per window, tracked with a lock. The three tests check the obvious properties: A burst gets through, then requests are blocked. After...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:23:32 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:47:19 -0000</pubDate>
 </item>
 <item>
-<title>Traceability Matrix for a Final Year Project Report: Format and Example</title>
-<link>https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k</link>
-<guid isPermaLink="true">https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k</guid>
-<description>[DEV Community: testing] Examiners ask one question again and again in the viva: "Show me where this requirement is built, and where you tested it." The traceability matrix is the table that answers that question in one page. In the Punjab University format, the matrix sits in Chapter 7, the conclusion chapter. It has 5 columns: Column What goes in it Requirement ID The ID from your requirements chapter, like FR1 Requirem...</description>
+<title>Torne-se um mestre em AI Evals</title>
+<link>https://dev.to/airton_lirajunior_43610d/torne-se-um-mestre-em-ai-evals-oba</link>
+<guid isPermaLink="true">https://dev.to/airton_lirajunior_43610d/torne-se-um-mestre-em-ai-evals-oba</guid>
+<description>[DEV Community: testing] Introdução Avaliar agentes de IA (os famosos Evals) é muito importante quando você constrói MCPs, plugins e skills, e fica ainda mais crítico quando existe um SQL Agent no meio, ou seja, quando você está construindo algo que responde perguntas sobre os dados de uma empresa. Nesse cenário, é essencial saber como deixar essas respostas o mais corretas possível e, de quebra, manter documentado o conh...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:19:56 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:42:44 -0000</pubDate>
 </item>
 <item>
-<title>Build a Fail-Closed Pagination Gate for Tied Timestamps</title>
-<link>https://dev.to/rivera123/build-a-fail-closed-pagination-gate-for-tied-timestamps-15ic</link>
-<guid isPermaLink="true">https://dev.to/rivera123/build-a-fail-closed-pagination-gate-for-tied-timestamps-15ic</guid>
-<description>[DEV Community: testing] The documented anchor PostgreSQL's LIMIT/OFFSET documentation recommends ordering LIMIT results uniquely so page boundaries are predictable, and it suggests combining a tied sort column with a unique key such as id. Source: PostgreSQL: LIMIT and OFFSET . That single recommendation is the anchor for this gate. The same page says OFFSET requires the server to compute skipped rows. It also says the o...</description>
+<title>From Science Fiction to Engineering: Building My Own JARVIS</title>
+<link>https://dev.to/esf1nge/from-science-fiction-to-engineering-building-my-own-jarvis-262h</link>
+<guid isPermaLink="true">https://dev.to/esf1nge/from-science-fiction-to-engineering-building-my-own-jarvis-262h</guid>
+<description>[DEV Community: testing] _&amp;gt; "How a non-developer is building a personal AI system through human governance, multi-agent collaboration, and verifiable engineering". Development Journal #001 — From Fiction to Engineering Where It All Began In 2008, when I watched the first Iron Man movie in a theater, something fascinated me just as much as the armor itself: J.A.R.V.I.S. The idea of having an artificial intelligence capa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:19:06 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:34:57 -0000</pubDate>
 </item>
 <item>
-<title>How to Write Test Cases for a Final Year Project: The 11-Field Table Format</title>
-<link>https://dev.to/fyp_services/how-to-write-test-cases-for-a-final-year-project-the-11-field-table-format-fep</link>
-<guid isPermaLink="true">https://dev.to/fyp_services/how-to-write-test-cases-for-a-final-year-project-the-11-field-table-format-fep</guid>
-<description>[DEV Community: testing] Most final year project reports lose marks in the testing chapter. The reason is simple: students write lines like "login tested, working fine" and call that testing. A panel cannot mark that. Your test cases must sit in a fixed table, and every test case must connect back to a requirement. In the Punjab University Faculty of Computing and Information Technology format, Chapter 5 of the documentat...</description>
+<title>How to test a website lead form before launch</title>
+<link>https://dev.to/geraldinolorenzo2max/how-to-test-a-website-lead-form-before-launch-1j39</link>
+<guid isPermaLink="true">https://dev.to/geraldinolorenzo2max/how-to-test-a-website-lead-form-before-launch-1j39</guid>
+<description>[DEV Community: testing] A contact form can show “Thanks, we got it” while the enquiry never reaches the team. The success screen proves the browser got a response, not that the lead made it through the whole workflow. Here’s a quick release test that checks both. 1. Submit from the public page Open the production URL in a signed-out browser, preferably on a phone. Use an address you control and a unique marker such as QA...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:18:41 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:04:19 -0000</pubDate>
 </item>
 <item>
-<title>How to prove which firmware your hardware tests actually ran on</title>
-<link>https://dev.to/jay28panchal/how-to-prove-which-firmware-your-hardware-tests-actually-ran-on-cfd</link>
-<guid isPermaLink="true">https://dev.to/jay28panchal/how-to-prove-which-firmware-your-hardware-tests-actually-ran-on-cfd</guid>
-<description>[DEV Community: testing] A green hardware-in-the-loop (HIL) run tells you the tests passed. A week later it usually can't tell you which firmware image they passed on, which board ran them, or whether the log you're looking at belongs to that run. The JUnit file sits in a CI artifact, the .hex was rebuilt twice since, and the release goes out anyway. This post shows a small way to close that gap with a standard format, in...</description>
+<title>Who Tests the Tests? Building an Open Source Test Quality Analyzer</title>
+<link>https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4</link>
+<guid isPermaLink="true">https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4</guid>
+<description>[DEV Community: testing] Nowadays there are a lot of tools to help teams check the quality of the code they are building, and it made me think: how are we measuring the quality of our tests themselves? This is what made me start this small project, and in this article I'll explain how I've built it. Before coding, what do we want to measure? That was my first question while talking with Claude. If we look into code qualit...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:10:05 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:52:40 -0000</pubDate>
 </item>
 <item>
-<title>Google Play 12 Testers 14 Days: Plan the Launch Around the Rule</title>
-<link>https://dev.to/mikalaisiliuk/google-play-12-testers-14-days-plan-the-launch-around-the-rule-3mp2</link>
-<guid isPermaLink="true">https://dev.to/mikalaisiliuk/google-play-12-testers-14-days-plan-the-launch-around-the-rule-3mp2</guid>
-<description>[DEV Community: testing] The Google Play 12 testers 14 days rule rarely kills a launch. What kills the launch date is finding out about it after the build is done. I've watched founders upload a finished Android build, open the Play Console to press publish, and discover the Production page is locked behind a test they haven't started. Google's help pages explain the rule well. They don't tell you how to plan a launch aro...</description>
+<title>We Tested Claude Code on 6 Security Tasks, With and Without Our Own Skills</title>
+<link>https://dev.to/launchsaas/we-tested-claude-code-on-6-security-tasks-with-and-without-our-own-skills-47ck</link>
+<guid isPermaLink="true">https://dev.to/launchsaas/we-tested-claude-code-on-6-security-tasks-with-and-without-our-own-skills-47ck</guid>
+<description>[DEV Community: testing] Short answer: I ran Claude Code 36 times on six high-risk SaaS tasks, half with our boilerplate's agent skills and half without, and scored every run with tests. 35 of 36 runs passed every check. On five tasks both arms were perfect. The one failure was a single SQL bug in one run without the skills, and with three runs per arm that is one failure, not evidence that the skills help. The finding I ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:08:46 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:40:16 -0000</pubDate>
 </item>
 <item>
-<title>Deterministic Simulation in Unity: Ticks, Replays, and Tests</title>
-<link>https://dev.to/exoa/deterministic-simulation-in-unity-ticks-replays-and-tests-19h2</link>
-<guid isPermaLink="true">https://dev.to/exoa/deterministic-simulation-in-unity-ticks-replays-and-tests-19h2</guid>
-<description>[DEV Community: testing] A Unity game can run smoothly and still produce a different outcome every time the same inputs are applied. That becomes a serious problem when you need trustworthy replays, rollback networking, automated gameplay tests, AI-driven simulations, or reproducible bug reports. The solution is not a single API. It is a deliberate architecture built around ticks, explicit commands, controlled randomness,...</description>
+<title>Playwright Email Tests: Record the Full Signal</title>
+<link>https://dev.to/mrdapperx/playwright-email-tests-record-the-full-signal-1828</link>
+<guid isPermaLink="true">https://dev.to/mrdapperx/playwright-email-tests-record-the-full-signal-1828</guid>
+<description>[DEV Community: testing] Email tests often look simple: submit a form, wait for a message, click a verification link, and assert that the account is active. In CI, the hard part is not usually the click. It is explaining what happened when the message arrives late, the inbox contains an older run, or a retry passes for a different reason. Playwright can give you much better evidence than a final pass/fail line. The useful...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 08:01:33 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:23:58 -0000</pubDate>
 </item>
 <item>
-<title>A Secret Scanner Flagged Our Test Fixture. Here Is What We Learned.</title>
-<link>https://dev.to/elarigent/a-secret-scanner-flagged-our-test-fixture-here-is-what-we-learned-2pig</link>
-<guid isPermaLink="true">https://dev.to/elarigent/a-secret-scanner-flagged-our-test-fixture-here-is-what-we-learned-2pig</guid>
-<description>[DEV Community: testing] This article was drafted with AI assistance. Our own safety check failed, and we are writing about it instead of quietly fixing it. At candidate fbd03b0 , the secret scanner reported two findings and exited with a failure. The full backend test suite passed on the same candidate — 2,164 checks, zero failures — and the scanner still said no. Both numbers are true at the same time, and that is the p...</description>
+<title>How to evaluate an agentic pentest tool</title>
+<link>https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g</link>
+<guid isPermaLink="true">https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g</guid>
+<description>[DEV Community: testing] Part of the engineering notes for Violin v4.0.1 , an open-source supervised pentest profile for Hermes Agent. An agent found a real critical during the pilot. During the debrief the client's network lead asked for the request and response that produced it. The tool couldn't produce them, because nothing about that run had been recorded in a form that could be replayed. The same week, a second pilo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 07:58:10 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:09:54 -0000</pubDate>
 </item>
 <item>
-<title>Feature Flags and Progressive Rollouts for B2B Enterprise Accounts</title>
-<link>https://dev.to/parallaxis_innovatio/feature-flags-and-progressive-rollouts-for-b2b-enterprise-accounts-4dc7</link>
-<guid isPermaLink="true">https://dev.to/parallaxis_innovatio/feature-flags-and-progressive-rollouts-for-b2b-enterprise-accounts-4dc7</guid>
-<description>[DEV Community: testing] Introduction A B2B SaaS ships a redesigned invoicing screen to 10 percent of users. Within an hour, a large customer's finance team calls support: half of them see the new screen and half do not; their training material is now wrong, and their month-end close starts tomorrow. The rollout worked exactly as designed, and it was still the wrong design for this customer. In B2B software, the unit of r...</description>
+<title>Why AI Coding Agents Report Stale Passing Tests (240-Run Benchmark + SHA-256 Fix)</title>
+<link>https://dev.to/reigen/why-ai-coding-agents-report-stale-passing-tests-240-run-benchmark-sha-256-fix-5h7n</link>
+<guid isPermaLink="true">https://dev.to/reigen/why-ai-coding-agents-report-stale-passing-tests-240-run-benchmark-sha-256-fix-5h7n</guid>
+<description>[DEV Community: testing] You watched your AI coding agent run the test suite, watched the green output scroll past, and watched it report VERIFIED (runtime) . What you didn't catch was the quick edit it made to a source file after that passing test run—leaving broken code behind a stale green check. In this third installment of my empirical audit of critic-refine (following Episode 1 and Episode 2 ), I moved verification ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 07:58:04 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 19:56:32 -0000</pubDate>
 </item>
 <item>
-<title>Our AI memory benchmark had a bug: the answer key was wrong</title>
-<link>https://dev.to/belcore/our-ai-memory-benchmark-had-a-bug-the-answer-key-was-wrong-4o4b</link>
-<guid isPermaLink="true">https://dev.to/belcore/our-ai-memory-benchmark-had-a-bug-the-answer-key-was-wrong-4o4b</guid>
-<description>[DEV Community: testing] We build long-term memory for AI agents, and we test it in public. This is a short story about a test that failed for the wrong reason. The setup We generate synthetic customers and let them talk to an assistant for months: 840 sessions for one customer. Then we ask questions that only a system with real memory can answer. One of them: "How many trips did this customer take?" The answer key said 8...</description>
+<title>Unpaid is not overdue: three invoice rows that catch the bug</title>
+<link>https://dev.to/officebenchlab/unpaid-is-not-overdue-three-invoice-rows-that-catch-the-bug-3d81</link>
+<guid isPermaLink="true">https://dev.to/officebenchlab/unpaid-is-not-overdue-three-invoice-rows-that-catch-the-bug-3d81</guid>
+<description>[DEV Community: testing] A $240 invoice was due last Thursday. The client sent $90. Your report should say $150 overdue , not $240. A second invoice for $60 is unpaid but not due yet. If both show up in the same overdue total, the dashboard is mixing up two questions. Start with three deliberately boring test rows Invoice Status Due (ISO date) Total Received INV-301 Posted 2026-12-03 240 90 INV-304 Posted 2026-12-12 60 0 ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 07:57:41 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 19:56:29 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
