@@ -3,7 +3,15 @@
 <title>Jornal QA - Comunidade</title>
 <description>r/QualityAssurance e TestGuild</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 07 Dec 2026 21:15:36 -0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:01:46 -0000</lastBuildDate>
+<item>
+<title>AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves</title>
+<link>https://testguild.com/podcast/a615-tommy/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a615-tommy/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Tue, 08 Dec 2026 18:01:46 -0000</pubDate>
+</item>
 <item>
 <title>AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201</title>
 <link>https://testguild.com/podcast/n201-dec07/</link>
@@ -35,14 +43,6 @@
 <description>[Test Guild - Automation Testing Tools Community] About This Episode: What makes Robot Framework flexible enough to test medical devices, low code bots, monitoring systems, and embedded [&amp;hellip;]</description>
 <category>Test Guild - Automation Testing Tools Community</category>
 <pubDate>Tue, 17 Nov 2026 15:43:23 -0000</pubDate>
-</item>
-<item>
-<title>AI Tests You Can’t Trust? Flaky Agents, Playwright MCP, Google EGM TGNS</title>
-<link>https://testguild.com/podcast/n200-nov16/</link>
-<guid isPermaLink="true">https://testguild.com/podcast/n200-nov16/</guid>
-<description>[Test Guild - Automation Testing Tools Community] About This Episode: What’s new with Playwright MCP? Can you trust tests that AI keeps rewriting? Have you seen the [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Mon, 16 Nov 2026 19:36:18 -0000</pubDate>
 </item>
 <item>
 <title>12 BEST AI Test Automation Tools for 2026 The Third Wave</title>

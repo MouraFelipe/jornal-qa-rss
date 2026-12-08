@@ -3,54 +3,70 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 08 Dec 2026 04:26:37 -0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 19:15:52 -0000</lastBuildDate>
 <item>
-<title>DreamTibia – MMORPG online com chat ao vivo em 55 plataformas (de Atari 2600 a PS5) – Buscamos testadores que utilizem hardware original!</title>
-<link>https://www.tabnews.com.br/steffinity/dreamtibia-mmorpg-online-com-chat-ao-vivo-em-55-plataformas-de-atari-2600-a-ps5-buscamos-testadores-que-utilizem-hardware-original</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/steffinity/dreamtibia-mmorpg-online-com-chat-ao-vivo-em-55-plataformas-de-atari-2600-a-ps5-buscamos-testadores-que-utilizem-hardware-original</guid>
-<description>[TabNews] Consoles retrô jogando DreamTibia em Full Color na Live Cast TV O que acontece quando você pega um MMORPG 2D clássico e o disponibiliza online em 55 plataformas diferentes — todas compart...</description>
+<title>Kubernetes foi atacado: como recuperar o cluster sem reintroduzir o invasor</title>
+<link>https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor</guid>
+<description>[TabNews] Restaurar um backup de cluster não é recuperar de um ciberataque. Num incidente de segurança o problema é de confiança: o cluster, as credenciais, o pipeline, as imagens e até os backups...</description>
 <category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 04:26:37 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:15:52 -0000</pubDate>
 </item>
 <item>
-<title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
-<link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
-<description>[Hacker News: Front Page] Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 221 # Comments: 102</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 08 Dec 2026 01:43:08 -0000</pubDate>
-</item>
-<item>
-<title>SQLite em Produção</title>
-<link>https://www.tabnews.com.br/josefilho/sqlite-em-producao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/josefilho/sqlite-em-producao</guid>
-<description>[TabNews] Há quem veja no SQLite apenas uma alternativa para bancos de dados locais para apps móveis, ou instância de vida curta para ser utilizada em suítes de teste. Ao longo dos anos venho explo...</description>
+<title>Como configurar proxy no Python: requests, aiohttp e Playwright (HTTP/SOCKS5, IP rotativo e fixo)</title>
+<link>https://www.tabnews.com.br/hproxy/como-configurar-proxy-no-python-requests-aiohttp-e-playwright-http-socks5-ip-rotativo-e-fixo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hproxy/como-configurar-proxy-no-python-requests-aiohttp-e-playwright-http-socks5-ip-rotativo-e-fixo</guid>
+<description>[TabNews] Quem faz scraping ou automação logo esbarra no mesmo problema: muitas requisições do mesmo IP terminam em erro 403, CAPTCHA ou bloqueio. E para ver resultados de busca ou preços de outro...</description>
 <category>TabNews</category>
-<pubDate>Mon, 07 Dec 2026 22:46:29 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:35:09 -0000</pubDate>
 </item>
 <item>
-<title>21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</title>
-<link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
-<guid isPermaLink="true">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
-<description>[Hacker News: Front Page] Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 241 # Comments: 76</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 07 Dec 2026 21:20:41 -0000</pubDate>
-</item>
-<item>
-<title>Testando o onboarding do seu próprio app Android em vários países: o checklist que eu uso</title>
-<link>https://www.tabnews.com.br/growthmktg/testando-o-onboarding-do-seu-proprio-app-android-em-varios-paises-o-checklist-que-eu-uso</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/growthmktg/testando-o-onboarding-do-seu-proprio-app-android-em-varios-paises-o-checklist-que-eu-uso</guid>
-<description>[TabNews] Trabalho com a DuoPlus, então já aviso que tenho um lado nessa história. Mas o checklist abaixo vale para qualquer setup, inclusive com aparelhos físicos na mesa. Nos últimos meses ajudei...</description>
+<title>NO_PROXY não tem padrão: testei o mesmo valor no curl, wget, Python, Go e Node.js</title>
+<link>https://www.tabnews.com.br/leolinflaship/no-proxy-nao-tem-padrao-testei-o-mesmo-valor-no-curl-wget-python-go-e-node-js</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/no-proxy-nao-tem-padrao-testei-o-mesmo-valor-no-curl-wget-python-go-e-node-js</guid>
+<description>[TabNews] Quem já trabalhou atrás de proxy corporativo conhece a cena: você coloca o host interno no no_proxy, o curl passa a ir direto, mas o script Python continua mandando a requisição para o pr...</description>
 <category>TabNews</category>
-<pubDate>Mon, 07 Dec 2026 18:50:36 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:02:05 -0000</pubDate>
 </item>
 <item>
-<title>Ask HN: Is AI "Skill" Irrelevant?</title>
-<link>https://news.ycombinator.com/item?id=50796504</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50796504</guid>
-<description>[Hacker News: Front Page] Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (f...</description>
+<title>A BBC pediu a Grok e Gemini instruções para montar uma bomba e o dispositivo explodiu no teste</title>
+<link>https://www.tabnews.com.br/CacaDEia/a-bbc-pediu-a-grok-e-gemini-instrucoes-para-montar-uma-bomba-e-o-dispositivo-explodiu-no-teste</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/CacaDEia/a-bbc-pediu-a-grok-e-gemini-instrucoes-para-montar-uma-bomba-e-o-dispositivo-explodiu-no-teste</guid>
+<description>[TabNews] A BBC pediu a chatbots como Grok e Gemini instruções para montar uma bomba e as travas de segurança falharam. Especialistas licenciados seguiram as instruções da IA em um local controlado...</description>
+<category>TabNews</category>
+<pubDate>Tue, 08 Dec 2026 16:16:34 -0000</pubDate>
+</item>
+<item>
+<title>Australia Post hacked, data of 5M customers accessed</title>
+<link>https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</link>
+<guid isPermaLink="true">https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html Comments URL: https://news.ycombinator.com/item?id=50809429 Points: 130 # Comments: 64</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Mon, 07 Dec 2026 15:39:06 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 15:15:31 -0000</pubDate>
+</item>
+<item>
+<title>Security Update Regarding HashiCorp CI Systems</title>
+<link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
+<guid isPermaLink="true">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</guid>
+<description>[Hacker News: Front Page] Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 702 # Comments: 294</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 08 Dec 2026 12:57:15 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Minimail – A Gmail client for multiple accounts and AI agents</title>
+<link>https://github.com/riseandignite/minimail</link>
+<guid isPermaLink="true">https://github.com/riseandignite/minimail</guid>
+<description>[Hacker News: Front Page] I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CL...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 08 Dec 2026 12:47:36 -0000</pubDate>
+</item>
+<item>
+<title>Por que desisti do Whisper Turbo como fallback do Parakeet TDT (ROC-AUC 0.94 + lição sobre LLM-as-a-Judge)</title>
+<link>https://www.tabnews.com.br/lkt226/por-que-desisti-do-whisper-turbo-como-fallback-do-parakeet-tdt-roc-auc-0-94-licao-sobre-llm-as-a-judge</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/lkt226/por-que-desisti-do-whisper-turbo-como-fallback-do-parakeet-tdt-roc-auc-0-94-licao-sobre-llm-as-a-judge</guid>
+<description>[TabNews] Depois que estabilizei a tradução e a síntese de voz do meu pipeline de dublagem ao vivo, o próximo gargalo óbvio era ASR em inglês com sotaque forte (entrevistas indianas, britânicas, fa...</description>
+<category>TabNews</category>
+<pubDate>Tue, 08 Dec 2026 12:26:54 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>

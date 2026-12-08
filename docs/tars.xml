@@ -3,7 +3,15 @@
 <title>TARS - Python, PyInstaller e Robot Framework</title>
 <description>Python Insider e releases do PyInstaller e do Robot Framework</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 16 Nov 2026 00:00:00 -0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:00:00 -0000</lastBuildDate>
+<item>
+<title>Python 3.15.3 and 3.14.11 are out</title>
+<link>https://blog.python.org/2026/12/python-3153-31411/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/12/python-3153-31411/</guid>
+<description>[Python Insider] Get yer bug fixes</description>
+<category>Python Insider</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+</item>
 <item>
 <title>XTM Transifex sponsors Python’s documentation translations</title>
 <link>https://blog.python.org/2026/11/transifex-sponsors-python-docs/</link>
@@ -56,7 +64,7 @@
 <title>Python 3.15.0 (final) is here!</title>
 <link>https://blog.python.org/2026/10/python-3150-final-is-here/</link>
 <guid isPermaLink="true">https://blog.python.org/2026/10/python-3150-final-is-here/</guid>
-<description>[Python Insider] A brand new Python here for you to enjoy!</description>
+<description>[Python Insider] Lazy imports, frozendict, Tachyon profiler, abi3t, extra colour, and much more!</description>
 <category>Python Insider</category>
 <pubDate>Fri, 09 Oct 2026 00:00:00 -0000</pubDate>
 </item>
@@ -395,13 +403,5 @@
 <description>[Release notes from pyinstaller] Please see the v6.20.0 section of the changelog for a list of the changes since v6.19.0.</description>
 <category>Release notes from pyinstaller</category>
 <pubDate>Wed, 22 Apr 2026 21:00:44 -0000</pubDate>
-</item>
-<item>
-<title>Rust for CPython Progress Update April 2026</title>
-<link>https://blog.python.org/2026/04/rust-for-cpython-2026-04/</link>
-<guid isPermaLink="true">https://blog.python.org/2026/04/rust-for-cpython-2026-04/</guid>
-<description>[Python Insider] Rust for CPython project status update April 2026</description>
-<category>Python Insider</category>
-<pubDate>Wed, 08 Apr 2026 00:00:00 -0000</pubDate>
 </item>
 </channel></rss>

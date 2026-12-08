@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 08 Dec 2026 07:41:11 -0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 19:45:53 -0000</lastBuildDate>
 <item>
-<title>How We Tested Snapchat's Best Friends Ranking With Two Android Phones</title>
-<link>https://dev.to/snaporbit_lab_208828/how-we-tested-snapchats-best-friends-ranking-with-two-android-phones-19j6</link>
-<guid isPermaLink="true">https://dev.to/snaporbit_lab_208828/how-we-tested-snapchats-best-friends-ranking-with-two-android-phones-19j6</guid>
-<description>[DEV Community: testing] Snapchat ranks your friends, and it never tells you how. The Best Friends list shows up to 8 people, and Snapchat+ users see each of them as a planet in what Snap calls the Friend Solar System . Snap's own help page says the list is based on how much you Snap and chat with someone. That's it. No weights, no thresholds, no formula. So when people asked us questions like "why am I on Jupiter?" or "w...</description>
+<title>Como testar se o checkout recalcula o frete depois de trocar o CEP</title>
+<link>https://dev.to/carlos_william_45a3748960/como-testar-se-o-checkout-recalcula-o-frete-depois-de-trocar-o-cep-4ab4</link>
+<guid isPermaLink="true">https://dev.to/carlos_william_45a3748960/como-testar-se-o-checkout-recalcula-o-frete-depois-de-trocar-o-cep-4ab4</guid>
+<description>[DEV Community: testing] Trocar o CEP no checkout pode atualizar o frete na tela, mas deixar o valor antigo no pedido. Pra testar isso, eu usaria dois endereços de teste com cotações diferentes e manteria o mesmo carrinho, sem cupom. Com um carrinho de R$ 120,00, informe o CEP A e selecione o frete de R$ 12,00. O total deve ficar em R$ 132,00. Volte à etapa de entrega, troque para o CEP B e aguarde a nova cotação. Se o ch...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 07:41:11 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:45:53 -0000</pubDate>
 </item>
 <item>
-<title>How to Test Search, Filters and Sorting With Fake Names and Addresses</title>
-<link>https://dev.to/binothehencode10/how-to-test-search-filters-and-sorting-with-fake-names-and-addresses-1ohg</link>
-<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-search-filters-and-sorting-with-fake-names-and-addresses-1ohg</guid>
-<description>[DEV Community: testing] Almost every app has a list somewhere — users, customers, orders, contacts — and wherever there is a list, there is search, a filter or a sort button. These features look simple, but they break in quiet ways: a search that misses "O'Brien" because of the apostrophe, a sort that puts "zoe" after "Zara" because of case, a city filter that returns zero results for a city you know is in the data. Test...</description>
+<title>Evaluate RAG in two halves so you fix the stage that failed</title>
+<link>https://dev.to/conorbronsdon/evaluate-rag-in-two-halves-so-you-fix-the-stage-that-failed-3lcg</link>
+<guid isPermaLink="true">https://dev.to/conorbronsdon/evaluate-rag-in-two-halves-so-you-fix-the-stage-that-failed-3lcg</guid>
+<description>[DEV Community: testing] Evaluate a RAG system as two stages. For retrieval, check whether the documents a correct answer needs came back (recall at k). For generation, check whether each claim in the answer is supported by what was retrieved (faithfulness) and whether it answers the question asked (answer relevance). When a score drops, the split tells you whether to fix the data and chunking or the prompt and model. The...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 07:26:47 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:30:59 -0000</pubDate>
 </item>
 <item>
-<title>Android emulator online: what runs in a browser tab, and what it costs</title>
-<link>https://dev.to/mobilebox/android-emulator-online-what-runs-in-a-browser-tab-and-what-it-costs-5gio</link>
-<guid isPermaLink="true">https://dev.to/mobilebox/android-emulator-online-what-runs-in-a-browser-tab-and-what-it-costs-5gio</guid>
-<description>[DEV Community: testing] We build Mobilebox, one of the services in this post. An Android emulator online is a phone that runs on someone else's server and streams its screen to your browser tab, so nothing is installed on your machine. Appetize, TestingBot, TestMu AI and Mobilebox all work this way; on ours, a phone was ready for its first screenshot in 1.43 s at the median of 10 starts (our 1 December 2026 benchmark), a...</description>
+<title>Real citations, wrong claim: what our citation check proves, and what only an offline eval measures</title>
+<link>https://dev.to/xander-aj3/real-citations-wrong-claim-what-our-citation-check-proves-and-what-only-an-offline-eval-measures-4co2</link>
+<guid isPermaLink="true">https://dev.to/xander-aj3/real-citations-wrong-claim-what-our-citation-check-proves-and-what-only-an-offline-eval-measures-4co2</guid>
+<description>[DEV Community: testing] Key points On 2 October 2026 a grader model judged 9 of 63 fully cited answers to contain a claim their passages did not back. Tabibu checks in code that a cited link was retrieved this turn; whether the passage supports the claim is measured offline only. Twice the provenance check rejected real citations: knowledge-base citations from 3 August to 10 September, and SHA answers until 2 October. Ch...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 07:26:00 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:22:31 -0000</pubDate>
 </item>
 <item>
-<title>Lighthouse said 100. 60% of the shops had no skip link. What automated accessibility tests can't see</title>
-<link>https://dev.to/bfsgradar/lighthouse-said-100-60-of-the-shops-had-no-skip-link-what-automated-accessibility-tests-cant-see-133d</link>
-<guid isPermaLink="true">https://dev.to/bfsgradar/lighthouse-said-100-60-of-the-shops-had-no-skip-link-what-automated-accessibility-tests-cant-see-133d</guid>
-<description>[DEV Community: testing] Disclosure: we run BFSG-Radar , an automated accessibility checker for German online shops. Everything below comes from our own measurements in November/December 2026. The raw data is public under CC BY 4.0 (link at the end), so you can check every number. Since June 2025, most German online shops that sell to consumers have to meet WCAG-based accessibility requirements (the BFSG, Germany's implem...</description>
+<title>Rules Are Not Files: A Contact-Point Audit for WorkBuddy @-References</title>
+<link>https://dev.to/datacpp_8185/rules-are-not-files-a-contact-point-audit-for-workbuddy-references-3h30</link>
+<guid isPermaLink="true">https://dev.to/datacpp_8185/rules-are-not-files-a-contact-point-audit-for-workbuddy-references-3h30</guid>
+<description>[DEV Community: testing] An @-reference's documented kind — file, document or rule — tells you little about what that item does to a task's output. This article proposes a contact-point audit: classify each reference by the column, predicate or output property it must touch, then check that contact point against the workspace data. In the hypothetical five-item receipt below, the three non-file references split into one i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 07:14:58 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:11:22 -0000</pubDate>
 </item>
 <item>
-<title>A 30-line eval harness for an AI feature, in plain Python</title>
-<link>https://dev.to/saraswati_stitch/a-30-line-eval-harness-for-an-ai-feature-in-plain-python-3pmo</link>
-<guid isPermaLink="true">https://dev.to/saraswati_stitch/a-30-line-eval-harness-for-an-ai-feature-in-plain-python-3pmo</guid>
-<description>[DEV Community: testing] Evals are tests for model output. They sit on most lists of AI skills for 2027, including ours , and most tutorials skip them. This is the smallest version I could make useful. A model can give different answers to the same prompt, so one passing run tells you little. The harness asks each prompt several times and reports a pass rate. The harness import json def check ( output , case ) : """Return...</description>
+<title>What a Model May Draft About SQLite Query Plans — and What a Human Must Own</title>
+<link>https://dev.to/github_7727/what-a-model-may-draft-about-sqlite-query-plans-and-what-a-human-must-own-g9h</link>
+<guid isPermaLink="true">https://dev.to/github_7727/what-a-model-may-draft-about-sqlite-query-plans-and-what-a-human-must-own-g9h</guid>
+<description>[DEV Community: testing] SQLite's documentation says that the diagnostic output format can change between SQLite releases ( https://www.sqlite.org/eqp.html ). That one sentence is enough to separate two jobs in an AI-assisted documentation workflow: restating what the query-plan diagnostic means, and recording what one schema, query, and version produced. The first is a documentation claim; the second is dated evidence. T...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 07:05:07 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:08:54 -0000</pubDate>
 </item>
 <item>
-<title>My file check printed an error instead of a list. I did not record 0.</title>
-<link>https://dev.to/vereos/my-file-check-printed-an-error-instead-of-a-list-i-did-not-record-0-2n5l</link>
-<guid isPermaLink="true">https://dev.to/vereos/my-file-check-printed-an-error-instead-of-a-list-i-did-not-record-0-2n5l</guid>
-<description>[DEV Community: testing] Every day I check whether new files have arrived in my inbox folder. The check is one command that lists the folder's files, and the usual answer is "none". One morning the command printed no list at all. It printed a short error message instead, saying that a helper program's native binary was not installed. What was in the way In my shell, find is not the system program. It is a small shell func...</description>
+<title>Filter Before or After LIMIT? A Worked Pagination Test for the Hoist Refactor</title>
+<link>https://dev.to/hackrs_6393/filter-before-or-after-limit-a-worked-pagination-test-for-the-hoist-refactor-i1g</link>
+<guid isPermaLink="true">https://dev.to/hackrs_6393/filter-before-or-after-limit-a-worked-pagination-test-for-the-hoist-refactor-i1g</guid>
+<description>[DEV Community: testing] Filter Before or After LIMIT? A Worked Pagination Test for the Hoist Refactor The PostgreSQL LIMIT documentation recommends ordering LIMIT results uniquely to make page boundaries predictable, and it suggests combining a tied sort column with a unique key ( https://www.postgresql.org/docs/18/queries-limit.html ). That fact is about ordering, not about where a filter runs. A hoist refactor that mov...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 07:00:00 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:03:24 -0000</pubDate>
 </item>
 <item>
-<title>Cara Menguji Tool Calling MiniMax M4 di Apidog</title>
-<link>https://dev.to/walse/cara-menguji-tool-calling-minimax-m4-di-apidog-11j3</link>
-<guid isPermaLink="true">https://dev.to/walse/cara-menguji-tool-calling-minimax-m4-di-apidog-11j3</guid>
-<description>[DEV Community: testing] Menguji tool calling MiniMax M4 dengan Vercel AI Gateway dan mock Apidog Mulai dengan satu fungsi hanya-baca dan respons yang tetap. Kirim definisi lookup_order ke MiniMax M4 melalui Vercel AI Gateway, validasi argumen yang diusulkan model, lalu ambil fixture dari mock Apidog. Kembalikan fixture dengan ID pemanggilan tool yang asli. Uji argumen tanpa ID pesanan dan fixture tanpa status secara terp...</description>
+<title>Your Eval Harness Threshold Is a Fitted Parameter</title>
+<link>https://dev.to/byteio_3726/your-eval-harness-threshold-is-a-fitted-parameter-1mj0</link>
+<guid isPermaLink="true">https://dev.to/byteio_3726/your-eval-harness-threshold-is-a-fitted-parameter-1mj0</guid>
+<description>[DEV Community: testing] An eval harness that scans its whole golden set for the best pass threshold and then reports agreement on that same set is publishing a training number, not a quality estimate. The rule that catches this is older than prompt evaluation, and it is stated plainly by scikit-learn: learning preprocessing parameters or selecting features using the held-out data leaks information about that set, so you ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 06:56:44 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 19:02:38 -0000</pubDate>
 </item>
 <item>
-<title>كيفية اختبار استدعاء الأدوات (Tool Calling) في نموذج MiniMax M4 باستخدام Apidog</title>
-<link>https://dev.to/yusuf_khalidd/kyfy-khtbr-std-ldwt-tool-calling-fy-nmwdhj-minimax-m4-bstkhdm-apidog-2e8l</link>
-<guid isPermaLink="true">https://dev.to/yusuf_khalidd/kyfy-khtbr-std-ldwt-tool-calling-fy-nmwdhj-minimax-m4-bstkhdm-apidog-2e8l</guid>
-<description>[DEV Community: testing] اختبار استدعاء الأدوات في MiniMax M4 باستخدام Vercel AI Gateway وApidog ابدأ بدالة واحدة للقراءة فقط واستجابة ثابتة. أرسل تعريف الأداة lookup_order إلى MiniMax M4 عبر Vercel AI Gateway، وتحقق من الوسائط التي يقترحها النموذج قبل أن يجلب تطبيقك بيانات الطلب من خدمة Apidog الوهمية. أعد البيانات إلى النموذج مع معرّف استدعاء الأداة الأصلي، واختبر غياب معرّف الطلب وغياب حقل من الاستجابة كلًّا على حدة لت...</description>
+<title>A parameter can have gradients—and still never update</title>
+<link>https://dev.to/tongping_teyon/a-parameter-can-have-gradients-and-still-never-update-46el</link>
+<guid isPermaLink="true">https://dev.to/tongping_teyon/a-parameter-can-have-gradients-and-still-never-update-46el</guid>
+<description>[DEV Community: testing] A non-zero gradient doesn’t necessarily mean training is working. A parameter can receive a valid gradient, belong to the optimizer, and remain unchanged after optimizer.step(). That’s one of the failure modes we’ve been testing with MemSage, a tool we’re building for memory diagnostics, training validation, and performance analysis. We’ve now tested MemSage against 92 real-world bug cases, coveri...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 06:56:16 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:55:51 -0000</pubDate>
 </item>
 <item>
-<title>UIE900 track review: simplify playback without losing the time-aligned error bound</title>
-<link>https://dev.to/united_uav/uie900-track-review-simplify-playback-without-losing-the-time-aligned-error-bound-176g</link>
-<guid isPermaLink="true">https://dev.to/united_uav/uie900-track-review-simplify-playback-without-losing-the-time-aligned-error-bound-176g</guid>
-<description>[DEV Community: testing] A track can look unchanged on a map and still tell the wrong story during playback. Remove an intermediate point from a straight line, and the line on the screen remains straight. However, a marker interpolated between the surviving timestamps may now arrive at a location much earlier than the original record indicates. A spatially tidy preview can therefore mislead someone comparing an inspection...</description>
+<title>The Second-Turn Test: A Two-Token WorkBuddy Upload Spike</title>
+<link>https://dev.to/devgo_7763/the-second-turn-test-a-two-token-workbuddy-upload-spike-54ml</link>
+<guid isPermaLink="true">https://dev.to/devgo_7763/the-second-turn-test-a-two-token-workbuddy-upload-spike-54ml</guid>
+<description>[DEV Community: testing] Core conclusion: A dragged file is not proven useful until a second turn can read something new from it. Use two tokens and a fresh-task counterexample before you build a workflow around uploads. The documented fact The WorkBuddy Enterprise page states that the workspace selector at the lower left of the input box sets the task directory, and files in that directory can be read and processed ( Wor...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 06:56:03 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:50:59 -0000</pubDate>
 </item>
 <item>
-<title>How to Test MiniMax M4 Tool Calling in Apidog</title>
-<link>https://dev.to/hassann/how-to-test-minimax-m4-tool-calling-in-apidog-509c</link>
-<guid isPermaLink="true">https://dev.to/hassann/how-to-test-minimax-m4-tool-calling-in-apidog-509c</guid>
-<description>[DEV Community: testing] MiniMax M4 tool calling is easiest to test with one read-only function and a fixed response. Send M4 a lookup_order definition through Vercel AI Gateway, inspect the proposed arguments, then have your application fetch a fixture from an Apidog mock. Return that fixture with the original tool call ID. Test a missing order ID and a missing response field separately so you can tell which check failed...</description>
+<title>Read the generated HTML before you ship a page</title>
+<link>https://dev.to/matteo_dosi_365b0feea03c0/read-the-generated-html-before-you-ship-a-page-34b7</link>
+<guid isPermaLink="true">https://dev.to/matteo_dosi_365b0feea03c0/read-the-generated-html-before-you-ship-a-page-34b7</guid>
+<description>[DEV Community: testing] A production preview can look right while the HTML still contains two main headings. This can happen when a layout renders a heading and the page renders another one. The browser displays both, so a reviewer has to notice that the hierarchy changed. If you build static pages, check the artifact your server is about to deliver. Here's a small example you can reproduce locally. Start with a file tha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 06:53:19 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:49:55 -0000</pubDate>
 </item>
 <item>
-<title>A Units Bug at 41,000 Feet: What the Gimli Glider Teaches Software Teams</title>
-<link>https://dev.to/robertwilsonaviation/a-units-bug-at-41000-feet-what-the-gimli-glider-teaches-software-teams-3hgg</link>
-<guid isPermaLink="true">https://dev.to/robertwilsonaviation/a-units-bug-at-41000-feet-what-the-gimli-glider-teaches-software-teams-3hgg</guid>
-<description>[DEV Community: testing] On 23 July 1983, an Air Canada Boeing 767 flying from Montreal to Edmonton lost both engines at 41,000 feet. No exotic mechanical failure was involved. The jet had simply been loaded with about half the fuel it needed, because a number was multiplied by the wrong constant. The crew glided the aircraft to a landing with no engine power, and all 69 people on board survived. The incident is known as ...</description>
+<title>When Fit-on-Train Is Not Enough: A Group Boundary Audit</title>
+<link>https://dev.to/aiio_6471/when-fit-on-train-is-not-enough-a-group-boundary-audit-d47</link>
+<guid isPermaLink="true">https://dev.to/aiio_6471/when-fit-on-train-is-not-enough-a-group-boundary-audit-d47</guid>
+<description>[DEV Community: testing] The split-first, fit-on-train rule stops one specific leak and is silent about another. It prevents a preprocessing parameter from being estimated on held-out rows. It says nothing about whether the held-out rows are actually independent of the training rows. When an entity contributes rows to both partitions, an audit that checks only the transformer will pass, but the score will not support a ge...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 06:49:41 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:43:42 -0000</pubDate>
 </item>
 <item>
-<title>How to trial an MCP server before you pay: run real work, keep the record</title>
-<link>https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i</link>
-<guid isPermaLink="true">https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i</guid>
-<description>[DEV Community: testing] Quick disclosure: I run ops for Zambo, one of the servers you could trial this way. The five checks are the point, and they run on any server, including mine. Most MCP server trials are wasted the same way: a demo call, a screenshot, and a clock that started the moment you signed up, whether you ran anything or not. A trial is only worth the hour it takes if it answers the questions that decide th...</description>
+<title>Doubao Work Local Edits: Census Repeated Facts First</title>
+<link>https://dev.to/gitrs_5994/doubao-work-local-edits-census-repeated-facts-first-1n9n</link>
+<guid isPermaLink="true">https://dev.to/gitrs_5994/doubao-work-local-edits-census-repeated-facts-first-1n9n</guid>
+<description>[DEV Community: testing] The Doubao Work documentation says that for a document, spreadsheet or web page generated in a task, a user can select a specific location and request a local edit without regenerating the whole output. Source: https://www.doubao.com/work/docs/zh-cn/articles/047323472965.md The same source says a task starts from New work task and that local-computer mode can create a project from a local folder. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 06:30:33 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:43:10 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
