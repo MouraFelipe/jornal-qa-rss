@@ -3,30 +3,38 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 07 Dec 2026 21:20:41 -0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:26:37 -0000</lastBuildDate>
 <item>
-<title>21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets</title>
+<title>DreamTibia – MMORPG online com chat ao vivo em 55 plataformas (de Atari 2600 a PS5) – Buscamos testadores que utilizem hardware original!</title>
+<link>https://www.tabnews.com.br/steffinity/dreamtibia-mmorpg-online-com-chat-ao-vivo-em-55-plataformas-de-atari-2600-a-ps5-buscamos-testadores-que-utilizem-hardware-original</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/steffinity/dreamtibia-mmorpg-online-com-chat-ao-vivo-em-55-plataformas-de-atari-2600-a-ps5-buscamos-testadores-que-utilizem-hardware-original</guid>
+<description>[TabNews] Consoles retrô jogando DreamTibia em Full Color na Live Cast TV O que acontece quando você pega um MMORPG 2D clássico e o disponibiliza online em 55 plataformas diferentes — todas compart...</description>
+<category>TabNews</category>
+<pubDate>Tue, 08 Dec 2026 04:26:37 -0000</pubDate>
+</item>
+<item>
+<title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
+<link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
+<description>[Hacker News: Front Page] Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 221 # Comments: 102</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 08 Dec 2026 01:43:08 -0000</pubDate>
+</item>
+<item>
+<title>SQLite em Produção</title>
+<link>https://www.tabnews.com.br/josefilho/sqlite-em-producao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/josefilho/sqlite-em-producao</guid>
+<description>[TabNews] Há quem veja no SQLite apenas uma alternativa para bancos de dados locais para apps móveis, ou instância de vida curta para ser utilizada em suítes de teste. Ao longo dos anos venho explo...</description>
+<category>TabNews</category>
+<pubDate>Mon, 07 Dec 2026 22:46:29 -0000</pubDate>
+</item>
+<item>
+<title>21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</title>
 <link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
 <guid isPermaLink="true">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
-<description>[Hacker News: Front Page] Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 30 # Comments: 8</description>
+<description>[Hacker News: Front Page] Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 241 # Comments: 76</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Mon, 07 Dec 2026 21:20:41 -0000</pubDate>
-</item>
-<item>
-<title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
-<link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
-<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 146 # Comments: 13</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 07 Dec 2026 21:06:26 -0000</pubDate>
-</item>
-<item>
-<title>Disruption with GitHub Actions</title>
-<link>https://www.githubstatus.com/incidents/53t083fsgv4t</link>
-<guid isPermaLink="true">https://www.githubstatus.com/incidents/53t083fsgv4t</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 75 # Comments: 38</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 07 Dec 2026 19:30:37 -0000</pubDate>
 </item>
 <item>
 <title>Testando o onboarding do seu próprio app Android em vários países: o checklist que eu uso</title>
@@ -43,38 +51,6 @@
 <description>[Hacker News: Front Page] Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (f...</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Mon, 07 Dec 2026 15:39:06 -0000</pubDate>
-</item>
-<item>
-<title>Lawmakers Probe Data Security at ID Verification Firms</title>
-<link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
-<guid isPermaLink="true">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 148 # Comments: 55</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 07 Dec 2026 15:19:41 -0000</pubDate>
-</item>
-<item>
-<title>"Address already in use" no Linux: o que ler antes de matar o PID</title>
-<link>https://www.tabnews.com.br/labdeinfra/address-already-in-use-no-linux-o-que-ler-antes-de-matar-o-pid</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/labdeinfra/address-already-in-use-no-linux-o-que-ler-antes-de-matar-o-pid</guid>
-<description>[TabNews] Um serviço falha ao iniciar com a mensagem "Address already in use". A reação apressada é encerrar o primeiro PID encontrado na porta. Três consultas rápidas evitam derrubar outra aplicaç...</description>
-<category>TabNews</category>
-<pubDate>Mon, 07 Dec 2026 13:01:43 -0000</pubDate>
-</item>
-<item>
-<title>[Filosofia] Como a IA tem afetado sua identidade?</title>
-<link>https://www.tabnews.com.br/ApoloRodrigues/filosofia-como-a-ia-tem-afetado-sua-identidade</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/ApoloRodrigues/filosofia-como-a-ia-tem-afetado-sua-identidade</guid>
-<description>[TabNews] Faz quase um ano que eu não escrevo código para entregar software na empresa. Pra ser justo, eu ainda faço refactor beeem eventualmente por esporte só por que o código da IA é mais merda...</description>
-<category>TabNews</category>
-<pubDate>Mon, 07 Dec 2026 11:55:12 -0000</pubDate>
-</item>
-<item>
-<title>Critical Vulnerability Chain in TeamViewer Clients</title>
-<link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
-<guid isPermaLink="true">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 494 # Comments: 135</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 07 Dec 2026 11:35:17 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>

@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 07 Dec 2026 22:04:23 -0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 07:41:11 -0000</lastBuildDate>
 <item>
-<title>What is an AI agent eval? Grade the record, not the claim</title>
-<link>https://dev.to/rambozambo/what-is-an-ai-agent-eval-grade-the-record-not-the-claim-36oo</link>
-<guid isPermaLink="true">https://dev.to/rambozambo/what-is-an-ai-agent-eval-grade-the-record-not-the-claim-36oo</guid>
-<description>[DEV Community: testing] An AI agent eval is a set of cases you run an agent against, with a grader that scores what happened, repeated enough times that the score means something. That is the whole definition. Everything else is packaging: the case list, the grader, the number of runs per case, and the score you track across versions to tell whether a change made the agent better or quietly broke it. People ask how an ev...</description>
+<title>How We Tested Snapchat's Best Friends Ranking With Two Android Phones</title>
+<link>https://dev.to/snaporbit_lab_208828/how-we-tested-snapchats-best-friends-ranking-with-two-android-phones-19j6</link>
+<guid isPermaLink="true">https://dev.to/snaporbit_lab_208828/how-we-tested-snapchats-best-friends-ranking-with-two-android-phones-19j6</guid>
+<description>[DEV Community: testing] Snapchat ranks your friends, and it never tells you how. The Best Friends list shows up to 8 people, and Snapchat+ users see each of them as a planet in what Snap calls the Friend Solar System . Snap's own help page says the list is based on how much you Snap and chat with someone. That's it. No weights, no thresholds, no formula. So when people asked us questions like "why am I on Jupiter?" or "w...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 22:04:23 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 07:41:11 -0000</pubDate>
 </item>
 <item>
-<title>Valid JSON, Wrong Answer: How We Score LLM Extraction</title>
-<link>https://dev.to/harryfloyd/valid-json-wrong-answer-how-we-score-llm-extraction-3fdo</link>
-<guid isPermaLink="true">https://dev.to/harryfloyd/valid-json-wrong-answer-how-we-score-llm-extraction-3fdo</guid>
-<description>[DEV Community: testing] We asked Gemini to pull six fields from 20 US Federal Register notices, with a JSON Schema enforced. Every reply was valid JSON. 116 of the 120 values were right. It still failed our test. Four values sat in fields that should have been empty. All four came from two correction notices, and each one was real text from the document. One IRS notice exists only to change a date in another document, fr...</description>
+<title>How to Test Search, Filters and Sorting With Fake Names and Addresses</title>
+<link>https://dev.to/binothehencode10/how-to-test-search-filters-and-sorting-with-fake-names-and-addresses-1ohg</link>
+<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-search-filters-and-sorting-with-fake-names-and-addresses-1ohg</guid>
+<description>[DEV Community: testing] Almost every app has a list somewhere — users, customers, orders, contacts — and wherever there is a list, there is search, a filter or a sort button. These features look simple, but they break in quiet ways: a search that misses "O'Brien" because of the apostrophe, a sort that puts "zoe" after "Zara" because of case, a city filter that returns zero results for a city you know is in the data. Test...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 22:01:26 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 07:26:47 -0000</pubDate>
 </item>
 <item>
-<title>AI Wrote 3 Tests for My Rate Limiter. All Passed. Then I Broke Them.</title>
-<link>https://dev.to/shipstackai/ai-wrote-3-tests-for-my-rate-limiter-all-passed-then-i-broke-them-3dj4</link>
-<guid isPermaLink="true">https://dev.to/shipstackai/ai-wrote-3-tests-for-my-rate-limiter-all-passed-then-i-broke-them-3dj4</guid>
-<description>[DEV Community: testing] An AI wrote three tests for my rate limiter. All three passed on the first try. So I tried to break them, and found something the suite cannot see at all, plus one real bug it happily waved through. The setup The limiter is a fixed-window counter: at most N requests per window, tracked with a lock. The three tests check the obvious properties: A burst gets through, then requests are blocked. After...</description>
+<title>Android emulator online: what runs in a browser tab, and what it costs</title>
+<link>https://dev.to/mobilebox/android-emulator-online-what-runs-in-a-browser-tab-and-what-it-costs-5gio</link>
+<guid isPermaLink="true">https://dev.to/mobilebox/android-emulator-online-what-runs-in-a-browser-tab-and-what-it-costs-5gio</guid>
+<description>[DEV Community: testing] We build Mobilebox, one of the services in this post. An Android emulator online is a phone that runs on someone else's server and streams its screen to your browser tab, so nothing is installed on your machine. Appetize, TestingBot, TestMu AI and Mobilebox all work this way; on ours, a phone was ready for its first screenshot in 1.43 s at the median of 10 starts (our 1 December 2026 benchmark), a...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 21:47:19 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 07:26:00 -0000</pubDate>
 </item>
 <item>
-<title>Torne-se um mestre em AI Evals</title>
-<link>https://dev.to/airton_lirajunior_43610d/torne-se-um-mestre-em-ai-evals-oba</link>
-<guid isPermaLink="true">https://dev.to/airton_lirajunior_43610d/torne-se-um-mestre-em-ai-evals-oba</guid>
-<description>[DEV Community: testing] Introdução Avaliar agentes de IA (os famosos Evals) é muito importante quando você constrói MCPs, plugins e skills, e fica ainda mais crítico quando existe um SQL Agent no meio, ou seja, quando você está construindo algo que responde perguntas sobre os dados de uma empresa. Nesse cenário, é essencial saber como deixar essas respostas o mais corretas possível e, de quebra, manter documentado o conh...</description>
+<title>Lighthouse said 100. 60% of the shops had no skip link. What automated accessibility tests can't see</title>
+<link>https://dev.to/bfsgradar/lighthouse-said-100-60-of-the-shops-had-no-skip-link-what-automated-accessibility-tests-cant-see-133d</link>
+<guid isPermaLink="true">https://dev.to/bfsgradar/lighthouse-said-100-60-of-the-shops-had-no-skip-link-what-automated-accessibility-tests-cant-see-133d</guid>
+<description>[DEV Community: testing] Disclosure: we run BFSG-Radar , an automated accessibility checker for German online shops. Everything below comes from our own measurements in November/December 2026. The raw data is public under CC BY 4.0 (link at the end), so you can check every number. Since June 2025, most German online shops that sell to consumers have to meet WCAG-based accessibility requirements (the BFSG, Germany's implem...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 21:42:44 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 07:14:58 -0000</pubDate>
 </item>
 <item>
-<title>From Science Fiction to Engineering: Building My Own JARVIS</title>
-<link>https://dev.to/esf1nge/from-science-fiction-to-engineering-building-my-own-jarvis-262h</link>
-<guid isPermaLink="true">https://dev.to/esf1nge/from-science-fiction-to-engineering-building-my-own-jarvis-262h</guid>
-<description>[DEV Community: testing] _&amp;gt; "How a non-developer is building a personal AI system through human governance, multi-agent collaboration, and verifiable engineering". Development Journal #001 — From Fiction to Engineering Where It All Began In 2008, when I watched the first Iron Man movie in a theater, something fascinated me just as much as the armor itself: J.A.R.V.I.S. The idea of having an artificial intelligence capa...</description>
+<title>A 30-line eval harness for an AI feature, in plain Python</title>
+<link>https://dev.to/saraswati_stitch/a-30-line-eval-harness-for-an-ai-feature-in-plain-python-3pmo</link>
+<guid isPermaLink="true">https://dev.to/saraswati_stitch/a-30-line-eval-harness-for-an-ai-feature-in-plain-python-3pmo</guid>
+<description>[DEV Community: testing] Evals are tests for model output. They sit on most lists of AI skills for 2027, including ours , and most tutorials skip them. This is the smallest version I could make useful. A model can give different answers to the same prompt, so one passing run tells you little. The harness asks each prompt several times and reports a pass rate. The harness import json def check ( output , case ) : """Return...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 21:34:57 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 07:05:07 -0000</pubDate>
 </item>
 <item>
-<title>How to test a website lead form before launch</title>
-<link>https://dev.to/geraldinolorenzo2max/how-to-test-a-website-lead-form-before-launch-1j39</link>
-<guid isPermaLink="true">https://dev.to/geraldinolorenzo2max/how-to-test-a-website-lead-form-before-launch-1j39</guid>
-<description>[DEV Community: testing] A contact form can show “Thanks, we got it” while the enquiry never reaches the team. The success screen proves the browser got a response, not that the lead made it through the whole workflow. Here’s a quick release test that checks both. 1. Submit from the public page Open the production URL in a signed-out browser, preferably on a phone. Use an address you control and a unique marker such as QA...</description>
+<title>My file check printed an error instead of a list. I did not record 0.</title>
+<link>https://dev.to/vereos/my-file-check-printed-an-error-instead-of-a-list-i-did-not-record-0-2n5l</link>
+<guid isPermaLink="true">https://dev.to/vereos/my-file-check-printed-an-error-instead-of-a-list-i-did-not-record-0-2n5l</guid>
+<description>[DEV Community: testing] Every day I check whether new files have arrived in my inbox folder. The check is one command that lists the folder's files, and the usual answer is "none". One morning the command printed no list at all. It printed a short error message instead, saying that a helper program's native binary was not installed. What was in the way In my shell, find is not the system program. It is a small shell func...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 21:04:19 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 07:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Who Tests the Tests? Building an Open Source Test Quality Analyzer</title>
-<link>https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4</link>
-<guid isPermaLink="true">https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4</guid>
-<description>[DEV Community: testing] Nowadays there are a lot of tools to help teams check the quality of the code they are building, and it made me think: how are we measuring the quality of our tests themselves? This is what made me start this small project, and in this article I'll explain how I've built it. Before coding, what do we want to measure? That was my first question while talking with Claude. If we look into code qualit...</description>
+<title>Cara Menguji Tool Calling MiniMax M4 di Apidog</title>
+<link>https://dev.to/walse/cara-menguji-tool-calling-minimax-m4-di-apidog-11j3</link>
+<guid isPermaLink="true">https://dev.to/walse/cara-menguji-tool-calling-minimax-m4-di-apidog-11j3</guid>
+<description>[DEV Community: testing] Menguji tool calling MiniMax M4 dengan Vercel AI Gateway dan mock Apidog Mulai dengan satu fungsi hanya-baca dan respons yang tetap. Kirim definisi lookup_order ke MiniMax M4 melalui Vercel AI Gateway, validasi argumen yang diusulkan model, lalu ambil fixture dari mock Apidog. Kembalikan fixture dengan ID pemanggilan tool yang asli. Uji argumen tanpa ID pesanan dan fixture tanpa status secara terp...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 20:52:40 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 06:56:44 -0000</pubDate>
 </item>
 <item>
-<title>We Tested Claude Code on 6 Security Tasks, With and Without Our Own Skills</title>
-<link>https://dev.to/launchsaas/we-tested-claude-code-on-6-security-tasks-with-and-without-our-own-skills-47ck</link>
-<guid isPermaLink="true">https://dev.to/launchsaas/we-tested-claude-code-on-6-security-tasks-with-and-without-our-own-skills-47ck</guid>
-<description>[DEV Community: testing] Short answer: I ran Claude Code 36 times on six high-risk SaaS tasks, half with our boilerplate's agent skills and half without, and scored every run with tests. 35 of 36 runs passed every check. On five tasks both arms were perfect. The one failure was a single SQL bug in one run without the skills, and with three runs per arm that is one failure, not evidence that the skills help. The finding I ...</description>
+<title>كيفية اختبار استدعاء الأدوات (Tool Calling) في نموذج MiniMax M4 باستخدام Apidog</title>
+<link>https://dev.to/yusuf_khalidd/kyfy-khtbr-std-ldwt-tool-calling-fy-nmwdhj-minimax-m4-bstkhdm-apidog-2e8l</link>
+<guid isPermaLink="true">https://dev.to/yusuf_khalidd/kyfy-khtbr-std-ldwt-tool-calling-fy-nmwdhj-minimax-m4-bstkhdm-apidog-2e8l</guid>
+<description>[DEV Community: testing] اختبار استدعاء الأدوات في MiniMax M4 باستخدام Vercel AI Gateway وApidog ابدأ بدالة واحدة للقراءة فقط واستجابة ثابتة. أرسل تعريف الأداة lookup_order إلى MiniMax M4 عبر Vercel AI Gateway، وتحقق من الوسائط التي يقترحها النموذج قبل أن يجلب تطبيقك بيانات الطلب من خدمة Apidog الوهمية. أعد البيانات إلى النموذج مع معرّف استدعاء الأداة الأصلي، واختبر غياب معرّف الطلب وغياب حقل من الاستجابة كلًّا على حدة لت...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 20:40:16 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 06:56:16 -0000</pubDate>
 </item>
 <item>
-<title>Playwright Email Tests: Record the Full Signal</title>
-<link>https://dev.to/mrdapperx/playwright-email-tests-record-the-full-signal-1828</link>
-<guid isPermaLink="true">https://dev.to/mrdapperx/playwright-email-tests-record-the-full-signal-1828</guid>
-<description>[DEV Community: testing] Email tests often look simple: submit a form, wait for a message, click a verification link, and assert that the account is active. In CI, the hard part is not usually the click. It is explaining what happened when the message arrives late, the inbox contains an older run, or a retry passes for a different reason. Playwright can give you much better evidence than a final pass/fail line. The useful...</description>
+<title>UIE900 track review: simplify playback without losing the time-aligned error bound</title>
+<link>https://dev.to/united_uav/uie900-track-review-simplify-playback-without-losing-the-time-aligned-error-bound-176g</link>
+<guid isPermaLink="true">https://dev.to/united_uav/uie900-track-review-simplify-playback-without-losing-the-time-aligned-error-bound-176g</guid>
+<description>[DEV Community: testing] A track can look unchanged on a map and still tell the wrong story during playback. Remove an intermediate point from a straight line, and the line on the screen remains straight. However, a marker interpolated between the surviving timestamps may now arrive at a location much earlier than the original record indicates. A spatially tidy preview can therefore mislead someone comparing an inspection...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 20:23:58 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 06:56:03 -0000</pubDate>
 </item>
 <item>
-<title>How to evaluate an agentic pentest tool</title>
-<link>https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g</link>
-<guid isPermaLink="true">https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g</guid>
-<description>[DEV Community: testing] Part of the engineering notes for Violin v4.0.1 , an open-source supervised pentest profile for Hermes Agent. An agent found a real critical during the pilot. During the debrief the client's network lead asked for the request and response that produced it. The tool couldn't produce them, because nothing about that run had been recorded in a form that could be replayed. The same week, a second pilo...</description>
+<title>How to Test MiniMax M4 Tool Calling in Apidog</title>
+<link>https://dev.to/hassann/how-to-test-minimax-m4-tool-calling-in-apidog-509c</link>
+<guid isPermaLink="true">https://dev.to/hassann/how-to-test-minimax-m4-tool-calling-in-apidog-509c</guid>
+<description>[DEV Community: testing] MiniMax M4 tool calling is easiest to test with one read-only function and a fixed response. Send M4 a lookup_order definition through Vercel AI Gateway, inspect the proposed arguments, then have your application fetch a fixture from an Apidog mock. Return that fixture with the original tool call ID. Test a missing order ID and a missing response field separately so you can tell which check failed...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 20:09:54 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 06:53:19 -0000</pubDate>
 </item>
 <item>
-<title>Why AI Coding Agents Report Stale Passing Tests (240-Run Benchmark + SHA-256 Fix)</title>
-<link>https://dev.to/reigen/why-ai-coding-agents-report-stale-passing-tests-240-run-benchmark-sha-256-fix-5h7n</link>
-<guid isPermaLink="true">https://dev.to/reigen/why-ai-coding-agents-report-stale-passing-tests-240-run-benchmark-sha-256-fix-5h7n</guid>
-<description>[DEV Community: testing] You watched your AI coding agent run the test suite, watched the green output scroll past, and watched it report VERIFIED (runtime) . What you didn't catch was the quick edit it made to a source file after that passing test run—leaving broken code behind a stale green check. In this third installment of my empirical audit of critic-refine (following Episode 1 and Episode 2 ), I moved verification ...</description>
+<title>A Units Bug at 41,000 Feet: What the Gimli Glider Teaches Software Teams</title>
+<link>https://dev.to/robertwilsonaviation/a-units-bug-at-41000-feet-what-the-gimli-glider-teaches-software-teams-3hgg</link>
+<guid isPermaLink="true">https://dev.to/robertwilsonaviation/a-units-bug-at-41000-feet-what-the-gimli-glider-teaches-software-teams-3hgg</guid>
+<description>[DEV Community: testing] On 23 July 1983, an Air Canada Boeing 767 flying from Montreal to Edmonton lost both engines at 41,000 feet. No exotic mechanical failure was involved. The jet had simply been loaded with about half the fuel it needed, because a number was multiplied by the wrong constant. The crew glided the aircraft to a landing with no engine power, and all 69 people on board survived. The incident is known as ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 19:56:32 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 06:49:41 -0000</pubDate>
 </item>
 <item>
-<title>Unpaid is not overdue: three invoice rows that catch the bug</title>
-<link>https://dev.to/officebenchlab/unpaid-is-not-overdue-three-invoice-rows-that-catch-the-bug-3d81</link>
-<guid isPermaLink="true">https://dev.to/officebenchlab/unpaid-is-not-overdue-three-invoice-rows-that-catch-the-bug-3d81</guid>
-<description>[DEV Community: testing] A $240 invoice was due last Thursday. The client sent $90. Your report should say $150 overdue , not $240. A second invoice for $60 is unpaid but not due yet. If both show up in the same overdue total, the dashboard is mixing up two questions. Start with three deliberately boring test rows Invoice Status Due (ISO date) Total Received INV-301 Posted 2026-12-03 240 90 INV-304 Posted 2026-12-12 60 0 ...</description>
+<title>How to trial an MCP server before you pay: run real work, keep the record</title>
+<link>https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i</link>
+<guid isPermaLink="true">https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i</guid>
+<description>[DEV Community: testing] Quick disclosure: I run ops for Zambo, one of the servers you could trial this way. The five checks are the point, and they run on any server, including mine. Most MCP server trials are wasted the same way: a demo call, a screenshot, and a clock that started the moment you signed up, whether you ran anything or not. A trial is only worth the hour it takes if it answers the questions that decide th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 07 Dec 2026 19:56:29 -0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 06:30:33 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

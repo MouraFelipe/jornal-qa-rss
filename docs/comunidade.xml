@@ -3,7 +3,15 @@
 <title>Jornal QA - Comunidade</title>
 <description>r/QualityAssurance e TestGuild</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 01 Dec 2026 15:07:15 -0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:15:36 -0000</lastBuildDate>
+<item>
+<title>AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201</title>
+<link>https://testguild.com/podcast/n201-dec07/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/n201-dec07/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Mon, 07 Dec 2026 21:15:36 -0000</pubDate>
+</item>
 <item>
 <title>AI Testing, Why Passing Once Is Not Enough with Imran Ali</title>
 <link>https://testguild.com/podcast/a614-imran/</link>
@@ -43,14 +51,6 @@
 <description>[Test Guild - Automation Testing Tools Community] The Bottom Line for 2026: The best AI test automation tools for 2026, by category: agentic testing with no script [&amp;hellip;]</description>
 <category>Test Guild - Automation Testing Tools Community</category>
 <pubDate>Fri, 13 Nov 2026 13:57:20 -0000</pubDate>
-</item>
-<item>
-<title>Playwright at Scale: Run 500 Tests in Minutes with Oliver Stenbom</title>
-<link>https://testguild.com/podcast/a611-oliver/</link>
-<guid isPermaLink="true">https://testguild.com/podcast/a611-oliver/</guid>
-<description>[Test Guild - Automation Testing Tools Community] About This Episode: Is your Playwright suite slowing you down instead of speeding you up? In this episode, Oliver Stenbom, [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Tue, 10 Nov 2026 21:28:15 -0000</pubDate>
 </item>
 <item>
 <title>Playwright Testing Framework: A Practitioner’s Guide for 2026</title>
