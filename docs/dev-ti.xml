@@ -3,86 +3,86 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 09 Dec 2026 04:04:10 -0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:29:30 -0000</lastBuildDate>
 <item>
-<title>Build de jogo Unity para iOS sem Mac: testei o caminho inteiro a partir do Windows</title>
-<link>https://www.tabnews.com.br/annaskokova/build-de-jogo-unity-para-ios-sem-mac-testei-o-caminho-inteiro-a-partir-do-windows</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/annaskokova/build-de-jogo-unity-para-ios-sem-mac-testei-o-caminho-inteiro-a-partir-do-windows</guid>
-<description>[TabNews] Seu jogo já roda no Android, falta só a versão de iOS e você está no Windows. A documentação da Unity resume o problema em uma frase: o build para iOS acontece em duas etapas, e a segunda...</description>
+<title>Omalauncher - Launcher Agêntico para Android</title>
+<link>https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android</guid>
+<description>[TabNews] Uso celulares Samsung há muitos anos e sempre me senti confortável com o launcher padrão. Porém, de uns tempos para cá, comecei a procurar um launcher mais “minimalista”. Testei algumas o...</description>
 <category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 04:04:10 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:29:30 -0000</pubDate>
 </item>
 <item>
-<title>Testei como o ATS lê currículo em duas colunas: o texto sai embaralhado</title>
-<link>https://www.tabnews.com.br/headhuntai/testei-como-o-ats-le-curriculo-em-duas-colunas-o-texto-sai-embaralhado</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/headhuntai/testei-como-o-ats-le-curriculo-em-duas-colunas-o-texto-sai-embaralhado</guid>
-<description>[TabNews] Muita gente ouve "não use currículo em duas colunas porque o ATS não lê" e acha que é mito de RH. Resolvi testar do jeito que dev gosta: gerar os PDFs e olhar o texto que sai deles. O tes...</description>
-<category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 00:04:28 -0000</pubDate>
+<title>Anthropic tries to block Claude from being used to crack security systems</title>
+<link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
+<guid isPermaLink="true">https://www.bbc.com/news/articles/cmg46px4gee7o</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 55 # Comments: 33</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 09 Dec 2026 17:06:21 -0000</pubDate>
 </item>
 <item>
-<title>libzupt: Como usar criptografia pós-quântica com 5 linhas de código.</title>
-<link>https://www.tabnews.com.br/cabelo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/cabelo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo</guid>
-<description>[TabNews] 1. Introdução: libzupt e a transição para a criptografia pós-quântica Estamos vivendo um momento de transformação na história da segurança da informação. A evolução acelerada da inteligên...</description>
+<title>Pitch: criei o Talkrise, um app para aprender inglês com um tutor por voz</title>
+<link>https://www.tabnews.com.br/hailsonjr/pitch-criei-o-talkrise-um-app-para-aprender-ingles-com-um-tutor-por-voz</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hailsonjr/pitch-criei-o-talkrise-um-app-para-aprender-ingles-com-um-tutor-por-voz</guid>
+<description>[TabNews] Você lê documentação, issue e postmortem em inglês todo dia, entende o colega na reunião, mas trava quando chega a sua vez de falar? Comigo era assim. Por que criei Sempre estudei inglês...</description>
 <category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 21:20:15 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 16:36:04 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Criei sozinho a MYF (Make Your Future) - "Duolingo do Empreendedorismo" e preciso de apenas dois beta testers para validar meu MVP</title>
-<link>https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp</guid>
-<description>[TabNews] Fala, pessoal! Sou o Nicolas, dev solo da MYF. Estou procurando 2 pessoas do público-alvo do projeto para testar meu MVP e receber feedback real do mercado. Mais embaixo explico quem são...</description>
+<title>Cada requisição SSR que falhava ficava na memória até o Node cair: um objeto de módulo dentro de um ref</title>
+<link>https://www.tabnews.com.br/Basklee/cada-requisicao-ssr-que-falhava-ficava-na-memoria-ate-o-node-cair-um-objeto-de-modulo-dentro-de-um-ref</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Basklee/cada-requisicao-ssr-que-falhava-ficava-na-memoria-ate-o-node-cair-um-objeto-de-modulo-dentro-de-um-ref</guid>
+<description>[TabNews] O problema Nós fazemos a Basklee, uma plataforma para lojas virtuais. Uma das vitrines (Nuxt, renderizada no servidor) caiu duas vezes com JavaScript heap out of memory. A memória só subi...</description>
 <category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 20:48:59 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 15:20:50 -0000</pubDate>
 </item>
 <item>
-<title>Copilotos de IA fazem exatamente o que você pediu. É aí que mora o problema</title>
-<link>https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema</guid>
-<description>[TabNews] Quem já usou Copilot, Cursor ou Claude Code numa tarefa real conhece a cena: o código sai rápido, compila, passa no teste que você escreveu e, mesmo assim, não é o que o negócio precisava...</description>
+<title>Microsoft lança maior Patch Tuesday de sua história, com 1.541 vulnerabilidades corrigidas</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/microsoft-lanca-maior-patch-tuesday-de-sua-historia-com-1-541-vulnerabilidades-corrigidas</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/microsoft-lanca-maior-patch-tuesday-de-sua-historia-com-1-541-vulnerabilidades-corrigidas</guid>
+<description>[TabNews] O ciclo mensal de atualizações de segurança inclui 736 falhas que afetam produtos ou componentes do Windows, sendo 105 classificadas como críticas. Entre elas está a NemesIIS (CVE-2026-14...</description>
 <category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 20:45:17 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 14:38:08 -0000</pubDate>
+</item>
+<item>
+<title>Why are we taking AI executives seriously?</title>
+<link>https://news.ycombinator.com/item?id=50822944</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50822944</guid>
+<description>[Hacker News: Front Page] Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has a...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 09 Dec 2026 14:23:33 -0000</pubDate>
+</item>
+<item>
+<title>Correções de segurança do kernel Linux disparam 500% em 2026 em meio a onda de bugs identificados por IA</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/correcoes-de-seguranca-do-kernel-linux-disparam-500-por-cento-em-2026-em-meio-a-onda-de-bugs-identificados-por-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/correcoes-de-seguranca-do-kernel-linux-disparam-500-por-cento-em-2026-em-meio-a-onda-de-bugs-identificados-por-ia</guid>
+<description>[TabNews] Greg Kroah-Hartman, principal mantenedor da versão estável e segundo na hierarquia do projeto, afirma também que o volume de mudanças aceitas no kernel cresceu 40% neste ano, enquanto as...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 13:50:36 -0000</pubDate>
+</item>
+<item>
+<title>Nestlé investiga ataque cibernético que pode ter comprometido 51 GB de dados corporativos</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/nestle-investiga-ataque-cibernetico-que-pode-ter-comprometido-51-gb-de-dados-corporativos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/nestle-investiga-ataque-cibernetico-que-pode-ter-comprometido-51-gb-de-dados-corporativos</guid>
+<description>[TabNews] O incidente foi reivindicado pelos grupos Emperador e The CABAL, que afirmam que os arquivos incluem registros do Microsoft Entra ID, fotos de funcionários, registros de pagamentos, infor...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 13:45:34 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei 3 mini-ferramentas gratuitas (sem login) para estruturar prompts de trabalho, auditoria de contratos e revisão segura de SQL</title>
+<link>https://www.tabnews.com.br/cilli177/criei-3-mini-ferramentas-gratuitas-sem-login-para-estruturar-prompts-de-trabalho-auditoria-de-contratos-e-revisao-segura-de-sql</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/cilli177/criei-3-mini-ferramentas-gratuitas-sem-login-para-estruturar-prompts-de-trabalho-auditoria-de-contratos-e-revisao-segura-de-sql</guid>
+<description>[TabNews] Fala pessoal! Nos últimos meses, trabalhando com IA no dia a dia (tanto na parte técnica quanto em demandas de negócio), percebi que 90% das respostas ruins de LLMs vêm do mesmo problema:...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 13:29:08 -0000</pubDate>
 </item>
 <item>
 <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
 <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
 <guid isPermaLink="true">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 261 # Comments: 95</description>
+<description>[Hacker News: Front Page] Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 461 # Comments: 185</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 08 Dec 2026 19:57:30 -0000</pubDate>
-</item>
-<item>
-<title>Kubernetes foi atacado: como recuperar o cluster sem reintroduzir o invasor</title>
-<link>https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor</guid>
-<description>[TabNews] Restaurar um backup de cluster não é recuperar de um ciberataque. Num incidente de segurança o problema é de confiança: o cluster, as credenciais, o pipeline, as imagens e até os backups...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 19:15:52 -0000</pubDate>
-</item>
-<item>
-<title>Como configurar proxy no Python: requests, aiohttp e Playwright (HTTP/SOCKS5, IP rotativo e fixo)</title>
-<link>https://www.tabnews.com.br/hproxy/como-configurar-proxy-no-python-requests-aiohttp-e-playwright-http-socks5-ip-rotativo-e-fixo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hproxy/como-configurar-proxy-no-python-requests-aiohttp-e-playwright-http-socks5-ip-rotativo-e-fixo</guid>
-<description>[TabNews] Quem faz scraping ou automação logo esbarra no mesmo problema: muitas requisições do mesmo IP terminam em erro 403, CAPTCHA ou bloqueio. E para ver resultados de busca ou preços de outro...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 18:35:09 -0000</pubDate>
-</item>
-<item>
-<title>NO_PROXY não tem padrão: testei o mesmo valor no curl, wget, Python, Go e Node.js</title>
-<link>https://www.tabnews.com.br/leolinflaship/no-proxy-nao-tem-padrao-testei-o-mesmo-valor-no-curl-wget-python-go-e-node-js</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/no-proxy-nao-tem-padrao-testei-o-mesmo-valor-no-curl-wget-python-go-e-node-js</guid>
-<description>[TabNews] Quem já trabalhou atrás de proxy corporativo conhece a cena: você coloca o host interno no no_proxy, o curl passa a ir direto, mas o script Python continua mandando a requisição para o pr...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 18:02:05 -0000</pubDate>
-</item>
-<item>
-<title>Security Update Regarding HashiCorp CI Systems</title>
-<link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
-<guid isPermaLink="true">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</guid>
-<description>[Hacker News: Front Page] Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 766 # Comments: 330</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 08 Dec 2026 12:57:15 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>

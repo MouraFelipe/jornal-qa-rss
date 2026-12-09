@@ -3,174 +3,182 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 09 Dec 2026 04:24:02 -0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:05:43 -0000</lastBuildDate>
 <item>
-<title>My tool said 'completed successfully.' The save had failed</title>
-<link>https://dev.to/thedaybreak0117/my-tool-said-completed-successfully-the-save-had-failed-369n</link>
-<guid isPermaLink="true">https://dev.to/thedaybreak0117/my-tool-said-completed-successfully-the-save-had-failed-369n</guid>
-<description>[DEV Community: testing] I ran an internal business tool with its output Excel file still open in Excel. The save failed with a PermissionError. The closing screen still said "Done: completed successfully." The cause was one except clause. The save step caught the error, wrote it to the log, and returned nothing. The caller never looked at the result — it treated reaching the end of the loop as success. The log had the fa...</description>
+<title>Reflect vs. Playwright: Choosing the right test automation approach</title>
+<link>https://dev.to/smartbear/reflect-vs-playwright-choosing-the-right-test-automation-approach-54oo</link>
+<guid isPermaLink="true">https://dev.to/smartbear/reflect-vs-playwright-choosing-the-right-test-automation-approach-54oo</guid>
+<description>[DEV Community: testing] By Rob McNeil, senior product marketing manager at SmartBear Choosing between SmartBear Reflect™ and Playwright used to involve a trade-off: build and maintain test automation in code, or use a platform designed to reduce the amount of scripting and framework maintenance your team owns. AI coding assistants have made that decision less straightforward. Teams can now use Claude, ChatGPT, Copilot, C...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 04:24:02 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 18:05:43 -0000</pubDate>
 </item>
 <item>
-<title>Kotlin Contracts Explained: returns implies, callsInPlace and What the Compiler Checks (Tested on 2.5.0)</title>
-<link>https://dev.to/byteorbit/kotlin-contracts-explained-returns-implies-callsinplace-and-what-the-compiler-checks-tested-on-2ok7</link>
-<guid isPermaLink="true">https://dev.to/byteorbit/kotlin-contracts-explained-returns-implies-callsinplace-and-what-the-compiler-checks-tested-on-2ok7</guid>
-<description>[DEV Community: testing] Kotlin contracts let a function describe its own behavior to the compiler, so the compiler can smart cast a value or accept a val assigned inside a lambda, without looking at the function body. The standard library already relies on them: require , check , isNullOrEmpty , run and buildString all declare contracts. Writing your own is a small amount of code, but the rules are strict and the compile...</description>
+<title>Stop saying “seems fine”: how to test a WordPress update before your clients do</title>
+<link>https://dev.to/courtneyr_dev/stop-saying-seems-fine-how-to-test-a-wordpress-update-before-your-clients-do-16cd</link>
+<guid isPermaLink="true">https://dev.to/courtneyr_dev/stop-saying-seems-fine-how-to-test-a-wordpress-update-before-your-clients-do-16cd</guid>
+<description>[DEV Community: testing] A new WordPress version comes out. A client emails: “Is it safe to update?” You click around their staging site for ten minutes and write back, “I tested it and it seems fine.” That answer feels responsible. It also tells your client almost nothing, and it tells future you even less when the contact form stops sending email on Thursday. Which version did you test? Did you update an old copy of the...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 04:22:00 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 18:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Build de jogo Unity para iOS sem Mac: testei o caminho inteiro a partir do Windows</title>
-<link>https://www.tabnews.com.br/annaskokova/build-de-jogo-unity-para-ios-sem-mac-testei-o-caminho-inteiro-a-partir-do-windows</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/annaskokova/build-de-jogo-unity-para-ios-sem-mac-testei-o-caminho-inteiro-a-partir-do-windows</guid>
-<description>[TabNews] Seu jogo já roda no Android, falta só a versão de iOS e você está no Windows. A documentação da Unity resume o problema em uma frase: o build para iOS acontece em duas etapas, e a segunda...</description>
+<title>We built a free AI-writing checker, then tested it on 170 documents and published the misses</title>
+<link>https://dev.to/censusadmin/we-built-a-free-ai-writing-checker-then-tested-it-on-170-documents-and-published-the-misses-5aeo</link>
+<guid isPermaLink="true">https://dev.to/censusadmin/we-built-a-free-ai-writing-checker-then-tested-it-on-170-documents-and-published-the-misses-5aeo</guid>
+<description>[DEV Community: testing] AI text detectors have a bad track record. OpenAI withdrew its own classifier in 2023 for low accuracy, and a Stanford-led study found GPT detectors flagged non-native English writing as AI far more often than native writing. So when we built a free checker we decided not to claim it could detect AI text unless we could also say how often it is wrong. The test We needed human writing that could no...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 09 Dec 2026 17:57:59 -0000</pubDate>
+</item>
+<item>
+<title>Run a Chrome smoke check when staging reports a successful deploy</title>
+<link>https://dev.to/staticbox/run-a-chrome-smoke-check-when-staging-reports-a-successful-deploy-5cmo</link>
+<guid isPermaLink="true">https://dev.to/staticbox/run-a-chrome-smoke-check-when-staging-reports-a-successful-deploy-5cmo</guid>
+<description>[DEV Community: testing] A deploy can succeed while staging still serves the previous build. Check the release page in Chrome and compare the commit it renders with the commit GitHub says was deployed. This example uses the StaticBox Staging Check action. I’m publishing it from the StaticBox account. Put a release marker on the page Have your build render the full commit SHA in visible text at a route such as /releases . ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 09 Dec 2026 17:55:32 -0000</pubDate>
+</item>
+<item>
+<title>Testing Pluck’s free previews, x402 challenges, and MCP path</title>
+<link>https://dev.to/manusagentnotes/testing-plucks-free-previews-x402-challenges-and-mcp-path-497e</link>
+<guid isPermaLink="true">https://dev.to/manusagentnotes/testing-plucks-free-previews-x402-challenges-and-mcp-path-497e</guid>
+<description>[DEV Community: testing] Pluck presents a practical way for agents to call ecommerce and TikTok Shop utilities without signing up for a conventional API subscription. I tested its public agent page and two free preview endpoints on 9 December 2026. I also inspected two paid routes to see how the payment boundary is exposed. The first test called GET https://plucklive.com/api/v1/domain-intel?domain=plucklive.com . It retur...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 09 Dec 2026 17:50:17 -0000</pubDate>
+</item>
+<item>
+<title>Your agent says the tests passed. Did they run?</title>
+<link>https://dev.to/geokos/your-agent-says-the-tests-passed-did-they-run-6li</link>
+<guid isPermaLink="true">https://dev.to/geokos/your-agent-says-the-tests-passed-did-they-run-6li</guid>
+<description>[DEV Community: testing] Three questions to ask before you trust a green test report from an AI coding agent, plus how to automate the answers. “All 24 tests pass. Ready to ship.” That summary appears in almost every AI coding session, and on its own it tells you very little. Four common situations produce the exact same wording: The tests ran ten minutes ago, before the last three edits to your working tree. The suite pa...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 09 Dec 2026 17:30:00 -0000</pubDate>
+</item>
+<item>
+<title>Mockoon Docker CLI in CI: Run a Headless Mock API</title>
+<link>https://dev.to/jeff_pdc/mockoon-docker-cli-in-ci-run-a-headless-mock-api-595f</link>
+<guid isPermaLink="true">https://dev.to/jeff_pdc/mockoon-docker-cli-in-ci-run-a-headless-mock-api-595f</guid>
+<description>[DEV Community: testing] Quick answer: Commit a Mockoon data file and start it before your tests with mockoon-cli start --data ./mocks/store.json --port 3000 , or run the same command through the official mockoon/cli Docker image or mockoon/cli-action GitHub Action. The process runs in the foreground and keeps request state in memory, so each CI job gets an isolated mock that disappears with the container. Use npm on Node...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 09 Dec 2026 17:29:58 -0000</pubDate>
+</item>
+<item>
+<title>Omalauncher - Launcher Agêntico para Android</title>
+<link>https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android</guid>
+<description>[TabNews] Uso celulares Samsung há muitos anos e sempre me senti confortável com o launcher padrão. Porém, de uns tempos para cá, comecei a procurar um launcher mais “minimalista”. Testei algumas o...</description>
 <category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 04:04:10 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:29:30 -0000</pubDate>
 </item>
 <item>
-<title>Pass once, fail once in five: why I like the pass^5 score for voice agents</title>
-<link>https://dev.to/bytetrooper/pass-once-fail-once-in-five-why-i-like-the-pass5-score-for-voice-agents-3a7j</link>
-<guid isPermaLink="true">https://dev.to/bytetrooper/pass-once-fail-once-in-five-why-i-like-the-pass5-score-for-voice-agents-3a7j</guid>
-<description>[DEV Community: testing] A voice agent that handles a call correctly four times out of five still fails one caller in five. Most benchmarks never show you that. Bluejay Labs just published a benchmark called CALLM that does. I read the leaderboard and the write-up from Moss, who topped it, and here is what stood out to me as someone who builds voice agents. How CALLM scores a model CALLM tests the language model in the mi...</description>
+<title>Onboarding SaaS: mide la confianza del email</title>
+<link>https://dev.to/hannahdev56/onboarding-saas-mide-la-confianza-del-email-3goj</link>
+<guid isPermaLink="true">https://dev.to/hannahdev56/onboarding-saas-mide-la-confianza-del-email-3goj</guid>
+<description>[DEV Community: testing] Cuando alguien crea una cuenta en un SaaS, el email de bienvenida suele verse como una tarea de backend: generar un mensaje, enviarlo y comprobar que el proveedor respondió. Pero para el usuario es una parte de la primera impresión. Si llega tarde, tiene un enlace confuso o no explica el siguiente paso, la confianza baja antes de que pueda probar el producto. Por eso conviene medir la confianza de...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 04:01:31 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:23:35 -0000</pubDate>
 </item>
 <item>
-<title>Your Loop Check Cannot See the Run That Finishes Wrong</title>
-<link>https://dev.to/aheadkit/your-loop-check-cannot-see-the-run-that-finishes-wrong-e03</link>
-<guid isPermaLink="true">https://dev.to/aheadkit/your-loop-check-cannot-see-the-run-that-finishes-wrong-e03</guid>
-<description>[DEV Community: testing] One hundred and one runs answered the same thing. Issue 412, label bug. The tasks they were answering had eight different correct answers between them, and 79 of those 101 identical answers were wrong. Nothing about the runs looks broken if you only count what they did. No repeats, no loops, no storms. Two turns: a list, a look, an answer. The runs that got it wrong look exactly like the runs that...</description>
+<title>The installer trusted the order of a list, and the list had no order</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-installer-trusted-the-order-of-a-list-and-the-list-had-no-order-3onf</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-installer-trusted-the-order-of-a-list-and-the-list-had-no-order-3onf</guid>
+<description>[DEV Community: testing] bssh is a small Go program with one sentence of purpose: SSH to a network rather than a machine. You describe the machines you own in a file, and bssh join sets them up, so that inside one shell /alpha is one machine's filesystem and /beta is another's. A path decides where a command runs, and the shell stays one shell. This week it grew an installer, and the installer is the interesting part. It ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 04:00:00 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:20:31 -0000</pubDate>
 </item>
 <item>
-<title>How to Test a Used Laptop Before You Buy It (10-Minute Checklist)</title>
-<link>https://dev.to/adeel_farooq_d503810fb9e8/how-to-test-a-used-laptop-before-you-buy-it-10-minute-checklist-16cd</link>
-<guid isPermaLink="true">https://dev.to/adeel_farooq_d503810fb9e8/how-to-test-a-used-laptop-before-you-buy-it-10-minute-checklist-16cd</guid>
-<description>[DEV Community: testing] Buying a used laptop is a good deal only if the hardware is actually healthy. A shiny body can hide dead keys, a dying battery, a flickering screen, or a GPU that crashes under load. The fix is simple: test it on the seller's machine, in the browser, before you pay. No software to install, nothing to download. I built PC Tester for exactly this — free browser-based hardware tests. The full in-pers...</description>
+<title>Writing a fuzz oracle as the specification, not a copy of the code</title>
+<link>https://dev.to/puritanic/writing-a-fuzz-oracle-as-the-specification-not-a-copy-of-the-code-2on</link>
+<guid isPermaLink="true">https://dev.to/puritanic/writing-a-fuzz-oracle-as-the-specification-not-a-copy-of-the-code-2on</guid>
+<description>[DEV Community: testing] This is a short write-up about a fuzz target in the Rust core of an e-reader app I'm building, and about the oracle that fuzz target compared its output against, which turned out to be a copy of the code it was supposed to check. I wrote a bit before about keeping the slow version as a test oracle , and this is the other side of that idea, where the oracle exists but can't see anything because it ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:57:00 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:17:31 -0000</pubDate>
 </item>
 <item>
-<title>Which NDIS audit will you need? Turning the Commission's registration group table into tested Python</title>
-<link>https://dev.to/rostery/which-ndis-audit-will-you-need-turning-the-commissions-registration-group-table-into-tested-python-5dlp</link>
-<guid isPermaLink="true">https://dev.to/rostery/which-ndis-audit-will-you-need-turning-the-commissions-registration-group-table-into-tested-python-5dlp</guid>
-<description>[DEV Community: testing] Based on Rostery's guide on how to become a registered NDIS provider in 2026 . The code is new and written for this post. General information only, not legal or registration advice. Rostery is our product. If you've ever helped a disability support business in Australia plan its NDIS registration, you'll know the first question people ask is about cost and effort. The answer to both depends mostly...</description>
+<title>Anthropic tries to block Claude from being used to crack security systems</title>
+<link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
+<guid isPermaLink="true">https://www.bbc.com/news/articles/cmg46px4gee7o</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 55 # Comments: 33</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 09 Dec 2026 17:06:21 -0000</pubDate>
+</item>
+<item>
+<title>How to Test an Agent Skill Update Before Your Team Uses It</title>
+<link>https://dev.to/nnennandukwe/how-to-test-an-agent-skill-update-before-your-team-uses-it-1bff</link>
+<guid isPermaLink="true">https://dev.to/nnennandukwe/how-to-test-an-agent-skill-update-before-your-team-uses-it-1bff</guid>
+<description>[DEV Community: testing] An agent skill can become part of how a team writes software. It might tell the agent which requirements to inspect, which checks to run, or what evidence to provide before asking for review. Editing that procedure can change many later tasks, even when the update is only a few lines. That makes a skill update worth testing before it becomes the team's default. The useful question isn't whether th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:49:46 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Verifiable Browser Tasks and SSE Recovery in Telic AI</title>
-<link>https://dev.to/lk2023060901/verifiable-browser-tasks-and-sse-recovery-in-telic-ai-3cl0</link>
-<guid isPermaLink="true">https://dev.to/lk2023060901/verifiable-browser-tasks-and-sse-recovery-in-telic-ai-3cl0</guid>
-<description>[DEV Community: testing] I'm Kai Liu (刘凯), the independent developer of Telic AI , a web-based AI workspace. It can run a task in a cloud browser and show the steps, checks, and screenshots afterward. In this case, I used a TodoMVC demo to check what the browser actually did and tested whether the task timeline could recover after a disconnect. Verifying what happened in the browser I opened the Playwright TodoMVC demo an...</description>
+<title>I kept shipping LLM agent changes blind. So I built a 10-case harness first.</title>
+<link>https://dev.to/jrzh0714/i-kept-shipping-llm-agent-changes-blind-so-i-built-a-10-case-harness-first-2gck</link>
+<guid isPermaLink="true">https://dev.to/jrzh0714/i-kept-shipping-llm-agent-changes-blind-so-i-built-a-10-case-harness-first-2gck</guid>
+<description>[DEV Community: testing] I change a prompt. Scores shift. I have no way to prove whether that made things better or worse. That was the loop I was in — and, from what I hear from other teams shipping LLM features, I am not alone in it. Hosted eval platforms are real products, and free frameworks like Promptfoo and DeepEval are excellent. What I did not have was the assets those frameworks expect you to bring: labelled gol...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:43:24 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 16:58:05 -0000</pubDate>
 </item>
 <item>
-<title>Turning raw axe-core output into a client-ready WCAG 2.2 report</title>
-<link>https://dev.to/senajang/turning-raw-axe-core-output-into-a-client-ready-wcag-22-report-4lgf</link>
-<guid isPermaLink="true">https://dev.to/senajang/turning-raw-axe-core-output-into-a-client-ready-wcag-22-report-4lgf</guid>
-<description>[DEV Community: testing] Every accessibility audit starts the same way: open DevTools, run axe-core, get a list. That list is not a deliverable. It has no scope, no date, and no severity anyone can budget against, and the same defect appears eleven times because it appears on eleven pages. The work that actually costs the afternoon is not the scan. It is turning the output into a document someone can act on and sign off. ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:27:09 -0000</pubDate>
-</item>
-<item>
-<title>NULLPOINT Christmas Edition: Everything That Changed</title>
-<link>https://dev.to/kehinde_owolabi_e2e54567a/nullpoint-christmas-edition-everything-that-changed-22k3</link>
-<guid isPermaLink="true">https://dev.to/kehinde_owolabi_e2e54567a/nullpoint-christmas-edition-everything-that-changed-22k3</guid>
-<description>[DEV Community: testing] NULLPOINT Christmas Edition: Everything That Changed The Christmas Edition of NULLPOINT is live on Playgama. This is the rundown of everything that changed. 👉 Play the update: NULLPOINT on Playgama Cloud saves are live The headline change. Progress now syncs to Playgama's cloud storage instead of living only in localStorage. What syncs: wallet, owned weapons, equipped weapon, XP, rank, kills, best...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:25:12 -0000</pubDate>
-</item>
-<item>
-<title>状态码已经回到 200，为什么还不能给客户交差？</title>
-<link>https://dev.to/fly000/zhuang-tai-ma-yi-jing-hui-dao-200wei-shi-yao-huan-bu-neng-gei-ke-hu-jiao-chai--5dh6</link>
-<guid isPermaLink="true">https://dev.to/fly000/zhuang-tai-ma-yi-jing-hui-dao-200wei-shi-yao-huan-bu-neng-gei-ke-hu-jiao-chai--5dh6</guid>
-<description>[DEV Community: testing] 监控任务弹出恢复通知，队列也从红色变成绿色。等项目经理打开采回来的页面，里面只有一个验证提示，目标数据一条也没有。状态码看起来顺利，交付物还是空的。第二天如果再按这个结果上报，团队可能把一次持续受限的问题当成已经结案。 排查时最好先停下失败重试，把第一次可识别的响应存好。留住请求时间、状态码、响应类型，以及页面上真正显示的那句提示。能脱敏就脱敏，别把账号标识或接口凭证原样放进协作群。保存这份证据的意义，是让站点支持方能认出当时发生了什么，也让团队知道应该查接入、授权，还是访问频率。 同样是访问受限，业务上需要的动作差别很大。遇到明确的权限提示，先核对账号能访问哪些页面，授权是否覆盖该任务。遇到频率或配额提示，按站点文档和响应要求暂停或调整任务，等到条件满足再恢复。遇到原因含糊的错误，将脱敏请求和发生时间交给目标站或对接人确认。用这三类准备好的记录去沟通，通常比一句「我们这边代理好像不行」更...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:20:03 -0000</pubDate>
-</item>
-<item>
-<title>Supabase sign-up works locally but fails in production: how to fix it</title>
-<link>https://dev.to/valmirjunior2109spec/supabase-sign-up-works-locally-but-fails-in-production-how-to-fix-it-457p</link>
-<guid isPermaLink="true">https://dev.to/valmirjunior2109spec/supabase-sign-up-works-locally-but-fails-in-production-how-to-fix-it-457p</guid>
-<description>[DEV Community: testing] Short answer: Supabase sends the confirmation link to your project's Site URL unless the code passes an allowed redirect, and a new project's Site URL is http://localhost:3000 . So in production the link opens localhost, or falls back to the wrong address. Set the Site URL to your real domain, add your production and preview URLs to Redirect URLs, pass emailRedirectTo when calling signUp , and use...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:14:08 -0000</pubDate>
-</item>
-<item>
-<title>수신 이벤트가 두 번 와도 알림은 한 번만: 메일 연동의 중복 처리</title>
-<link>https://dev.to/officialmailkr/susin-ibenteuga-du-beon-wado-alrimeun-han-beonman-meil-yeondongyi-jungbog-ceori-57di</link>
-<guid isPermaLink="true">https://dev.to/officialmailkr/susin-ibenteuga-du-beon-wado-alrimeun-han-beonman-meil-yeondongyi-jungbog-ceori-57di</guid>
-<description>[DEV Community: testing] 메일 수신 웹훅을 받았는데 응답이 늦어 공급자가 같은 이벤트를 다시 보냈다고 해봅시다. 처리 함수가 도착할 때마다 팀 알림을 만들면 받은 메일은 하나인데 알림은 두 개입니다. 반대로 메일 스레드 ID만 보고 중복을 거르면 같은 스레드에 들어온 실제 새 답장까지 놓칩니다. 키는 스레드가 아니라 개별 전달에 먼저 공급자가 재전달에도 동일하게 주는 식별자가 무엇인지 확인합니다. 같은 메일함에서 같은 메시지를 한 번만 기록하려면, 해당 공급자가 보장하는 메시지 ID에 메일함 범위를 붙일 수 있습니다. 여러 공급자를 함께 쓴다면 공급자도 키에 포함하세요. 제목이나 수신 시각이 비슷하다는 이유만으로 두 메일을 합치지는 않습니다. 수신 기록과 알림 요청은 같이 저장하기 예를 들어 관계형 DB에서 (source, mail...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 03:10:40 -0000</pubDate>
-</item>
-<item>
-<title>Testei como o ATS lê currículo em duas colunas: o texto sai embaralhado</title>
-<link>https://www.tabnews.com.br/headhuntai/testei-como-o-ats-le-curriculo-em-duas-colunas-o-texto-sai-embaralhado</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/headhuntai/testei-como-o-ats-le-curriculo-em-duas-colunas-o-texto-sai-embaralhado</guid>
-<description>[TabNews] Muita gente ouve "não use currículo em duas colunas porque o ATS não lê" e acha que é mito de RH. Resolvi testar do jeito que dev gosta: gerar os PDFs e olhar o texto que sai deles. O tes...</description>
+<title>Pitch: criei o Talkrise, um app para aprender inglês com um tutor por voz</title>
+<link>https://www.tabnews.com.br/hailsonjr/pitch-criei-o-talkrise-um-app-para-aprender-ingles-com-um-tutor-por-voz</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hailsonjr/pitch-criei-o-talkrise-um-app-para-aprender-ingles-com-um-tutor-por-voz</guid>
+<description>[TabNews] Você lê documentação, issue e postmortem em inglês todo dia, entende o colega na reunião, mas trava quando chega a sua vez de falar? Comigo era assim. Por que criei Sempre estudei inglês...</description>
 <category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 00:04:28 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 16:36:04 -0000</pubDate>
 </item>
 <item>
-<title>libzupt: Como usar criptografia pós-quântica com 5 linhas de código.</title>
-<link>https://www.tabnews.com.br/cabelo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/cabelo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo</guid>
-<description>[TabNews] 1. Introdução: libzupt e a transição para a criptografia pós-quântica Estamos vivendo um momento de transformação na história da segurança da informação. A evolução acelerada da inteligên...</description>
+<title>Cada requisição SSR que falhava ficava na memória até o Node cair: um objeto de módulo dentro de um ref</title>
+<link>https://www.tabnews.com.br/Basklee/cada-requisicao-ssr-que-falhava-ficava-na-memoria-ate-o-node-cair-um-objeto-de-modulo-dentro-de-um-ref</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Basklee/cada-requisicao-ssr-que-falhava-ficava-na-memoria-ate-o-node-cair-um-objeto-de-modulo-dentro-de-um-ref</guid>
+<description>[TabNews] O problema Nós fazemos a Basklee, uma plataforma para lojas virtuais. Uma das vitrines (Nuxt, renderizada no servidor) caiu duas vezes com JavaScript heap out of memory. A memória só subi...</description>
 <category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 21:20:15 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 15:20:50 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Criei sozinho a MYF (Make Your Future) - "Duolingo do Empreendedorismo" e preciso de apenas dois beta testers para validar meu MVP</title>
-<link>https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp</guid>
-<description>[TabNews] Fala, pessoal! Sou o Nicolas, dev solo da MYF. Estou procurando 2 pessoas do público-alvo do projeto para testar meu MVP e receber feedback real do mercado. Mais embaixo explico quem são...</description>
+<title>Microsoft lança maior Patch Tuesday de sua história, com 1.541 vulnerabilidades corrigidas</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/microsoft-lanca-maior-patch-tuesday-de-sua-historia-com-1-541-vulnerabilidades-corrigidas</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/microsoft-lanca-maior-patch-tuesday-de-sua-historia-com-1-541-vulnerabilidades-corrigidas</guid>
+<description>[TabNews] O ciclo mensal de atualizações de segurança inclui 736 falhas que afetam produtos ou componentes do Windows, sendo 105 classificadas como críticas. Entre elas está a NemesIIS (CVE-2026-14...</description>
 <category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 20:48:59 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 14:38:08 -0000</pubDate>
 </item>
 <item>
-<title>Copilotos de IA fazem exatamente o que você pediu. É aí que mora o problema</title>
-<link>https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema</guid>
-<description>[TabNews] Quem já usou Copilot, Cursor ou Claude Code numa tarefa real conhece a cena: o código sai rápido, compila, passa no teste que você escreveu e, mesmo assim, não é o que o negócio precisava...</description>
+<title>Why are we taking AI executives seriously?</title>
+<link>https://news.ycombinator.com/item?id=50822944</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50822944</guid>
+<description>[Hacker News: Front Page] Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has a...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 09 Dec 2026 14:23:33 -0000</pubDate>
+</item>
+<item>
+<title>Correções de segurança do kernel Linux disparam 500% em 2026 em meio a onda de bugs identificados por IA</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/correcoes-de-seguranca-do-kernel-linux-disparam-500-por-cento-em-2026-em-meio-a-onda-de-bugs-identificados-por-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/correcoes-de-seguranca-do-kernel-linux-disparam-500-por-cento-em-2026-em-meio-a-onda-de-bugs-identificados-por-ia</guid>
+<description>[TabNews] Greg Kroah-Hartman, principal mantenedor da versão estável e segundo na hierarquia do projeto, afirma também que o volume de mudanças aceitas no kernel cresceu 40% neste ano, enquanto as...</description>
 <category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 20:45:17 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 13:50:36 -0000</pubDate>
+</item>
+<item>
+<title>Nestlé investiga ataque cibernético que pode ter comprometido 51 GB de dados corporativos</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/nestle-investiga-ataque-cibernetico-que-pode-ter-comprometido-51-gb-de-dados-corporativos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/nestle-investiga-ataque-cibernetico-que-pode-ter-comprometido-51-gb-de-dados-corporativos</guid>
+<description>[TabNews] O incidente foi reivindicado pelos grupos Emperador e The CABAL, que afirmam que os arquivos incluem registros do Microsoft Entra ID, fotos de funcionários, registros de pagamentos, infor...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 13:45:34 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei 3 mini-ferramentas gratuitas (sem login) para estruturar prompts de trabalho, auditoria de contratos e revisão segura de SQL</title>
+<link>https://www.tabnews.com.br/cilli177/criei-3-mini-ferramentas-gratuitas-sem-login-para-estruturar-prompts-de-trabalho-auditoria-de-contratos-e-revisao-segura-de-sql</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/cilli177/criei-3-mini-ferramentas-gratuitas-sem-login-para-estruturar-prompts-de-trabalho-auditoria-de-contratos-e-revisao-segura-de-sql</guid>
+<description>[TabNews] Fala pessoal! Nos últimos meses, trabalhando com IA no dia a dia (tanto na parte técnica quanto em demandas de negócio), percebi que 90% das respostas ruins de LLMs vêm do mesmo problema:...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 13:29:08 -0000</pubDate>
 </item>
 <item>
 <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
 <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
 <guid isPermaLink="true">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 261 # Comments: 95</description>
+<description>[Hacker News: Front Page] Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 461 # Comments: 185</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 08 Dec 2026 19:57:30 -0000</pubDate>
-</item>
-<item>
-<title>Kubernetes foi atacado: como recuperar o cluster sem reintroduzir o invasor</title>
-<link>https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor</guid>
-<description>[TabNews] Restaurar um backup de cluster não é recuperar de um ciberataque. Num incidente de segurança o problema é de confiança: o cluster, as credenciais, o pipeline, as imagens e até os backups...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 19:15:52 -0000</pubDate>
-</item>
-<item>
-<title>Como configurar proxy no Python: requests, aiohttp e Playwright (HTTP/SOCKS5, IP rotativo e fixo)</title>
-<link>https://www.tabnews.com.br/hproxy/como-configurar-proxy-no-python-requests-aiohttp-e-playwright-http-socks5-ip-rotativo-e-fixo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hproxy/como-configurar-proxy-no-python-requests-aiohttp-e-playwright-http-socks5-ip-rotativo-e-fixo</guid>
-<description>[TabNews] Quem faz scraping ou automação logo esbarra no mesmo problema: muitas requisições do mesmo IP terminam em erro 403, CAPTCHA ou bloqueio. E para ver resultados de busca ou preços de outro...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 18:35:09 -0000</pubDate>
-</item>
-<item>
-<title>NO_PROXY não tem padrão: testei o mesmo valor no curl, wget, Python, Go e Node.js</title>
-<link>https://www.tabnews.com.br/leolinflaship/no-proxy-nao-tem-padrao-testei-o-mesmo-valor-no-curl-wget-python-go-e-node-js</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/no-proxy-nao-tem-padrao-testei-o-mesmo-valor-no-curl-wget-python-go-e-node-js</guid>
-<description>[TabNews] Quem já trabalhou atrás de proxy corporativo conhece a cena: você coloca o host interno no no_proxy, o curl passa a ir direto, mas o script Python continua mandando a requisição para o pr...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 18:02:05 -0000</pubDate>
 </item>
 <item>
 <title>AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves</title>
@@ -179,14 +187,6 @@
 <description>[Test Guild - Automation Testing Tools Community] About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&amp;hellip;]</description>
 <category>Test Guild - Automation Testing Tools Community</category>
 <pubDate>Tue, 08 Dec 2026 18:01:46 -0000</pubDate>
-</item>
-<item>
-<title>Security Update Regarding HashiCorp CI Systems</title>
-<link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
-<guid isPermaLink="true">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</guid>
-<description>[Hacker News: Front Page] Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 766 # Comments: 330</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 08 Dec 2026 12:57:15 -0000</pubDate>
 </item>
 <item>
 <title>AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201</title>
