@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 08 Dec 2026 19:45:53 -0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:24:02 -0000</lastBuildDate>
 <item>
-<title>Como testar se o checkout recalcula o frete depois de trocar o CEP</title>
-<link>https://dev.to/carlos_william_45a3748960/como-testar-se-o-checkout-recalcula-o-frete-depois-de-trocar-o-cep-4ab4</link>
-<guid isPermaLink="true">https://dev.to/carlos_william_45a3748960/como-testar-se-o-checkout-recalcula-o-frete-depois-de-trocar-o-cep-4ab4</guid>
-<description>[DEV Community: testing] Trocar o CEP no checkout pode atualizar o frete na tela, mas deixar o valor antigo no pedido. Pra testar isso, eu usaria dois endereços de teste com cotações diferentes e manteria o mesmo carrinho, sem cupom. Com um carrinho de R$ 120,00, informe o CEP A e selecione o frete de R$ 12,00. O total deve ficar em R$ 132,00. Volte à etapa de entrega, troque para o CEP B e aguarde a nova cotação. Se o ch...</description>
+<title>My tool said 'completed successfully.' The save had failed</title>
+<link>https://dev.to/thedaybreak0117/my-tool-said-completed-successfully-the-save-had-failed-369n</link>
+<guid isPermaLink="true">https://dev.to/thedaybreak0117/my-tool-said-completed-successfully-the-save-had-failed-369n</guid>
+<description>[DEV Community: testing] I ran an internal business tool with its output Excel file still open in Excel. The save failed with a PermissionError. The closing screen still said "Done: completed successfully." The cause was one except clause. The save step caught the error, wrote it to the log, and returned nothing. The caller never looked at the result — it treated reaching the end of the loop as success. The log had the fa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 19:45:53 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 04:24:02 -0000</pubDate>
 </item>
 <item>
-<title>Evaluate RAG in two halves so you fix the stage that failed</title>
-<link>https://dev.to/conorbronsdon/evaluate-rag-in-two-halves-so-you-fix-the-stage-that-failed-3lcg</link>
-<guid isPermaLink="true">https://dev.to/conorbronsdon/evaluate-rag-in-two-halves-so-you-fix-the-stage-that-failed-3lcg</guid>
-<description>[DEV Community: testing] Evaluate a RAG system as two stages. For retrieval, check whether the documents a correct answer needs came back (recall at k). For generation, check whether each claim in the answer is supported by what was retrieved (faithfulness) and whether it answers the question asked (answer relevance). When a score drops, the split tells you whether to fix the data and chunking or the prompt and model. The...</description>
+<title>Kotlin Contracts Explained: returns implies, callsInPlace and What the Compiler Checks (Tested on 2.5.0)</title>
+<link>https://dev.to/byteorbit/kotlin-contracts-explained-returns-implies-callsinplace-and-what-the-compiler-checks-tested-on-2ok7</link>
+<guid isPermaLink="true">https://dev.to/byteorbit/kotlin-contracts-explained-returns-implies-callsinplace-and-what-the-compiler-checks-tested-on-2ok7</guid>
+<description>[DEV Community: testing] Kotlin contracts let a function describe its own behavior to the compiler, so the compiler can smart cast a value or accept a val assigned inside a lambda, without looking at the function body. The standard library already relies on them: require , check , isNullOrEmpty , run and buildString all declare contracts. Writing your own is a small amount of code, but the rules are strict and the compile...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 19:30:59 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 04:22:00 -0000</pubDate>
 </item>
 <item>
-<title>Real citations, wrong claim: what our citation check proves, and what only an offline eval measures</title>
-<link>https://dev.to/xander-aj3/real-citations-wrong-claim-what-our-citation-check-proves-and-what-only-an-offline-eval-measures-4co2</link>
-<guid isPermaLink="true">https://dev.to/xander-aj3/real-citations-wrong-claim-what-our-citation-check-proves-and-what-only-an-offline-eval-measures-4co2</guid>
-<description>[DEV Community: testing] Key points On 2 October 2026 a grader model judged 9 of 63 fully cited answers to contain a claim their passages did not back. Tabibu checks in code that a cited link was retrieved this turn; whether the passage supports the claim is measured offline only. Twice the provenance check rejected real citations: knowledge-base citations from 3 August to 10 September, and SHA answers until 2 October. Ch...</description>
+<title>Pass once, fail once in five: why I like the pass^5 score for voice agents</title>
+<link>https://dev.to/bytetrooper/pass-once-fail-once-in-five-why-i-like-the-pass5-score-for-voice-agents-3a7j</link>
+<guid isPermaLink="true">https://dev.to/bytetrooper/pass-once-fail-once-in-five-why-i-like-the-pass5-score-for-voice-agents-3a7j</guid>
+<description>[DEV Community: testing] A voice agent that handles a call correctly four times out of five still fails one caller in five. Most benchmarks never show you that. Bluejay Labs just published a benchmark called CALLM that does. I read the leaderboard and the write-up from Moss, who topped it, and here is what stood out to me as someone who builds voice agents. How CALLM scores a model CALLM tests the language model in the mi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 19:22:31 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 04:01:31 -0000</pubDate>
 </item>
 <item>
-<title>Rules Are Not Files: A Contact-Point Audit for WorkBuddy @-References</title>
-<link>https://dev.to/datacpp_8185/rules-are-not-files-a-contact-point-audit-for-workbuddy-references-3h30</link>
-<guid isPermaLink="true">https://dev.to/datacpp_8185/rules-are-not-files-a-contact-point-audit-for-workbuddy-references-3h30</guid>
-<description>[DEV Community: testing] An @-reference's documented kind — file, document or rule — tells you little about what that item does to a task's output. This article proposes a contact-point audit: classify each reference by the column, predicate or output property it must touch, then check that contact point against the workspace data. In the hypothetical five-item receipt below, the three non-file references split into one i...</description>
+<title>Your Loop Check Cannot See the Run That Finishes Wrong</title>
+<link>https://dev.to/aheadkit/your-loop-check-cannot-see-the-run-that-finishes-wrong-e03</link>
+<guid isPermaLink="true">https://dev.to/aheadkit/your-loop-check-cannot-see-the-run-that-finishes-wrong-e03</guid>
+<description>[DEV Community: testing] One hundred and one runs answered the same thing. Issue 412, label bug. The tasks they were answering had eight different correct answers between them, and 79 of those 101 identical answers were wrong. Nothing about the runs looks broken if you only count what they did. No repeats, no loops, no storms. Two turns: a list, a look, an answer. The runs that got it wrong look exactly like the runs that...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 19:11:22 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 04:00:00 -0000</pubDate>
 </item>
 <item>
-<title>What a Model May Draft About SQLite Query Plans — and What a Human Must Own</title>
-<link>https://dev.to/github_7727/what-a-model-may-draft-about-sqlite-query-plans-and-what-a-human-must-own-g9h</link>
-<guid isPermaLink="true">https://dev.to/github_7727/what-a-model-may-draft-about-sqlite-query-plans-and-what-a-human-must-own-g9h</guid>
-<description>[DEV Community: testing] SQLite's documentation says that the diagnostic output format can change between SQLite releases ( https://www.sqlite.org/eqp.html ). That one sentence is enough to separate two jobs in an AI-assisted documentation workflow: restating what the query-plan diagnostic means, and recording what one schema, query, and version produced. The first is a documentation claim; the second is dated evidence. T...</description>
+<title>How to Test a Used Laptop Before You Buy It (10-Minute Checklist)</title>
+<link>https://dev.to/adeel_farooq_d503810fb9e8/how-to-test-a-used-laptop-before-you-buy-it-10-minute-checklist-16cd</link>
+<guid isPermaLink="true">https://dev.to/adeel_farooq_d503810fb9e8/how-to-test-a-used-laptop-before-you-buy-it-10-minute-checklist-16cd</guid>
+<description>[DEV Community: testing] Buying a used laptop is a good deal only if the hardware is actually healthy. A shiny body can hide dead keys, a dying battery, a flickering screen, or a GPU that crashes under load. The fix is simple: test it on the seller's machine, in the browser, before you pay. No software to install, nothing to download. I built PC Tester for exactly this — free browser-based hardware tests. The full in-pers...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 19:08:54 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:57:00 -0000</pubDate>
 </item>
 <item>
-<title>Filter Before or After LIMIT? A Worked Pagination Test for the Hoist Refactor</title>
-<link>https://dev.to/hackrs_6393/filter-before-or-after-limit-a-worked-pagination-test-for-the-hoist-refactor-i1g</link>
-<guid isPermaLink="true">https://dev.to/hackrs_6393/filter-before-or-after-limit-a-worked-pagination-test-for-the-hoist-refactor-i1g</guid>
-<description>[DEV Community: testing] Filter Before or After LIMIT? A Worked Pagination Test for the Hoist Refactor The PostgreSQL LIMIT documentation recommends ordering LIMIT results uniquely to make page boundaries predictable, and it suggests combining a tied sort column with a unique key ( https://www.postgresql.org/docs/18/queries-limit.html ). That fact is about ordering, not about where a filter runs. A hoist refactor that mov...</description>
+<title>Which NDIS audit will you need? Turning the Commission's registration group table into tested Python</title>
+<link>https://dev.to/rostery/which-ndis-audit-will-you-need-turning-the-commissions-registration-group-table-into-tested-python-5dlp</link>
+<guid isPermaLink="true">https://dev.to/rostery/which-ndis-audit-will-you-need-turning-the-commissions-registration-group-table-into-tested-python-5dlp</guid>
+<description>[DEV Community: testing] Based on Rostery's guide on how to become a registered NDIS provider in 2026 . The code is new and written for this post. General information only, not legal or registration advice. Rostery is our product. If you've ever helped a disability support business in Australia plan its NDIS registration, you'll know the first question people ask is about cost and effort. The answer to both depends mostly...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 19:03:24 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:49:46 -0000</pubDate>
 </item>
 <item>
-<title>Your Eval Harness Threshold Is a Fitted Parameter</title>
-<link>https://dev.to/byteio_3726/your-eval-harness-threshold-is-a-fitted-parameter-1mj0</link>
-<guid isPermaLink="true">https://dev.to/byteio_3726/your-eval-harness-threshold-is-a-fitted-parameter-1mj0</guid>
-<description>[DEV Community: testing] An eval harness that scans its whole golden set for the best pass threshold and then reports agreement on that same set is publishing a training number, not a quality estimate. The rule that catches this is older than prompt evaluation, and it is stated plainly by scikit-learn: learning preprocessing parameters or selecting features using the held-out data leaks information about that set, so you ...</description>
+<title>Verifiable Browser Tasks and SSE Recovery in Telic AI</title>
+<link>https://dev.to/lk2023060901/verifiable-browser-tasks-and-sse-recovery-in-telic-ai-3cl0</link>
+<guid isPermaLink="true">https://dev.to/lk2023060901/verifiable-browser-tasks-and-sse-recovery-in-telic-ai-3cl0</guid>
+<description>[DEV Community: testing] I'm Kai Liu (刘凯), the independent developer of Telic AI , a web-based AI workspace. It can run a task in a cloud browser and show the steps, checks, and screenshots afterward. In this case, I used a TodoMVC demo to check what the browser actually did and tested whether the task timeline could recover after a disconnect. Verifying what happened in the browser I opened the Playwright TodoMVC demo an...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 19:02:38 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:43:24 -0000</pubDate>
 </item>
 <item>
-<title>A parameter can have gradients—and still never update</title>
-<link>https://dev.to/tongping_teyon/a-parameter-can-have-gradients-and-still-never-update-46el</link>
-<guid isPermaLink="true">https://dev.to/tongping_teyon/a-parameter-can-have-gradients-and-still-never-update-46el</guid>
-<description>[DEV Community: testing] A non-zero gradient doesn’t necessarily mean training is working. A parameter can receive a valid gradient, belong to the optimizer, and remain unchanged after optimizer.step(). That’s one of the failure modes we’ve been testing with MemSage, a tool we’re building for memory diagnostics, training validation, and performance analysis. We’ve now tested MemSage against 92 real-world bug cases, coveri...</description>
+<title>Turning raw axe-core output into a client-ready WCAG 2.2 report</title>
+<link>https://dev.to/senajang/turning-raw-axe-core-output-into-a-client-ready-wcag-22-report-4lgf</link>
+<guid isPermaLink="true">https://dev.to/senajang/turning-raw-axe-core-output-into-a-client-ready-wcag-22-report-4lgf</guid>
+<description>[DEV Community: testing] Every accessibility audit starts the same way: open DevTools, run axe-core, get a list. That list is not a deliverable. It has no scope, no date, and no severity anyone can budget against, and the same defect appears eleven times because it appears on eleven pages. The work that actually costs the afternoon is not the scan. It is turning the output into a document someone can act on and sign off. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 18:55:51 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:27:09 -0000</pubDate>
 </item>
 <item>
-<title>The Second-Turn Test: A Two-Token WorkBuddy Upload Spike</title>
-<link>https://dev.to/devgo_7763/the-second-turn-test-a-two-token-workbuddy-upload-spike-54ml</link>
-<guid isPermaLink="true">https://dev.to/devgo_7763/the-second-turn-test-a-two-token-workbuddy-upload-spike-54ml</guid>
-<description>[DEV Community: testing] Core conclusion: A dragged file is not proven useful until a second turn can read something new from it. Use two tokens and a fresh-task counterexample before you build a workflow around uploads. The documented fact The WorkBuddy Enterprise page states that the workspace selector at the lower left of the input box sets the task directory, and files in that directory can be read and processed ( Wor...</description>
+<title>NULLPOINT Christmas Edition: Everything That Changed</title>
+<link>https://dev.to/kehinde_owolabi_e2e54567a/nullpoint-christmas-edition-everything-that-changed-22k3</link>
+<guid isPermaLink="true">https://dev.to/kehinde_owolabi_e2e54567a/nullpoint-christmas-edition-everything-that-changed-22k3</guid>
+<description>[DEV Community: testing] NULLPOINT Christmas Edition: Everything That Changed The Christmas Edition of NULLPOINT is live on Playgama. This is the rundown of everything that changed. 👉 Play the update: NULLPOINT on Playgama Cloud saves are live The headline change. Progress now syncs to Playgama's cloud storage instead of living only in localStorage. What syncs: wallet, owned weapons, equipped weapon, XP, rank, kills, best...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 18:50:59 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:25:12 -0000</pubDate>
 </item>
 <item>
-<title>Read the generated HTML before you ship a page</title>
-<link>https://dev.to/matteo_dosi_365b0feea03c0/read-the-generated-html-before-you-ship-a-page-34b7</link>
-<guid isPermaLink="true">https://dev.to/matteo_dosi_365b0feea03c0/read-the-generated-html-before-you-ship-a-page-34b7</guid>
-<description>[DEV Community: testing] A production preview can look right while the HTML still contains two main headings. This can happen when a layout renders a heading and the page renders another one. The browser displays both, so a reviewer has to notice that the hierarchy changed. If you build static pages, check the artifact your server is about to deliver. Here's a small example you can reproduce locally. Start with a file tha...</description>
+<title>状态码已经回到 200，为什么还不能给客户交差？</title>
+<link>https://dev.to/fly000/zhuang-tai-ma-yi-jing-hui-dao-200wei-shi-yao-huan-bu-neng-gei-ke-hu-jiao-chai--5dh6</link>
+<guid isPermaLink="true">https://dev.to/fly000/zhuang-tai-ma-yi-jing-hui-dao-200wei-shi-yao-huan-bu-neng-gei-ke-hu-jiao-chai--5dh6</guid>
+<description>[DEV Community: testing] 监控任务弹出恢复通知，队列也从红色变成绿色。等项目经理打开采回来的页面，里面只有一个验证提示，目标数据一条也没有。状态码看起来顺利，交付物还是空的。第二天如果再按这个结果上报，团队可能把一次持续受限的问题当成已经结案。 排查时最好先停下失败重试，把第一次可识别的响应存好。留住请求时间、状态码、响应类型，以及页面上真正显示的那句提示。能脱敏就脱敏，别把账号标识或接口凭证原样放进协作群。保存这份证据的意义，是让站点支持方能认出当时发生了什么，也让团队知道应该查接入、授权，还是访问频率。 同样是访问受限，业务上需要的动作差别很大。遇到明确的权限提示，先核对账号能访问哪些页面，授权是否覆盖该任务。遇到频率或配额提示，按站点文档和响应要求暂停或调整任务，等到条件满足再恢复。遇到原因含糊的错误，将脱敏请求和发生时间交给目标站或对接人确认。用这三类准备好的记录去沟通，通常比一句「我们这边代理好像不行」更...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 18:49:55 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:20:03 -0000</pubDate>
 </item>
 <item>
-<title>When Fit-on-Train Is Not Enough: A Group Boundary Audit</title>
-<link>https://dev.to/aiio_6471/when-fit-on-train-is-not-enough-a-group-boundary-audit-d47</link>
-<guid isPermaLink="true">https://dev.to/aiio_6471/when-fit-on-train-is-not-enough-a-group-boundary-audit-d47</guid>
-<description>[DEV Community: testing] The split-first, fit-on-train rule stops one specific leak and is silent about another. It prevents a preprocessing parameter from being estimated on held-out rows. It says nothing about whether the held-out rows are actually independent of the training rows. When an entity contributes rows to both partitions, an audit that checks only the transformer will pass, but the score will not support a ge...</description>
+<title>Supabase sign-up works locally but fails in production: how to fix it</title>
+<link>https://dev.to/valmirjunior2109spec/supabase-sign-up-works-locally-but-fails-in-production-how-to-fix-it-457p</link>
+<guid isPermaLink="true">https://dev.to/valmirjunior2109spec/supabase-sign-up-works-locally-but-fails-in-production-how-to-fix-it-457p</guid>
+<description>[DEV Community: testing] Short answer: Supabase sends the confirmation link to your project's Site URL unless the code passes an allowed redirect, and a new project's Site URL is http://localhost:3000 . So in production the link opens localhost, or falls back to the wrong address. Set the Site URL to your real domain, add your production and preview URLs to Redirect URLs, pass emailRedirectTo when calling signUp , and use...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 18:43:42 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:14:08 -0000</pubDate>
 </item>
 <item>
-<title>Doubao Work Local Edits: Census Repeated Facts First</title>
-<link>https://dev.to/gitrs_5994/doubao-work-local-edits-census-repeated-facts-first-1n9n</link>
-<guid isPermaLink="true">https://dev.to/gitrs_5994/doubao-work-local-edits-census-repeated-facts-first-1n9n</guid>
-<description>[DEV Community: testing] The Doubao Work documentation says that for a document, spreadsheet or web page generated in a task, a user can select a specific location and request a local edit without regenerating the whole output. Source: https://www.doubao.com/work/docs/zh-cn/articles/047323472965.md The same source says a task starts from New work task and that local-computer mode can create a project from a local folder. ...</description>
+<title>수신 이벤트가 두 번 와도 알림은 한 번만: 메일 연동의 중복 처리</title>
+<link>https://dev.to/officialmailkr/susin-ibenteuga-du-beon-wado-alrimeun-han-beonman-meil-yeondongyi-jungbog-ceori-57di</link>
+<guid isPermaLink="true">https://dev.to/officialmailkr/susin-ibenteuga-du-beon-wado-alrimeun-han-beonman-meil-yeondongyi-jungbog-ceori-57di</guid>
+<description>[DEV Community: testing] 메일 수신 웹훅을 받았는데 응답이 늦어 공급자가 같은 이벤트를 다시 보냈다고 해봅시다. 처리 함수가 도착할 때마다 팀 알림을 만들면 받은 메일은 하나인데 알림은 두 개입니다. 반대로 메일 스레드 ID만 보고 중복을 거르면 같은 스레드에 들어온 실제 새 답장까지 놓칩니다. 키는 스레드가 아니라 개별 전달에 먼저 공급자가 재전달에도 동일하게 주는 식별자가 무엇인지 확인합니다. 같은 메일함에서 같은 메시지를 한 번만 기록하려면, 해당 공급자가 보장하는 메시지 ID에 메일함 범위를 붙일 수 있습니다. 여러 공급자를 함께 쓴다면 공급자도 키에 포함하세요. 제목이나 수신 시각이 비슷하다는 이유만으로 두 메일을 합치지는 않습니다. 수신 기록과 알림 요청은 같이 저장하기 예를 들어 관계형 DB에서 (source, mail...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 08 Dec 2026 18:43:10 -0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:10:40 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

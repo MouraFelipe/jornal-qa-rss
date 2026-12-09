@@ -3,7 +3,55 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 08 Dec 2026 19:15:52 -0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:04:10 -0000</lastBuildDate>
+<item>
+<title>Build de jogo Unity para iOS sem Mac: testei o caminho inteiro a partir do Windows</title>
+<link>https://www.tabnews.com.br/annaskokova/build-de-jogo-unity-para-ios-sem-mac-testei-o-caminho-inteiro-a-partir-do-windows</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/annaskokova/build-de-jogo-unity-para-ios-sem-mac-testei-o-caminho-inteiro-a-partir-do-windows</guid>
+<description>[TabNews] Seu jogo já roda no Android, falta só a versão de iOS e você está no Windows. A documentação da Unity resume o problema em uma frase: o build para iOS acontece em duas etapas, e a segunda...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 04:04:10 -0000</pubDate>
+</item>
+<item>
+<title>Testei como o ATS lê currículo em duas colunas: o texto sai embaralhado</title>
+<link>https://www.tabnews.com.br/headhuntai/testei-como-o-ats-le-curriculo-em-duas-colunas-o-texto-sai-embaralhado</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/headhuntai/testei-como-o-ats-le-curriculo-em-duas-colunas-o-texto-sai-embaralhado</guid>
+<description>[TabNews] Muita gente ouve "não use currículo em duas colunas porque o ATS não lê" e acha que é mito de RH. Resolvi testar do jeito que dev gosta: gerar os PDFs e olhar o texto que sai deles. O tes...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 00:04:28 -0000</pubDate>
+</item>
+<item>
+<title>libzupt: Como usar criptografia pós-quântica com 5 linhas de código.</title>
+<link>https://www.tabnews.com.br/cabelo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/cabelo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo</guid>
+<description>[TabNews] 1. Introdução: libzupt e a transição para a criptografia pós-quântica Estamos vivendo um momento de transformação na história da segurança da informação. A evolução acelerada da inteligên...</description>
+<category>TabNews</category>
+<pubDate>Tue, 08 Dec 2026 21:20:15 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei sozinho a MYF (Make Your Future) - "Duolingo do Empreendedorismo" e preciso de apenas dois beta testers para validar meu MVP</title>
+<link>https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp</guid>
+<description>[TabNews] Fala, pessoal! Sou o Nicolas, dev solo da MYF. Estou procurando 2 pessoas do público-alvo do projeto para testar meu MVP e receber feedback real do mercado. Mais embaixo explico quem são...</description>
+<category>TabNews</category>
+<pubDate>Tue, 08 Dec 2026 20:48:59 -0000</pubDate>
+</item>
+<item>
+<title>Copilotos de IA fazem exatamente o que você pediu. É aí que mora o problema</title>
+<link>https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema</guid>
+<description>[TabNews] Quem já usou Copilot, Cursor ou Claude Code numa tarefa real conhece a cena: o código sai rápido, compila, passa no teste que você escreveu e, mesmo assim, não é o que o negócio precisava...</description>
+<category>TabNews</category>
+<pubDate>Tue, 08 Dec 2026 20:45:17 -0000</pubDate>
+</item>
+<item>
+<title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+<link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+<guid isPermaLink="true">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
+<description>[Hacker News: Front Page] Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 261 # Comments: 95</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 08 Dec 2026 19:57:30 -0000</pubDate>
+</item>
 <item>
 <title>Kubernetes foi atacado: como recuperar o cluster sem reintroduzir o invasor</title>
 <link>https://www.tabnews.com.br/antikilahdjs/kubernetes-foi-atacado-como-recuperar-o-cluster-sem-reintroduzir-o-invasor</link>
@@ -29,44 +77,12 @@
 <pubDate>Tue, 08 Dec 2026 18:02:05 -0000</pubDate>
 </item>
 <item>
-<title>A BBC pediu a Grok e Gemini instruções para montar uma bomba e o dispositivo explodiu no teste</title>
-<link>https://www.tabnews.com.br/CacaDEia/a-bbc-pediu-a-grok-e-gemini-instrucoes-para-montar-uma-bomba-e-o-dispositivo-explodiu-no-teste</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/CacaDEia/a-bbc-pediu-a-grok-e-gemini-instrucoes-para-montar-uma-bomba-e-o-dispositivo-explodiu-no-teste</guid>
-<description>[TabNews] A BBC pediu a chatbots como Grok e Gemini instruções para montar uma bomba e as travas de segurança falharam. Especialistas licenciados seguiram as instruções da IA em um local controlado...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 16:16:34 -0000</pubDate>
-</item>
-<item>
-<title>Australia Post hacked, data of 5M customers accessed</title>
-<link>https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</link>
-<guid isPermaLink="true">https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html Comments URL: https://news.ycombinator.com/item?id=50809429 Points: 130 # Comments: 64</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 08 Dec 2026 15:15:31 -0000</pubDate>
-</item>
-<item>
 <title>Security Update Regarding HashiCorp CI Systems</title>
 <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
 <guid isPermaLink="true">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</guid>
-<description>[Hacker News: Front Page] Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 702 # Comments: 294</description>
+<description>[Hacker News: Front Page] Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 766 # Comments: 330</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 08 Dec 2026 12:57:15 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Minimail – A Gmail client for multiple accounts and AI agents</title>
-<link>https://github.com/riseandignite/minimail</link>
-<guid isPermaLink="true">https://github.com/riseandignite/minimail</guid>
-<description>[Hacker News: Front Page] I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CL...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 08 Dec 2026 12:47:36 -0000</pubDate>
-</item>
-<item>
-<title>Por que desisti do Whisper Turbo como fallback do Parakeet TDT (ROC-AUC 0.94 + lição sobre LLM-as-a-Judge)</title>
-<link>https://www.tabnews.com.br/lkt226/por-que-desisti-do-whisper-turbo-como-fallback-do-parakeet-tdt-roc-auc-0-94-licao-sobre-llm-as-a-judge</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/lkt226/por-que-desisti-do-whisper-turbo-como-fallback-do-parakeet-tdt-roc-auc-0-94-licao-sobre-llm-as-a-judge</guid>
-<description>[TabNews] Depois que estabilizei a tradução e a síntese de voz do meu pipeline de dublagem ao vivo, o próximo gargalo óbvio era ASR em inglês com sotaque forte (entrevistas indianas, britânicas, fa...</description>
-<category>TabNews</category>
-<pubDate>Tue, 08 Dec 2026 12:26:54 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
