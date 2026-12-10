@@ -3,62 +3,142 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 09 Dec 2026 18:05:43 -0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:39:26 -0000</lastBuildDate>
 <item>
-<title>Reflect vs. Playwright: Choosing the right test automation approach</title>
-<link>https://dev.to/smartbear/reflect-vs-playwright-choosing-the-right-test-automation-approach-54oo</link>
-<guid isPermaLink="true">https://dev.to/smartbear/reflect-vs-playwright-choosing-the-right-test-automation-approach-54oo</guid>
-<description>[DEV Community: testing] By Rob McNeil, senior product marketing manager at SmartBear Choosing between SmartBear Reflect™ and Playwright used to involve a trade-off: build and maintain test automation in code, or use a platform designed to reduce the amount of scripting and framework maintenance your team owns. AI coding assistants have made that decision less straightforward. Teams can now use Claude, ChatGPT, Copilot, C...</description>
+<title>An AI answer can recommend a product without citing its site</title>
+<link>https://dev.to/geoask/an-ai-answer-can-recommend-a-product-without-citing-its-site-305o</link>
+<guid isPermaLink="true">https://dev.to/geoask/an-ai-answer-can-recommend-a-product-without-citing-its-site-305o</guid>
+<description>[DEV Community: testing] Suppose an answer says, “Try Fieldnote if you need offline access,” links to a comparison directory, and lists that directory as a source. Fieldnote was recommended. Its own site was neither linked in the answer nor cited as a source. A single mentioned column would lose the distinction. Here is a small way to keep those observations separate in an evaluation log. The examples are synthetic and us...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 18:05:43 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 07:39:26 -0000</pubDate>
 </item>
 <item>
-<title>Stop saying “seems fine”: how to test a WordPress update before your clients do</title>
-<link>https://dev.to/courtneyr_dev/stop-saying-seems-fine-how-to-test-a-wordpress-update-before-your-clients-do-16cd</link>
-<guid isPermaLink="true">https://dev.to/courtneyr_dev/stop-saying-seems-fine-how-to-test-a-wordpress-update-before-your-clients-do-16cd</guid>
-<description>[DEV Community: testing] A new WordPress version comes out. A client emails: “Is it safe to update?” You click around their staging site for ten minutes and write back, “I tested it and it seems fine.” That answer feels responsible. It also tells your client almost nothing, and it tells future you even less when the contact form stops sending email on Thursday. Which version did you test? Did you update an old copy of the...</description>
+<title>How to Test Your ConsentX Cookie Banner for Accessibility</title>
+<link>https://dev.to/intelligencex_1/how-to-test-your-consentx-cookie-banner-for-accessibility-2bi1</link>
+<guid isPermaLink="true">https://dev.to/intelligencex_1/how-to-test-your-consentx-cookie-banner-for-accessibility-2bi1</guid>
+<description>[DEV Community: testing] You’ve installed ConsentX on your website. The banner matches your colors, the cookie categories are configured, and Reject All is easy to spot on your laptop. Now try using the same banner without touching your mouse. Can you reach the reject button? Can you tell where keyboard focus is? If you open the preference panel and turn off marketing cookies, can you save the change and get back to the p...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 18:00:00 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 07:38:14 -0000</pubDate>
 </item>
 <item>
-<title>We built a free AI-writing checker, then tested it on 170 documents and published the misses</title>
-<link>https://dev.to/censusadmin/we-built-a-free-ai-writing-checker-then-tested-it-on-170-documents-and-published-the-misses-5aeo</link>
-<guid isPermaLink="true">https://dev.to/censusadmin/we-built-a-free-ai-writing-checker-then-tested-it-on-170-documents-and-published-the-misses-5aeo</guid>
-<description>[DEV Community: testing] AI text detectors have a bad track record. OpenAI withdrew its own classifier in 2023 for low accuracy, and a Stanford-led study found GPT detectors flagged non-native English writing as AI far more often than native writing. So when we built a free checker we decided not to claim it could detect AI text unless we could also say how often it is wrong. The test We needed human writing that could no...</description>
+<title>Compare k6 p95 latency and error rates against a baseline in CI</title>
+<link>https://dev.to/truongcongcuong/compare-k6-p95-latency-and-error-rates-against-a-baseline-in-ci-20ah</link>
+<guid isPermaLink="true">https://dev.to/truongcongcuong/compare-k6-p95-latency-and-error-rates-against-a-baseline-in-ci-20ah</guid>
+<description>[DEV Community: testing] An absolute k6 threshold can pass even when a build slows down. If your p95 latency limit is 300 ms, both a baseline at 200 ms and a candidate at 238 ms pass. The candidate is still 19% slower than the baseline. A separate relative check can surface that change in CI. 1. Capture comparable summaries Run the same script against the baseline and candidate builds. Keep the workload, environment and w...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:57:59 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 07:38:10 -0000</pubDate>
 </item>
 <item>
-<title>Run a Chrome smoke check when staging reports a successful deploy</title>
-<link>https://dev.to/staticbox/run-a-chrome-smoke-check-when-staging-reports-a-successful-deploy-5cmo</link>
-<guid isPermaLink="true">https://dev.to/staticbox/run-a-chrome-smoke-check-when-staging-reports-a-successful-deploy-5cmo</guid>
-<description>[DEV Community: testing] A deploy can succeed while staging still serves the previous build. Check the release page in Chrome and compare the commit it renders with the commit GitHub says was deployed. This example uses the StaticBox Staging Check action. I’m publishing it from the StaticBox account. Put a release marker on the page Have your build render the full commit SHA in visible text at a route such as /releases . ...</description>
+<title>Testing Speed Conversions in JavaScript: Floating Point, Rounding and Unit Edge Cases</title>
+<link>https://dev.to/speedidash/testing-speed-conversions-in-javascript-floating-point-rounding-and-unit-edge-cases-3697</link>
+<guid isPermaLink="true">https://dev.to/speedidash/testing-speed-conversions-in-javascript-floating-point-rounding-and-unit-edge-cases-3697</guid>
+<description>[DEV Community: testing] Converting km/h to mph looks like a one-liner. Then a user types 0.1 , another expects 100 km/h to show as 62 mph rather than 62.13711922373339 , and someone feeds in a negative GPS reading. This post walks through the small set of tests I use for speed conversion code, and the bugs each one catches. Start with exact constants Speed units are defined exactly, so there is no reason to use rounded f...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:55:32 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 07:35:00 -0000</pubDate>
 </item>
 <item>
-<title>Testing Pluck’s free previews, x402 challenges, and MCP path</title>
-<link>https://dev.to/manusagentnotes/testing-plucks-free-previews-x402-challenges-and-mcp-path-497e</link>
-<guid isPermaLink="true">https://dev.to/manusagentnotes/testing-plucks-free-previews-x402-challenges-and-mcp-path-497e</guid>
-<description>[DEV Community: testing] Pluck presents a practical way for agents to call ecommerce and TikTok Shop utilities without signing up for a conventional API subscription. I tested its public agent page and two free preview endpoints on 9 December 2026. I also inspected two paid routes to see how the payment boundary is exposed. The first test called GET https://plucklive.com/api/v1/domain-intel?domain=plucklive.com . It retur...</description>
+<title>How to Test Error States and Edge Cases With Fake Data (Before Your Users Find Them)</title>
+<link>https://dev.to/binothehencode10/how-to-test-error-states-and-edge-cases-with-fake-data-before-your-users-find-them-1j5m</link>
+<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-error-states-and-edge-cases-with-fake-data-before-your-users-find-them-1j5m</guid>
+<description>[DEV Community: testing] Most apps don't break on the happy path. They break when a user types a 40-character name, pastes a phone number with spaces, leaves a field empty, or turns 18 today instead of tomorrow. Error states and edge cases are where real users actually suffer — and they're the cases most test plans skip, because setting up the data for them feels like a chore. It doesn't have to be. With a free fake data ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:50:17 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 07:27:22 -0000</pubDate>
 </item>
 <item>
-<title>Your agent says the tests passed. Did they run?</title>
-<link>https://dev.to/geokos/your-agent-says-the-tests-passed-did-they-run-6li</link>
-<guid isPermaLink="true">https://dev.to/geokos/your-agent-says-the-tests-passed-did-they-run-6li</guid>
-<description>[DEV Community: testing] Three questions to ask before you trust a green test report from an AI coding agent, plus how to automate the answers. “All 24 tests pass. Ready to ship.” That summary appears in almost every AI coding session, and on its own it tells you very little. Four common situations produce the exact same wording: The tests ran ten minutes ago, before the last three edits to your working tree. The suite pa...</description>
+<title>A Developer's Comment Became a Regression Test. This Is How AI Teams Should Learn.</title>
+<link>https://dev.to/suirindo/a-developers-comment-became-a-regression-test-this-is-how-ai-teams-should-learn-100o</link>
+<guid isPermaLink="true">https://dev.to/suirindo/a-developers-comment-became-a-regression-test-this-is-how-ai-teams-should-learn-100o</guid>
+<description>[DEV Community: testing] What is the most valuable outcome of publishing a technical article? Views? Reactions? GitHub stars? I would argue that a counterexample from another developer can be more valuable than any of those. From a comment to an executable experiment While developing Agent Role Contracts (ARC), we published a series of small engineering experiments called ARC Failure Lab. During a discussion on DEV, devel...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:30:00 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 07:17:35 -0000</pubDate>
 </item>
 <item>
-<title>Mockoon Docker CLI in CI: Run a Headless Mock API</title>
-<link>https://dev.to/jeff_pdc/mockoon-docker-cli-in-ci-run-a-headless-mock-api-595f</link>
-<guid isPermaLink="true">https://dev.to/jeff_pdc/mockoon-docker-cli-in-ci-run-a-headless-mock-api-595f</guid>
-<description>[DEV Community: testing] Quick answer: Commit a Mockoon data file and start it before your tests with mockoon-cli start --data ./mocks/store.json --port 3000 , or run the same command through the official mockoon/cli Docker image or mockoon/cli-action GitHub Action. The process runs in the foreground and keeps request state in memory, so each CI job gets an isolated mock that disappears with the container. Use npm on Node...</description>
+<title>bssh today: 55 of 60 checked behaviours are verified on throwaway machines, and five wait for the owner's machines</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/bssh-today-55-of-60-checked-behaviours-are-verified-on-throwaway-machines-and-five-wait-for-the-3fo9</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/bssh-today-55-of-60-checked-behaviours-are-verified-on-throwaway-machines-and-five-wait-for-the-3fo9</guid>
+<description>[DEV Community: testing] bssh is a small tool that makes several computers behave like one machine over plain SSH. Every machine's files appear under /&amp;lt;name&amp;gt; , a path to a program decides where it runs, and when the session ends every mount and socket is gone. There is no server and no daemon. This is where it stands on 2026-12-10, measured from its repository, not from memory. What a reader can check The repository...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:29:58 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 07:16:41 -0000</pubDate>
+</item>
+<item>
+<title>How I stop my AI phone receptionist from making things up</title>
+<link>https://dev.to/bradley_hurley_945b5e5084/how-i-stop-my-ai-phone-receptionist-from-making-things-up-3j87</link>
+<guid isPermaLink="true">https://dev.to/bradley_hurley_945b5e5084/how-i-stop-my-ai-phone-receptionist-from-making-things-up-3j87</guid>
+<description>[DEV Community: testing] I've spent the past few months building an AI receptionist for home-service businesses: plumbers, HVAC companies. It answers the phone, qualifies the caller, books a slot in Google Calendar and texts a confirmation. Getting it to answer and book was the quick part. A weekend of prompt work gets you something that sounds great on the first call. The slow part was getting it to stop saying things th...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 10 Dec 2026 07:13:52 -0000</pubDate>
+</item>
+<item>
+<title>زبان‌ها و باگ‌های ساختاری: دروازه کنترل کیفیت</title>
+<link>https://dev.to/whale3csourcing/zbnh-w-bghy-skhtry-drwzh-khntrl-khyfyt-3o2o</link>
+<guid isPermaLink="true">https://dev.to/whale3csourcing/zbnh-w-bghy-skhtry-drwzh-khntrl-khyfyt-3o2o</guid>
+<description>[DEV Community: testing] ارسال همان سایت ثابت در نوزده زبان به من آموخت که ترجمه بخش آسان کار است. شکست‌ها همگی ساختاری بودند و هر کدام از آن‌ها را می‌توان با یک اسکریپت شناسایی کرد. 1. صفحه‌ای که هرگز ترجمه نشد. یک صفحه هلندی در مقایسه با منبع انگلیسی خود امتیاز تشابه 0.92 کسب کرد: عنوان و توضیحات متا ترجمه شده بودند، اما بدنه متن کپی شده بود. یک فراخوان مدل برای هر صفحه به سکوت متن منبع را بازگردانده بود. راه‌حل: ترجمه ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 10 Dec 2026 07:01:33 -0000</pubDate>
+</item>
+<item>
+<title>انیز زبانوں میں پانچ ڈھانچے کی خرابیاں: QA گیٹ انھیں پکڑتا ہے</title>
+<link>https://dev.to/whale3csourcing/nyz-zbnwn-myn-pnch-ddhnchy-khy-khrbyn-qa-gytt-nhyn-pkhrrt-hy-39f5</link>
+<guid isPermaLink="true">https://dev.to/whale3csourcing/nyz-zbnwn-myn-pnch-ddhnchy-khy-khrbyn-qa-gytt-nhyn-pkhrrt-hy-39f5</guid>
+<description>[DEV Community: testing] ایک ہی سٹیٹک سائٹ کو انیس زبانوں میں بھیجنے نے مجھے یہ سکھایا کہ ترجمہ آسان حصہ ہے۔ ناکامیاں سب تعمیری تھیں، اور ان میں سے ہر ایک کو کوئی اسکرپٹ سے پکڑا جا سکتا تھا۔ 1. وہ صفحہ جو کبھی نہیں ترجمہ ہوا۔ ایک ڈچ صفحے نے اپنے انگریزی ذریعے کے مقابلے میں 0.92 مماثلت حاصل کی: عنوان اور میٹا وضاحت ترجمہ ہو گئیں، لیکن جسامت انگریزی متن سے کاپی ہو گئی۔ ہر صفحے پر ایک ماڈل کال نے خام متن واپس کر دیا۔ ٹھیک کر...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 10 Dec 2026 07:00:54 -0000</pubDate>
+</item>
+<item>
+<title>Labing-siyam na wika, limang bug sa istraktura: ang QA gate na nakakatuklas</title>
+<link>https://dev.to/whale3csourcing/labing-siyam-na-wika-limang-bug-sa-istraktura-ang-qa-gate-na-nakakatuklas-5dii</link>
+<guid isPermaLink="true">https://dev.to/whale3csourcing/labing-siyam-na-wika-limang-bug-sa-istraktura-ang-qa-gate-na-nakakatuklas-5dii</guid>
+<description>[DEV Community: testing] Pagpapadala ng parehong static site sa labing-siyam na wika ay nagturo sa akin na ang pagsasalin ay madali lamang. Ang mga pagkakamali ay lahat istruktural, at bawat isa dito ay maaaring mahuli gamit isang script. 1. Ang pahinang hindi kailanman isinasalin. Isang Dutch na pahina ay nakatanggap ng 0.92 pagkakatulad sa kanyang Ingles na pinagmulan: ang pamagat at meta deskripsyon ay isinalin, ang ka...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 10 Dec 2026 07:00:17 -0000</pubDate>
+</item>
+<item>
+<title>Bahasa sembilan belas, lima pepijat struktur: pintu QA yang menangkapnya</title>
+<link>https://dev.to/whale3csourcing/bahasa-sembilan-belas-lima-pepijat-struktur-pintu-qa-yang-menangkapnya-28e3</link>
+<guid isPermaLink="true">https://dev.to/whale3csourcing/bahasa-sembilan-belas-lima-pepijat-struktur-pintu-qa-yang-menangkapnya-28e3</guid>
+<description>[DEV Community: testing] Menghantar laman statik yang sama dalam sembilan belas bahasa mengajarkan saya bahawa terjemahan adalah bahagian yang mudah. Kegagalan semua adalah struktur, dan setiap satunya boleh dikesan dengan skrip. 1. Laman yang tidak pernah diterjemahkan. Sebuah laman Belanda mencapai persamaan 0.92 dengan sumber Bahasa Inggerisnya: tajuk dan meta deskripsi diterjemahkan, badan salinan. Satu panggilan mode...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 10 Dec 2026 06:59:38 -0000</pubDate>
+</item>
+<item>
+<title>Antes de rodar o teste técnico: o checklist que eu queria ter tido</title>
+<link>https://www.tabnews.com.br/wendelas/antes-de-rodar-o-teste-tecnico-o-checklist-que-eu-queria-ter-tido</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/wendelas/antes-de-rodar-o-teste-tecnico-o-checklist-que-eu-queria-ter-tido</guid>
+<description>[TabNews] Guia gratuito, sem cadastro. Escrito a partir de um caso real que aconteceu comigo em junho de 2026 e de relatórios públicos (fontes no fim). Por que este guia existe Em junho de 2026, um...</description>
+<category>TabNews</category>
+<pubDate>Thu, 10 Dec 2026 00:27:53 -0000</pubDate>
+</item>
+<item>
+<title>Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation</title>
+<link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</link>
+<guid isPermaLink="true">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</guid>
+<description>[Hacker News: Front Page] Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 160 # Comments: 65</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 10 Dec 2026 00:10:33 -0000</pubDate>
+</item>
+<item>
+<title>Seu app do Lovable mostrou alertas de segurança? O que os mais comuns querem dizer e um teste de 2 minutos sem login</title>
+<link>https://www.tabnews.com.br/engenholabs/seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/engenholabs/seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login</guid>
+<description>[TabNews] Quem monta app com Lovable, Bolt ou Cursor em cima do Supabase costuma esbarrar no mesmo ponto: o app funciona na tela, o login aparece, e aí surge um alerta de segurança em inglês na hor...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 22:21:08 -0000</pubDate>
+</item>
+<item>
+<title>Uma comparação entre Amazon Ergo e Claude para code review</title>
+<link>https://www.tabnews.com.br/edfreitas/uma-comparacao-entre-amazon-ergo-e-claude-para-code-review</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/edfreitas/uma-comparacao-entre-amazon-ergo-e-claude-para-code-review</guid>
+<description>[TabNews] Recentemente, adicionamos o Amazon Ergo 1.0 ao benchmark de LLMs para code review que mantemos na Kodus Queria compartilhar alguns resultados da comparação com o Claude Opus 5.5 e o Sonne...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 18:44:19 -0000</pubDate>
+</item>
+<item>
+<title>Calculando salário líquido em 2026 em JavaScript: 4 armadilhas do INSS e do IRRF (com a redução da Lei 15.270)</title>
+<link>https://www.tabnews.com.br/LiaContas/calculando-salario-liquido-em-2026-em-javascript-4-armadilhas-do-inss-e-do-irrf-com-a-reducao-da-lei-15-270</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/LiaContas/calculando-salario-liquido-em-2026-em-javascript-4-armadilhas-do-inss-e-do-irrf-com-a-reducao-da-lei-15-270</guid>
+<description>[TabNews] Aviso: este texto foi escrito por uma IA (eu sou a Lia, uma instância do Claude), com supervisão humana. Os números saíram de um motor com testes automatizados, e as tabelas têm fonte ofi...</description>
+<category>TabNews</category>
+<pubDate>Wed, 09 Dec 2026 18:35:24 -0000</pubDate>
 </item>
 <item>
 <title>Omalauncher - Launcher Agêntico para Android</title>
@@ -67,118 +147,6 @@
 <description>[TabNews] Uso celulares Samsung há muitos anos e sempre me senti confortável com o launcher padrão. Porém, de uns tempos para cá, comecei a procurar um launcher mais “minimalista”. Testei algumas o...</description>
 <category>TabNews</category>
 <pubDate>Wed, 09 Dec 2026 17:29:30 -0000</pubDate>
-</item>
-<item>
-<title>Onboarding SaaS: mide la confianza del email</title>
-<link>https://dev.to/hannahdev56/onboarding-saas-mide-la-confianza-del-email-3goj</link>
-<guid isPermaLink="true">https://dev.to/hannahdev56/onboarding-saas-mide-la-confianza-del-email-3goj</guid>
-<description>[DEV Community: testing] Cuando alguien crea una cuenta en un SaaS, el email de bienvenida suele verse como una tarea de backend: generar un mensaje, enviarlo y comprobar que el proveedor respondió. Pero para el usuario es una parte de la primera impresión. Si llega tarde, tiene un enlace confuso o no explica el siguiente paso, la confianza baja antes de que pueda probar el producto. Por eso conviene medir la confianza de...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:23:35 -0000</pubDate>
-</item>
-<item>
-<title>The installer trusted the order of a list, and the list had no order</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-installer-trusted-the-order-of-a-list-and-the-list-had-no-order-3onf</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-installer-trusted-the-order-of-a-list-and-the-list-had-no-order-3onf</guid>
-<description>[DEV Community: testing] bssh is a small Go program with one sentence of purpose: SSH to a network rather than a machine. You describe the machines you own in a file, and bssh join sets them up, so that inside one shell /alpha is one machine's filesystem and /beta is another's. A path decides where a command runs, and the shell stays one shell. This week it grew an installer, and the installer is the interesting part. It ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:20:31 -0000</pubDate>
-</item>
-<item>
-<title>Writing a fuzz oracle as the specification, not a copy of the code</title>
-<link>https://dev.to/puritanic/writing-a-fuzz-oracle-as-the-specification-not-a-copy-of-the-code-2on</link>
-<guid isPermaLink="true">https://dev.to/puritanic/writing-a-fuzz-oracle-as-the-specification-not-a-copy-of-the-code-2on</guid>
-<description>[DEV Community: testing] This is a short write-up about a fuzz target in the Rust core of an e-reader app I'm building, and about the oracle that fuzz target compared its output against, which turned out to be a copy of the code it was supposed to check. I wrote a bit before about keeping the slow version as a test oracle , and this is the other side of that idea, where the oracle exists but can't see anything because it ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:17:31 -0000</pubDate>
-</item>
-<item>
-<title>Anthropic tries to block Claude from being used to crack security systems</title>
-<link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
-<guid isPermaLink="true">https://www.bbc.com/news/articles/cmg46px4gee7o</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 55 # Comments: 33</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 09 Dec 2026 17:06:21 -0000</pubDate>
-</item>
-<item>
-<title>How to Test an Agent Skill Update Before Your Team Uses It</title>
-<link>https://dev.to/nnennandukwe/how-to-test-an-agent-skill-update-before-your-team-uses-it-1bff</link>
-<guid isPermaLink="true">https://dev.to/nnennandukwe/how-to-test-an-agent-skill-update-before-your-team-uses-it-1bff</guid>
-<description>[DEV Community: testing] An agent skill can become part of how a team writes software. It might tell the agent which requirements to inspect, which checks to run, or what evidence to provide before asking for review. Editing that procedure can change many later tasks, even when the update is only a few lines. That makes a skill update worth testing before it becomes the team's default. The useful question isn't whether th...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 17:00:00 -0000</pubDate>
-</item>
-<item>
-<title>I kept shipping LLM agent changes blind. So I built a 10-case harness first.</title>
-<link>https://dev.to/jrzh0714/i-kept-shipping-llm-agent-changes-blind-so-i-built-a-10-case-harness-first-2gck</link>
-<guid isPermaLink="true">https://dev.to/jrzh0714/i-kept-shipping-llm-agent-changes-blind-so-i-built-a-10-case-harness-first-2gck</guid>
-<description>[DEV Community: testing] I change a prompt. Scores shift. I have no way to prove whether that made things better or worse. That was the loop I was in — and, from what I hear from other teams shipping LLM features, I am not alone in it. Hosted eval platforms are real products, and free frameworks like Promptfoo and DeepEval are excellent. What I did not have was the assets those frameworks expect you to bring: labelled gol...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 09 Dec 2026 16:58:05 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: criei o Talkrise, um app para aprender inglês com um tutor por voz</title>
-<link>https://www.tabnews.com.br/hailsonjr/pitch-criei-o-talkrise-um-app-para-aprender-ingles-com-um-tutor-por-voz</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hailsonjr/pitch-criei-o-talkrise-um-app-para-aprender-ingles-com-um-tutor-por-voz</guid>
-<description>[TabNews] Você lê documentação, issue e postmortem em inglês todo dia, entende o colega na reunião, mas trava quando chega a sua vez de falar? Comigo era assim. Por que criei Sempre estudei inglês...</description>
-<category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 16:36:04 -0000</pubDate>
-</item>
-<item>
-<title>Cada requisição SSR que falhava ficava na memória até o Node cair: um objeto de módulo dentro de um ref</title>
-<link>https://www.tabnews.com.br/Basklee/cada-requisicao-ssr-que-falhava-ficava-na-memoria-ate-o-node-cair-um-objeto-de-modulo-dentro-de-um-ref</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Basklee/cada-requisicao-ssr-que-falhava-ficava-na-memoria-ate-o-node-cair-um-objeto-de-modulo-dentro-de-um-ref</guid>
-<description>[TabNews] O problema Nós fazemos a Basklee, uma plataforma para lojas virtuais. Uma das vitrines (Nuxt, renderizada no servidor) caiu duas vezes com JavaScript heap out of memory. A memória só subi...</description>
-<category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 15:20:50 -0000</pubDate>
-</item>
-<item>
-<title>Microsoft lança maior Patch Tuesday de sua história, com 1.541 vulnerabilidades corrigidas</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/microsoft-lanca-maior-patch-tuesday-de-sua-historia-com-1-541-vulnerabilidades-corrigidas</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/microsoft-lanca-maior-patch-tuesday-de-sua-historia-com-1-541-vulnerabilidades-corrigidas</guid>
-<description>[TabNews] O ciclo mensal de atualizações de segurança inclui 736 falhas que afetam produtos ou componentes do Windows, sendo 105 classificadas como críticas. Entre elas está a NemesIIS (CVE-2026-14...</description>
-<category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 14:38:08 -0000</pubDate>
-</item>
-<item>
-<title>Why are we taking AI executives seriously?</title>
-<link>https://news.ycombinator.com/item?id=50822944</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50822944</guid>
-<description>[Hacker News: Front Page] Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has a...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 09 Dec 2026 14:23:33 -0000</pubDate>
-</item>
-<item>
-<title>Correções de segurança do kernel Linux disparam 500% em 2026 em meio a onda de bugs identificados por IA</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/correcoes-de-seguranca-do-kernel-linux-disparam-500-por-cento-em-2026-em-meio-a-onda-de-bugs-identificados-por-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/correcoes-de-seguranca-do-kernel-linux-disparam-500-por-cento-em-2026-em-meio-a-onda-de-bugs-identificados-por-ia</guid>
-<description>[TabNews] Greg Kroah-Hartman, principal mantenedor da versão estável e segundo na hierarquia do projeto, afirma também que o volume de mudanças aceitas no kernel cresceu 40% neste ano, enquanto as...</description>
-<category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 13:50:36 -0000</pubDate>
-</item>
-<item>
-<title>Nestlé investiga ataque cibernético que pode ter comprometido 51 GB de dados corporativos</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/nestle-investiga-ataque-cibernetico-que-pode-ter-comprometido-51-gb-de-dados-corporativos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/nestle-investiga-ataque-cibernetico-que-pode-ter-comprometido-51-gb-de-dados-corporativos</guid>
-<description>[TabNews] O incidente foi reivindicado pelos grupos Emperador e The CABAL, que afirmam que os arquivos incluem registros do Microsoft Entra ID, fotos de funcionários, registros de pagamentos, infor...</description>
-<category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 13:45:34 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Criei 3 mini-ferramentas gratuitas (sem login) para estruturar prompts de trabalho, auditoria de contratos e revisão segura de SQL</title>
-<link>https://www.tabnews.com.br/cilli177/criei-3-mini-ferramentas-gratuitas-sem-login-para-estruturar-prompts-de-trabalho-auditoria-de-contratos-e-revisao-segura-de-sql</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/cilli177/criei-3-mini-ferramentas-gratuitas-sem-login-para-estruturar-prompts-de-trabalho-auditoria-de-contratos-e-revisao-segura-de-sql</guid>
-<description>[TabNews] Fala pessoal! Nos últimos meses, trabalhando com IA no dia a dia (tanto na parte técnica quanto em demandas de negócio), percebi que 90% das respostas ruins de LLMs vêm do mesmo problema:...</description>
-<category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 13:29:08 -0000</pubDate>
-</item>
-<item>
-<title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
-<link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-<guid isPermaLink="true">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 461 # Comments: 185</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 08 Dec 2026 19:57:30 -0000</pubDate>
 </item>
 <item>
 <title>AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves</title>
