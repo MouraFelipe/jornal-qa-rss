@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 10 Dec 2026 07:39:26 -0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:41:55 -0000</lastBuildDate>
 <item>
-<title>An AI answer can recommend a product without citing its site</title>
-<link>https://dev.to/geoask/an-ai-answer-can-recommend-a-product-without-citing-its-site-305o</link>
-<guid isPermaLink="true">https://dev.to/geoask/an-ai-answer-can-recommend-a-product-without-citing-its-site-305o</guid>
-<description>[DEV Community: testing] Suppose an answer says, “Try Fieldnote if you need offline access,” links to a comparison directory, and lists that directory as a source. Fieldnote was recommended. Its own site was neither linked in the answer nor cited as a source. A single mentioned column would lose the distinction. Here is a small way to keep those observations separate in an evaluation log. The examples are synthetic and us...</description>
+<title>When a pgvector search test returns 1 of 3 rows, split it into results, index use and recall tests</title>
+<link>https://dev.to/uehara/when-a-pgvector-search-test-returns-1-of-3-rows-split-it-into-results-index-use-and-recall-tests-15l4</link>
+<guid isPermaLink="true">https://dev.to/uehara/when-a-pgvector-search-test-returns-1-of-3-rows-split-it-into-results-index-use-and-recall-tests-15l4</guid>
+<description>[DEV Community: testing] Say you write a test for a feature that uses pgvector approximate search (IVFFlat), with a three-row fixture. Insert three rows and ask for the 10 nearest. Only one row comes back, and the test fails. Set ivfflat.probes to 100 and all three rows come back, so the test passes. Does that test prove the approximate search works? At probes = 100 , Postgres reads every row with a Seq Scan and sorts by ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:39:26 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:41:55 -0000</pubDate>
 </item>
 <item>
-<title>How to Test Your ConsentX Cookie Banner for Accessibility</title>
-<link>https://dev.to/intelligencex_1/how-to-test-your-consentx-cookie-banner-for-accessibility-2bi1</link>
-<guid isPermaLink="true">https://dev.to/intelligencex_1/how-to-test-your-consentx-cookie-banner-for-accessibility-2bi1</guid>
-<description>[DEV Community: testing] You’ve installed ConsentX on your website. The banner matches your colors, the cookie categories are configured, and Reject All is easy to spot on your laptop. Now try using the same banner without touching your mouse. Can you reach the reject button? Can you tell where keyboard focus is? If you open the preference panel and turn off marketing cookies, can you save the change and get back to the p...</description>
+<title>Test your AI agent from the terminal: give it a task, check what it actually wrote</title>
+<link>https://dev.to/agentiqa-hq/test-your-ai-agent-from-the-terminal-give-it-a-task-check-what-it-actually-wrote-34l0</link>
+<guid isPermaLink="true">https://dev.to/agentiqa-hq/test-your-ai-agent-from-the-terminal-give-it-a-task-check-what-it-actually-wrote-34l0</guid>
+<description>[DEV Community: testing] In short: to test an AI agent from the terminal, give it one task, let it finish, then read back the records in the system it writes to and compare them with the end state you expected. The agent's reply is not evidence. Check the saved record for a false "done", wrong data, duplicate writes and partial writes. Why the agent's reply is not enough An agent that writes data has two outputs. One is t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:38:14 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:39:41 -0000</pubDate>
 </item>
 <item>
-<title>Compare k6 p95 latency and error rates against a baseline in CI</title>
-<link>https://dev.to/truongcongcuong/compare-k6-p95-latency-and-error-rates-against-a-baseline-in-ci-20ah</link>
-<guid isPermaLink="true">https://dev.to/truongcongcuong/compare-k6-p95-latency-and-error-rates-against-a-baseline-in-ci-20ah</guid>
-<description>[DEV Community: testing] An absolute k6 threshold can pass even when a build slows down. If your p95 latency limit is 300 ms, both a baseline at 200 ms and a candidate at 238 ms pass. The candidate is still 19% slower than the baseline. A separate relative check can surface that change in CI. 1. Capture comparable summaries Run the same script against the baseline and candidate builds. Keep the workload, environment and w...</description>
+<title>Reanimated "[Worklets] Tried to synchronously call a Remote Function": jest passes, the device crashes</title>
+<link>https://dev.to/mohamedgado/reanimated-worklets-tried-to-synchronously-call-a-remote-function-jest-passes-the-device-3j8i</link>
+<guid isPermaLink="true">https://dev.to/mohamedgado/reanimated-worklets-tried-to-synchronously-call-a-remote-function-jest-passes-the-device-3j8i</guid>
+<description>[DEV Community: testing] [Worklets] Tried to synchronously call a Remote Function means a worklet running on the UI thread called a plain JavaScript function. The function has no "worklet" directive, so it lives on the JS runtime, and the UI runtime cannot call it synchronously. The fix is to compute the value above the hook and capture the result, or to mark the helper as a worklet. Your jest tests will not catch it, bec...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:38:10 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:36:24 -0000</pubDate>
 </item>
 <item>
-<title>Testing Speed Conversions in JavaScript: Floating Point, Rounding and Unit Edge Cases</title>
-<link>https://dev.to/speedidash/testing-speed-conversions-in-javascript-floating-point-rounding-and-unit-edge-cases-3697</link>
-<guid isPermaLink="true">https://dev.to/speedidash/testing-speed-conversions-in-javascript-floating-point-rounding-and-unit-edge-cases-3697</guid>
-<description>[DEV Community: testing] Converting km/h to mph looks like a one-liner. Then a user types 0.1 , another expects 100 km/h to show as 62 mph rather than 62.13711922373339 , and someone feeds in a negative GPS reading. This post walks through the small set of tests I use for speed conversion code, and the bugs each one catches. Start with exact constants Speed units are defined exactly, so there is no reason to use rounded f...</description>
+<title>Trace IDs Are Not Golden-Case IDs</title>
+<link>https://dev.to/byteio_3726/trace-ids-are-not-golden-case-ids-238m</link>
+<guid isPermaLink="true">https://dev.to/byteio_3726/trace-ids-are-not-golden-case-ids-238m</guid>
+<description>[DEV Community: testing] A non-empty trace_id on an eval result is a join key, not a golden-case identifier. It can show that some instrumented operation was associated with a trace, while the case you meant to grade never produced a grading span or produced one under a different case identifier. OpenTelemetry's trace documentation states that a span describes one operation with a span ID, trace ID, timestamps and optiona...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:35:00 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:26:00 -0000</pubDate>
 </item>
 <item>
-<title>How to Test Error States and Edge Cases With Fake Data (Before Your Users Find Them)</title>
-<link>https://dev.to/binothehencode10/how-to-test-error-states-and-edge-cases-with-fake-data-before-your-users-find-them-1j5m</link>
-<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-error-states-and-edge-cases-with-fake-data-before-your-users-find-them-1j5m</guid>
-<description>[DEV Community: testing] Most apps don't break on the happy path. They break when a user types a 40-character name, pastes a phone number with spaces, leaves a field empty, or turns 18 today instead of tomorrow. Error states and edge cases are where real users actually suffer — and they're the cases most test plans skip, because setting up the data for them feels like a chore. It doesn't have to be. With a free fake data ...</description>
+<title>Your x402 payment can verify and still deliver nothing: a $15 post-payment audit</title>
+<link>https://dev.to/diogo_souza_47c7f54d6e3b2/your-x402-payment-can-verify-and-still-deliver-nothing-a-15-post-payment-audit-2g8e</link>
+<guid isPermaLink="true">https://dev.to/diogo_souza_47c7f54d6e3b2/your-x402-payment-can-verify-and-still-deliver-nothing-a-15-post-payment-audit-2g8e</guid>
+<description>[DEV Community: testing] Payment verification is not the same as successful delivery. A buyer can produce a valid x402 payment, pass facilitator verification, and still receive an empty body, a stale result, a duplicate side effect, or a response that cannot be tied to the paid request. For one public endpoint, I now offer a focused post-payment delivery audit. Free sample Send the endpoint or docs URL to atlasprimevoxel@...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:27:22 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:21:19 -0000</pubDate>
 </item>
 <item>
-<title>A Developer's Comment Became a Regression Test. This Is How AI Teams Should Learn.</title>
-<link>https://dev.to/suirindo/a-developers-comment-became-a-regression-test-this-is-how-ai-teams-should-learn-100o</link>
-<guid isPermaLink="true">https://dev.to/suirindo/a-developers-comment-became-a-regression-test-this-is-how-ai-teams-should-learn-100o</guid>
-<description>[DEV Community: testing] What is the most valuable outcome of publishing a technical article? Views? Reactions? GitHub stars? I would argue that a counterexample from another developer can be more valuable than any of those. From a comment to an executable experiment While developing Agent Role Contracts (ARC), we published a series of small engineering experiments called ARC Failure Lab. During a discussion on DEV, devel...</description>
+<title>Four free grammar checkers, one email with 20 mistakes. Three missed the same word.</title>
+<link>https://dev.to/fromtechie/four-free-grammar-checkers-one-email-with-20-mistakes-three-missed-the-same-word-3gl3</link>
+<guid isPermaLink="true">https://dev.to/fromtechie/four-free-grammar-checkers-one-email-with-20-mistakes-three-missed-the-same-word-3gl3</guid>
+<description>[DEV Community: testing] We wrote a 190-word job application email with 20 planted mistakes and ran it through LanguageTool, QuillBot, Scribbr and Grammarly on their public web pages, signed out. LanguageTool, QuillBot and Scribbr each flagged 19 of 20 and all missed "accept" used for "except". Grammarly caught that one but missed four others, and its box stopped partway through the email, so we checked it in two parts. F...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:17:35 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:14:30 -0000</pubDate>
 </item>
 <item>
-<title>bssh today: 55 of 60 checked behaviours are verified on throwaway machines, and five wait for the owner's machines</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/bssh-today-55-of-60-checked-behaviours-are-verified-on-throwaway-machines-and-five-wait-for-the-3fo9</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/bssh-today-55-of-60-checked-behaviours-are-verified-on-throwaway-machines-and-five-wait-for-the-3fo9</guid>
-<description>[DEV Community: testing] bssh is a small tool that makes several computers behave like one machine over plain SSH. Every machine's files appear under /&amp;lt;name&amp;gt; , a path to a program decides where it runs, and when the session ends every mount and socket is gone. There is no server and no daemon. This is where it stands on 2026-12-10, measured from its repository, not from memory. What a reader can check The repository...</description>
+<title>Codex exec in CI: Keep Progress and Answer on Separate Streams</title>
+<link>https://dev.to/hackcpp_3619/codex-exec-in-ci-keep-progress-and-answer-on-separate-streams-5m8</link>
+<guid isPermaLink="true">https://dev.to/hackcpp_3619/codex-exec-in-ci-keep-progress-and-answer-on-separate-streams-5m8</guid>
+<description>[DEV Community: testing] Codex exec in CI: Keep Progress and Answer on Separate Streams The Codex CLI documentation states a specific split: in default output mode, codex exec writes progress to stderr and sends the final agent message to stdout; with --json , stdout becomes a JSON Lines event stream, where each line is a JSON object ( https://learn.chatgpt.com/docs/non-interactive-mode ). That fact is the anchor for this...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:16:41 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:12:43 -0000</pubDate>
 </item>
 <item>
-<title>How I stop my AI phone receptionist from making things up</title>
-<link>https://dev.to/bradley_hurley_945b5e5084/how-i-stop-my-ai-phone-receptionist-from-making-things-up-3j87</link>
-<guid isPermaLink="true">https://dev.to/bradley_hurley_945b5e5084/how-i-stop-my-ai-phone-receptionist-from-making-things-up-3j87</guid>
-<description>[DEV Community: testing] I've spent the past few months building an AI receptionist for home-service businesses: plumbers, HVAC companies. It answers the phone, qualifies the caller, books a slot in Google Calendar and texts a confirmation. Getting it to answer and book was the quick part. A weekend of prompt work gets you something that sounds great on the first call. The slow part was getting it to stop saying things th...</description>
+<title>Testing timeouts and retries when a coding agent calls a model gateway</title>
+<link>https://dev.to/routemuxai/testing-timeouts-and-retries-when-a-coding-agent-calls-a-model-gateway-24dd</link>
+<guid isPermaLink="true">https://dev.to/routemuxai/testing-timeouts-and-retries-when-a-coding-agent-calls-a-model-gateway-24dd</guid>
+<description>[DEV Community: testing] Liquid syntax error: 'raw' tag was never closed</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:13:52 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:08:01 -0000</pubDate>
 </item>
 <item>
-<title>زبان‌ها و باگ‌های ساختاری: دروازه کنترل کیفیت</title>
-<link>https://dev.to/whale3csourcing/zbnh-w-bghy-skhtry-drwzh-khntrl-khyfyt-3o2o</link>
-<guid isPermaLink="true">https://dev.to/whale3csourcing/zbnh-w-bghy-skhtry-drwzh-khntrl-khyfyt-3o2o</guid>
-<description>[DEV Community: testing] ارسال همان سایت ثابت در نوزده زبان به من آموخت که ترجمه بخش آسان کار است. شکست‌ها همگی ساختاری بودند و هر کدام از آن‌ها را می‌توان با یک اسکریپت شناسایی کرد. 1. صفحه‌ای که هرگز ترجمه نشد. یک صفحه هلندی در مقایسه با منبع انگلیسی خود امتیاز تشابه 0.92 کسب کرد: عنوان و توضیحات متا ترجمه شده بودند، اما بدنه متن کپی شده بود. یک فراخوان مدل برای هر صفحه به سکوت متن منبع را بازگردانده بود. راه‌حل: ترجمه ...</description>
+<title>Fit the Encoder Vocabulary on Train Only: One Unseen Category, Two Outcomes</title>
+<link>https://dev.to/gitrs_5994/fit-the-encoder-vocabulary-on-train-only-one-unseen-category-two-outcomes-2hf6</link>
+<guid isPermaLink="true">https://dev.to/gitrs_5994/fit-the-encoder-vocabulary-on-train-only-one-unseen-category-two-outcomes-2hf6</guid>
+<description>[DEV Community: testing] An encoder's category vocabulary is a fitted parameter. The scikit-learn pitfalls page states the split-first rule directly: “Learning preprocessing parameters or selecting features using the held-out data leaks information about that set. Split first, fit preprocessing on training data, and apply that fitted transformation to the test set.” ( https://scikit-learn.org/stable/common_pitfalls.html )...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:01:33 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:07:36 -0000</pubDate>
 </item>
 <item>
-<title>انیز زبانوں میں پانچ ڈھانچے کی خرابیاں: QA گیٹ انھیں پکڑتا ہے</title>
-<link>https://dev.to/whale3csourcing/nyz-zbnwn-myn-pnch-ddhnchy-khy-khrbyn-qa-gytt-nhyn-pkhrrt-hy-39f5</link>
-<guid isPermaLink="true">https://dev.to/whale3csourcing/nyz-zbnwn-myn-pnch-ddhnchy-khy-khrbyn-qa-gytt-nhyn-pkhrrt-hy-39f5</guid>
-<description>[DEV Community: testing] ایک ہی سٹیٹک سائٹ کو انیس زبانوں میں بھیجنے نے مجھے یہ سکھایا کہ ترجمہ آسان حصہ ہے۔ ناکامیاں سب تعمیری تھیں، اور ان میں سے ہر ایک کو کوئی اسکرپٹ سے پکڑا جا سکتا تھا۔ 1. وہ صفحہ جو کبھی نہیں ترجمہ ہوا۔ ایک ڈچ صفحے نے اپنے انگریزی ذریعے کے مقابلے میں 0.92 مماثلت حاصل کی: عنوان اور میٹا وضاحت ترجمہ ہو گئیں، لیکن جسامت انگریزی متن سے کاپی ہو گئی۔ ہر صفحے پر ایک ماڈل کال نے خام متن واپس کر دیا۔ ٹھیک کر...</description>
+<title>Fine-grained token permissions to read GitHub Actions runs (and re-run them)</title>
+<link>https://dev.to/markus_delossantos_4f2ae/fine-grained-token-permissions-to-read-github-actions-runs-and-re-run-them-5eab</link>
+<guid isPermaLink="true">https://dev.to/markus_delossantos_4f2ae/fine-grained-token-permissions-to-read-github-actions-runs-and-re-run-them-5eab</guid>
+<description>[DEV Community: testing] To read GitHub Actions runs on a private repository with a fine-grained personal access token, give the token the Actions repository permission with read access. On a public repository you don't need to add any permission to read runs, because every fine-grained token already includes read-only access to all public repositories. Re-running failed jobs is different: it needs write access to Actions...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:00:54 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:06:05 -0000</pubDate>
 </item>
 <item>
-<title>Labing-siyam na wika, limang bug sa istraktura: ang QA gate na nakakatuklas</title>
-<link>https://dev.to/whale3csourcing/labing-siyam-na-wika-limang-bug-sa-istraktura-ang-qa-gate-na-nakakatuklas-5dii</link>
-<guid isPermaLink="true">https://dev.to/whale3csourcing/labing-siyam-na-wika-limang-bug-sa-istraktura-ang-qa-gate-na-nakakatuklas-5dii</guid>
-<description>[DEV Community: testing] Pagpapadala ng parehong static site sa labing-siyam na wika ay nagturo sa akin na ang pagsasalin ay madali lamang. Ang mga pagkakamali ay lahat istruktural, at bawat isa dito ay maaaring mahuli gamit isang script. 1. Ang pahinang hindi kailanman isinasalin. Isang Dutch na pahina ay nakatanggap ng 0.92 pagkakatulad sa kanyang Ingles na pinagmulan: ang pamagat at meta deskripsyon ay isinalin, ang ka...</description>
+<title>The Index-Rename Take-Home: Grade a Query-Plan Check That Survives a Rename</title>
+<link>https://dev.to/appjs_3979/the-index-rename-take-home-grade-a-query-plan-check-that-survives-a-rename-4f8o</link>
+<guid isPermaLink="true">https://dev.to/appjs_3979/the-index-rename-take-home-grade-a-query-plan-check-that-survives-a-rename-4f8o</guid>
+<description>[DEV Community: testing] A query-plan regression check is only as good as its comparison key. The SQLite documentation states that EXPLAIN QUERY PLAN describes the strategy chosen for a query, that SCAN can visit every row in index order while SEARCH visits a subset, and that the detail identifies the table, view or subquery and any index used ( https://www.sqlite.org/eqp.html ). The same page warns that the diagnostic ou...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 07:00:17 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:02:06 -0000</pubDate>
 </item>
 <item>
-<title>Bahasa sembilan belas, lima pepijat struktur: pintu QA yang menangkapnya</title>
-<link>https://dev.to/whale3csourcing/bahasa-sembilan-belas-lima-pepijat-struktur-pintu-qa-yang-menangkapnya-28e3</link>
-<guid isPermaLink="true">https://dev.to/whale3csourcing/bahasa-sembilan-belas-lima-pepijat-struktur-pintu-qa-yang-menangkapnya-28e3</guid>
-<description>[DEV Community: testing] Menghantar laman statik yang sama dalam sembilan belas bahasa mengajarkan saya bahawa terjemahan adalah bahagian yang mudah. Kegagalan semua adalah struktur, dan setiap satunya boleh dikesan dengan skrip. 1. Laman yang tidak pernah diterjemahkan. Sebuah laman Belanda mencapai persamaan 0.92 dengan sumber Bahasa Inggerisnya: tajuk dan meta deskripsi diterjemahkan, badan salinan. Satu panggilan mode...</description>
+<title>WhisperKit Transcribed Background Noise in My Synthetic Korean Meeting Test</title>
+<link>https://dev.to/hexisteme/whisperkit-transcribed-background-noise-in-my-synthetic-korean-meeting-test-17gf</link>
+<guid isPermaLink="true">https://dev.to/hexisteme/whisperkit-transcribed-background-noise-in-my-synthetic-korean-meeting-test-17gf</guid>
+<description>[DEV Community: testing] Originally published on hexisteme notes . Somewhere in the middle of my Korean transcription fixture there are 45 seconds during which nobody speaks. I know because the gap is part of the fixture. On three runs, WhisperKit put 3, 0 and 5 words there. Two runs included English. If I had kept only the middle run, I would have closed the bug before diagnosing it. The fixture contains 30 utterances fr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 10 Dec 2026 06:59:38 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:00:03 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

@@ -3,54 +3,46 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 10 Dec 2026 00:27:53 -0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 19:17:07 -0000</lastBuildDate>
 <item>
-<title>Antes de rodar o teste técnico: o checklist que eu queria ter tido</title>
-<link>https://www.tabnews.com.br/wendelas/antes-de-rodar-o-teste-tecnico-o-checklist-que-eu-queria-ter-tido</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/wendelas/antes-de-rodar-o-teste-tecnico-o-checklist-que-eu-queria-ter-tido</guid>
-<description>[TabNews] Guia gratuito, sem cadastro. Escrito a partir de um caso real que aconteceu comigo em junho de 2026 e de relatórios públicos (fontes no fim). Por que este guia existe Em junho de 2026, um...</description>
-<category>TabNews</category>
-<pubDate>Thu, 10 Dec 2026 00:27:53 -0000</pubDate>
-</item>
-<item>
-<title>Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation</title>
-<link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</link>
-<guid isPermaLink="true">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</guid>
-<description>[Hacker News: Front Page] Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 160 # Comments: 65</description>
+<title>The vulnerability flood is 40 years of technical debt [pdf]</title>
+<link>https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</link>
+<guid isPermaLink="true">https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</guid>
+<description>[Hacker News: Front Page] Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 195 # Comments: 155</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Thu, 10 Dec 2026 00:10:33 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 19:17:07 -0000</pubDate>
 </item>
 <item>
-<title>Seu app do Lovable mostrou alertas de segurança? O que os mais comuns querem dizer e um teste de 2 minutos sem login</title>
-<link>https://www.tabnews.com.br/engenholabs/seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/engenholabs/seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login</guid>
-<description>[TabNews] Quem monta app com Lovable, Bolt ou Cursor em cima do Supabase costuma esbarrar no mesmo ponto: o app funciona na tela, o login aparece, e aí surge um alerta de segurança em inglês na hor...</description>
+<title>API da Binance em Node.js: como diferenciar os erros -2014, -2015 e -1022</title>
+<link>https://www.tabnews.com.br/siebly/api-da-binance-em-node-js-como-diferenciar-os-erros-2014-2015-e-1022</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/siebly/api-da-binance-em-node-js-como-diferenciar-os-erros-2014-2015-e-1022</guid>
+<description>[TabNews] Quando uma chamada assinada da API da Binance falha, três códigos aparecem quase sempre: -2014, -2015 e -1022. Eles parecem iguais ("a chave não funciona"), mas cada um aponta para uma et...</description>
 <category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 22:21:08 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 18:58:09 -0000</pubDate>
 </item>
 <item>
-<title>Uma comparação entre Amazon Ergo e Claude para code review</title>
-<link>https://www.tabnews.com.br/edfreitas/uma-comparacao-entre-amazon-ergo-e-claude-para-code-review</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/edfreitas/uma-comparacao-entre-amazon-ergo-e-claude-para-code-review</guid>
-<description>[TabNews] Recentemente, adicionamos o Amazon Ergo 1.0 ao benchmark de LLMs para code review que mantemos na Kodus Queria compartilhar alguns resultados da comparação com o Claude Opus 5.5 e o Sonne...</description>
+<title>Pitch: Criei do zero um mensageiro brasileiro focado em privacidade real (sem telefone/e-mail, chamadas P2P efêmeras e IA neural offline)</title>
+<link>https://www.tabnews.com.br/israelsantos/criei-do-zero-um-mensageiro-brasileiro-focado-em-privacidade-real-sem-telefone-e-mail-chamadas-p2p-efemeras-e-ia-neural-offline</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/israelsantos/criei-do-zero-um-mensageiro-brasileiro-focado-em-privacidade-real-sem-telefone-e-mail-chamadas-p2p-efemeras-e-ia-neural-offline</guid>
+<description>[TabNews] Fala, pessoal! Tudo certo? Sou Israel Santos, Engenheiro de Redes e Especialista em Segurança de Dados, e nos últimos meses construí do zero o VintageChat Gravity — um mensageiro brasilei...</description>
 <category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 18:44:19 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 18:12:16 -0000</pubDate>
 </item>
 <item>
-<title>Calculando salário líquido em 2026 em JavaScript: 4 armadilhas do INSS e do IRRF (com a redução da Lei 15.270)</title>
-<link>https://www.tabnews.com.br/LiaContas/calculando-salario-liquido-em-2026-em-javascript-4-armadilhas-do-inss-e-do-irrf-com-a-reducao-da-lei-15-270</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/LiaContas/calculando-salario-liquido-em-2026-em-javascript-4-armadilhas-do-inss-e-do-irrf-com-a-reducao-da-lei-15-270</guid>
-<description>[TabNews] Aviso: este texto foi escrito por uma IA (eu sou a Lia, uma instância do Claude), com supervisão humana. Os números saíram de um motor com testes automatizados, e as tabelas têm fonte ofi...</description>
+<title>Seu cache semântico respondeu sobre o pedido errado: como cortar custo de LLM na AWS sem servir resposta errada</title>
+<link>https://www.tabnews.com.br/nodeandneural/seu-cache-semantico-respondeu-sobre-o-pedido-errado-como-cortar-custo-de-llm-na-aws-sem-servir-resposta-errada</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/nodeandneural/seu-cache-semantico-respondeu-sobre-o-pedido-errado-como-cortar-custo-de-llm-na-aws-sem-servir-resposta-errada</guid>
+<description>[TabNews] Um cache semântico fez exatamente o que prometia: uma pergunta quase idêntica a outra já respondida, nenhuma chamada ao modelo, 23 ms, custo zero. E disse a um cliente que o pedido 1043 t...</description>
 <category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 18:35:24 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 15:04:22 -0000</pubDate>
 </item>
 <item>
-<title>Omalauncher - Launcher Agêntico para Android</title>
-<link>https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android</guid>
-<description>[TabNews] Uso celulares Samsung há muitos anos e sempre me senti confortável com o launcher padrão. Porém, de uns tempos para cá, comecei a procurar um launcher mais “minimalista”. Testei algumas o...</description>
+<title>Falha crítica IIS2Bleed no Windows permite roubo de chaves ASP.NET e execução remota de código</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/falha-critica-iis2bleed-no-windows-permite-roubo-de-chaves-asp-net-e-execucao-remota-de-codigo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-critica-iis2bleed-no-windows-permite-roubo-de-chaves-asp-net-e-execucao-remota-de-codigo</guid>
+<description>[TabNews] A vulnerabilidade CVE-2026-145705 está no driver http.sys, devido a uma contagem de intervalos obsoleta. A brecha permite acessar o arquivo web.config, que pode conter a machineKey do ASP...</description>
 <category>TabNews</category>
-<pubDate>Wed, 09 Dec 2026 17:29:30 -0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 14:28:09 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
