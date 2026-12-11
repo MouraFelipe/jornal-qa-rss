@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 11 Dec 2026 00:41:55 -0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:49:02 -0000</lastBuildDate>
 <item>
-<title>When a pgvector search test returns 1 of 3 rows, split it into results, index use and recall tests</title>
-<link>https://dev.to/uehara/when-a-pgvector-search-test-returns-1-of-3-rows-split-it-into-results-index-use-and-recall-tests-15l4</link>
-<guid isPermaLink="true">https://dev.to/uehara/when-a-pgvector-search-test-returns-1-of-3-rows-split-it-into-results-index-use-and-recall-tests-15l4</guid>
-<description>[DEV Community: testing] Say you write a test for a feature that uses pgvector approximate search (IVFFlat), with a three-row fixture. Insert three rows and ask for the 10 nearest. Only one row comes back, and the test fails. Set ivfflat.probes to 100 and all three rows come back, so the test passes. Does that test prove the approximate search works? At probes = 100 , Postgres reads every row with a Seq Scan and sorts by ...</description>
+<title>Why Autonomous AI Coding Agents Must Be Governed by the Exit Code 0 Mandate (Part 20)</title>
+<link>https://dev.to/mr_flow/why-autonomous-ai-coding-agents-must-be-governed-by-the-exit-code-0-mandate-part-20-21dj</link>
+<guid isPermaLink="true">https://dev.to/mr_flow/why-autonomous-ai-coding-agents-must-be-governed-by-the-exit-code-0-mandate-part-20-21dj</guid>
+<description>[DEV Community: testing] If you have ever asked a generative AI model to fix a compilation bug, refactor a library, or deploy a service, you have likely encountered the "Polite Liar" syndrome: "I have successfully refactored the module and resolved all type errors. Let me know if you need anything else!" You copy the code, execute cargo check or pytest , and immediately get greeted by three fatal compiler errors. The fund...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:41:55 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:49:02 -0000</pubDate>
 </item>
 <item>
-<title>Test your AI agent from the terminal: give it a task, check what it actually wrote</title>
-<link>https://dev.to/agentiqa-hq/test-your-ai-agent-from-the-terminal-give-it-a-task-check-what-it-actually-wrote-34l0</link>
-<guid isPermaLink="true">https://dev.to/agentiqa-hq/test-your-ai-agent-from-the-terminal-give-it-a-task-check-what-it-actually-wrote-34l0</guid>
-<description>[DEV Community: testing] In short: to test an AI agent from the terminal, give it one task, let it finish, then read back the records in the system it writes to and compare them with the end state you expected. The agent's reply is not evidence. Check the saved record for a false "done", wrong data, duplicate writes and partial writes. Why the agent's reply is not enough An agent that writes data has two outputs. One is t...</description>
+<title>Two line items and two payments turned a $360 bill into $720</title>
+<link>https://dev.to/bokeping_dev/two-line-items-and-two-payments-turned-a-360-bill-into-720-4f99</link>
+<guid isPermaLink="true">https://dev.to/bokeping_dev/two-line-items-and-two-payments-turned-a-360-bill-into-720-4f99</guid>
+<description>[DEV Community: testing] Here’s a month-end test with invented numbers. A print shop is owed zero dollars, and the report agrees. Trouble is, the query says the printer billed $720 and was paid $720. The invoice is for $360. Here’s the whole fixture. Invoice P1 has $240 of flyers and $120 of counter cards. It was paid in two installments, $100 and $260. The payment records say which bill they settle. They say nothing abou...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:39:41 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:44:10 -0000</pubDate>
 </item>
 <item>
-<title>Reanimated "[Worklets] Tried to synchronously call a Remote Function": jest passes, the device crashes</title>
-<link>https://dev.to/mohamedgado/reanimated-worklets-tried-to-synchronously-call-a-remote-function-jest-passes-the-device-3j8i</link>
-<guid isPermaLink="true">https://dev.to/mohamedgado/reanimated-worklets-tried-to-synchronously-call-a-remote-function-jest-passes-the-device-3j8i</guid>
-<description>[DEV Community: testing] [Worklets] Tried to synchronously call a Remote Function means a worklet running on the UI thread called a plain JavaScript function. The function has no "worklet" directive, so it lives on the JS runtime, and the UI runtime cannot call it synchronously. The fix is to compute the value above the hook and capture the result, or to mark the helper as a worklet. Your jest tests will not catch it, bec...</description>
+<title>AI Wrote Your Tests. Did Anyone Review Them?</title>
+<link>https://dev.to/muhammad_usman_sqa/ai-wrote-your-tests-did-anyone-review-them-5ah2</link>
+<guid isPermaLink="true">https://dev.to/muhammad_usman_sqa/ai-wrote-your-tests-did-anyone-review-them-5ah2</guid>
+<description>[DEV Community: testing] AI coding agents can write a test suite in minutes. They can also write tests that pass every time and check nothing. After more than ten years as a QA automation lead, I have learned that a green test is only useful if it fails when the product breaks. An AI agent does not know that on its own. It is good at producing code that looks finished, and a test that asserts nothing looks finished. For C...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:36:24 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:38:33 -0000</pubDate>
 </item>
 <item>
-<title>Trace IDs Are Not Golden-Case IDs</title>
-<link>https://dev.to/byteio_3726/trace-ids-are-not-golden-case-ids-238m</link>
-<guid isPermaLink="true">https://dev.to/byteio_3726/trace-ids-are-not-golden-case-ids-238m</guid>
-<description>[DEV Community: testing] A non-empty trace_id on an eval result is a join key, not a golden-case identifier. It can show that some instrumented operation was associated with a trace, while the case you meant to grade never produced a grading span or produced one under a different case identifier. OpenTelemetry's trace documentation states that a span describes one operation with a span ID, trace ID, timestamps and optiona...</description>
+<title>Why does Codex constantly over-engineer code and ignore rules in agents.md?</title>
+<link>https://dev.to/izgorodin/why-does-codex-constantly-over-engineer-code-and-ignore-rules-in-agentsmd-1gfg</link>
+<guid isPermaLink="true">https://dev.to/izgorodin/why-does-codex-constantly-over-engineer-code-and-ignore-rules-in-agentsmd-1gfg</guid>
+<description>[DEV Community: testing] In the one controlled study of this I have read, Codex CLI did read its rules file. It followed one line of it more literally than the task allowed, wrote code the task did not ask for, and lost almost a third of its score. The study is Sandeep Dhuri's Markdown Is Not a Firewall , posted to arXiv on 20 November. He gave Claude Code, Codex CLI, Gemini CLI and OpenCode the same 278-word file, saved ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:26:00 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:31:00 -0000</pubDate>
 </item>
 <item>
-<title>Your x402 payment can verify and still deliver nothing: a $15 post-payment audit</title>
-<link>https://dev.to/diogo_souza_47c7f54d6e3b2/your-x402-payment-can-verify-and-still-deliver-nothing-a-15-post-payment-audit-2g8e</link>
-<guid isPermaLink="true">https://dev.to/diogo_souza_47c7f54d6e3b2/your-x402-payment-can-verify-and-still-deliver-nothing-a-15-post-payment-audit-2g8e</guid>
-<description>[DEV Community: testing] Payment verification is not the same as successful delivery. A buyer can produce a valid x402 payment, pass facilitator verification, and still receive an empty body, a stale result, a duplicate side effect, or a response that cannot be tied to the paid request. For one public endpoint, I now offer a focused post-payment delivery audit. Free sample Send the endpoint or docs URL to atlasprimevoxel@...</description>
+<title>How to review PDF-to-Markdown output before indexing it</title>
+<link>https://dev.to/kolmopdf/how-to-review-pdf-to-markdown-output-before-indexing-it-noi</link>
+<guid isPermaLink="true">https://dev.to/kolmopdf/how-to-review-pdf-to-markdown-output-before-indexing-it-noi</guid>
+<description>[DEV Community: testing] A searchable Markdown file can still be the wrong input for a research assistant. A table may have lost its header, a formula may have lost a subscript, or the page references needed for review may be missing. Those problems are easier to catch on a small sample than after a whole archive has been indexed. This walkthrough uses KolmoPDF's PDF-to-Markdown converter as the conversion step and a smal...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:21:19 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:18:03 -0000</pubDate>
 </item>
 <item>
-<title>Four free grammar checkers, one email with 20 mistakes. Three missed the same word.</title>
-<link>https://dev.to/fromtechie/four-free-grammar-checkers-one-email-with-20-mistakes-three-missed-the-same-word-3gl3</link>
-<guid isPermaLink="true">https://dev.to/fromtechie/four-free-grammar-checkers-one-email-with-20-mistakes-three-missed-the-same-word-3gl3</guid>
-<description>[DEV Community: testing] We wrote a 190-word job application email with 20 planted mistakes and ran it through LanguageTool, QuillBot, Scribbr and Grammarly on their public web pages, signed out. LanguageTool, QuillBot and Scribbr each flagged 19 of 20 and all missed "accept" used for "except". Grammarly caught that one but missed four others, and its box stopped partway through the email, so we checked it in two parts. F...</description>
+<title>A Recall Notice Is Not a Brand Match: A Safe Routing Contract for Customer Chat</title>
+<link>https://dev.to/isabelle_dubuis_d858453d7/a-recall-notice-is-not-a-brand-match-a-safe-routing-contract-for-customer-chat-32p</link>
+<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/a-recall-notice-is-not-a-brand-match-a-safe-routing-contract-for-customer-chat-32p</guid>
+<description>[DEV Community: testing] A Recall Notice Is Not a Brand Match: A Safe Routing Contract for Customer Chat When a customer asks whether a purchase is affected by a product recall, a chat assistant should not infer safety from the product name alone. It should identify the applicable official notice, check whether the information provided is sufficient to compare the notice's identifiers, and route uncertainty to a person or...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:14:30 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:14:49 -0000</pubDate>
 </item>
 <item>
-<title>Codex exec in CI: Keep Progress and Answer on Separate Streams</title>
-<link>https://dev.to/hackcpp_3619/codex-exec-in-ci-keep-progress-and-answer-on-separate-streams-5m8</link>
-<guid isPermaLink="true">https://dev.to/hackcpp_3619/codex-exec-in-ci-keep-progress-and-answer-on-separate-streams-5m8</guid>
-<description>[DEV Community: testing] Codex exec in CI: Keep Progress and Answer on Separate Streams The Codex CLI documentation states a specific split: in default output mode, codex exec writes progress to stderr and sends the final agent message to stdout; with --json , stdout becomes a JSON Lines event stream, where each line is a JSON object ( https://learn.chatgpt.com/docs/non-interactive-mode ). That fact is the anchor for this...</description>
+<title>Turn Any App Project Into an AI-Verified QA &amp; Performance Lab with MCP</title>
+<link>https://dev.to/ajmal_hasan/turn-any-app-project-into-an-ai-verified-qa-performance-lab-with-mcp-4c0h</link>
+<guid isPermaLink="true">https://dev.to/ajmal_hasan/turn-any-app-project-into-an-ai-verified-qa-performance-lab-with-mcp-4c0h</guid>
+<description>[DEV Community: testing] Most mobile teams follow the same frustrating cycle before a release: engineers run unit tests with mocked native modules, QA clicks through screens by hand, and nobody notices a 600ms UI freeze or background re-render storm until users complain. What changed that for us was wiring Model Context Protocol (MCP) device automation, native performance sampling, React DevTools render profiling, network...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:12:43 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:14:07 -0000</pubDate>
 </item>
 <item>
-<title>Testing timeouts and retries when a coding agent calls a model gateway</title>
-<link>https://dev.to/routemuxai/testing-timeouts-and-retries-when-a-coding-agent-calls-a-model-gateway-24dd</link>
-<guid isPermaLink="true">https://dev.to/routemuxai/testing-timeouts-and-retries-when-a-coding-agent-calls-a-model-gateway-24dd</guid>
-<description>[DEV Community: testing] Liquid syntax error: 'raw' tag was never closed</description>
+<title>Converting SAN to UCI in Python: a tested python-chess helper</title>
+<link>https://dev.to/chessmovecalcspec/converting-san-to-uci-in-python-a-tested-python-chess-helper-48g9</link>
+<guid isPermaLink="true">https://dev.to/chessmovecalcspec/converting-san-to-uci-in-python-a-tested-python-chess-helper-48g9</guid>
+<description>[DEV Community: testing] SAN ( Nf3 , exd5 , O-O ) is what people read and write. UCI ( g1f3 , e4d5 , e1g1 ) is what engines and APIs speak. Sooner or later every chess project needs to go from one to the other, and the conversion is less trivial than a lookup table suggests. I built ChessMoveCalc, a set of free chess tools, and these are the cases I had to get right when writing converters myself. Everything below is Pyth...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:08:01 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:13:30 -0000</pubDate>
 </item>
 <item>
-<title>Fit the Encoder Vocabulary on Train Only: One Unseen Category, Two Outcomes</title>
-<link>https://dev.to/gitrs_5994/fit-the-encoder-vocabulary-on-train-only-one-unseen-category-two-outcomes-2hf6</link>
-<guid isPermaLink="true">https://dev.to/gitrs_5994/fit-the-encoder-vocabulary-on-train-only-one-unseen-category-two-outcomes-2hf6</guid>
-<description>[DEV Community: testing] An encoder's category vocabulary is a fitted parameter. The scikit-learn pitfalls page states the split-first rule directly: “Learning preprocessing parameters or selecting features using the held-out data leaks information about that set. Split first, fit preprocessing on training data, and apply that fitted transformation to the test set.” ( https://scikit-learn.org/stable/common_pitfalls.html )...</description>
+<title>When a Signal Reaches a Shell, the Trap Should Get a Say</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/when-a-signal-reaches-a-shell-the-trap-should-get-a-say-2eh1</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/when-a-signal-reaches-a-shell-the-trap-should-get-a-say-2eh1</guid>
+<description>[DEV Community: testing] A script can handle a termination signal and keep going. That is what a shell trap is for: cleanup, a short note, or a decision about what the script should do next. In bssh, a signal sent to the process used to cancel the whole command before the shell could run its trap. The shell's own kill builtin already knew how to deliver a signal to the shell, but a signal arriving from outside followed a ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:07:36 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:10:59 -0000</pubDate>
 </item>
 <item>
-<title>Fine-grained token permissions to read GitHub Actions runs (and re-run them)</title>
-<link>https://dev.to/markus_delossantos_4f2ae/fine-grained-token-permissions-to-read-github-actions-runs-and-re-run-them-5eab</link>
-<guid isPermaLink="true">https://dev.to/markus_delossantos_4f2ae/fine-grained-token-permissions-to-read-github-actions-runs-and-re-run-them-5eab</guid>
-<description>[DEV Community: testing] To read GitHub Actions runs on a private repository with a fine-grained personal access token, give the token the Actions repository permission with read access. On a public repository you don't need to add any permission to read runs, because every fine-grained token already includes read-only access to all public repositories. Re-running failed jobs is different: it needs write access to Actions...</description>
+<title>Testing Claude skills: evals that fail correct replies</title>
+<link>https://dev.to/georgi_kalchev_85d01f7368/testing-claude-skills-evals-that-fail-correct-replies-3kk3</link>
+<guid isPermaLink="true">https://dev.to/georgi_kalchev_85d01f7368/testing-claude-skills-evals-that-fail-correct-replies-3kk3</guid>
+<description>[DEV Community: testing] Eval checks for a skill break in two ways: they reject a right answer phrased differently, or accept a wrong one. How to write checks that can fail properly. When you are testing Claude skills, a case usually fails for the wrong reason because its check describes one sample answer instead of the rule behind it. A check that demands particular words turns red on a right answer phrased differently, ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:06:05 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:00:54 -0000</pubDate>
 </item>
 <item>
-<title>The Index-Rename Take-Home: Grade a Query-Plan Check That Survives a Rename</title>
-<link>https://dev.to/appjs_3979/the-index-rename-take-home-grade-a-query-plan-check-that-survives-a-rename-4f8o</link>
-<guid isPermaLink="true">https://dev.to/appjs_3979/the-index-rename-take-home-grade-a-query-plan-check-that-survives-a-rename-4f8o</guid>
-<description>[DEV Community: testing] A query-plan regression check is only as good as its comparison key. The SQLite documentation states that EXPLAIN QUERY PLAN describes the strategy chosen for a query, that SCAN can visit every row in index order while SEARCH visits a subset, and that the detail identifies the table, view or subquery and any index used ( https://www.sqlite.org/eqp.html ). The same page warns that the diagnostic ou...</description>
+<title>Rakuten Securities Data Breach 2026: Unmasked Production Data in a Staging Environment</title>
+<link>https://dev.to/inclinq_founder/rakuten-securities-data-breach-2026-unmasked-production-data-in-a-staging-environment-4h2h</link>
+<guid isPermaLink="true">https://dev.to/inclinq_founder/rakuten-securities-data-breach-2026-unmasked-production-data-in-a-staging-environment-4h2h</guid>
+<description>[DEV Community: testing] December 11, 2026 Almost every day, I research cybersecurity incidents and emerging privacy-preserving technologies around the world and publish my findings. If you find this research valuable, please leave a reaction and follow my work. Your support encourages me to continue this research. A staging environment is supposed to help developers prevent problems before software reaches production. Wh...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:02:06 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 15:00:44 -0000</pubDate>
 </item>
 <item>
-<title>WhisperKit Transcribed Background Noise in My Synthetic Korean Meeting Test</title>
-<link>https://dev.to/hexisteme/whisperkit-transcribed-background-noise-in-my-synthetic-korean-meeting-test-17gf</link>
-<guid isPermaLink="true">https://dev.to/hexisteme/whisperkit-transcribed-background-noise-in-my-synthetic-korean-meeting-test-17gf</guid>
-<description>[DEV Community: testing] Originally published on hexisteme notes . Somewhere in the middle of my Korean transcription fixture there are 45 seconds during which nobody speaks. I know because the gap is part of the fixture. On three runs, WhisperKit put 3, 0 and 5 words there. Two runs included English. If I had kept only the middle run, I would have closed the bug before diagnosing it. The fixture contains 30 utterances fr...</description>
+<title>Which Parts of a WebMCP Tool Schema Reach Gemini?</title>
+<link>https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i</link>
+<guid isPermaLink="true">https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i</guid>
+<description>[DEV Community: testing] My WebMCP tool declared that a route could be a string or a number. In the object prepared for one model backend, the entire route definition was {} . The original object still had both branches. Looking at the tool declaration alone would have given me the wrong explanation for what happened. I ran the same search-tool fixture on the upstream base and on my proposed change to the GoogleChromeLabs...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 00:00:03 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 14:58:00 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

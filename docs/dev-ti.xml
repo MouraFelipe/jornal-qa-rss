@@ -3,46 +3,30 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 10 Dec 2026 19:17:07 -0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:28:05 -0000</lastBuildDate>
 <item>
-<title>The vulnerability flood is 40 years of technical debt [pdf]</title>
-<link>https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</link>
-<guid isPermaLink="true">https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</guid>
-<description>[Hacker News: Front Page] Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 195 # Comments: 155</description>
+<title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
+<link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+<guid isPermaLink="true">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
+<description>[Hacker News: Front Page] Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1181 # Comments: 491</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Thu, 10 Dec 2026 19:17:07 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 12:28:05 -0000</pubDate>
 </item>
 <item>
-<title>API da Binance em Node.js: como diferenciar os erros -2014, -2015 e -1022</title>
-<link>https://www.tabnews.com.br/siebly/api-da-binance-em-node-js-como-diferenciar-os-erros-2014-2015-e-1022</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/siebly/api-da-binance-em-node-js-como-diferenciar-os-erros-2014-2015-e-1022</guid>
-<description>[TabNews] Quando uma chamada assinada da API da Binance falha, três códigos aparecem quase sempre: -2014, -2015 e -1022. Eles parecem iguais ("a chave não funciona"), mas cada um aponta para uma et...</description>
+<title>O modelo barato + RAG bateu o caro em 223% nos meus testes. Refiz a conta com os preços de 2026.</title>
+<link>https://www.tabnews.com.br/kenimo49/o-modelo-barato-rag-bateu-o-caro-em-223-por-cento-nos-meus-testes-refiz-a-conta-com-os-precos-de-2026</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/o-modelo-barato-rag-bateu-o-caro-em-223-por-cento-nos-meus-testes-refiz-a-conta-com-os-precos-de-2026</guid>
+<description>[TabNews] Eu achava que modelo maior sempre ganhava. Achei isso por mais ou menos um ano, com a confiança de quem nunca mediu. "Tem dúvida? Sobe pro Sonnet. Ainda tem dúvida? Sobe pro Opus." Era as...</description>
 <category>TabNews</category>
-<pubDate>Thu, 10 Dec 2026 18:58:09 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 12:00:05 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Criei do zero um mensageiro brasileiro focado em privacidade real (sem telefone/e-mail, chamadas P2P efêmeras e IA neural offline)</title>
-<link>https://www.tabnews.com.br/israelsantos/criei-do-zero-um-mensageiro-brasileiro-focado-em-privacidade-real-sem-telefone-e-mail-chamadas-p2p-efemeras-e-ia-neural-offline</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/israelsantos/criei-do-zero-um-mensageiro-brasileiro-focado-em-privacidade-real-sem-telefone-e-mail-chamadas-p2p-efemeras-e-ia-neural-offline</guid>
-<description>[TabNews] Fala, pessoal! Tudo certo? Sou Israel Santos, Engenheiro de Redes e Especialista em Segurança de Dados, e nos últimos meses construí do zero o VintageChat Gravity — um mensageiro brasilei...</description>
-<category>TabNews</category>
-<pubDate>Thu, 10 Dec 2026 18:12:16 -0000</pubDate>
-</item>
-<item>
-<title>Seu cache semântico respondeu sobre o pedido errado: como cortar custo de LLM na AWS sem servir resposta errada</title>
-<link>https://www.tabnews.com.br/nodeandneural/seu-cache-semantico-respondeu-sobre-o-pedido-errado-como-cortar-custo-de-llm-na-aws-sem-servir-resposta-errada</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nodeandneural/seu-cache-semantico-respondeu-sobre-o-pedido-errado-como-cortar-custo-de-llm-na-aws-sem-servir-resposta-errada</guid>
-<description>[TabNews] Um cache semântico fez exatamente o que prometia: uma pergunta quase idêntica a outra já respondida, nenhuma chamada ao modelo, 23 ms, custo zero. E disse a um cliente que o pedido 1043 t...</description>
-<category>TabNews</category>
-<pubDate>Thu, 10 Dec 2026 15:04:22 -0000</pubDate>
-</item>
-<item>
-<title>Falha crítica IIS2Bleed no Windows permite roubo de chaves ASP.NET e execução remota de código</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/falha-critica-iis2bleed-no-windows-permite-roubo-de-chaves-asp-net-e-execucao-remota-de-codigo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-critica-iis2bleed-no-windows-permite-roubo-de-chaves-asp-net-e-execucao-remota-de-codigo</guid>
-<description>[TabNews] A vulnerabilidade CVE-2026-145705 está no driver http.sys, devido a uma contagem de intervalos obsoleta. A brecha permite acessar o arquivo web.config, que pode conter a machineKey do ASP...</description>
-<category>TabNews</category>
-<pubDate>Thu, 10 Dec 2026 14:28:09 -0000</pubDate>
+<title>Is your son an open source AI hacker?</title>
+<link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
+<guid isPermaLink="true">https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</guid>
+<description>[Hacker News: Front Page] https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 816 # Comments: 144</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 11 Dec 2026 05:00:21 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
