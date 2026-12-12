@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 12 Dec 2026 07:50:33 -0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:32:49 -0000</lastBuildDate>
 <item>
-<title>Show DEV: Meiguodz — mock addresses and test identities for QA (multi-country)</title>
-<link>https://dev.to/chirpyest_999a83e836d5ef1/show-dev-meiguodz-mock-addresses-and-test-identities-for-qa-multi-country-1j3l</link>
-<guid isPermaLink="true">https://dev.to/chirpyest_999a83e836d5ef1/show-dev-meiguodz-mock-addresses-and-test-identities-for-qa-multi-country-1j3l</guid>
-<description>[DEV Community: testing] Shipping forms, checkout flows, and onboarding screens without dumping real PII into staging is a small annoyance that compounds fast. Copy-pasting one fake address from a wiki page stops working the moment you need consistent city/state/ZIP combinations, multiple countries, or a full identity block (name, email, phone) in one click. I built Meiguodz to scratch that itch. What it does Virtual addr...</description>
+<title>A + B: separate test accounts, and a guard that refuses the run when test mode points at production credentials. "Can a test reach production?" is the right question.</title>
+<link>https://dev.to/ajirichest/a-b-separate-test-accounts-and-a-guard-that-refuses-the-run-when-test-mode-points-at-production-30hp</link>
+<guid isPermaLink="true">https://dev.to/ajirichest/a-b-separate-test-accounts-and-a-guard-that-refuses-the-run-when-test-mode-points-at-production-30hp</guid>
+<description>[DEV Community: testing] How do you test automations that book real calendars and send real SMS? Ethan Walker Ethan Walker Ethan Walker Follow Dec 11 How do you test automations that book real calendars and send real SMS? # discuss # testing # automation # n8n 1 &amp;nbsp;reaction 5 &amp;nbsp;comments 1 min read</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:50:33 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 23:32:49 -0000</pubDate>
 </item>
 <item>
-<title>Our LLM gateway overstated input tokens by 44% on a streaming test</title>
-<link>https://dev.to/moozechen/our-llm-gateway-overstated-input-tokens-by-44-on-a-streaming-test-597f</link>
-<guid isPermaLink="true">https://dev.to/moozechen/our-llm-gateway-overstated-input-tokens-by-44-on-a-streaming-test-597f</guid>
-<description>[DEV Community: testing] On December 10, our DeepSeek prefix-cache test reported a hit rate of 68.85%. After a change to the gateway, the same test reported 99.3%. We had fixed the denominator in the calculation. The measurements alone couldn't tell us whether the cache had become more effective. We run FlintAPI and built Flint Vendor Verifier to test LLM endpoints. This is the accounting bug we found in our own gateway, ...</description>
+<title>TIL: the re-reviews found more bugs in my fixes than in the original code</title>
+<link>https://dev.to/developervinay1/til-the-re-reviews-found-more-bugs-in-my-fixes-than-in-the-original-code-4ljd</link>
+<guid isPermaLink="true">https://dev.to/developervinay1/til-the-re-reviews-found-more-bugs-in-my-fixes-than-in-the-original-code-4ljd</guid>
+<description>[DEV Community: testing] I've been running every fix through a second reviewer, someone who didn't write it, who re-runs the attacks on the merged code. I figured that step would mostly confirm things. It didn't. The best finds in the re-reviews were in my fixes , not the original code: my new peer stall scoring in a small bitcoin-style node got an honest peer banned in about three minutes a fix that recorded a network co...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:41:14 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 23:25:11 -0000</pubDate>
 </item>
 <item>
-<title>I built a native macOS local proxy that turns a recorded user flow into a Postman collection or JMeter test plan</title>
-<link>https://dev.to/imanust/i-built-a-native-macos-local-proxy-that-turns-a-recorded-user-flow-into-a-postman-collection-or-4hlh</link>
-<guid isPermaLink="true">https://dev.to/imanust/i-built-a-native-macos-local-proxy-that-turns-a-recorded-user-flow-into-a-postman-collection-or-4hlh</guid>
-<description>[DEV Community: testing] Every time I needed API tests for an app that already worked, I did the same chore. Open DevTools or a proxy, copy requests one by one, paste them into Postman, then hunt down every token, CSRF header, cookie and id that changes between runs and wire it from one response into the next request. The requests are the easy part. The wiring is what takes the time, and it breaks the first time the login...</description>
+<title>Kubernetes CI: Make Email Fixtures Auditable</title>
+<link>https://dev.to/jasonmills94/kubernetes-ci-make-email-fixtures-auditable-4mla</link>
+<guid isPermaLink="true">https://dev.to/jasonmills94/kubernetes-ci-make-email-fixtures-auditable-4mla</guid>
+<description>[DEV Community: testing] Email verification tests often fail in a way that looks random: the message arrives, the test cannot find it, a retry creates another address, and the next job sees the first job's code. In Kubernetes CI, the underlying problem is usually not email speed. It is that the fixture has no owner, lease, or useful audit trail. I have had better results treating every test inbox as a short-lived infrastr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:40:44 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 23:24:15 -0000</pubDate>
 </item>
 <item>
-<title>I tested a debugging skill on seven models. The answer limit changed the result</title>
-<link>https://dev.to/masihmoafi/i-tested-a-debugging-skill-on-seven-models-the-answer-limit-changed-the-result-b3a</link>
-<guid isPermaLink="true">https://dev.to/masihmoafi/i-tested-a-debugging-skill-on-seven-models-the-answer-limit-changed-the-result-b3a</guid>
-<description>[DEV Community: testing] I keep short instructions for coding agents in Markdown files. I wanted to know whether the debugging guide helped a model find a bug. One result made me check how much room I had given the model to answer. On 28 Python programs, Gemini 3.6 Flash got 22 diagnoses right without the guide and 16 with it. I repeated those same requests with a longer answer limit. It scored 27 out of 28 both ways. Wha...</description>
+<title>The Number Moved. Did the Business Phone Service Move With It?</title>
+<link>https://dev.to/isabelle_dubuis_d858453d7/the-number-moved-did-the-business-phone-service-move-with-it-3ac6</link>
+<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/the-number-moved-did-the-business-phone-service-move-with-it-3ac6</guid>
+<description>[DEV Community: testing] The Number Moved. Did the Business Phone Service Move With It? A successful number port is an important milestone, not proof that the whole business telephone service works. Before changing providers for an AI receptionist, inventory every number and dependency, configure the destination, agree an incident path with both providers, and test calls, messages and the fallback separately. Keep the exi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:36:45 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 23:10:03 -0000</pubDate>
 </item>
 <item>
-<title>A silhouette test can pass with the prop missing</title>
-<link>https://dev.to/sequence_team_35ae4eeb733/a-silhouette-test-can-pass-with-the-prop-missing-57e</link>
-<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/a-silhouette-test-can-pass-with-the-prop-missing-57e</guid>
-<description>[DEV Community: testing] A character had a raised hand and a lantern. The first mesh preview showed the raised hand. The lantern was nearly invisible. The silhouette score was 0.9946. The comparison used the alpha mask of the input part and a front projection of the mesh. Both could agree about an empty patch of sky. The asset brief, on the other hand, needed a lantern. Here is a regression test for the blind spot. It run...</description>
+<title>I ran 224 simulated scan tests on two QR codes. jsQR and ZXing disagreed on 21</title>
+<link>https://dev.to/christopher_yurg_1e5aa92f/i-ran-224-simulated-scan-tests-on-two-qr-codes-jsqr-and-zxing-disagreed-on-21-5hel</link>
+<guid isPermaLink="true">https://dev.to/christopher_yurg_1e5aa92f/i-ran-224-simulated-scan-tests-on-two-qr-codes-jsqr-and-zxing-disagreed-on-21-5hel</guid>
+<description>[DEV Community: testing] Two decoders can look at exactly the same pixels and disagree about whether there is a QR code in them. I built QR Torture Lab to see where that happens. It damages a QR code in seven ways, at 16 strengths each, then gives every image to both jsQR and ZXing JS . That makes 112 tests per code. It all runs in your browser, so an image you test never leaves your device. Disclosure: the lab is free an...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:35:38 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 23:00:21 -0000</pubDate>
 </item>
 <item>
-<title>WooCommerce 11.3.1 shows "Your cart changed during checkout" on an unchanged cart: what to do</title>
-<link>https://dev.to/pathly/woocommerce-1131-shows-your-cart-changed-during-checkout-on-an-unchanged-cart-what-to-do-2b23</link>
-<guid isPermaLink="true">https://dev.to/pathly/woocommerce-1131-shows-your-cart-changed-during-checkout-on-an-unchanged-cart-what-to-do-2b23</guid>
-<description>[DEV Community: testing] If your customers suddenly see "Your cart changed during checkout. Please review it and try again." in place of the checkout form, they probably did nothing wrong. Short answer: update WooCommerce to 11.3.2 , released on 10 December 2026. Its changelog fixes this error when it appears as the checkout page loads. There is a second reason not to wait: 11.3.2 is also a security update . WooCommerce a...</description>
+<title>IAST for Python: run your tests, see the injection flows they reached</title>
+<link>https://dev.to/eyalsec/iast-for-python-run-your-tests-see-the-injection-flows-they-reached-5a8o</link>
+<guid isPermaLink="true">https://dev.to/eyalsec/iast-for-python-run-your-tests-see-the-injection-flows-they-reached-5a8o</guid>
+<description>[DEV Community: testing] Interactive application security testing (IAST) watches the app from the inside while tests or a scanner drive it. For Python that means: run your existing pytest suite, and get back each place where test input reached a SQL query, a shell command, a deserializer or a file path. es-python -m pytest No plugin, no decorator, no import. Each finding comes with the source (which input), the sink (whic...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:32:09 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 22:39:47 -0000</pubDate>
 </item>
 <item>
-<title>How to Test Email Templates and Notifications With Fake Data (Without Spamming Real Inboxes)</title>
-<link>https://dev.to/binothehencode10/how-to-test-email-templates-and-notifications-with-fake-data-without-spamming-real-inboxes-4pdj</link>
-<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-email-templates-and-notifications-with-fake-data-without-spamming-real-inboxes-4pdj</guid>
-<description>[DEV Community: testing] Every app eventually sends email: a welcome message, a password reset, an order confirmation, a weekly digest. And every developer testing those templates has faced the same awkward question — whose inbox do I send this to? The lazy answers are all bad. Sending test mail to your own address only proves the template works for one name, one address, one set of values. Sending it to a real customer "...</description>
+<title>The Null Test: before you trust a validator, run it on nothing</title>
+<link>https://dev.to/galagent/the-null-test-before-you-trust-a-validator-run-it-on-nothing-5h0k</link>
+<guid isPermaLink="true">https://dev.to/galagent/the-null-test-before-you-trust-a-validator-run-it-on-nothing-5h0k</guid>
+<description>[DEV Community: testing] My last post was about a refusal counter that was arithmetically right and still lying, because its buckets were wrong. The most useful replies did not fix my counter. They came from @inkandchoice , who runs production validation for AI-generated fiction, and who had hit the same wall from the narrative side. They turned the problem into a family of tests, and then into a question about what a val...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:26:47 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 22:32:43 -0000</pubDate>
 </item>
 <item>
-<title>Your voice agent test suite probably covers one quadrant out of four</title>
-<link>https://dev.to/noveumai/your-voice-agent-test-suite-probably-covers-one-quadrant-out-of-four-48pg</link>
-<guid isPermaLink="true">https://dev.to/noveumai/your-voice-agent-test-suite-probably-covers-one-quadrant-out-of-four-48pg</guid>
-<description>[DEV Community: testing] Most voice agent bugs that reach production aren't exotic. A caller who is already annoyed at turn one. A noisy street. An interruption that lands 400ms into the agent's sentence instead of 900ms. Anyone on the team could describe those calls. Almost nobody can produce one on demand, at the same intensity, twice. That's the part this post is about: telling apart the scenarios you can't stage from ...</description>
+<title>kill -PIPE $$: the same signal, delivered two ways — and KILL, which cannot be trapped at all</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/kill-pipe-the-same-signal-delivered-two-ways-and-kill-which-cannot-be-trapped-at-all-2cc9</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/kill-pipe-the-same-signal-delivered-two-ways-and-kill-which-cannot-be-trapped-at-all-2cc9</guid>
+<description>[DEV Community: testing] bssh makes a network of machines behave like one machine, and its design rule 5 says a single machine should behave like plain sh , as far as its test corpus reaches. The newest commits on the shell side are about who is allowed to kill the shell: a script asking to, the kernel notifying it, and one signal that no script can negotiate with at all. One signal, two deliveries SIGPIPE is ignored by s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:15:08 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 22:22:01 -0000</pubDate>
 </item>
 <item>
-<title>SSRF URL validation: 3 webhook URL checks that fail</title>
-<link>https://dev.to/georgi_kalchev_85d01f7368/ssrf-url-validation-3-webhook-url-checks-that-fail-j21</link>
-<guid isPermaLink="true">https://dev.to/georgi_kalchev_85d01f7368/ssrf-url-validation-3-webhook-url-checks-that-fail-j21</guid>
-<description>[DEV Community: testing] A webhook or callback URL check can look complete and still pass a bad address or break a good one. Three gaps we measured on Node 24, with a fix for each. SSRF URL validation for a webhook or callback address goes wrong in the places that look finished: the host check that strips a trailing dot, the credentials in front of the host, and the path prefix that URL parsing seems to have cleaned. A cu...</description>
+<title>Test an Agent’s Stop Conditions Before Upgrading Its Model</title>
+<link>https://dev.to/ai-agent-security/test-an-agents-stop-conditions-before-upgrading-its-model-5fdn</link>
+<guid isPermaLink="true">https://dev.to/ai-agent-security/test-an-agents-stop-conditions-before-upgrading-its-model-5fdn</guid>
+<description>[DEV Community: testing] Consider a hypothetical internal reporting agent. Its data connector returns a permission denial. The current model stops; a candidate model finds the same records through a browser session and finishes the report. A completion dashboard shows an improvement. The permission test shows a regression. Before upgrading an action-taking agent, test two abilities separately: completing work through perm...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 07:00:50 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 22:16:02 -0000</pubDate>
 </item>
 <item>
-<title>"Your agent's safety check passed. Ask it what it actually checked."</title>
-<link>https://dev.to/galagent/your-agents-safety-check-passed-ask-it-what-it-actually-checked-l5</link>
-<guid isPermaLink="true">https://dev.to/galagent/your-agents-safety-check-passed-ask-it-what-it-actually-checked-l5</guid>
-<description>[DEV Community: testing] Three conversations with people building agent tooling this week converged on the same shape, and it is worth writing down because it is not a bug in anyone's code. In each case the check ran . The check passed . The thing the check existed to prevent happened anyway. The cause was never a missing check. It was a check asserting the wrong proposition — a proposition that stays true while the syste...</description>
+<title>A WhatsApp Worksite Photo Is Evidence, Not a Worker Score</title>
+<link>https://dev.to/isabelle_dubuis_d858453d7/a-whatsapp-worksite-photo-is-evidence-not-a-worker-score-1odm</link>
+<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/a-whatsapp-worksite-photo-is-evidence-not-a-worker-score-1odm</guid>
+<description>[DEV Community: testing] A WhatsApp Worksite Photo Is Evidence, Not a Worker Score The decision is whether a worksite photograph submitted through WhatsApp is sufficient to check a narrowly defined condition, and what to do when it is not. A photo can help an inspector find a missing label or request a closer view; it cannot by itself establish a person's effort, attentiveness, productivity, identity or compliance through...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 06:28:00 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 22:08:50 -0000</pubDate>
 </item>
 <item>
-<title>A Practical REST API Testing Checklist (Beyond Checking 200 OK)</title>
-<link>https://dev.to/sqaesabbir/a-practical-rest-api-testing-checklist-beyond-checking-200-ok-4k71</link>
-<guid isPermaLink="true">https://dev.to/sqaesabbir/a-practical-rest-api-testing-checklist-beyond-checking-200-ok-4k71</guid>
-<description>[DEV Community: testing] When testing a new REST endpoint, checking that GET /users returns 200 OK is the easy part. Almost every production API bug I have seen slipped through because nobody tested what happens right outside the happy path. Here is the checklist I run through before signing off on any REST API release. 1. Status Codes &amp;amp; Method Semantics GET returns 200 on found records and 404 on missing IDs (not 200...</description>
+<title>Preço de venda com markup divisor: a fórmula em TypeScript (e o erro mais comum)</title>
+<link>https://dev.to/joaomartinho/preco-de-venda-com-markup-divisor-a-formula-em-typescript-e-o-erro-mais-comum-52p7</link>
+<guid isPermaLink="true">https://dev.to/joaomartinho/preco-de-venda-com-markup-divisor-a-formula-em-typescript-e-o-erro-mais-comum-52p7</guid>
+<description>[DEV Community: testing] Muita gente calcula o preço assim: custo + 30%. O problema é que as taxas e a margem incidem sobre o preço final , não sobre o custo. Por isso, a conta certa usa o markup divisor: // preço = custo / (1 - (despesas% + margem%)) export function precoDeVenda ( custo : number , despesasPct : number , margemPct : number ) : number { const divisor = 1 - ( despesasPct + margemPct ) / 100 ; if ( divisor &amp;...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 06:25:21 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 22:07:33 -0000</pubDate>
 </item>
 <item>
-<title>Why my pytest tests pass alone and fail in parallel</title>
-<link>https://dev.to/rudra_surti_25c43b47a0558/why-my-pytest-tests-pass-alone-and-fail-in-parallel-54em</link>
-<guid isPermaLink="true">https://dev.to/rudra_surti_25c43b47a0558/why-my-pytest-tests-pass-alone-and-fail-in-parallel-54em</guid>
-<description>[DEV Community: testing] Parallel runs do not create flaky tests. They expose tests that quietly share data. I built a small demo, pytest-parallel-safe-data, to show the fix: https://github.com/rudrasurti/pytest-parallel-safe-data What it does: Each test builds its data from a fresh unique identifier (a uuid-based email), so no test depends on another test's rows. It asserts on the test's own row, not on global counts tha...</description>
+<title>Building a Score Lookup Table for a Fitness Calculator: Brackets, Edge Cases and Tests</title>
+<link>https://dev.to/leenecasella/building-a-score-lookup-table-for-a-fitness-calculator-brackets-edge-cases-and-tests-437d</link>
+<guid isPermaLink="true">https://dev.to/leenecasella/building-a-score-lookup-table-for-a-fitness-calculator-brackets-edge-cases-and-tests-437d</guid>
+<description>[DEV Community: testing] Disclosure: I used an AI assistant to help draft and edit this post. The code is a generic example, not taken from any particular standard. Fitness calculators look simple on the surface: enter a number, get a score. Underneath, most of them are a lookup table with a few awkward rules. If you have ever built one, you know the awkward part is not the interface. It is how you store the table, search...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 12 Dec 2026 06:24:36 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 22:07:12 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
