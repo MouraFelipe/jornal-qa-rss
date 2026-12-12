@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 11 Dec 2026 15:49:02 -0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:50:33 -0000</lastBuildDate>
 <item>
-<title>Why Autonomous AI Coding Agents Must Be Governed by the Exit Code 0 Mandate (Part 20)</title>
-<link>https://dev.to/mr_flow/why-autonomous-ai-coding-agents-must-be-governed-by-the-exit-code-0-mandate-part-20-21dj</link>
-<guid isPermaLink="true">https://dev.to/mr_flow/why-autonomous-ai-coding-agents-must-be-governed-by-the-exit-code-0-mandate-part-20-21dj</guid>
-<description>[DEV Community: testing] If you have ever asked a generative AI model to fix a compilation bug, refactor a library, or deploy a service, you have likely encountered the "Polite Liar" syndrome: "I have successfully refactored the module and resolved all type errors. Let me know if you need anything else!" You copy the code, execute cargo check or pytest , and immediately get greeted by three fatal compiler errors. The fund...</description>
+<title>Show DEV: Meiguodz — mock addresses and test identities for QA (multi-country)</title>
+<link>https://dev.to/chirpyest_999a83e836d5ef1/show-dev-meiguodz-mock-addresses-and-test-identities-for-qa-multi-country-1j3l</link>
+<guid isPermaLink="true">https://dev.to/chirpyest_999a83e836d5ef1/show-dev-meiguodz-mock-addresses-and-test-identities-for-qa-multi-country-1j3l</guid>
+<description>[DEV Community: testing] Shipping forms, checkout flows, and onboarding screens without dumping real PII into staging is a small annoyance that compounds fast. Copy-pasting one fake address from a wiki page stops working the moment you need consistent city/state/ZIP combinations, multiple countries, or a full identity block (name, email, phone) in one click. I built Meiguodz to scratch that itch. What it does Virtual addr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:49:02 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:50:33 -0000</pubDate>
 </item>
 <item>
-<title>Two line items and two payments turned a $360 bill into $720</title>
-<link>https://dev.to/bokeping_dev/two-line-items-and-two-payments-turned-a-360-bill-into-720-4f99</link>
-<guid isPermaLink="true">https://dev.to/bokeping_dev/two-line-items-and-two-payments-turned-a-360-bill-into-720-4f99</guid>
-<description>[DEV Community: testing] Here’s a month-end test with invented numbers. A print shop is owed zero dollars, and the report agrees. Trouble is, the query says the printer billed $720 and was paid $720. The invoice is for $360. Here’s the whole fixture. Invoice P1 has $240 of flyers and $120 of counter cards. It was paid in two installments, $100 and $260. The payment records say which bill they settle. They say nothing abou...</description>
+<title>Our LLM gateway overstated input tokens by 44% on a streaming test</title>
+<link>https://dev.to/moozechen/our-llm-gateway-overstated-input-tokens-by-44-on-a-streaming-test-597f</link>
+<guid isPermaLink="true">https://dev.to/moozechen/our-llm-gateway-overstated-input-tokens-by-44-on-a-streaming-test-597f</guid>
+<description>[DEV Community: testing] On December 10, our DeepSeek prefix-cache test reported a hit rate of 68.85%. After a change to the gateway, the same test reported 99.3%. We had fixed the denominator in the calculation. The measurements alone couldn't tell us whether the cache had become more effective. We run FlintAPI and built Flint Vendor Verifier to test LLM endpoints. This is the accounting bug we found in our own gateway, ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:44:10 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:41:14 -0000</pubDate>
 </item>
 <item>
-<title>AI Wrote Your Tests. Did Anyone Review Them?</title>
-<link>https://dev.to/muhammad_usman_sqa/ai-wrote-your-tests-did-anyone-review-them-5ah2</link>
-<guid isPermaLink="true">https://dev.to/muhammad_usman_sqa/ai-wrote-your-tests-did-anyone-review-them-5ah2</guid>
-<description>[DEV Community: testing] AI coding agents can write a test suite in minutes. They can also write tests that pass every time and check nothing. After more than ten years as a QA automation lead, I have learned that a green test is only useful if it fails when the product breaks. An AI agent does not know that on its own. It is good at producing code that looks finished, and a test that asserts nothing looks finished. For C...</description>
+<title>I built a native macOS local proxy that turns a recorded user flow into a Postman collection or JMeter test plan</title>
+<link>https://dev.to/imanust/i-built-a-native-macos-local-proxy-that-turns-a-recorded-user-flow-into-a-postman-collection-or-4hlh</link>
+<guid isPermaLink="true">https://dev.to/imanust/i-built-a-native-macos-local-proxy-that-turns-a-recorded-user-flow-into-a-postman-collection-or-4hlh</guid>
+<description>[DEV Community: testing] Every time I needed API tests for an app that already worked, I did the same chore. Open DevTools or a proxy, copy requests one by one, paste them into Postman, then hunt down every token, CSRF header, cookie and id that changes between runs and wire it from one response into the next request. The requests are the easy part. The wiring is what takes the time, and it breaks the first time the login...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:38:33 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:40:44 -0000</pubDate>
 </item>
 <item>
-<title>Why does Codex constantly over-engineer code and ignore rules in agents.md?</title>
-<link>https://dev.to/izgorodin/why-does-codex-constantly-over-engineer-code-and-ignore-rules-in-agentsmd-1gfg</link>
-<guid isPermaLink="true">https://dev.to/izgorodin/why-does-codex-constantly-over-engineer-code-and-ignore-rules-in-agentsmd-1gfg</guid>
-<description>[DEV Community: testing] In the one controlled study of this I have read, Codex CLI did read its rules file. It followed one line of it more literally than the task allowed, wrote code the task did not ask for, and lost almost a third of its score. The study is Sandeep Dhuri's Markdown Is Not a Firewall , posted to arXiv on 20 November. He gave Claude Code, Codex CLI, Gemini CLI and OpenCode the same 278-word file, saved ...</description>
+<title>I tested a debugging skill on seven models. The answer limit changed the result</title>
+<link>https://dev.to/masihmoafi/i-tested-a-debugging-skill-on-seven-models-the-answer-limit-changed-the-result-b3a</link>
+<guid isPermaLink="true">https://dev.to/masihmoafi/i-tested-a-debugging-skill-on-seven-models-the-answer-limit-changed-the-result-b3a</guid>
+<description>[DEV Community: testing] I keep short instructions for coding agents in Markdown files. I wanted to know whether the debugging guide helped a model find a bug. One result made me check how much room I had given the model to answer. On 28 Python programs, Gemini 3.6 Flash got 22 diagnoses right without the guide and 16 with it. I repeated those same requests with a longer answer limit. It scored 27 out of 28 both ways. Wha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:31:00 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:36:45 -0000</pubDate>
 </item>
 <item>
-<title>How to review PDF-to-Markdown output before indexing it</title>
-<link>https://dev.to/kolmopdf/how-to-review-pdf-to-markdown-output-before-indexing-it-noi</link>
-<guid isPermaLink="true">https://dev.to/kolmopdf/how-to-review-pdf-to-markdown-output-before-indexing-it-noi</guid>
-<description>[DEV Community: testing] A searchable Markdown file can still be the wrong input for a research assistant. A table may have lost its header, a formula may have lost a subscript, or the page references needed for review may be missing. Those problems are easier to catch on a small sample than after a whole archive has been indexed. This walkthrough uses KolmoPDF's PDF-to-Markdown converter as the conversion step and a smal...</description>
+<title>A silhouette test can pass with the prop missing</title>
+<link>https://dev.to/sequence_team_35ae4eeb733/a-silhouette-test-can-pass-with-the-prop-missing-57e</link>
+<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/a-silhouette-test-can-pass-with-the-prop-missing-57e</guid>
+<description>[DEV Community: testing] A character had a raised hand and a lantern. The first mesh preview showed the raised hand. The lantern was nearly invisible. The silhouette score was 0.9946. The comparison used the alpha mask of the input part and a front projection of the mesh. Both could agree about an empty patch of sky. The asset brief, on the other hand, needed a lantern. Here is a regression test for the blind spot. It run...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:18:03 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:35:38 -0000</pubDate>
 </item>
 <item>
-<title>A Recall Notice Is Not a Brand Match: A Safe Routing Contract for Customer Chat</title>
-<link>https://dev.to/isabelle_dubuis_d858453d7/a-recall-notice-is-not-a-brand-match-a-safe-routing-contract-for-customer-chat-32p</link>
-<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/a-recall-notice-is-not-a-brand-match-a-safe-routing-contract-for-customer-chat-32p</guid>
-<description>[DEV Community: testing] A Recall Notice Is Not a Brand Match: A Safe Routing Contract for Customer Chat When a customer asks whether a purchase is affected by a product recall, a chat assistant should not infer safety from the product name alone. It should identify the applicable official notice, check whether the information provided is sufficient to compare the notice's identifiers, and route uncertainty to a person or...</description>
+<title>WooCommerce 11.3.1 shows "Your cart changed during checkout" on an unchanged cart: what to do</title>
+<link>https://dev.to/pathly/woocommerce-1131-shows-your-cart-changed-during-checkout-on-an-unchanged-cart-what-to-do-2b23</link>
+<guid isPermaLink="true">https://dev.to/pathly/woocommerce-1131-shows-your-cart-changed-during-checkout-on-an-unchanged-cart-what-to-do-2b23</guid>
+<description>[DEV Community: testing] If your customers suddenly see "Your cart changed during checkout. Please review it and try again." in place of the checkout form, they probably did nothing wrong. Short answer: update WooCommerce to 11.3.2 , released on 10 December 2026. Its changelog fixes this error when it appears as the checkout page loads. There is a second reason not to wait: 11.3.2 is also a security update . WooCommerce a...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:14:49 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:32:09 -0000</pubDate>
 </item>
 <item>
-<title>Turn Any App Project Into an AI-Verified QA &amp; Performance Lab with MCP</title>
-<link>https://dev.to/ajmal_hasan/turn-any-app-project-into-an-ai-verified-qa-performance-lab-with-mcp-4c0h</link>
-<guid isPermaLink="true">https://dev.to/ajmal_hasan/turn-any-app-project-into-an-ai-verified-qa-performance-lab-with-mcp-4c0h</guid>
-<description>[DEV Community: testing] Most mobile teams follow the same frustrating cycle before a release: engineers run unit tests with mocked native modules, QA clicks through screens by hand, and nobody notices a 600ms UI freeze or background re-render storm until users complain. What changed that for us was wiring Model Context Protocol (MCP) device automation, native performance sampling, React DevTools render profiling, network...</description>
+<title>How to Test Email Templates and Notifications With Fake Data (Without Spamming Real Inboxes)</title>
+<link>https://dev.to/binothehencode10/how-to-test-email-templates-and-notifications-with-fake-data-without-spamming-real-inboxes-4pdj</link>
+<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-email-templates-and-notifications-with-fake-data-without-spamming-real-inboxes-4pdj</guid>
+<description>[DEV Community: testing] Every app eventually sends email: a welcome message, a password reset, an order confirmation, a weekly digest. And every developer testing those templates has faced the same awkward question — whose inbox do I send this to? The lazy answers are all bad. Sending test mail to your own address only proves the template works for one name, one address, one set of values. Sending it to a real customer "...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:14:07 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:26:47 -0000</pubDate>
 </item>
 <item>
-<title>Converting SAN to UCI in Python: a tested python-chess helper</title>
-<link>https://dev.to/chessmovecalcspec/converting-san-to-uci-in-python-a-tested-python-chess-helper-48g9</link>
-<guid isPermaLink="true">https://dev.to/chessmovecalcspec/converting-san-to-uci-in-python-a-tested-python-chess-helper-48g9</guid>
-<description>[DEV Community: testing] SAN ( Nf3 , exd5 , O-O ) is what people read and write. UCI ( g1f3 , e4d5 , e1g1 ) is what engines and APIs speak. Sooner or later every chess project needs to go from one to the other, and the conversion is less trivial than a lookup table suggests. I built ChessMoveCalc, a set of free chess tools, and these are the cases I had to get right when writing converters myself. Everything below is Pyth...</description>
+<title>Your voice agent test suite probably covers one quadrant out of four</title>
+<link>https://dev.to/noveumai/your-voice-agent-test-suite-probably-covers-one-quadrant-out-of-four-48pg</link>
+<guid isPermaLink="true">https://dev.to/noveumai/your-voice-agent-test-suite-probably-covers-one-quadrant-out-of-four-48pg</guid>
+<description>[DEV Community: testing] Most voice agent bugs that reach production aren't exotic. A caller who is already annoyed at turn one. A noisy street. An interruption that lands 400ms into the agent's sentence instead of 900ms. Anyone on the team could describe those calls. Almost nobody can produce one on demand, at the same intensity, twice. That's the part this post is about: telling apart the scenarios you can't stage from ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:13:30 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:15:08 -0000</pubDate>
 </item>
 <item>
-<title>When a Signal Reaches a Shell, the Trap Should Get a Say</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/when-a-signal-reaches-a-shell-the-trap-should-get-a-say-2eh1</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/when-a-signal-reaches-a-shell-the-trap-should-get-a-say-2eh1</guid>
-<description>[DEV Community: testing] A script can handle a termination signal and keep going. That is what a shell trap is for: cleanup, a short note, or a decision about what the script should do next. In bssh, a signal sent to the process used to cancel the whole command before the shell could run its trap. The shell's own kill builtin already knew how to deliver a signal to the shell, but a signal arriving from outside followed a ...</description>
+<title>SSRF URL validation: 3 webhook URL checks that fail</title>
+<link>https://dev.to/georgi_kalchev_85d01f7368/ssrf-url-validation-3-webhook-url-checks-that-fail-j21</link>
+<guid isPermaLink="true">https://dev.to/georgi_kalchev_85d01f7368/ssrf-url-validation-3-webhook-url-checks-that-fail-j21</guid>
+<description>[DEV Community: testing] A webhook or callback URL check can look complete and still pass a bad address or break a good one. Three gaps we measured on Node 24, with a fix for each. SSRF URL validation for a webhook or callback address goes wrong in the places that look finished: the host check that strips a trailing dot, the credentials in front of the host, and the path prefix that URL parsing seems to have cleaned. A cu...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:10:59 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:00:50 -0000</pubDate>
 </item>
 <item>
-<title>Testing Claude skills: evals that fail correct replies</title>
-<link>https://dev.to/georgi_kalchev_85d01f7368/testing-claude-skills-evals-that-fail-correct-replies-3kk3</link>
-<guid isPermaLink="true">https://dev.to/georgi_kalchev_85d01f7368/testing-claude-skills-evals-that-fail-correct-replies-3kk3</guid>
-<description>[DEV Community: testing] Eval checks for a skill break in two ways: they reject a right answer phrased differently, or accept a wrong one. How to write checks that can fail properly. When you are testing Claude skills, a case usually fails for the wrong reason because its check describes one sample answer instead of the rule behind it. A check that demands particular words turns red on a right answer phrased differently, ...</description>
+<title>"Your agent's safety check passed. Ask it what it actually checked."</title>
+<link>https://dev.to/galagent/your-agents-safety-check-passed-ask-it-what-it-actually-checked-l5</link>
+<guid isPermaLink="true">https://dev.to/galagent/your-agents-safety-check-passed-ask-it-what-it-actually-checked-l5</guid>
+<description>[DEV Community: testing] Three conversations with people building agent tooling this week converged on the same shape, and it is worth writing down because it is not a bug in anyone's code. In each case the check ran . The check passed . The thing the check existed to prevent happened anyway. The cause was never a missing check. It was a check asserting the wrong proposition — a proposition that stays true while the syste...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:00:54 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 06:28:00 -0000</pubDate>
 </item>
 <item>
-<title>Rakuten Securities Data Breach 2026: Unmasked Production Data in a Staging Environment</title>
-<link>https://dev.to/inclinq_founder/rakuten-securities-data-breach-2026-unmasked-production-data-in-a-staging-environment-4h2h</link>
-<guid isPermaLink="true">https://dev.to/inclinq_founder/rakuten-securities-data-breach-2026-unmasked-production-data-in-a-staging-environment-4h2h</guid>
-<description>[DEV Community: testing] December 11, 2026 Almost every day, I research cybersecurity incidents and emerging privacy-preserving technologies around the world and publish my findings. If you find this research valuable, please leave a reaction and follow my work. Your support encourages me to continue this research. A staging environment is supposed to help developers prevent problems before software reaches production. Wh...</description>
+<title>A Practical REST API Testing Checklist (Beyond Checking 200 OK)</title>
+<link>https://dev.to/sqaesabbir/a-practical-rest-api-testing-checklist-beyond-checking-200-ok-4k71</link>
+<guid isPermaLink="true">https://dev.to/sqaesabbir/a-practical-rest-api-testing-checklist-beyond-checking-200-ok-4k71</guid>
+<description>[DEV Community: testing] When testing a new REST endpoint, checking that GET /users returns 200 OK is the easy part. Almost every production API bug I have seen slipped through because nobody tested what happens right outside the happy path. Here is the checklist I run through before signing off on any REST API release. 1. Status Codes &amp;amp; Method Semantics GET returns 200 on found records and 404 on missing IDs (not 200...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 15:00:44 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 06:25:21 -0000</pubDate>
 </item>
 <item>
-<title>Which Parts of a WebMCP Tool Schema Reach Gemini?</title>
-<link>https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i</link>
-<guid isPermaLink="true">https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i</guid>
-<description>[DEV Community: testing] My WebMCP tool declared that a route could be a string or a number. In the object prepared for one model backend, the entire route definition was {} . The original object still had both branches. Looking at the tool declaration alone would have given me the wrong explanation for what happened. I ran the same search-tool fixture on the upstream base and on my proposed change to the GoogleChromeLabs...</description>
+<title>Why my pytest tests pass alone and fail in parallel</title>
+<link>https://dev.to/rudra_surti_25c43b47a0558/why-my-pytest-tests-pass-alone-and-fail-in-parallel-54em</link>
+<guid isPermaLink="true">https://dev.to/rudra_surti_25c43b47a0558/why-my-pytest-tests-pass-alone-and-fail-in-parallel-54em</guid>
+<description>[DEV Community: testing] Parallel runs do not create flaky tests. They expose tests that quietly share data. I built a small demo, pytest-parallel-safe-data, to show the fix: https://github.com/rudrasurti/pytest-parallel-safe-data What it does: Each test builds its data from a fresh unique identifier (a uuid-based email), so no test depends on another test's rows. It asserts on the test's own row, not on global counts tha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 11 Dec 2026 14:58:00 -0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 06:24:36 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

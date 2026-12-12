@@ -3,14 +3,38 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 11 Dec 2026 12:28:05 -0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:33:26 -0000</lastBuildDate>
 <item>
-<title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
-<link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
-<guid isPermaLink="true">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
-<description>[Hacker News: Front Page] Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1181 # Comments: 491</description>
+<title>Pitch: Criei Dev Challenges Hub: catálogo gratuito e open-source de desafios técnicos reais de vagas DEV</title>
+<link>https://www.tabnews.com.br/cCarvalho/criei-dev-challenges-hub-catalogo-gratuito-e-open-source-de-desafios-tecnicos-reais-de-vagas-dev</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/cCarvalho/criei-dev-challenges-hub-catalogo-gratuito-e-open-source-de-desafios-tecnicos-reais-de-vagas-dev</guid>
+<description>[TabNews] Quem já procurou testes práticos (take-home challenges) para treinar para vagas de desenvolvimento sabe que existe bastante material gratuito no GitHub, mas ele costuma ficar espalhado em...</description>
+<category>TabNews</category>
+<pubDate>Fri, 11 Dec 2026 21:33:26 -0000</pubDate>
+</item>
+<item>
+<title>Como auditar em 10 minutos se o seu app do Lovable deixa o banco do Supabase aberto (com SQL)</title>
+<link>https://www.tabnews.com.br/launchlatam/como-auditar-em-10-minutos-se-o-seu-app-do-lovable-deixa-o-banco-do-supabase-aberto-com-sql</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/launchlatam/como-auditar-em-10-minutos-se-o-seu-app-do-lovable-deixa-o-banco-do-supabase-aberto-com-sql</guid>
+<description>[TabNews] O caso mais documentado de app feito com IA vazando dados é RLS (Row Level Security) mal configurado no Supabase. O CVE-2025-48757 descreve uma política insuficiente de RLS no Lovable até...</description>
+<category>TabNews</category>
+<pubDate>Fri, 11 Dec 2026 20:02:29 -0000</pubDate>
+</item>
+<item>
+<title>MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead</title>
+<link>https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/</link>
+<guid isPermaLink="true">https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/</guid>
+<description>[Hacker News: Front Page] https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 557 # Comments: 318</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Fri, 11 Dec 2026 12:28:05 -0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 18:09:45 -0000</pubDate>
+</item>
+<item>
+<title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+<link>https://arxiv.org/abs/2509.24372</link>
+<guid isPermaLink="true">https://arxiv.org/abs/2509.24372</guid>
+<description>[Hacker News: Front Page] Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 201 # Comments: 39</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 11 Dec 2026 17:12:56 -0000</pubDate>
 </item>
 <item>
 <title>O modelo barato + RAG bateu o caro em 223% nos meus testes. Refiz a conta com os preços de 2026.</title>
@@ -19,14 +43,6 @@
 <description>[TabNews] Eu achava que modelo maior sempre ganhava. Achei isso por mais ou menos um ano, com a confiança de quem nunca mediu. "Tem dúvida? Sobe pro Sonnet. Ainda tem dúvida? Sobe pro Opus." Era as...</description>
 <category>TabNews</category>
 <pubDate>Fri, 11 Dec 2026 12:00:05 -0000</pubDate>
-</item>
-<item>
-<title>Is your son an open source AI hacker?</title>
-<link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
-<guid isPermaLink="true">https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</guid>
-<description>[Hacker News: Front Page] https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 816 # Comments: 144</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 11 Dec 2026 05:00:21 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
