@@ -3,14 +3,30 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 12 Dec 2026 21:36:41 -0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 08:15:08 -0000</lastBuildDate>
 <item>
-<title>Ask HN: How unsafe are old devices?</title>
-<link>https://news.ycombinator.com/item?id=50869932</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50869932</guid>
-<description>[Hacker News: Front Page] I read a news article that was quite sensationalist about "the hackpocalypse" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store I had to log in to them under my own account. They don't browse the net, they really only play free games that chuck ads ...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 12 Dec 2026 21:36:41 -0000</pubDate>
+<title>Criei minha primeira ferramenta open source de segurança em Python</title>
+<link>https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</guid>
+<description>[TabNews] Olá, pessoal! Estou iniciando minha trajetória no desenvolvimento de software e criei o OpenShield Security, um projeto de código aberto voltado à segurança defensiva. Atualmente, a ferra...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 08:15:08 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Testei Gemini Transcribe 1 vs AssemblyAI em 919 áudios pt-BR no Transcrever (e por que ainda não migrei)</title>
+<link>https://www.tabnews.com.br/codigomassa/pitch-testei-gemini-transcribe-1-vs-assemblyai-em-919-audios-pt-br-no-transcrever-e-por-que-ainda-nao-migrei</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/codigomassa/pitch-testei-gemini-transcribe-1-vs-assemblyai-em-919-audios-pt-br-no-transcrever-e-por-que-ainda-nao-migrei</guid>
+<description>[TabNews] Oi pessoal, Estou desenvolvendo o Transcrever (um serviço de transcrição de áudio e vídeo focado em português do Brasil) e hoje rodamos um teste direto comparando o recém-lançado Gemini T...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 07:45:45 -0000</pubDate>
+</item>
+<item>
+<title>[Pitch] Por que uma chamada ao Claude com um simples “hi” levou quase dois segundos no llmx?</title>
+<link>https://www.tabnews.com.br/pingsutw/pitch-por-que-uma-chamada-ao-claude-com-um-simples-hi-levou-quase-dois-segundos-no-llmx</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/pingsutw/pitch-por-que-uma-chamada-ao-claude-com-um-simples-hi-levou-quase-dois-segundos-no-llmx</guid>
+<description>[TabNews] Desenvolvo o llmx, que conecta quem precisa usar Claude ou Codex a quem tem capacidade ociosa. Um teste com o SDK Python da Anthropic me chamou a atenção: mandei só hi e, mesmo assim, a r...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 06:33:25 -0000</pubDate>
 </item>
 <item>
 <title>Criei o pageprobe: CLI Open Source sem dependências para auditar SEO, segurança e acessibilidade antes do deploy</title>
@@ -19,30 +35,6 @@
 <description>[TabNews] Fala, pessoal! Sempre que eu subia um site ou landing page em produção, eu acabava abrindo 4 ou 5 ferramentas diferentes só para conferir o básico antes do deploy: meta tags, og:image, he...</description>
 <category>TabNews</category>
 <pubDate>Sat, 12 Dec 2026 18:46:05 -0000</pubDate>
-</item>
-<item>
-<title>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more</title>
-<link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
-<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/12/5</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 244 # Comments: 62</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 12 Dec 2026 17:42:47 -0000</pubDate>
-</item>
-<item>
-<title>Critical security update in Home Assistant 2026.12.2</title>
-<link>https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</link>
-<guid isPermaLink="true">https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</guid>
-<description>[Hacker News: Front Page] https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 128 # Comments: 117</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 12 Dec 2026 17:04:55 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: No Slop UI</title>
-<link>https://no-slop-ui.dev/</link>
-<guid isPermaLink="true">https://no-slop-ui.dev/</guid>
-<description>[Hacker News: Front Page] My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo. Comments URL: https://news.ycombinator.com/item?id=508...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 12 Dec 2026 12:34:40 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
