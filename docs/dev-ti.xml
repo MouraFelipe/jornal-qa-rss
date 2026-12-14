@@ -3,9 +3,65 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 13 Dec 2026 08:15:08 -0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 23:57:50 -0000</lastBuildDate>
 <item>
-<title>Criei minha primeira ferramenta open source de segurança em Python</title>
+<title>Onde rodar agentes de IA (Claude Code, Codex) sem travar o seu notebook</title>
+<link>https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</guid>
+<description>[TabNews] Agentes de IA para programar, como o Claude Code e o Codex, rendem mais em tarefas longas: "adiciona modo offline, escreve os testes, faz o build passar". Você dá o objetivo, o agente tra...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 23:57:50 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows</title>
+<link>https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</guid>
+<description>[TabNews] Pra quem quer testar o Linux mas não quer fazer dual boot ou instalar e configurar uma máquina virtual, pode instalar o LiWD: Linux in Windows Desktop. É só baixar, instalar, escolher a d...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 21:09:15 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: casos de teste do IRRF 2026 com redutor e uma API de folha para conferir</title>
+<link>https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</guid>
+<description>[TabNews] Desde janeiro de 2026 o IRRF tem um redutor (Lei 15.270/2025): quem ganha até R$ 5.000 por mês fica isento, e de R$ 5.000,01 a R$ 7.350 o desconto vai diminuindo até sumir. É nessa faixa...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 19:16:35 -0000</pubDate>
+</item>
+<item>
+<title>AI is writing the equivalent of the public internet every 15 days</title>
+<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
+<guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 354 # Comments: 236</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 13 Dec 2026 19:06:06 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: fiz um app que recomenda o próximo jogo pelo que você zerou (motor determinístico + LLM só para explicar)</title>
+<link>https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</guid>
+<description>[TabNews] Todo fim de jogo era a mesma coisa: abrir 5 listas de "melhores jogos" e não achar nada com a minha cara. Fiz o NextSave: você conta o que zerou, o que amou e o que não suporta (terror, g...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 16:03:31 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Fiz um quebra-cabeça para o meu filho de 3 anos, e ele virou o meu testador mais exigente</title>
+<link>https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</guid>
+<description>[TabNews] Sou pai e desenvolvedor de jogos, moro em Batumi, na Geórgia. Meu filho jogava um quebra-cabeça parecido para crianças pequenas, que acabou rápido, então resolvi fazer um jogo mais longo...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 12:25:17 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como um teste do meu quiz virou uma conversão na campanha</title>
+<link>https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</guid>
+<description>[TabNews] Na cidade escocesa de Stonehaven, o que os participantes do desfile de Ano-Novo fazem com as bolas antes de jogá-las no porto? Guarde o palpite. A resposta está no fim. Sou o desenvolvedo...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 11:56:31 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei minha primeira ferramenta open source de segurança em Python</title>
 <link>https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</guid>
 <description>[TabNews] Olá, pessoal! Estou iniciando minha trajetória no desenvolvimento de software e criei o OpenShield Security, um projeto de código aberto voltado à segurança defensiva. Atualmente, a ferra...</description>
@@ -27,14 +83,6 @@
 <description>[TabNews] Desenvolvo o llmx, que conecta quem precisa usar Claude ou Codex a quem tem capacidade ociosa. Um teste com o SDK Python da Anthropic me chamou a atenção: mandei só hi e, mesmo assim, a r...</description>
 <category>TabNews</category>
 <pubDate>Sun, 13 Dec 2026 06:33:25 -0000</pubDate>
-</item>
-<item>
-<title>Criei o pageprobe: CLI Open Source sem dependências para auditar SEO, segurança e acessibilidade antes do deploy</title>
-<link>https://www.tabnews.com.br/kayoBenj/criei-o-pageprobe-cli-open-source-sem-dependencias-para-auditar-seo-seguranca-e-acessibilidade-antes-do-deploy</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/kayoBenj/criei-o-pageprobe-cli-open-source-sem-dependencias-para-auditar-seo-seguranca-e-acessibilidade-antes-do-deploy</guid>
-<description>[TabNews] Fala, pessoal! Sempre que eu subia um site ou landing page em produção, eu acabava abrindo 4 ou 5 ferramentas diferentes só para conferir o básico antes do deploy: meta tags, og:image, he...</description>
-<category>TabNews</category>
-<pubDate>Sat, 12 Dec 2026 18:46:05 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>

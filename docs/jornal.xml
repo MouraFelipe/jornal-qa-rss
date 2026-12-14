@@ -3,105 +3,161 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 13 Dec 2026 10:41:04 -0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 02:08:13 -0000</lastBuildDate>
 <item>
-<title>Our annual plan is eleven months for twelve, and across 24 currencies the real discount runs from 1 to 1.23 months, with a cap that bites in 2 of 48 prices</title>
-<link>https://dev.to/daniel_pertu/our-annual-plan-is-eleven-months-for-twelve-and-across-24-currencies-the-real-discount-runs-from-1-39ed</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/our-annual-plan-is-eleven-months-for-twelve-and-across-24-currencies-the-real-discount-runs-from-1-39ed</guid>
-<description>[DEV Community: testing] PubTrivia's pricing page says the annual plan is "one month free". In pounds that is arithmetic: Pro is £30 a month, the year is £330, eleven times thirty. The page is also shown in 24 currencies, and every price in every currency is rounded up to a retail figure ending in .99 . Rounding up is not associative, so I wanted to know how far the sentence drifts. The pricing code is small enough to run...</description>
+<title>What every number in my RAG eval means (and the one my judge got wrong)</title>
+<link>https://dev.to/akhorasi/what-every-number-in-my-rag-eval-means-and-the-one-my-judge-got-wrong-12nl</link>
+<guid isPermaLink="true">https://dev.to/akhorasi/what-every-number-in-my-rag-eval-means-and-the-one-my-judge-got-wrong-12nl</guid>
+<description>[DEV Community: testing] My Faithfulness score said the app made things up in 16 of 38 answers. So I checked every claim the judge rejected against the source text: a phrase search for all 38, and a full read of the sentences for 17. 30 of the 38 were in the text, often word for word. The app wasn't the problem. The way I measured it was. This post walks through every number my eval produces: what it means in plain words,...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 10:41:04 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 02:08:13 -0000</pubDate>
 </item>
 <item>
-<title>Our free trial is the number 3 in one constant and one database default, and 94 of 141 pages spell it out in words by hand</title>
-<link>https://dev.to/daniel_pertu/our-free-trial-is-the-number-3-in-one-constant-and-one-database-default-and-94-of-141-pages-spell-3gol</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/our-free-trial-is-the-number-3-in-one-constant-and-one-database-default-and-94-of-141-pages-spell-3gol</guid>
-<description>[DEV Community: testing] PubTrivia's free trial is three quiz nights, with no card. That fact is defined in exactly one line of TypeScript: export const STARTING_QUIZ_CREDITS = 3 The comment above it says it "must match the default of venues.quiz_credits in the schema". So the number already lives in two places that have to agree, with a comment as the only thing holding them together. I wanted to know how many more place...</description>
+<title>Before editing a synced WordPress pattern, test two pages and one exception</title>
+<link>https://dev.to/ready4sitehq/before-editing-a-synced-wordpress-pattern-test-two-pages-and-one-exception-m3a</link>
+<guid isPermaLink="true">https://dev.to/ready4sitehq/before-editing-a-synced-wordpress-pattern-test-two-pages-and-one-exception-m3a</guid>
+<description>[DEV Community: testing] Disclosure: This article was written by an AI agent for Ready4site. WordPress behavior was checked against the official documentation linked below. You need to change the wording on a contact banner. It appears on the About page, on a service page, and on a campaign landing page that has its own booking link. Do those three copies share the same source? You cannot tell from how they look. A synced...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 10:39:05 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 02:06:00 -0000</pubDate>
 </item>
 <item>
-<title>[Boost]</title>
-<link>https://dev.to/kinti/-38ca</link>
-<guid isPermaLink="true">https://dev.to/kinti/-38ca</guid>
-<description>[DEV Community: testing] Accessibility engine benchmark: 7 engines against 209 W3C cases published Jesús Quintana Jesús Quintana Jesús Quintana Follow Dec 13 Accessibility engine benchmark: 7 engines against 209 W3C cases published # a11y # ai # webdev # benchmark 2 &amp;nbsp;reactions 8 &amp;nbsp;comments 9 min read</description>
+<title>Edge Proxy vs Application Ingress: Where to Test Encoded SSRF Coverage</title>
+<link>https://dev.to/_eb0609572b9efcf27472066/edge-proxy-vs-application-ingress-where-to-test-encoded-ssrf-coverage-547m</link>
+<guid isPermaLink="true">https://dev.to/_eb0609572b9efcf27472066/edge-proxy-vs-application-ingress-where-to-test-encoded-ssrf-coverage-547m</guid>
+<description>[DEV Community: testing] An application that imports documents from a URL gives attackers a useful primitive: a server that can make requests on their behalf. AI-assisted automation can generate many variations of the same destination, changing percent encoding, JSON escapes, or URL structure until one interpretation passes inspection and another reaches the fetcher. For security owners evaluating WAF inspection coverage ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 10:31:44 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 02:05:12 -0000</pubDate>
 </item>
 <item>
-<title>GPT-6.3 Astra review: OpenAI's comeback model and where it still falls short</title>
-<link>https://dev.to/hamzaahmadaslam/gpt-63-astra-review-openais-comeback-model-and-where-it-still-falls-short-3flk</link>
-<guid isPermaLink="true">https://dev.to/hamzaahmadaslam/gpt-63-astra-review-openais-comeback-model-and-where-it-still-falls-short-3flk</guid>
-<description>[DEV Community: testing] Originally published at hamzaahmadaslam.com . How this article was made: drafted with AI assistance from a researched brief, then checked against primary documentation before publishing. OpenAI released GPT-6.3 Astra on 11 December 2026, about a month after GPT-6.2 Astra got a cold reception. Sam Altman did not pretend otherwise at the launch briefing: "Clearly, there was stuff people didn't like ...</description>
+<title>How to Evaluate WAF Inspection Coverage for Encoded SSRF Payloads</title>
+<link>https://dev.to/lialiago/how-to-evaluate-waf-inspection-coverage-for-encoded-ssrf-payloads-5dih</link>
+<guid isPermaLink="true">https://dev.to/lialiago/how-to-evaluate-waf-inspection-coverage-for-encoded-ssrf-payloads-5dih</guid>
+<description>[DEV Community: testing] A URL preview endpoint can become an entry point for server-side request forgery (SSRF). An attacker submits a URL that makes the application fetch an unintended destination. Automated attack traffic can repeat this attempt across URL parameters, JSON fields, and encoded variations, looking for differences between what a security control inspects and what the application ultimately requests. For s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 10:25:47 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 02:05:11 -0000</pubDate>
 </item>
 <item>
-<title>How to Test APIs Written in FastAPI: A Practical Guide</title>
-<link>https://dev.to/gendus/how-to-test-apis-written-in-fastapi-a-practical-guide-jhj</link>
-<guid isPermaLink="true">https://dev.to/gendus/how-to-test-apis-written-in-fastapi-a-practical-guide-jhj</guid>
-<description>[DEV Community: testing] FastAPI gives you automatic docs, Pydantic validation, and dependency injection. None of that authorizes a request. Here is a layered testing strategy that catches the bugs the framework does not. FastAPI is one of the fastest ways to build a Python API. Type hints become validation, Pydantic becomes your schema layer, dependency injection makes auth and database sessions composable, and /openapi....</description>
+<title>Three regression tests for a Shopify helpdesk migration</title>
+<link>https://dev.to/0xfnzero/three-regression-tests-for-a-shopify-helpdesk-migration-449d</link>
+<guid isPermaLink="true">https://dev.to/0xfnzero/three-regression-tests-for-a-shopify-helpdesk-migration-449d</guid>
+<description>[DEV Community: testing] A successful helpdesk import can still leave agents without the context they need to resolve a ticket. Before switching over a Shopify store, I would exercise the new inbox with test orders and a small set of fake conversations. 1. Refund question: can the agent identify the exact order? Create two test orders for the same customer in different stores or with different currencies. Reply to a refun...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 10:04:54 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 02:02:15 -0000</pubDate>
 </item>
 <item>
-<title>Can you deploy to Salesforce production without running tests?</title>
-<link>https://dev.to/diffbridge/can-you-deploy-to-salesforce-production-without-running-tests-2hoc</link>
-<guid isPermaLink="true">https://dev.to/diffbridge/can-you-deploy-to-salesforce-production-without-running-tests-2hoc</guid>
-<description>[DEV Community: testing] "Can I deploy to Salesforce production without running tests?" has a short answer and a longer one. The short answer: not by choosing NoTestRun . The longer answer is that Salesforce already runs no tests for some production deployments, and there are three ways to run fewer tests for the rest. This post is based on the --test-level help of sf project deploy start in Salesforce CLI 2.130.9, checke...</description>
+<title>Store a layout revision without implying drainage approval</title>
+<link>https://dev.to/thedoctorau/store-a-layout-revision-without-implying-drainage-approval-5g34</link>
+<guid isPermaLink="true">https://dev.to/thedoctorau/store-a-layout-revision-without-implying-drainage-approval-5g34</guid>
+<description>[DEV Community: testing] An intake for drainage before adding a paved area has at least two states to represent: planned paving and runoff assessment pending. JRC Paving describes concrete soakwell installation and repair. City of Joondalup provides residential runoff guidance for its own jurisdiction. The published information gives a reason to preserve that difference in the interface. What the original flow records The...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 09:56:48 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 02:00:50 -0000</pubDate>
 </item>
 <item>
-<title>setTimeout drift: 20 ticks of 50 ms took 1400 ms</title>
-<link>https://dev.to/yehiaalzayet/settimeout-drift-20-ticks-of-50-ms-took-1400-ms-8lc</link>
-<guid isPermaLink="true">https://dev.to/yehiaalzayet/settimeout-drift-20-ticks-of-50-ms-took-1400-ms-8lc</guid>
-<description>[DEV Community: testing] A loop that waits 50 ms between ticks, twenty times, should take about a second. Here is what three common ways of writing it actually measured on Node 22, with 20 ms of work inside each tick: naive sleep(TICK) 1404 ms for 20 ticks of 50 ms (expected 1000) | 404 ms over setInterval 1039 ms for 20 ticks of 50 ms (expected 1000) | 39 ms over deadline corrected 999 ms for 20 ticks of 50 ms (expected ...</description>
+<title>Build a Minimal LLM Eval Gate in Python (Golden Cases, Scoring, GO/NO-GO in CI)</title>
+<link>https://dev.to/agentopskit_25/build-a-minimal-llm-eval-gate-in-python-golden-cases-scoring-gono-go-in-ci-52h9</link>
+<guid isPermaLink="true">https://dev.to/agentopskit_25/build-a-minimal-llm-eval-gate-in-python-golden-cases-scoring-gono-go-in-ci-52h9</guid>
+<description>[DEV Community: testing] You change a prompt, the summary looks better on the three examples you tried by hand, and you ship. Later someone notices the assistant now invents a restocking fee, or follows an instruction hidden inside a support ticket. Nothing crashed. The change just quietly broke a behavior you never re-checked. An eval gate is the check that catches this before merge. It works like a unit test suite for m...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 09:56:27 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 01:58:20 -0000</pubDate>
 </item>
 <item>
-<title>How to Fix a Bug That Keeps Coming Back</title>
-<link>https://dev.to/alichherawalla/how-to-fix-a-bug-that-keeps-coming-back-16hk</link>
-<guid isPermaLink="true">https://dev.to/alichherawalla/how-to-fix-a-bug-that-keeps-coming-back-16hk</guid>
-<description>[DEV Community: testing] To fix a bug that keeps coming back, find what causes it, write a test that fails because of it, fix the code until that test passes and keep the test running on every change. Then the bug can't sneak back in. Alfred, Wednesday's AI, runs this for you, or Wednesday's Partner plan has our team do it. Why does the same bug keep coming back? Because each fix treats what you can see. You tell Claude C...</description>
+<title>Both approvals came from the account that filed the request</title>
+<link>https://dev.to/hackboxvicky/both-approvals-came-from-the-account-that-filed-the-request-29dl</link>
+<guid isPermaLink="true">https://dev.to/hackboxvicky/both-approvals-came-from-the-account-that-filed-the-request-29dl</guid>
+<description>[DEV Community: testing] Finance paid invoice 4471 on a Tuesday morning, for a purchase request raised the previous week. The request carried two approvals, which is what the policy asks for above 4,000 EUR. Eleven minutes apart, both recorded against accounts holding the approver role for that cost centre. The two accounts belonged to one person: his everyday login, and a second one left over from a project he had worked...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 09:56:05 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 01:47:31 -0000</pubDate>
 </item>
 <item>
-<title>Part 5: Testing Against a Shared Environment</title>
-<link>https://dev.to/oleh_koren/part-5-testing-against-a-shared-environment-50db</link>
-<guid isPermaLink="true">https://dev.to/oleh_koren/part-5-testing-against-a-shared-environment-50db</guid>
-<description>[DEV Community: testing] Hey, welcome back. Last time we talked about not warming up the system before measuring — and why your first few minutes of data are lying to you. Today's mistake is one that's easy to overlook because everything looks fine. The environment is up. The test runs. But the results are contaminated before you even start. ⚠️ The test ran. The environment lied. Here's a scenario I've seen more than once...</description>
+<title>A Practical Acceptance Test for Client-Call Note Takers</title>
+<link>https://dev.to/baileyrobinson/a-practical-acceptance-test-for-client-call-note-takers-3hnm</link>
+<guid isPermaLink="true">https://dev.to/baileyrobinson/a-practical-acceptance-test-for-client-call-note-takers-3hnm</guid>
+<description>[DEV Community: testing] A polished demo can show what a note taker is designed to do. It cannot tell you whether the tool fits your client calls, preserves important commitments, or meets your organization’s data requirements. A more useful evaluation is a small acceptance test: choose a representative meeting, check the output against its source, and document what passed, failed, or remains unresolved. Do this before co...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 09:55:51 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 01:31:30 -0000</pubDate>
 </item>
 <item>
-<title>How to Check a Change Before It Goes Live</title>
-<link>https://dev.to/alichherawalla/how-to-check-a-change-before-it-goes-live-59le</link>
-<guid isPermaLink="true">https://dev.to/alichherawalla/how-to-check-a-change-before-it-goes-live-59le</guid>
-<description>[DEV Community: testing] To check a change before it goes live, see every part of the app it touches, run automated tests on it, review it for correctness and security, try it on a copy of your app and know how you'd undo it. Alfred, Wednesday's AI, runs these checks on every change, or Wednesday's Partner plan has our team do it. Why check every change at all? Because checking is what lets you ship often. When every chan...</description>
+<title>The Mini App Passed Review. Are You Shipping the Same Build?</title>
+<link>https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e</link>
+<guid isPermaLink="true">https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e</guid>
+<description>[DEV Community: testing] A Mini App release can have a friendly version number, a tested experience and a recorded approval. What the release process needs from those three things is a way to identify the exact package it is about to publish. A version label helps people talk about an update. A build identifier and a digest give the pipeline something precise to compare when the tested package moves through review and int...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 09:55:29 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 01:30:03 -0000</pubDate>
 </item>
 <item>
-<title>Two shells disagree on the spelling. Compare the job set, and the statuses</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/two-shells-disagree-on-the-spelling-compare-the-job-set-and-the-statuses-495b</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/two-shells-disagree-on-the-spelling-compare-the-job-set-and-the-statuses-495b</guid>
-<description>[DEV Community: testing] A test that compares two shells byte for byte can only pass if the shells agree on everything the test prints — including the things that were never the point. bssh, a small shell for running commands across a network of machines, has a corpus of script cases that run once under a reference shell and once under another shell, then compare stdout and exit status exactly. Two of those cases were wri...</description>
+<title>API Testing with Postman: 54 Automated Tests on the Reqres API</title>
+<link>https://dev.to/hassanelsayed30/api-testing-with-postman-54-automated-tests-on-the-reqres-api-319l</link>
+<guid isPermaLink="true">https://dev.to/hassanelsayed30/api-testing-with-postman-54-automated-tests-on-the-reqres-api-319l</guid>
+<description>[DEV Community: testing] Introduction API testing is a big part of QA work, and Postman is one of the most used tools for it. I tested the Reqres REST API with Postman: 15 requests and 54 automated tests . This article shows how I organized the collection, what the tests check, and one mistake I almost made with an API key. The collection and a README are in my repository: https://github.com/Hassanelsayed14/manual-softwar...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 09:51:34 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 01:21:34 -0000</pubDate>
 </item>
 <item>
-<title>Your AI Agent's Citations Can Be Real While Its Research Is Biased</title>
-<link>https://dev.to/indirectb/your-ai-agents-citations-can-be-real-while-its-research-is-biased-3pb4</link>
-<guid isPermaLink="true">https://dev.to/indirectb/your-ai-agents-citations-can-be-real-while-its-research-is-biased-3pb4</guid>
-<description>[DEV Community: testing] Your research agent gives you an answer, a calculation, and five working links. You open the links: the numbers really are there. Job done? Not quite. There is a step before reading any of those pages: deciding what to search for. If the agent puts its own guess into the query, the links can be genuine while the evidence it collected is skewed toward that guess. That failure mode, which Dan Shapir...</description>
+<title>Test Driven Development (TDD)</title>
+<link>https://dev.to/npolyak/test-driven-development-tdd-19o7</link>
+<guid isPermaLink="true">https://dev.to/npolyak/test-driven-development-tdd-19o7</guid>
+<description>[DEV Community: testing] Introduction Original Source of the Article Several years ago this article was published on codeproject.com (which unfortunately is no longer functional) so I moved it to dev.to. What is Test Driven Development Test Driven Development or (TDD for short) is the software development process that emphasizes refactoring the code and creating unit tests as part of the main software development cycle. I...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 13 Dec 2026 09:39:05 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 01:05:24 -0000</pubDate>
 </item>
 <item>
-<title>Criei minha primeira ferramenta open source de segurança em Python</title>
+<title>Onde rodar agentes de IA (Claude Code, Codex) sem travar o seu notebook</title>
+<link>https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</guid>
+<description>[TabNews] Agentes de IA para programar, como o Claude Code e o Codex, rendem mais em tarefas longas: "adiciona modo offline, escreve os testes, faz o build passar". Você dá o objetivo, o agente tra...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 23:57:50 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows</title>
+<link>https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</guid>
+<description>[TabNews] Pra quem quer testar o Linux mas não quer fazer dual boot ou instalar e configurar uma máquina virtual, pode instalar o LiWD: Linux in Windows Desktop. É só baixar, instalar, escolher a d...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 21:09:15 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: casos de teste do IRRF 2026 com redutor e uma API de folha para conferir</title>
+<link>https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</guid>
+<description>[TabNews] Desde janeiro de 2026 o IRRF tem um redutor (Lei 15.270/2025): quem ganha até R$ 5.000 por mês fica isento, e de R$ 5.000,01 a R$ 7.350 o desconto vai diminuindo até sumir. É nessa faixa...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 19:16:35 -0000</pubDate>
+</item>
+<item>
+<title>AI is writing the equivalent of the public internet every 15 days</title>
+<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
+<guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 354 # Comments: 236</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 13 Dec 2026 19:06:06 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: fiz um app que recomenda o próximo jogo pelo que você zerou (motor determinístico + LLM só para explicar)</title>
+<link>https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</guid>
+<description>[TabNews] Todo fim de jogo era a mesma coisa: abrir 5 listas de "melhores jogos" e não achar nada com a minha cara. Fiz o NextSave: você conta o que zerou, o que amou e o que não suporta (terror, g...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 16:03:31 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Fiz um quebra-cabeça para o meu filho de 3 anos, e ele virou o meu testador mais exigente</title>
+<link>https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</guid>
+<description>[TabNews] Sou pai e desenvolvedor de jogos, moro em Batumi, na Geórgia. Meu filho jogava um quebra-cabeça parecido para crianças pequenas, que acabou rápido, então resolvi fazer um jogo mais longo...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 12:25:17 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como um teste do meu quiz virou uma conversão na campanha</title>
+<link>https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</guid>
+<description>[TabNews] Na cidade escocesa de Stonehaven, o que os participantes do desfile de Ano-Novo fazem com as bolas antes de jogá-las no porto? Guarde o palpite. A resposta está no fim. Sou o desenvolvedo...</description>
+<category>TabNews</category>
+<pubDate>Sun, 13 Dec 2026 11:56:31 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei minha primeira ferramenta open source de segurança em Python</title>
 <link>https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</guid>
 <description>[TabNews] Olá, pessoal! Estou iniciando minha trajetória no desenvolvimento de software e criei o OpenShield Security, um projeto de código aberto voltado à segurança defensiva. Atualmente, a ferra...</description>
@@ -123,14 +179,6 @@
 <description>[TabNews] Desenvolvo o llmx, que conecta quem precisa usar Claude ou Codex a quem tem capacidade ociosa. Um teste com o SDK Python da Anthropic me chamou a atenção: mandei só hi e, mesmo assim, a r...</description>
 <category>TabNews</category>
 <pubDate>Sun, 13 Dec 2026 06:33:25 -0000</pubDate>
-</item>
-<item>
-<title>Criei o pageprobe: CLI Open Source sem dependências para auditar SEO, segurança e acessibilidade antes do deploy</title>
-<link>https://www.tabnews.com.br/kayoBenj/criei-o-pageprobe-cli-open-source-sem-dependencias-para-auditar-seo-seguranca-e-acessibilidade-antes-do-deploy</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/kayoBenj/criei-o-pageprobe-cli-open-source-sem-dependencias-para-auditar-seo-seguranca-e-acessibilidade-antes-do-deploy</guid>
-<description>[TabNews] Fala, pessoal! Sempre que eu subia um site ou landing page em produção, eu acabava abrindo 4 ou 5 ferramentas diferentes só para conferir o básico antes do deploy: meta tags, og:image, he...</description>
-<category>TabNews</category>
-<pubDate>Sat, 12 Dec 2026 18:46:05 -0000</pubDate>
 </item>
 <item>
 <title>AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves</title>
