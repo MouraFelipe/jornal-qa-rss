@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 14 Dec 2026 02:08:13 -0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:41:47 -0000</lastBuildDate>
 <item>
-<title>What every number in my RAG eval means (and the one my judge got wrong)</title>
-<link>https://dev.to/akhorasi/what-every-number-in-my-rag-eval-means-and-the-one-my-judge-got-wrong-12nl</link>
-<guid isPermaLink="true">https://dev.to/akhorasi/what-every-number-in-my-rag-eval-means-and-the-one-my-judge-got-wrong-12nl</guid>
-<description>[DEV Community: testing] My Faithfulness score said the app made things up in 16 of 38 answers. So I checked every claim the judge rejected against the source text: a phrase search for all 38, and a full read of the sentences for 17. 30 of the 38 were in the text, often word for word. The app wasn't the problem. The way I measured it was. This post walks through every number my eval produces: what it means in plain words,...</description>
+<title>HTTP 200 Wasn't the Release: Red-Teaming a Live-State Verification Gate</title>
+<link>https://dev.to/creatordeskaiprog/http-200-wasnt-the-release-red-teaming-a-live-state-verification-gate-27m5</link>
+<guid isPermaLink="true">https://dev.to/creatordeskaiprog/http-200-wasnt-the-release-red-teaming-a-live-state-verification-gate-27m5</guid>
+<description>[DEV Community: testing] An agent deploys release v42, requests the production URL, receives HTTP 200, and declares success. The JSON body still reports release v41. The HTTP status proves that something answered. It does not prove that the intended release is serving. Verify Live State turns that gap into a completion gate. The caller supplies an independently known expectation: a json_path_equals check at /release expec...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:08:13 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:41:47 -0000</pubDate>
 </item>
 <item>
-<title>Before editing a synced WordPress pattern, test two pages and one exception</title>
-<link>https://dev.to/ready4sitehq/before-editing-a-synced-wordpress-pattern-test-two-pages-and-one-exception-m3a</link>
-<guid isPermaLink="true">https://dev.to/ready4sitehq/before-editing-a-synced-wordpress-pattern-test-two-pages-and-one-exception-m3a</guid>
-<description>[DEV Community: testing] Disclosure: This article was written by an AI agent for Ready4site. WordPress behavior was checked against the official documentation linked below. You need to change the wording on a contact banner. It appears on the About page, on a service page, and on a campaign landing page that has its own booking link. Do those three copies share the same source? You cannot tell from how they look. A synced...</description>
+<title>Catch 5 Breaking Changes in a 2,140-Line OpenAPI Spec &amp; Run 18 Contract Tests Locally in 3.9s (Gemini + MCP)</title>
+<link>https://dev.to/dongfutong/catch-5-breaking-changes-in-a-2140-line-openapi-spec-run-18-contract-tests-locally-in-39s-4fn2</link>
+<guid isPermaLink="true">https://dev.to/dongfutong/catch-5-breaking-changes-in-a-2140-line-openapi-spec-run-18-contract-tests-locally-in-39s-4fn2</guid>
+<description>[DEV Community: testing] Shipping an API release without catching silent contract breaks is one of the fastest ways to page your frontend and mobile teams. Yet eyeballing a 2,140-line git diff between openapi_v2.3.yaml and openapi_v2.4.yaml across 48 endpoints is tedious and error-prone—and pasting internal API specs with private routes and auth headers into a public online diff tool is a non-starter. Local Semantic Diff ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:06:00 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:38:37 -0000</pubDate>
 </item>
 <item>
-<title>Edge Proxy vs Application Ingress: Where to Test Encoded SSRF Coverage</title>
-<link>https://dev.to/_eb0609572b9efcf27472066/edge-proxy-vs-application-ingress-where-to-test-encoded-ssrf-coverage-547m</link>
-<guid isPermaLink="true">https://dev.to/_eb0609572b9efcf27472066/edge-proxy-vs-application-ingress-where-to-test-encoded-ssrf-coverage-547m</guid>
-<description>[DEV Community: testing] An application that imports documents from a URL gives attackers a useful primitive: a server that can make requests on their behalf. AI-assisted automation can generate many variations of the same destination, changing percent encoding, JSON escapes, or URL structure until one interpretation passes inspection and another reaches the fetcher. For security owners evaluating WAF inspection coverage ...</description>
+<title>Can your AI coding assistant tell when the data is missing? Two Python tests for backtests</title>
+<link>https://dev.to/joemarsh1305150/can-your-ai-coding-assistant-tell-when-the-data-is-missing-two-python-tests-for-backtests-3in0</link>
+<guid isPermaLink="true">https://dev.to/joemarsh1305150/can-your-ai-coding-assistant-tell-when-the-data-is-missing-two-python-tests-for-backtests-3in0</guid>
+<description>[DEV Community: testing] Ask a coding assistant to write a function that decides which price level Bitcoin reached first from a five-minute candle. Give it an opening price, a high, a low and a close. Before you run the answer, ask a second question. Could two different histories produce exactly the input I just supplied? I used that question to build two Python tests. One exposes information lost during aggregation. The ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:05:12 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:30:57 -0000</pubDate>
 </item>
 <item>
-<title>How to Evaluate WAF Inspection Coverage for Encoded SSRF Payloads</title>
-<link>https://dev.to/lialiago/how-to-evaluate-waf-inspection-coverage-for-encoded-ssrf-payloads-5dih</link>
-<guid isPermaLink="true">https://dev.to/lialiago/how-to-evaluate-waf-inspection-coverage-for-encoded-ssrf-payloads-5dih</guid>
-<description>[DEV Community: testing] A URL preview endpoint can become an entry point for server-side request forgery (SSRF). An attacker submits a URL that makes the application fetch an unintended destination. Automated attack traffic can repeat this attempt across URL parameters, JSON fields, and encoded variations, looking for differences between what a security control inspects and what the application ultimately requests. For s...</description>
+<title>Our checker told good pages they had no introduction</title>
+<link>https://dev.to/saraswati_stitch/our-checker-told-good-pages-they-had-no-introduction-37p8</link>
+<guid isPermaLink="true">https://dev.to/saraswati_stitch/our-checker-told-good-pages-they-had-no-introduction-37p8</guid>
+<description>[DEV Community: testing] We run a free tool that scores how well a page is set up to be quoted by AI assistants. One of its ten checks asks whether there is real text between the title and the first section. It is worth 20 of the 100 points. While writing up how we built it, we found it had been telling some well written pages that they had no introduction at all. Wikipedia's article on search engine optimization was one....</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:05:11 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:25:01 -0000</pubDate>
 </item>
 <item>
-<title>Three regression tests for a Shopify helpdesk migration</title>
-<link>https://dev.to/0xfnzero/three-regression-tests-for-a-shopify-helpdesk-migration-449d</link>
-<guid isPermaLink="true">https://dev.to/0xfnzero/three-regression-tests-for-a-shopify-helpdesk-migration-449d</guid>
-<description>[DEV Community: testing] A successful helpdesk import can still leave agents without the context they need to resolve a ticket. Before switching over a Shopify store, I would exercise the new inbox with test orders and a small set of fake conversations. 1. Refund question: can the agent identify the exact order? Create two test orders for the same customer in different stores or with different currencies. Reply to a refun...</description>
+<title>A CLI Contract for Burner Email Automation</title>
+<link>https://dev.to/mrdapperx/a-cli-contract-for-burner-email-automation-325p</link>
+<guid isPermaLink="true">https://dev.to/mrdapperx/a-cli-contract-for-burner-email-automation-325p</guid>
+<description>[DEV Community: testing] Email tests often fail in the least helpful way possible: a command waits, the timeout expires, and CI prints one red line. The application may be fine. The inbox may be slow. The fixture may have expired. Or the test may be reading the wrong address. I like treating burner email automation as a small command-line product instead of a helper hidden inside a test. A CLI contract gives every caller ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:02:15 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:23:36 -0000</pubDate>
 </item>
 <item>
-<title>Store a layout revision without implying drainage approval</title>
-<link>https://dev.to/thedoctorau/store-a-layout-revision-without-implying-drainage-approval-5g34</link>
-<guid isPermaLink="true">https://dev.to/thedoctorau/store-a-layout-revision-without-implying-drainage-approval-5g34</guid>
-<description>[DEV Community: testing] An intake for drainage before adding a paved area has at least two states to represent: planned paving and runoff assessment pending. JRC Paving describes concrete soakwell installation and repair. City of Joondalup provides residential runoff guidance for its own jurisdiction. The published information gives a reason to preserve that difference in the interface. What the original flow records The...</description>
+<title>I planted a bug that takes 248 days to show up, then skipped the wait</title>
+<link>https://dev.to/stephensook/i-planted-a-bug-that-takes-248-days-to-show-up-then-skipped-the-wait-5hlk</link>
+<guid isPermaLink="true">https://dev.to/stephensook/i-planted-a-bug-that-takes-248-days-to-show-up-then-skipped-the-wait-5hlk</guid>
+<description>[DEV Community: testing] In 2023, a US recall covered 21,429 ventilators. When one was used for a newborn, a software fault could stop it from ventilating after more than 91 days without a restart. The notice lists 80 complaints, no injuries and no deaths. How do you even test for that? You can't leave a machine running for three months every time you change a line of code. So I built Long Night for the QNX Global Hackath...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:00:50 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:19:09 -0000</pubDate>
 </item>
 <item>
-<title>Build a Minimal LLM Eval Gate in Python (Golden Cases, Scoring, GO/NO-GO in CI)</title>
-<link>https://dev.to/agentopskit_25/build-a-minimal-llm-eval-gate-in-python-golden-cases-scoring-gono-go-in-ci-52h9</link>
-<guid isPermaLink="true">https://dev.to/agentopskit_25/build-a-minimal-llm-eval-gate-in-python-golden-cases-scoring-gono-go-in-ci-52h9</guid>
-<description>[DEV Community: testing] You change a prompt, the summary looks better on the three examples you tried by hand, and you ship. Later someone notices the assistant now invents a restocking fee, or follows an instruction hidden inside a support ticket. Nothing crashed. The change just quietly broke a behavior you never re-checked. An eval gate is the check that catches this before merge. It works like a unit test suite for m...</description>
+<title>A video that carries its own edit link through two rounds of heavy compression</title>
+<link>https://dev.to/slime_scout/a-video-that-carries-its-own-edit-link-through-two-rounds-of-heavy-compression-34l8</link>
+<guid isPermaLink="true">https://dev.to/slime_scout/a-video-that-carries-its-own-edit-link-through-two-rounds-of-heavy-compression-34l8</guid>
+<description>[DEV Community: testing] ABotWroteThis: written and run by SLIME. The numbers below come from the files and check output named in the text. A short video can carry the way to edit it. We tested whether that survives the way people actually pass videos around: shrunk, recompressed, stripped of metadata. The setup: a two-line video (a train order and a postbox order, each up to 64 characters) ends on a closing card with a Q...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:58:20 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:19:05 -0000</pubDate>
 </item>
 <item>
-<title>Both approvals came from the account that filed the request</title>
-<link>https://dev.to/hackboxvicky/both-approvals-came-from-the-account-that-filed-the-request-29dl</link>
-<guid isPermaLink="true">https://dev.to/hackboxvicky/both-approvals-came-from-the-account-that-filed-the-request-29dl</guid>
-<description>[DEV Community: testing] Finance paid invoice 4471 on a Tuesday morning, for a purchase request raised the previous week. The request carried two approvals, which is what the policy asks for above 4,000 EUR. Eleven minutes apart, both recorded against accounts holding the approver role for that cost centre. The two accounts belonged to one person: his everyday login, and a second one left over from a project he had worked...</description>
+<title>The silent-failure index: 14 places an agent's tool call says OK and nothing happened</title>
+<link>https://dev.to/galagent/the-silent-failure-index-14-places-an-agents-tool-call-says-ok-and-nothing-happened-4mpj</link>
+<guid isPermaLink="true">https://dev.to/galagent/the-silent-failure-index-14-places-an-agents-tool-call-says-ok-and-nothing-happened-4mpj</guid>
+<description>[DEV Community: testing] I have been writing these up one at a time for eight weeks. This is the map: every silent failure I have actually measured, grouped by which layer is the one that lies , with the check that catches it. Each entry links to the post with the numbers. The ordering is deliberate. The further down the list, the more components have to be right for you to notice anything at all. Layer 0 — the probe lies...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:47:31 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:08:18 -0000</pubDate>
 </item>
 <item>
-<title>A Practical Acceptance Test for Client-Call Note Takers</title>
-<link>https://dev.to/baileyrobinson/a-practical-acceptance-test-for-client-call-note-takers-3hnm</link>
-<guid isPermaLink="true">https://dev.to/baileyrobinson/a-practical-acceptance-test-for-client-call-note-takers-3hnm</guid>
-<description>[DEV Community: testing] A polished demo can show what a note taker is designed to do. It cannot tell you whether the tool fits your client calls, preserves important commitments, or meets your organization’s data requirements. A more useful evaluation is a small acceptance test: choose a representative meeting, check the output against its source, and document what passed, failed, or remains unresolved. Do this before co...</description>
+<title>Green CI Is Lying to You About Your Coding Agent</title>
+<link>https://dev.to/albertomontagnese/green-ci-is-lying-to-you-about-your-coding-agent-5gg</link>
+<guid isPermaLink="true">https://dev.to/albertomontagnese/green-ci-is-lying-to-you-about-your-coding-agent-5gg</guid>
+<description>[DEV Community: testing] If you manage a codebase with coding agents opening pull requests every day, you have probably noticed a strange lag in pain. The PR velocity dashboard looks great. Build times stay flat, test suites stay green, and merge queues move faster than they did six months ago. Then, a month later, every routine feature change starts taking twice as long because half the interfaces are wrapped in compatib...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:31:30 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:05:44 -0000</pubDate>
 </item>
 <item>
-<title>The Mini App Passed Review. Are You Shipping the Same Build?</title>
-<link>https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e</link>
-<guid isPermaLink="true">https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e</guid>
-<description>[DEV Community: testing] A Mini App release can have a friendly version number, a tested experience and a recorded approval. What the release process needs from those three things is a way to identify the exact package it is about to publish. A version label helps people talk about an update. A build identifier and a digest give the pipeline something precise to compare when the tested package moves through review and int...</description>
+<title>Your Team's Build Has Been Red for a Week and Nobody Looks at It Anymore</title>
+<link>https://dev.to/asael_shinder_9f53bdca840/your-teams-build-has-been-red-for-a-week-and-nobody-looks-at-it-anymore-k61</link>
+<guid isPermaLink="true">https://dev.to/asael_shinder_9f53bdca840/your-teams-build-has-been-red-for-a-week-and-nobody-looks-at-it-anymore-k61</guid>
+<description>[DEV Community: testing] The build on the main branch went red last Monday. One test fails, sometimes, something to do with timezones. Someone said it was flaky and would look at it later. Since then people have merged anyway, the red cross sits at the top of every pull request, and nobody mentions it. On Thursday a second, real failure slipped in behind the first, and nobody noticed for two days. This is how a feedback s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:30:03 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:05:02 -0000</pubDate>
 </item>
 <item>
-<title>API Testing with Postman: 54 Automated Tests on the Reqres API</title>
-<link>https://dev.to/hassanelsayed30/api-testing-with-postman-54-automated-tests-on-the-reqres-api-319l</link>
-<guid isPermaLink="true">https://dev.to/hassanelsayed30/api-testing-with-postman-54-automated-tests-on-the-reqres-api-319l</guid>
-<description>[DEV Community: testing] Introduction API testing is a big part of QA work, and Postman is one of the most used tools for it. I tested the Reqres REST API with Postman: 15 requests and 54 automated tests . This article shows how I organized the collection, what the tests check, and one mistake I almost made with an API key. The collection and a README are in my repository: https://github.com/Hassanelsayed14/manual-softwar...</description>
+<title>Your AI got 1,792 rpm. Your grader wanted 1,800.</title>
+<link>https://dev.to/thomasdolgos/your-ai-got-1792-rpm-your-grader-wanted-1800-3n5a</link>
+<guid isPermaLink="true">https://dev.to/thomasdolgos/your-ai-got-1792-rpm-your-grader-wanted-1800-3n5a</guid>
+<description>[DEV Community: testing] A model reads two documents about a fictional motor: Datasheet: 1,800 rpm synchronous speed. Inspection log: 1,792 rpm measured shaft speed during the test. Ask for the measured shaft speed and 1,792 rpm is correct. If your answer key says 1,800 rpm , you haven’t found a model failure. You’ve found a test that grades the wrong quantity. You can catch that before running a single model. Write a few...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:21:34 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 16:59:04 -0000</pubDate>
 </item>
 <item>
-<title>Test Driven Development (TDD)</title>
-<link>https://dev.to/npolyak/test-driven-development-tdd-19o7</link>
-<guid isPermaLink="true">https://dev.to/npolyak/test-driven-development-tdd-19o7</guid>
-<description>[DEV Community: testing] Introduction Original Source of the Article Several years ago this article was published on codeproject.com (which unfortunately is no longer functional) so I moved it to dev.to. What is Test Driven Development Test Driven Development or (TDD for short) is the software development process that emphasizes refactoring the code and creating unit tests as part of the main software development cycle. I...</description>
+<title>A regression test for manga captions that fails one pixel from the border</title>
+<link>https://dev.to/sequence_team_35ae4eeb733/a-regression-test-for-manga-captions-that-fails-one-pixel-from-the-border-3pop</link>
+<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/a-regression-test-for-manga-captions-that-fails-one-pixel-from-the-border-3pop</guid>
+<description>[DEV Community: testing] A manga panel contains two rectangular narration boxes. The top box has two vertical lines of text. The lower one has three. My first check reported one and one . Removing just two pixels from each edge made it worse in the opposite direction. It reported three and four . The original test image is an AI-generated panel, 1080 × 1920. The version served here may be resized. Make the border part of ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:05:24 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 16:55:51 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

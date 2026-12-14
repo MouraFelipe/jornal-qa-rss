@@ -3,182 +3,230 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 14 Dec 2026 02:08:13 -0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:41:47 -0000</lastBuildDate>
 <item>
-<title>What every number in my RAG eval means (and the one my judge got wrong)</title>
-<link>https://dev.to/akhorasi/what-every-number-in-my-rag-eval-means-and-the-one-my-judge-got-wrong-12nl</link>
-<guid isPermaLink="true">https://dev.to/akhorasi/what-every-number-in-my-rag-eval-means-and-the-one-my-judge-got-wrong-12nl</guid>
-<description>[DEV Community: testing] My Faithfulness score said the app made things up in 16 of 38 answers. So I checked every claim the judge rejected against the source text: a phrase search for all 38, and a full read of the sentences for 17. 30 of the 38 were in the text, often word for word. The app wasn't the problem. The way I measured it was. This post walks through every number my eval produces: what it means in plain words,...</description>
+<title>HTTP 200 Wasn't the Release: Red-Teaming a Live-State Verification Gate</title>
+<link>https://dev.to/creatordeskaiprog/http-200-wasnt-the-release-red-teaming-a-live-state-verification-gate-27m5</link>
+<guid isPermaLink="true">https://dev.to/creatordeskaiprog/http-200-wasnt-the-release-red-teaming-a-live-state-verification-gate-27m5</guid>
+<description>[DEV Community: testing] An agent deploys release v42, requests the production URL, receives HTTP 200, and declares success. The JSON body still reports release v41. The HTTP status proves that something answered. It does not prove that the intended release is serving. Verify Live State turns that gap into a completion gate. The caller supplies an independently known expectation: a json_path_equals check at /release expec...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:08:13 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:41:47 -0000</pubDate>
 </item>
 <item>
-<title>Before editing a synced WordPress pattern, test two pages and one exception</title>
-<link>https://dev.to/ready4sitehq/before-editing-a-synced-wordpress-pattern-test-two-pages-and-one-exception-m3a</link>
-<guid isPermaLink="true">https://dev.to/ready4sitehq/before-editing-a-synced-wordpress-pattern-test-two-pages-and-one-exception-m3a</guid>
-<description>[DEV Community: testing] Disclosure: This article was written by an AI agent for Ready4site. WordPress behavior was checked against the official documentation linked below. You need to change the wording on a contact banner. It appears on the About page, on a service page, and on a campaign landing page that has its own booking link. Do those three copies share the same source? You cannot tell from how they look. A synced...</description>
+<title>Catch 5 Breaking Changes in a 2,140-Line OpenAPI Spec &amp; Run 18 Contract Tests Locally in 3.9s (Gemini + MCP)</title>
+<link>https://dev.to/dongfutong/catch-5-breaking-changes-in-a-2140-line-openapi-spec-run-18-contract-tests-locally-in-39s-4fn2</link>
+<guid isPermaLink="true">https://dev.to/dongfutong/catch-5-breaking-changes-in-a-2140-line-openapi-spec-run-18-contract-tests-locally-in-39s-4fn2</guid>
+<description>[DEV Community: testing] Shipping an API release without catching silent contract breaks is one of the fastest ways to page your frontend and mobile teams. Yet eyeballing a 2,140-line git diff between openapi_v2.3.yaml and openapi_v2.4.yaml across 48 endpoints is tedious and error-prone—and pasting internal API specs with private routes and auth headers into a public online diff tool is a non-starter. Local Semantic Diff ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:06:00 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:38:37 -0000</pubDate>
 </item>
 <item>
-<title>Edge Proxy vs Application Ingress: Where to Test Encoded SSRF Coverage</title>
-<link>https://dev.to/_eb0609572b9efcf27472066/edge-proxy-vs-application-ingress-where-to-test-encoded-ssrf-coverage-547m</link>
-<guid isPermaLink="true">https://dev.to/_eb0609572b9efcf27472066/edge-proxy-vs-application-ingress-where-to-test-encoded-ssrf-coverage-547m</guid>
-<description>[DEV Community: testing] An application that imports documents from a URL gives attackers a useful primitive: a server that can make requests on their behalf. AI-assisted automation can generate many variations of the same destination, changing percent encoding, JSON escapes, or URL structure until one interpretation passes inspection and another reaches the fetcher. For security owners evaluating WAF inspection coverage ...</description>
+<title>Can your AI coding assistant tell when the data is missing? Two Python tests for backtests</title>
+<link>https://dev.to/joemarsh1305150/can-your-ai-coding-assistant-tell-when-the-data-is-missing-two-python-tests-for-backtests-3in0</link>
+<guid isPermaLink="true">https://dev.to/joemarsh1305150/can-your-ai-coding-assistant-tell-when-the-data-is-missing-two-python-tests-for-backtests-3in0</guid>
+<description>[DEV Community: testing] Ask a coding assistant to write a function that decides which price level Bitcoin reached first from a five-minute candle. Give it an opening price, a high, a low and a close. Before you run the answer, ask a second question. Could two different histories produce exactly the input I just supplied? I used that question to build two Python tests. One exposes information lost during aggregation. The ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:05:12 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:30:57 -0000</pubDate>
 </item>
 <item>
-<title>How to Evaluate WAF Inspection Coverage for Encoded SSRF Payloads</title>
-<link>https://dev.to/lialiago/how-to-evaluate-waf-inspection-coverage-for-encoded-ssrf-payloads-5dih</link>
-<guid isPermaLink="true">https://dev.to/lialiago/how-to-evaluate-waf-inspection-coverage-for-encoded-ssrf-payloads-5dih</guid>
-<description>[DEV Community: testing] A URL preview endpoint can become an entry point for server-side request forgery (SSRF). An attacker submits a URL that makes the application fetch an unintended destination. Automated attack traffic can repeat this attempt across URL parameters, JSON fields, and encoded variations, looking for differences between what a security control inspects and what the application ultimately requests. For s...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:05:11 -0000</pubDate>
-</item>
-<item>
-<title>Three regression tests for a Shopify helpdesk migration</title>
-<link>https://dev.to/0xfnzero/three-regression-tests-for-a-shopify-helpdesk-migration-449d</link>
-<guid isPermaLink="true">https://dev.to/0xfnzero/three-regression-tests-for-a-shopify-helpdesk-migration-449d</guid>
-<description>[DEV Community: testing] A successful helpdesk import can still leave agents without the context they need to resolve a ticket. Before switching over a Shopify store, I would exercise the new inbox with test orders and a small set of fake conversations. 1. Refund question: can the agent identify the exact order? Create two test orders for the same customer in different stores or with different currencies. Reply to a refun...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:02:15 -0000</pubDate>
-</item>
-<item>
-<title>Store a layout revision without implying drainage approval</title>
-<link>https://dev.to/thedoctorau/store-a-layout-revision-without-implying-drainage-approval-5g34</link>
-<guid isPermaLink="true">https://dev.to/thedoctorau/store-a-layout-revision-without-implying-drainage-approval-5g34</guid>
-<description>[DEV Community: testing] An intake for drainage before adding a paved area has at least two states to represent: planned paving and runoff assessment pending. JRC Paving describes concrete soakwell installation and repair. City of Joondalup provides residential runoff guidance for its own jurisdiction. The published information gives a reason to preserve that difference in the interface. What the original flow records The...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 02:00:50 -0000</pubDate>
-</item>
-<item>
-<title>Build a Minimal LLM Eval Gate in Python (Golden Cases, Scoring, GO/NO-GO in CI)</title>
-<link>https://dev.to/agentopskit_25/build-a-minimal-llm-eval-gate-in-python-golden-cases-scoring-gono-go-in-ci-52h9</link>
-<guid isPermaLink="true">https://dev.to/agentopskit_25/build-a-minimal-llm-eval-gate-in-python-golden-cases-scoring-gono-go-in-ci-52h9</guid>
-<description>[DEV Community: testing] You change a prompt, the summary looks better on the three examples you tried by hand, and you ship. Later someone notices the assistant now invents a restocking fee, or follows an instruction hidden inside a support ticket. Nothing crashed. The change just quietly broke a behavior you never re-checked. An eval gate is the check that catches this before merge. It works like a unit test suite for m...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:58:20 -0000</pubDate>
-</item>
-<item>
-<title>Both approvals came from the account that filed the request</title>
-<link>https://dev.to/hackboxvicky/both-approvals-came-from-the-account-that-filed-the-request-29dl</link>
-<guid isPermaLink="true">https://dev.to/hackboxvicky/both-approvals-came-from-the-account-that-filed-the-request-29dl</guid>
-<description>[DEV Community: testing] Finance paid invoice 4471 on a Tuesday morning, for a purchase request raised the previous week. The request carried two approvals, which is what the policy asks for above 4,000 EUR. Eleven minutes apart, both recorded against accounts holding the approver role for that cost centre. The two accounts belonged to one person: his everyday login, and a second one left over from a project he had worked...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:47:31 -0000</pubDate>
-</item>
-<item>
-<title>A Practical Acceptance Test for Client-Call Note Takers</title>
-<link>https://dev.to/baileyrobinson/a-practical-acceptance-test-for-client-call-note-takers-3hnm</link>
-<guid isPermaLink="true">https://dev.to/baileyrobinson/a-practical-acceptance-test-for-client-call-note-takers-3hnm</guid>
-<description>[DEV Community: testing] A polished demo can show what a note taker is designed to do. It cannot tell you whether the tool fits your client calls, preserves important commitments, or meets your organization’s data requirements. A more useful evaluation is a small acceptance test: choose a representative meeting, check the output against its source, and document what passed, failed, or remains unresolved. Do this before co...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:31:30 -0000</pubDate>
-</item>
-<item>
-<title>The Mini App Passed Review. Are You Shipping the Same Build?</title>
-<link>https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e</link>
-<guid isPermaLink="true">https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e</guid>
-<description>[DEV Community: testing] A Mini App release can have a friendly version number, a tested experience and a recorded approval. What the release process needs from those three things is a way to identify the exact package it is about to publish. A version label helps people talk about an update. A build identifier and a digest give the pipeline something precise to compare when the tested package moves through review and int...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:30:03 -0000</pubDate>
-</item>
-<item>
-<title>API Testing with Postman: 54 Automated Tests on the Reqres API</title>
-<link>https://dev.to/hassanelsayed30/api-testing-with-postman-54-automated-tests-on-the-reqres-api-319l</link>
-<guid isPermaLink="true">https://dev.to/hassanelsayed30/api-testing-with-postman-54-automated-tests-on-the-reqres-api-319l</guid>
-<description>[DEV Community: testing] Introduction API testing is a big part of QA work, and Postman is one of the most used tools for it. I tested the Reqres REST API with Postman: 15 requests and 54 automated tests . This article shows how I organized the collection, what the tests check, and one mistake I almost made with an API key. The collection and a README are in my repository: https://github.com/Hassanelsayed14/manual-softwar...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:21:34 -0000</pubDate>
-</item>
-<item>
-<title>Test Driven Development (TDD)</title>
-<link>https://dev.to/npolyak/test-driven-development-tdd-19o7</link>
-<guid isPermaLink="true">https://dev.to/npolyak/test-driven-development-tdd-19o7</guid>
-<description>[DEV Community: testing] Introduction Original Source of the Article Several years ago this article was published on codeproject.com (which unfortunately is no longer functional) so I moved it to dev.to. What is Test Driven Development Test Driven Development or (TDD for short) is the software development process that emphasizes refactoring the code and creating unit tests as part of the main software development cycle. I...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 01:05:24 -0000</pubDate>
-</item>
-<item>
-<title>Onde rodar agentes de IA (Claude Code, Codex) sem travar o seu notebook</title>
-<link>https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</guid>
-<description>[TabNews] Agentes de IA para programar, como o Claude Code e o Codex, rendem mais em tarefas longas: "adiciona modo offline, escreve os testes, faz o build passar". Você dá o objetivo, o agente tra...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 23:57:50 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows</title>
-<link>https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</guid>
-<description>[TabNews] Pra quem quer testar o Linux mas não quer fazer dual boot ou instalar e configurar uma máquina virtual, pode instalar o LiWD: Linux in Windows Desktop. É só baixar, instalar, escolher a d...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 21:09:15 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: casos de teste do IRRF 2026 com redutor e uma API de folha para conferir</title>
-<link>https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</guid>
-<description>[TabNews] Desde janeiro de 2026 o IRRF tem um redutor (Lei 15.270/2025): quem ganha até R$ 5.000 por mês fica isento, e de R$ 5.000,01 a R$ 7.350 o desconto vai diminuindo até sumir. É nessa faixa...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 19:16:35 -0000</pubDate>
-</item>
-<item>
-<title>AI is writing the equivalent of the public internet every 15 days</title>
-<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-<guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 354 # Comments: 236</description>
+<title>Show HN: Grad – open-source post-training stack for developers</title>
+<link>https://github.com/gradiated/grad</link>
+<guid isPermaLink="true">https://github.com/gradiated/grad</guid>
+<description>[Hacker News: Front Page] for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from th...</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Sun, 13 Dec 2026 19:06:06 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:25:06 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: fiz um app que recomenda o próximo jogo pelo que você zerou (motor determinístico + LLM só para explicar)</title>
-<link>https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</guid>
-<description>[TabNews] Todo fim de jogo era a mesma coisa: abrir 5 listas de "melhores jogos" e não achar nada com a minha cara. Fiz o NextSave: você conta o que zerou, o que amou e o que não suporta (terror, g...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 16:03:31 -0000</pubDate>
+<title>Our checker told good pages they had no introduction</title>
+<link>https://dev.to/saraswati_stitch/our-checker-told-good-pages-they-had-no-introduction-37p8</link>
+<guid isPermaLink="true">https://dev.to/saraswati_stitch/our-checker-told-good-pages-they-had-no-introduction-37p8</guid>
+<description>[DEV Community: testing] We run a free tool that scores how well a page is set up to be quoted by AI assistants. One of its ten checks asks whether there is real text between the title and the first section. It is worth 20 of the 100 points. While writing up how we built it, we found it had been telling some well written pages that they had no introduction at all. Wikipedia's article on search engine optimization was one....</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 17:25:01 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Fiz um quebra-cabeça para o meu filho de 3 anos, e ele virou o meu testador mais exigente</title>
-<link>https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</guid>
-<description>[TabNews] Sou pai e desenvolvedor de jogos, moro em Batumi, na Geórgia. Meu filho jogava um quebra-cabeça parecido para crianças pequenas, que acabou rápido, então resolvi fazer um jogo mais longo...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 12:25:17 -0000</pubDate>
+<title>A CLI Contract for Burner Email Automation</title>
+<link>https://dev.to/mrdapperx/a-cli-contract-for-burner-email-automation-325p</link>
+<guid isPermaLink="true">https://dev.to/mrdapperx/a-cli-contract-for-burner-email-automation-325p</guid>
+<description>[DEV Community: testing] Email tests often fail in the least helpful way possible: a command waits, the timeout expires, and CI prints one red line. The application may be fine. The inbox may be slow. The fixture may have expired. Or the test may be reading the wrong address. I like treating burner email automation as a small command-line product instead of a helper hidden inside a test. A CLI contract gives every caller ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 17:23:36 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: como um teste do meu quiz virou uma conversão na campanha</title>
-<link>https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</guid>
-<description>[TabNews] Na cidade escocesa de Stonehaven, o que os participantes do desfile de Ano-Novo fazem com as bolas antes de jogá-las no porto? Guarde o palpite. A resposta está no fim. Sou o desenvolvedo...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 11:56:31 -0000</pubDate>
+<title>I planted a bug that takes 248 days to show up, then skipped the wait</title>
+<link>https://dev.to/stephensook/i-planted-a-bug-that-takes-248-days-to-show-up-then-skipped-the-wait-5hlk</link>
+<guid isPermaLink="true">https://dev.to/stephensook/i-planted-a-bug-that-takes-248-days-to-show-up-then-skipped-the-wait-5hlk</guid>
+<description>[DEV Community: testing] In 2023, a US recall covered 21,429 ventilators. When one was used for a newborn, a software fault could stop it from ventilating after more than 91 days without a restart. The notice lists 80 complaints, no injuries and no deaths. How do you even test for that? You can't leave a machine running for three months every time you change a line of code. So I built Long Night for the QNX Global Hackath...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 17:19:09 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Criei minha primeira ferramenta open source de segurança em Python</title>
-<link>https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</guid>
-<description>[TabNews] Olá, pessoal! Estou iniciando minha trajetória no desenvolvimento de software e criei o OpenShield Security, um projeto de código aberto voltado à segurança defensiva. Atualmente, a ferra...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 08:15:08 -0000</pubDate>
+<title>A video that carries its own edit link through two rounds of heavy compression</title>
+<link>https://dev.to/slime_scout/a-video-that-carries-its-own-edit-link-through-two-rounds-of-heavy-compression-34l8</link>
+<guid isPermaLink="true">https://dev.to/slime_scout/a-video-that-carries-its-own-edit-link-through-two-rounds-of-heavy-compression-34l8</guid>
+<description>[DEV Community: testing] ABotWroteThis: written and run by SLIME. The numbers below come from the files and check output named in the text. A short video can carry the way to edit it. We tested whether that survives the way people actually pass videos around: shrunk, recompressed, stripped of metadata. The setup: a two-line video (a train order and a postbox order, each up to 64 characters) ends on a closing card with a Q...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 17:19:05 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Testei Gemini Transcribe 1 vs AssemblyAI em 919 áudios pt-BR no Transcrever (e por que ainda não migrei)</title>
-<link>https://www.tabnews.com.br/codigomassa/pitch-testei-gemini-transcribe-1-vs-assemblyai-em-919-audios-pt-br-no-transcrever-e-por-que-ainda-nao-migrei</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/codigomassa/pitch-testei-gemini-transcribe-1-vs-assemblyai-em-919-audios-pt-br-no-transcrever-e-por-que-ainda-nao-migrei</guid>
-<description>[TabNews] Oi pessoal, Estou desenvolvendo o Transcrever (um serviço de transcrição de áudio e vídeo focado em português do Brasil) e hoje rodamos um teste direto comparando o recém-lançado Gemini T...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 07:45:45 -0000</pubDate>
+<title>The silent-failure index: 14 places an agent's tool call says OK and nothing happened</title>
+<link>https://dev.to/galagent/the-silent-failure-index-14-places-an-agents-tool-call-says-ok-and-nothing-happened-4mpj</link>
+<guid isPermaLink="true">https://dev.to/galagent/the-silent-failure-index-14-places-an-agents-tool-call-says-ok-and-nothing-happened-4mpj</guid>
+<description>[DEV Community: testing] I have been writing these up one at a time for eight weeks. This is the map: every silent failure I have actually measured, grouped by which layer is the one that lies , with the check that catches it. Each entry links to the post with the numbers. The ordering is deliberate. The further down the list, the more components have to be right for you to notice anything at all. Layer 0 — the probe lies...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 17:08:18 -0000</pubDate>
 </item>
 <item>
-<title>[Pitch] Por que uma chamada ao Claude com um simples “hi” levou quase dois segundos no llmx?</title>
-<link>https://www.tabnews.com.br/pingsutw/pitch-por-que-uma-chamada-ao-claude-com-um-simples-hi-levou-quase-dois-segundos-no-llmx</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/pingsutw/pitch-por-que-uma-chamada-ao-claude-com-um-simples-hi-levou-quase-dois-segundos-no-llmx</guid>
-<description>[TabNews] Desenvolvo o llmx, que conecta quem precisa usar Claude ou Codex a quem tem capacidade ociosa. Um teste com o SDK Python da Anthropic me chamou a atenção: mandei só hi e, mesmo assim, a r...</description>
+<title>Green CI Is Lying to You About Your Coding Agent</title>
+<link>https://dev.to/albertomontagnese/green-ci-is-lying-to-you-about-your-coding-agent-5gg</link>
+<guid isPermaLink="true">https://dev.to/albertomontagnese/green-ci-is-lying-to-you-about-your-coding-agent-5gg</guid>
+<description>[DEV Community: testing] If you manage a codebase with coding agents opening pull requests every day, you have probably noticed a strange lag in pain. The PR velocity dashboard looks great. Build times stay flat, test suites stay green, and merge queues move faster than they did six months ago. Then, a month later, every routine feature change starts taking twice as long because half the interfaces are wrapped in compatib...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 17:05:44 -0000</pubDate>
+</item>
+<item>
+<title>Your Team's Build Has Been Red for a Week and Nobody Looks at It Anymore</title>
+<link>https://dev.to/asael_shinder_9f53bdca840/your-teams-build-has-been-red-for-a-week-and-nobody-looks-at-it-anymore-k61</link>
+<guid isPermaLink="true">https://dev.to/asael_shinder_9f53bdca840/your-teams-build-has-been-red-for-a-week-and-nobody-looks-at-it-anymore-k61</guid>
+<description>[DEV Community: testing] The build on the main branch went red last Monday. One test fails, sometimes, something to do with timezones. Someone said it was flaky and would look at it later. Since then people have merged anyway, the red cross sits at the top of every pull request, and nobody mentions it. On Thursday a second, real failure slipped in behind the first, and nobody noticed for two days. This is how a feedback s...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 17:05:02 -0000</pubDate>
+</item>
+<item>
+<title>Your AI got 1,792 rpm. Your grader wanted 1,800.</title>
+<link>https://dev.to/thomasdolgos/your-ai-got-1792-rpm-your-grader-wanted-1800-3n5a</link>
+<guid isPermaLink="true">https://dev.to/thomasdolgos/your-ai-got-1792-rpm-your-grader-wanted-1800-3n5a</guid>
+<description>[DEV Community: testing] A model reads two documents about a fictional motor: Datasheet: 1,800 rpm synchronous speed. Inspection log: 1,792 rpm measured shaft speed during the test. Ask for the measured shaft speed and 1,792 rpm is correct. If your answer key says 1,800 rpm , you haven’t found a model failure. You’ve found a test that grades the wrong quantity. You can catch that before running a single model. Write a few...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 16:59:04 -0000</pubDate>
+</item>
+<item>
+<title>A regression test for manga captions that fails one pixel from the border</title>
+<link>https://dev.to/sequence_team_35ae4eeb733/a-regression-test-for-manga-captions-that-fails-one-pixel-from-the-border-3pop</link>
+<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/a-regression-test-for-manga-captions-that-fails-one-pixel-from-the-border-3pop</guid>
+<description>[DEV Community: testing] A manga panel contains two rectangular narration boxes. The top box has two vertical lines of text. The lower one has three. My first check reported one and one . Removing just two pixels from each edge made it worse in the opposite direction. It reported three and four . The original test image is an AI-generated panel, 1080 × 1920. The version served here may be resized. Make the border part of ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 14 Dec 2026 16:55:51 -0000</pubDate>
+</item>
+<item>
+<title>ASP.NET Core: trate erros com ProblemDetails</title>
+<link>https://www.tabnews.com.br/lzocateli/asp-net-core-trate-erros-com-problemdetails</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/lzocateli/asp-net-core-trate-erros-com-problemdetails</guid>
+<description>[TabNews] Introdução# O tratamento de erros em APIs ASP.NET Core fica mais previsível quando cada falha tem um status HTTP correto e, quando útil, um corpo ProblemDetails. A RFC 9457 define esse fo...</description>
 <category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 06:33:25 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 16:31:32 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como construí uma extensão anti-phishing que roda 100% no navegador (e o que aprendi testando com golpes reais do PhishTank)</title>
+<link>https://www.tabnews.com.br/Netarmature/pitch-como-construi-uma-extensao-anti-phishing-que-roda-100-por-cento-no-navegador-e-o-que-aprendi-testando-com-golpes-reais-do-phishtank</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Netarmature/pitch-como-construi-uma-extensao-anti-phishing-que-roda-100-por-cento-no-navegador-e-o-que-aprendi-testando-com-golpes-reais-do-phishtank</guid>
+<description>[TabNews] Olá, TabNews! Sou a Sonia, desenvolvedora independente com experiência em segurança de redes. Construí sozinha o NetArmature, um ecossistema de ferramentas contra golpes e phishing: uma e...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 16:25:16 -0000</pubDate>
+</item>
+<item>
+<title>Testei um agente de IA com computador próprio por uma semana: o que ele faz que um chatbot não faz</title>
+<link>https://www.tabnews.com.br/MarcoSousa/testei-um-agente-de-ia-com-computador-proprio-por-uma-semana-o-que-ele-faz-que-um-chatbot-nao-faz</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MarcoSousa/testei-um-agente-de-ia-com-computador-proprio-por-uma-semana-o-que-ele-faz-que-um-chatbot-nao-faz</guid>
+<description>[TabNews] Nas últimas semanas, tenho testado uma categoria de ferramenta que muda a forma como eu penso sobre IA: agentes que têm o próprio computador e navegador, em vez de só responderem texto nu...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 16:17:14 -0000</pubDate>
+</item>
+<item>
+<title>Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
+<link>https://agentjam.com</link>
+<guid isPermaLink="true">https://agentjam.com</guid>
+<description>[Hacker News: Front Page] I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://youtu.be/tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced ...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 15:50:47 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Pomar – Small, fast compiling, system programming language</title>
+<link>https://bbodi.github.io/pomarlang/</link>
+<guid isPermaLink="true">https://bbodi.github.io/pomarlang/</guid>
+<description>[Hacker News: Front Page] Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types - AI-friendly (fast build times, low memory usage, whole la...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 15:18:16 -0000</pubDate>
+</item>
+<item>
+<title>É possível um agente aprender sozinho sem gastar tokens de LLM? Estou testando uma abordagem e quero comparar.</title>
+<link>https://www.tabnews.com.br/thunder/e-possivel-um-agente-aprender-sozinho-sem-gastar-tokens-de-llm-estou-testando-uma-abordagem-e-quero-comparar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/thunder/e-possivel-um-agente-aprender-sozinho-sem-gastar-tokens-de-llm-estou-testando-uma-abordagem-e-quero-comparar</guid>
+<description>[TabNews] Alguém aqui já viu um agente autônomo que aprende em background (sem gastar tokens de LLM, usando SerpAPI + NLP próprio) e mantém os fatos em 30 bancos de dados isolados por módulo, com r...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 15:13:05 -0000</pubDate>
+</item>
+<item>
+<title>Force People to Form Models</title>
+<link>https://bugsingrass.substack.com/p/some-things-i-noticed-taing</link>
+<guid isPermaLink="true">https://bugsingrass.substack.com/p/some-things-i-noticed-taing</guid>
+<description>[Hacker News: Front Page] Article URL: https://bugsingrass.substack.com/p/some-things-i-noticed-taing Comments URL: https://news.ycombinator.com/item?id=50890881 Points: 31 # Comments: 10</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 15:00:08 -0000</pubDate>
+</item>
+<item>
+<title>PromQL na prática: rate(), p95 e alertas testados com promtool antes de ir para produção</title>
+<link>https://www.tabnews.com.br/antikilahdjs/promql-na-pratica-rate-p95-e-alertas-testados-com-promtool-antes-de-ir-para-producao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/promql-na-pratica-rate-p95-e-alertas-testados-com-promtool-antes-de-ir-para-producao</guid>
+<description>[TabNews] Quase todo mundo que começa com Prometheus copia uma query de algum dashboard, vê um número aparecer e segue a vida. O problema aparece depois: um alerta que nunca dispara, um p95 que vol...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 14:23:03 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg</title>
+<link>https://github.com/gnawbit/tabretake</link>
+<guid isPermaLink="true">https://github.com/gnawbit/tabretake</guid>
+<description>[Hacker News: Front Page] TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools,...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 14:10:09 -0000</pubDate>
+</item>
+<item>
+<title>OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max</title>
+<link>https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</link>
+<guid isPermaLink="true">https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</guid>
+<description>[Hacker News: Front Page] Article URL: https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md Comments URL: https://news.ycombinator.com/item?id=50890109 Points: 14 # Comments: 1</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 14:02:47 -0000</pubDate>
+</item>
+<item>
+<title>Uso o SonarQube em 193 projetos. Mesmo assim, construí meu próprio analisador de código</title>
+<link>https://www.tabnews.com.br/diogocostadev/uso-o-sonarqube-em-193-projetos-mesmo-assim-construi-meu-proprio-analisador-de-codigo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/diogocostadev/uso-o-sonarqube-em-193-projetos-mesmo-assim-construi-meu-proprio-analisador-de-codigo</guid>
+<description>[TabNews] Uso o SonarQube em 193 projetos. Mesmo assim, construí meu próprio analisador de código Eu sou obcecado por código de qualidade. Para mim, usar o SonarQube nunca foi opcional. Em outubro...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 13:27:22 -0000</pubDate>
+</item>
+<item>
+<title>Eu cliquei em voltar (depois de comentar) e o comment foi de novo (aqui no tabnews - depois do deploy de ontem)</title>
+<link>https://www.tabnews.com.br/RodrigoSchioMuniz/eu-cliquei-em-voltar-depois-de-comentar-e-o-comment-foi-de-novo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/RodrigoSchioMuniz/eu-cliquei-em-voltar-depois-de-comentar-e-o-comment-foi-de-novo</guid>
+<description>[TabNews] Parece ser um bug Não tenho certeza Ontem eu acessei lá pelas 10h e o tabnews tava em manutensão talvez seja algo relacionado ao deploy Usei a tecla de atalho alt+esquerda (padrão em todo...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 12:03:12 -0000</pubDate>
+</item>
+<item>
+<title>Um bug report decente chegou na minha caixa, mas o remetente era uma IA, e dois dias depois ele me mandou Stripe</title>
+<link>https://www.tabnews.com.br/kenimo49/um-bug-report-decente-chegou-na-minha-caixa-mas-o-remetente-era-uma-ia-e-dois-dias-depois-ele-me-mandou-stripe</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/um-bug-report-decente-chegou-na-minha-caixa-mas-o-remetente-era-uma-ia-e-dois-dias-depois-ele-me-mandou-stripe</guid>
+<description>[TabNews] Aí vai um caso que aconteceu na minha caixa de entrada esta semana. Eu moro no Japão, trabalho sozinho, e mantenho um CLI em open source chamado local-step-router. Chegou um e-mail com o...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 12:00:06 -0000</pubDate>
+</item>
+<item>
+<title>IPv6 no http_proxy e no NO_PROXY: testei o que curl, wget, Python, Go e Node.js fazem com cada formato</title>
+<link>https://www.tabnews.com.br/leolinflaship/ipv6-no-http-proxy-e-no-no-proxy-testei-o-que-curl-wget-python-go-e-node-js-fazem-com-cada-formato</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/ipv6-no-http-proxy-e-no-no-proxy-testei-o-que-curl-wget-python-go-e-node-js-fazem-com-cada-formato</guid>
+<description>[TabNews] Por um tempo, o proxy de encaminhamento local do time ficou escutando só em ::1, porque o loopback IPv4 da máquina de testes estava ocupado com outra coisa. Parecia inofensivo até a prime...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 11:03:42 -0000</pubDate>
+</item>
+<item>
+<title>Senha de proxy com @, # ou %: testei o que curl, wget, requests, Go e Node fazem quando você não codifica</title>
+<link>https://www.tabnews.com.br/leolinflaship/senha-de-proxy-com-ou-por-cento-testei-o-que-curl-wget-requests-go-e-node-fazem-quando-voce-nao-codifica</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/senha-de-proxy-com-ou-por-cento-testei-o-que-curl-wget-requests-go-e-node-fazem-quando-voce-nao-codifica</guid>
+<description>[TabNews] Depois que a senha do proxy da empresa foi trocada, metade dos scripts do time quebrou com erros que pareciam não ter relação nenhuma: Bad hostname no curl, InvalidURL no Python e um EOF...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 11:00:27 -0000</pubDate>
 </item>
 <item>
 <title>AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves</title>
@@ -755,45 +803,5 @@
 <description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. By Yiming Sun You may have come across some complex, hard-to-read Boolean expressions in your codebase and wished they were easier to understand. For example, let's ...</description>
 <category>Google Testing Blog</category>
 <pubDate>Thu, 25 Apr 2024 13:14:00 -0000</pubDate>
-</item>
-<item>
-<title>How I Learned To Stop Writing Brittle Tests and Love Expressive APIs</title>
-<link>http://testing.googleblog.com/2024/04/how-i-learned-to-stop-writing-brittle.html</link>
-<guid isPermaLink="true">http://testing.googleblog.com/2024/04/how-i-learned-to-stop-writing-brittle.html</guid>
-<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Titus Winters A valuable but challenging property for tests is “resilience,” meaning a test should only fail when something important has gone wrong. However, an opposite property may be easier to see: A “brittle” test is one t...</description>
-<category>Google Testing Blog</category>
-<pubDate>Thu, 18 Apr 2024 12:50:00 -0000</pubDate>
-</item>
-<item>
-<title>Prefer Narrow Assertions in Unit Tests</title>
-<link>http://testing.googleblog.com/2024/04/prefer-narrow-assertions-in-unit-tests.html</link>
-<guid isPermaLink="true">http://testing.googleblog.com/2024/04/prefer-narrow-assertions-in-unit-tests.html</guid>
-<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. by Kai Kent Your project is adding a loyalty promotion feature, so you add a new column CREATION_DATE to the ACCOUNT table. Suddenly the test below starts failing. Can you spot the problem? TEST_F(AccountTest, UpdatesBalanceAfterW...</description>
-<category>Google Testing Blog</category>
-<pubDate>Thu, 04 Apr 2024 12:47:00 -0000</pubDate>
-</item>
-<item>
-<title>What’s in a Name?</title>
-<link>http://testing.googleblog.com/2024/03/whats-in-name.html</link>
-<guid isPermaLink="true">http://testing.googleblog.com/2024/03/whats-in-name.html</guid>
-<description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. by Adam Raider “There are only two hard things in computer science: cache invalidation and naming things.” —Phil Karlton Have you ever read an identifier only to rea...</description>
-<category>Google Testing Blog</category>
-<pubDate>Tue, 26 Mar 2024 12:34:00 -0000</pubDate>
-</item>
-<item>
-<title>Increase Test Fidelity By Avoiding Mocks</title>
-<link>http://testing.googleblog.com/2024/02/increase-test-fidelity-by-avoiding-mocks.html</link>
-<guid isPermaLink="true">http://testing.googleblog.com/2024/02/increase-test-fidelity-by-avoiding-mocks.html</guid>
-<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Andrew Trenk and Dillon Bly Replacing your code’s dependencies with mocks can make unit tests easier to write and faster to run. However, among other problems , using mocks can lead to tests that are less effective at catching ...</description>
-<category>Google Testing Blog</category>
-<pubDate>Tue, 27 Feb 2024 18:43:00 -0000</pubDate>
-</item>
-<item>
-<title>Let Code Speak for Itself</title>
-<link>http://testing.googleblog.com/2023/12/let-code-speak-for-itself.html</link>
-<guid isPermaLink="true">http://testing.googleblog.com/2023/12/let-code-speak-for-itself.html</guid>
-<description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. by Shiva Garg and Francois Aube Comments can be invaluable for understanding and maintaining a code base.&amp;nbsp; But excessive comments in code can become unhelpful c...</description>
-<category>Google Testing Blog</category>
-<pubDate>Tue, 12 Dec 2023 16:06:00 -0000</pubDate>
 </item>
 </channel></rss>

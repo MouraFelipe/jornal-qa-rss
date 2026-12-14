@@ -3,86 +3,134 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 13 Dec 2026 23:57:50 -0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:25:06 -0000</lastBuildDate>
 <item>
-<title>Onde rodar agentes de IA (Claude Code, Codex) sem travar o seu notebook</title>
-<link>https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook</guid>
-<description>[TabNews] Agentes de IA para programar, como o Claude Code e o Codex, rendem mais em tarefas longas: "adiciona modo offline, escreve os testes, faz o build passar". Você dá o objetivo, o agente tra...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 23:57:50 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows</title>
-<link>https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows</guid>
-<description>[TabNews] Pra quem quer testar o Linux mas não quer fazer dual boot ou instalar e configurar uma máquina virtual, pode instalar o LiWD: Linux in Windows Desktop. É só baixar, instalar, escolher a d...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 21:09:15 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: casos de teste do IRRF 2026 com redutor e uma API de folha para conferir</title>
-<link>https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/ThiagoAnselmo/pitch-casos-de-teste-do-irrf-2026-com-redutor-e-uma-api-de-folha-para-conferir</guid>
-<description>[TabNews] Desde janeiro de 2026 o IRRF tem um redutor (Lei 15.270/2025): quem ganha até R$ 5.000 por mês fica isento, e de R$ 5.000,01 a R$ 7.350 o desconto vai diminuindo até sumir. É nessa faixa...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 19:16:35 -0000</pubDate>
-</item>
-<item>
-<title>AI is writing the equivalent of the public internet every 15 days</title>
-<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-<guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 354 # Comments: 236</description>
+<title>Show HN: Grad – open-source post-training stack for developers</title>
+<link>https://github.com/gradiated/grad</link>
+<guid isPermaLink="true">https://github.com/gradiated/grad</guid>
+<description>[Hacker News: Front Page] for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from th...</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Sun, 13 Dec 2026 19:06:06 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 17:25:06 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: fiz um app que recomenda o próximo jogo pelo que você zerou (motor determinístico + LLM só para explicar)</title>
-<link>https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nextsave/pitch-fiz-um-app-que-recomenda-o-proximo-jogo-pelo-que-voce-zerou-motor-deterministico-llm-so-para-explicar</guid>
-<description>[TabNews] Todo fim de jogo era a mesma coisa: abrir 5 listas de "melhores jogos" e não achar nada com a minha cara. Fiz o NextSave: você conta o que zerou, o que amou e o que não suporta (terror, g...</description>
+<title>ASP.NET Core: trate erros com ProblemDetails</title>
+<link>https://www.tabnews.com.br/lzocateli/asp-net-core-trate-erros-com-problemdetails</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/lzocateli/asp-net-core-trate-erros-com-problemdetails</guid>
+<description>[TabNews] Introdução# O tratamento de erros em APIs ASP.NET Core fica mais previsível quando cada falha tem um status HTTP correto e, quando útil, um corpo ProblemDetails. A RFC 9457 define esse fo...</description>
 <category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 16:03:31 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 16:31:32 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Fiz um quebra-cabeça para o meu filho de 3 anos, e ele virou o meu testador mais exigente</title>
-<link>https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Femidko/pitch-fiz-um-quebra-cabeca-para-o-meu-filho-de-3-anos-e-ele-virou-o-meu-testador-mais-exigente</guid>
-<description>[TabNews] Sou pai e desenvolvedor de jogos, moro em Batumi, na Geórgia. Meu filho jogava um quebra-cabeça parecido para crianças pequenas, que acabou rápido, então resolvi fazer um jogo mais longo...</description>
+<title>Pitch: como construí uma extensão anti-phishing que roda 100% no navegador (e o que aprendi testando com golpes reais do PhishTank)</title>
+<link>https://www.tabnews.com.br/Netarmature/pitch-como-construi-uma-extensao-anti-phishing-que-roda-100-por-cento-no-navegador-e-o-que-aprendi-testando-com-golpes-reais-do-phishtank</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Netarmature/pitch-como-construi-uma-extensao-anti-phishing-que-roda-100-por-cento-no-navegador-e-o-que-aprendi-testando-com-golpes-reais-do-phishtank</guid>
+<description>[TabNews] Olá, TabNews! Sou a Sonia, desenvolvedora independente com experiência em segurança de redes. Construí sozinha o NetArmature, um ecossistema de ferramentas contra golpes e phishing: uma e...</description>
 <category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 12:25:17 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 16:25:16 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: como um teste do meu quiz virou uma conversão na campanha</title>
-<link>https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/BrainPitstop/pitch-como-um-teste-do-meu-quiz-virou-uma-conversao-na-campanha</guid>
-<description>[TabNews] Na cidade escocesa de Stonehaven, o que os participantes do desfile de Ano-Novo fazem com as bolas antes de jogá-las no porto? Guarde o palpite. A resposta está no fim. Sou o desenvolvedo...</description>
+<title>Testei um agente de IA com computador próprio por uma semana: o que ele faz que um chatbot não faz</title>
+<link>https://www.tabnews.com.br/MarcoSousa/testei-um-agente-de-ia-com-computador-proprio-por-uma-semana-o-que-ele-faz-que-um-chatbot-nao-faz</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MarcoSousa/testei-um-agente-de-ia-com-computador-proprio-por-uma-semana-o-que-ele-faz-que-um-chatbot-nao-faz</guid>
+<description>[TabNews] Nas últimas semanas, tenho testado uma categoria de ferramenta que muda a forma como eu penso sobre IA: agentes que têm o próprio computador e navegador, em vez de só responderem texto nu...</description>
 <category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 11:56:31 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 16:17:14 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Criei minha primeira ferramenta open source de segurança em Python</title>
-<link>https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/joaonovaes/criei-minha-primeira-ferramenta-open-source-de-seguranca-em-python</guid>
-<description>[TabNews] Olá, pessoal! Estou iniciando minha trajetória no desenvolvimento de software e criei o OpenShield Security, um projeto de código aberto voltado à segurança defensiva. Atualmente, a ferra...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 08:15:08 -0000</pubDate>
+<title>Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
+<link>https://agentjam.com</link>
+<guid isPermaLink="true">https://agentjam.com</guid>
+<description>[Hacker News: Front Page] I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://youtu.be/tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced ...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 15:50:47 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Testei Gemini Transcribe 1 vs AssemblyAI em 919 áudios pt-BR no Transcrever (e por que ainda não migrei)</title>
-<link>https://www.tabnews.com.br/codigomassa/pitch-testei-gemini-transcribe-1-vs-assemblyai-em-919-audios-pt-br-no-transcrever-e-por-que-ainda-nao-migrei</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/codigomassa/pitch-testei-gemini-transcribe-1-vs-assemblyai-em-919-audios-pt-br-no-transcrever-e-por-que-ainda-nao-migrei</guid>
-<description>[TabNews] Oi pessoal, Estou desenvolvendo o Transcrever (um serviço de transcrição de áudio e vídeo focado em português do Brasil) e hoje rodamos um teste direto comparando o recém-lançado Gemini T...</description>
-<category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 07:45:45 -0000</pubDate>
+<title>Show HN: Pomar – Small, fast compiling, system programming language</title>
+<link>https://bbodi.github.io/pomarlang/</link>
+<guid isPermaLink="true">https://bbodi.github.io/pomarlang/</guid>
+<description>[Hacker News: Front Page] Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types - AI-friendly (fast build times, low memory usage, whole la...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 15:18:16 -0000</pubDate>
 </item>
 <item>
-<title>[Pitch] Por que uma chamada ao Claude com um simples “hi” levou quase dois segundos no llmx?</title>
-<link>https://www.tabnews.com.br/pingsutw/pitch-por-que-uma-chamada-ao-claude-com-um-simples-hi-levou-quase-dois-segundos-no-llmx</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/pingsutw/pitch-por-que-uma-chamada-ao-claude-com-um-simples-hi-levou-quase-dois-segundos-no-llmx</guid>
-<description>[TabNews] Desenvolvo o llmx, que conecta quem precisa usar Claude ou Codex a quem tem capacidade ociosa. Um teste com o SDK Python da Anthropic me chamou a atenção: mandei só hi e, mesmo assim, a r...</description>
+<title>É possível um agente aprender sozinho sem gastar tokens de LLM? Estou testando uma abordagem e quero comparar.</title>
+<link>https://www.tabnews.com.br/thunder/e-possivel-um-agente-aprender-sozinho-sem-gastar-tokens-de-llm-estou-testando-uma-abordagem-e-quero-comparar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/thunder/e-possivel-um-agente-aprender-sozinho-sem-gastar-tokens-de-llm-estou-testando-uma-abordagem-e-quero-comparar</guid>
+<description>[TabNews] Alguém aqui já viu um agente autônomo que aprende em background (sem gastar tokens de LLM, usando SerpAPI + NLP próprio) e mantém os fatos em 30 bancos de dados isolados por módulo, com r...</description>
 <category>TabNews</category>
-<pubDate>Sun, 13 Dec 2026 06:33:25 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 15:13:05 -0000</pubDate>
+</item>
+<item>
+<title>Force People to Form Models</title>
+<link>https://bugsingrass.substack.com/p/some-things-i-noticed-taing</link>
+<guid isPermaLink="true">https://bugsingrass.substack.com/p/some-things-i-noticed-taing</guid>
+<description>[Hacker News: Front Page] Article URL: https://bugsingrass.substack.com/p/some-things-i-noticed-taing Comments URL: https://news.ycombinator.com/item?id=50890881 Points: 31 # Comments: 10</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 15:00:08 -0000</pubDate>
+</item>
+<item>
+<title>PromQL na prática: rate(), p95 e alertas testados com promtool antes de ir para produção</title>
+<link>https://www.tabnews.com.br/antikilahdjs/promql-na-pratica-rate-p95-e-alertas-testados-com-promtool-antes-de-ir-para-producao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/promql-na-pratica-rate-p95-e-alertas-testados-com-promtool-antes-de-ir-para-producao</guid>
+<description>[TabNews] Quase todo mundo que começa com Prometheus copia uma query de algum dashboard, vê um número aparecer e segue a vida. O problema aparece depois: um alerta que nunca dispara, um p95 que vol...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 14:23:03 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg</title>
+<link>https://github.com/gnawbit/tabretake</link>
+<guid isPermaLink="true">https://github.com/gnawbit/tabretake</guid>
+<description>[Hacker News: Front Page] TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools,...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 14:10:09 -0000</pubDate>
+</item>
+<item>
+<title>OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max</title>
+<link>https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</link>
+<guid isPermaLink="true">https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</guid>
+<description>[Hacker News: Front Page] Article URL: https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md Comments URL: https://news.ycombinator.com/item?id=50890109 Points: 14 # Comments: 1</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 14 Dec 2026 14:02:47 -0000</pubDate>
+</item>
+<item>
+<title>Uso o SonarQube em 193 projetos. Mesmo assim, construí meu próprio analisador de código</title>
+<link>https://www.tabnews.com.br/diogocostadev/uso-o-sonarqube-em-193-projetos-mesmo-assim-construi-meu-proprio-analisador-de-codigo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/diogocostadev/uso-o-sonarqube-em-193-projetos-mesmo-assim-construi-meu-proprio-analisador-de-codigo</guid>
+<description>[TabNews] Uso o SonarQube em 193 projetos. Mesmo assim, construí meu próprio analisador de código Eu sou obcecado por código de qualidade. Para mim, usar o SonarQube nunca foi opcional. Em outubro...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 13:27:22 -0000</pubDate>
+</item>
+<item>
+<title>Eu cliquei em voltar (depois de comentar) e o comment foi de novo (aqui no tabnews - depois do deploy de ontem)</title>
+<link>https://www.tabnews.com.br/RodrigoSchioMuniz/eu-cliquei-em-voltar-depois-de-comentar-e-o-comment-foi-de-novo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/RodrigoSchioMuniz/eu-cliquei-em-voltar-depois-de-comentar-e-o-comment-foi-de-novo</guid>
+<description>[TabNews] Parece ser um bug Não tenho certeza Ontem eu acessei lá pelas 10h e o tabnews tava em manutensão talvez seja algo relacionado ao deploy Usei a tecla de atalho alt+esquerda (padrão em todo...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 12:03:12 -0000</pubDate>
+</item>
+<item>
+<title>Um bug report decente chegou na minha caixa, mas o remetente era uma IA, e dois dias depois ele me mandou Stripe</title>
+<link>https://www.tabnews.com.br/kenimo49/um-bug-report-decente-chegou-na-minha-caixa-mas-o-remetente-era-uma-ia-e-dois-dias-depois-ele-me-mandou-stripe</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/um-bug-report-decente-chegou-na-minha-caixa-mas-o-remetente-era-uma-ia-e-dois-dias-depois-ele-me-mandou-stripe</guid>
+<description>[TabNews] Aí vai um caso que aconteceu na minha caixa de entrada esta semana. Eu moro no Japão, trabalho sozinho, e mantenho um CLI em open source chamado local-step-router. Chegou um e-mail com o...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 12:00:06 -0000</pubDate>
+</item>
+<item>
+<title>IPv6 no http_proxy e no NO_PROXY: testei o que curl, wget, Python, Go e Node.js fazem com cada formato</title>
+<link>https://www.tabnews.com.br/leolinflaship/ipv6-no-http-proxy-e-no-no-proxy-testei-o-que-curl-wget-python-go-e-node-js-fazem-com-cada-formato</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/ipv6-no-http-proxy-e-no-no-proxy-testei-o-que-curl-wget-python-go-e-node-js-fazem-com-cada-formato</guid>
+<description>[TabNews] Por um tempo, o proxy de encaminhamento local do time ficou escutando só em ::1, porque o loopback IPv4 da máquina de testes estava ocupado com outra coisa. Parecia inofensivo até a prime...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 11:03:42 -0000</pubDate>
+</item>
+<item>
+<title>Senha de proxy com @, # ou %: testei o que curl, wget, requests, Go e Node fazem quando você não codifica</title>
+<link>https://www.tabnews.com.br/leolinflaship/senha-de-proxy-com-ou-por-cento-testei-o-que-curl-wget-requests-go-e-node-fazem-quando-voce-nao-codifica</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/senha-de-proxy-com-ou-por-cento-testei-o-que-curl-wget-requests-go-e-node-fazem-quando-voce-nao-codifica</guid>
+<description>[TabNews] Depois que a senha do proxy da empresa foi trocada, metade dos scripts do time quebrou com erros que pareciam não ter relação nenhuma: Bad hostname no curl, InvalidURL no Python e um EOF...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 11:00:27 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
