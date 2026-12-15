@@ -3,134 +3,70 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 14 Dec 2026 17:25:06 -0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 05:52:53 -0000</lastBuildDate>
 <item>
-<title>Show HN: Grad – open-source post-training stack for developers</title>
-<link>https://github.com/gradiated/grad</link>
-<guid isPermaLink="true">https://github.com/gradiated/grad</guid>
-<description>[Hacker News: Front Page] for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from th...</description>
+<title>[Pitch] FlowChord — como abrimos nosso editor de aulas de música para testes sem cadastro</title>
+<link>https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro</guid>
+<description>[TabNews] Se você já tentou tirar uma música de ouvido, talvez conheça a cena. Você volta cinco segundos no vídeo, põe a mão no violão e, quando está pronto, o acorde que queria ver já passou. Hoje...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 05:52:53 -0000</pubDate>
+</item>
+<item>
+<title>Domínio com ponto no final (example.com.) atrás de proxy: o NO_PROXY ainda funciona? Testei curl, wget, requests, urllib, Go e Node.js</title>
+<link>https://www.tabnews.com.br/leolinflaship/dominio-com-ponto-no-final-example-com-atras-de-proxy-o-no-proxy-ainda-funciona-testei-curl-wget-requests-urllib-go-e-node-js</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/dominio-com-ponto-no-final-example-com-atras-de-proxy-o-no-proxy-ainda-funciona-testei-curl-wget-requests-urllib-go-e-node-js</guid>
+<description>[TabNews] Quem mexe com DNS sabe que example.com. (com o ponto no final) é o nome "absoluto", o FQDN de verdade. O resolvedor não acrescenta domínios de busca do /etc/resolv.conf a esse nome, e por...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 02:57:37 -0000</pubDate>
+</item>
+<item>
+<title>socks5:// ou socks5h://? Quem resolve o DNS de verdade em curl, requests, pip, git, Go, Node.js e wget</title>
+<link>https://www.tabnews.com.br/leolinflaship/socks5-ou-socks5h-quem-resolve-o-dns-de-verdade-em-curl-requests-pip-git-go-node-js-e-wget</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/socks5-ou-socks5h-quem-resolve-o-dns-de-verdade-em-curl-requests-pip-git-go-node-js-e-wget</guid>
+<description>[TabNews] Leo Lin — notas de teste, dezembro de 2026 Toda vez que alguém me diz "configurei o proxy SOCKS e mesmo assim o DNS está saindo pela rede local", a resposta quase sempre está numa única l...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 00:56:40 -0000</pubDate>
+</item>
+<item>
+<title>Teste fechado da Play Store (12 testadores, 14 dias): o que aprendi configurando + troca de testes</title>
+<link>https://www.tabnews.com.br/hosanaapp/teste-fechado-da-play-store-12-testadores-14-dias-o-que-aprendi-configurando-troca-de-testes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hosanaapp/teste-fechado-da-play-store-12-testadores-14-dias-o-que-aprendi-configurando-troca-de-testes</guid>
+<description>[TabNews] Contas novas de desenvolvedor pessoal no Google Play precisam rodar um teste fechado com pelo menos 12 testadores por 14 dias seguidos antes de pedir acesso à produção. Estou passando por...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 22:35:12 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: StackRangers: revisores que não editam código e um gate para comandos irreversíveis no seu agente de código</title>
+<link>https://www.tabnews.com.br/mnzailabs/stackrangers-revisores-que-nao-editam-codigo-e-um-gate-para-comandos-irreversiveis-no-seu-agente-de-codigo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/stackrangers-revisores-que-nao-editam-codigo-e-um-gate-para-comandos-irreversiveis-no-seu-agente-de-codigo</guid>
+<description>[TabNews] O problema que me fez construir isso: quando a mesma sessão do agente escreve e revisa o código, ela tende a aprovar o próprio trabalho. Os testes que ela escreveu passam, e o bug vai jun...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 22:22:34 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: weekpost: o agente de código escreve a semana de posts do Instagram num pull request</title>
+<link>https://www.tabnews.com.br/schulzwill/weekpost-o-agente-de-codigo-escreve-a-semana-de-posts-do-instagram-num-pull-request</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/schulzwill/weekpost-o-agente-de-codigo-escreve-a-semana-de-posts-do-instagram-num-pull-request</guid>
+<description>[TabNews] Depois de testar várias ferramentas pagas de anúncio com IA, decidi construir a minha, e ela bateu o resultado de todas juntas nos meus apps vibecoded. Eu sei, parece chamariz, mas me aco...</description>
+<category>TabNews</category>
+<pubDate>Mon, 14 Dec 2026 22:05:42 -0000</pubDate>
+</item>
+<item>
+<title>I got hacked and now treat local security with more care</title>
+<link>https://mrlokans.work/posts/towards-a-more-secure-local-environment/</link>
+<guid isPermaLink="true">https://mrlokans.work/posts/towards-a-more-secure-local-environment/</guid>
+<description>[Hacker News: Front Page] Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 351 # Comments: 144</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 17:25:06 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 19:14:50 -0000</pubDate>
 </item>
 <item>
-<title>ASP.NET Core: trate erros com ProblemDetails</title>
-<link>https://www.tabnews.com.br/lzocateli/asp-net-core-trate-erros-com-problemdetails</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/lzocateli/asp-net-core-trate-erros-com-problemdetails</guid>
-<description>[TabNews] Introdução# O tratamento de erros em APIs ASP.NET Core fica mais previsível quando cada falha tem um status HTTP correto e, quando útil, um corpo ProblemDetails. A RFC 9457 define esse fo...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 16:31:32 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como construí uma extensão anti-phishing que roda 100% no navegador (e o que aprendi testando com golpes reais do PhishTank)</title>
-<link>https://www.tabnews.com.br/Netarmature/pitch-como-construi-uma-extensao-anti-phishing-que-roda-100-por-cento-no-navegador-e-o-que-aprendi-testando-com-golpes-reais-do-phishtank</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Netarmature/pitch-como-construi-uma-extensao-anti-phishing-que-roda-100-por-cento-no-navegador-e-o-que-aprendi-testando-com-golpes-reais-do-phishtank</guid>
-<description>[TabNews] Olá, TabNews! Sou a Sonia, desenvolvedora independente com experiência em segurança de redes. Construí sozinha o NetArmature, um ecossistema de ferramentas contra golpes e phishing: uma e...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 16:25:16 -0000</pubDate>
-</item>
-<item>
-<title>Testei um agente de IA com computador próprio por uma semana: o que ele faz que um chatbot não faz</title>
-<link>https://www.tabnews.com.br/MarcoSousa/testei-um-agente-de-ia-com-computador-proprio-por-uma-semana-o-que-ele-faz-que-um-chatbot-nao-faz</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/MarcoSousa/testei-um-agente-de-ia-com-computador-proprio-por-uma-semana-o-que-ele-faz-que-um-chatbot-nao-faz</guid>
-<description>[TabNews] Nas últimas semanas, tenho testado uma categoria de ferramenta que muda a forma como eu penso sobre IA: agentes que têm o próprio computador e navegador, em vez de só responderem texto nu...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 16:17:14 -0000</pubDate>
-</item>
-<item>
-<title>Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
-<link>https://agentjam.com</link>
-<guid isPermaLink="true">https://agentjam.com</guid>
-<description>[Hacker News: Front Page] I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://youtu.be/tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced ...</description>
+<title>LLM Memory Calculator</title>
+<link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
+<guid isPermaLink="true">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</guid>
+<description>[Hacker News: Front Page] Article URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/ Comments URL: https://news.ycombinator.com/item?id=50891904 Points: 132 # Comments: 24</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 15:50:47 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Pomar – Small, fast compiling, system programming language</title>
-<link>https://bbodi.github.io/pomarlang/</link>
-<guid isPermaLink="true">https://bbodi.github.io/pomarlang/</guid>
-<description>[Hacker News: Front Page] Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types - AI-friendly (fast build times, low memory usage, whole la...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 15:18:16 -0000</pubDate>
-</item>
-<item>
-<title>É possível um agente aprender sozinho sem gastar tokens de LLM? Estou testando uma abordagem e quero comparar.</title>
-<link>https://www.tabnews.com.br/thunder/e-possivel-um-agente-aprender-sozinho-sem-gastar-tokens-de-llm-estou-testando-uma-abordagem-e-quero-comparar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/thunder/e-possivel-um-agente-aprender-sozinho-sem-gastar-tokens-de-llm-estou-testando-uma-abordagem-e-quero-comparar</guid>
-<description>[TabNews] Alguém aqui já viu um agente autônomo que aprende em background (sem gastar tokens de LLM, usando SerpAPI + NLP próprio) e mantém os fatos em 30 bancos de dados isolados por módulo, com r...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 15:13:05 -0000</pubDate>
-</item>
-<item>
-<title>Force People to Form Models</title>
-<link>https://bugsingrass.substack.com/p/some-things-i-noticed-taing</link>
-<guid isPermaLink="true">https://bugsingrass.substack.com/p/some-things-i-noticed-taing</guid>
-<description>[Hacker News: Front Page] Article URL: https://bugsingrass.substack.com/p/some-things-i-noticed-taing Comments URL: https://news.ycombinator.com/item?id=50890881 Points: 31 # Comments: 10</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 15:00:08 -0000</pubDate>
-</item>
-<item>
-<title>PromQL na prática: rate(), p95 e alertas testados com promtool antes de ir para produção</title>
-<link>https://www.tabnews.com.br/antikilahdjs/promql-na-pratica-rate-p95-e-alertas-testados-com-promtool-antes-de-ir-para-producao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/promql-na-pratica-rate-p95-e-alertas-testados-com-promtool-antes-de-ir-para-producao</guid>
-<description>[TabNews] Quase todo mundo que começa com Prometheus copia uma query de algum dashboard, vê um número aparecer e segue a vida. O problema aparece depois: um alerta que nunca dispara, um p95 que vol...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 14:23:03 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg</title>
-<link>https://github.com/gnawbit/tabretake</link>
-<guid isPermaLink="true">https://github.com/gnawbit/tabretake</guid>
-<description>[Hacker News: Front Page] TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools,...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 14:10:09 -0000</pubDate>
-</item>
-<item>
-<title>OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max</title>
-<link>https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</link>
-<guid isPermaLink="true">https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</guid>
-<description>[Hacker News: Front Page] Article URL: https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md Comments URL: https://news.ycombinator.com/item?id=50890109 Points: 14 # Comments: 1</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 14:02:47 -0000</pubDate>
-</item>
-<item>
-<title>Uso o SonarQube em 193 projetos. Mesmo assim, construí meu próprio analisador de código</title>
-<link>https://www.tabnews.com.br/diogocostadev/uso-o-sonarqube-em-193-projetos-mesmo-assim-construi-meu-proprio-analisador-de-codigo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/diogocostadev/uso-o-sonarqube-em-193-projetos-mesmo-assim-construi-meu-proprio-analisador-de-codigo</guid>
-<description>[TabNews] Uso o SonarQube em 193 projetos. Mesmo assim, construí meu próprio analisador de código Eu sou obcecado por código de qualidade. Para mim, usar o SonarQube nunca foi opcional. Em outubro...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 13:27:22 -0000</pubDate>
-</item>
-<item>
-<title>Eu cliquei em voltar (depois de comentar) e o comment foi de novo (aqui no tabnews - depois do deploy de ontem)</title>
-<link>https://www.tabnews.com.br/RodrigoSchioMuniz/eu-cliquei-em-voltar-depois-de-comentar-e-o-comment-foi-de-novo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/RodrigoSchioMuniz/eu-cliquei-em-voltar-depois-de-comentar-e-o-comment-foi-de-novo</guid>
-<description>[TabNews] Parece ser um bug Não tenho certeza Ontem eu acessei lá pelas 10h e o tabnews tava em manutensão talvez seja algo relacionado ao deploy Usei a tecla de atalho alt+esquerda (padrão em todo...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 12:03:12 -0000</pubDate>
-</item>
-<item>
-<title>Um bug report decente chegou na minha caixa, mas o remetente era uma IA, e dois dias depois ele me mandou Stripe</title>
-<link>https://www.tabnews.com.br/kenimo49/um-bug-report-decente-chegou-na-minha-caixa-mas-o-remetente-era-uma-ia-e-dois-dias-depois-ele-me-mandou-stripe</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/um-bug-report-decente-chegou-na-minha-caixa-mas-o-remetente-era-uma-ia-e-dois-dias-depois-ele-me-mandou-stripe</guid>
-<description>[TabNews] Aí vai um caso que aconteceu na minha caixa de entrada esta semana. Eu moro no Japão, trabalho sozinho, e mantenho um CLI em open source chamado local-step-router. Chegou um e-mail com o...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 12:00:06 -0000</pubDate>
-</item>
-<item>
-<title>IPv6 no http_proxy e no NO_PROXY: testei o que curl, wget, Python, Go e Node.js fazem com cada formato</title>
-<link>https://www.tabnews.com.br/leolinflaship/ipv6-no-http-proxy-e-no-no-proxy-testei-o-que-curl-wget-python-go-e-node-js-fazem-com-cada-formato</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/ipv6-no-http-proxy-e-no-no-proxy-testei-o-que-curl-wget-python-go-e-node-js-fazem-com-cada-formato</guid>
-<description>[TabNews] Por um tempo, o proxy de encaminhamento local do time ficou escutando só em ::1, porque o loopback IPv4 da máquina de testes estava ocupado com outra coisa. Parecia inofensivo até a prime...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 11:03:42 -0000</pubDate>
-</item>
-<item>
-<title>Senha de proxy com @, # ou %: testei o que curl, wget, requests, Go e Node fazem quando você não codifica</title>
-<link>https://www.tabnews.com.br/leolinflaship/senha-de-proxy-com-ou-por-cento-testei-o-que-curl-wget-requests-go-e-node-fazem-quando-voce-nao-codifica</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/senha-de-proxy-com-ou-por-cento-testei-o-que-curl-wget-requests-go-e-node-fazem-quando-voce-nao-codifica</guid>
-<description>[TabNews] Depois que a senha do proxy da empresa foi trocada, metade dos scripts do time quebrou com erros que pareciam não ter relação nenhuma: Bad hostname no curl, InvalidURL no Python e um EOF...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 11:00:27 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 16:01:18 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>

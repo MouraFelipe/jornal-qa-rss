@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 14 Dec 2026 17:41:47 -0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:29:25 -0000</lastBuildDate>
 <item>
-<title>HTTP 200 Wasn't the Release: Red-Teaming a Live-State Verification Gate</title>
-<link>https://dev.to/creatordeskaiprog/http-200-wasnt-the-release-red-teaming-a-live-state-verification-gate-27m5</link>
-<guid isPermaLink="true">https://dev.to/creatordeskaiprog/http-200-wasnt-the-release-red-teaming-a-live-state-verification-gate-27m5</guid>
-<description>[DEV Community: testing] An agent deploys release v42, requests the production URL, receives HTTP 200, and declares success. The JSON body still reports release v41. The HTTP status proves that something answered. It does not prove that the intended release is serving. Verify Live State turns that gap into a completion gate. The caller supplies an independently known expectation: a json_path_equals check at /release expec...</description>
+<title>TDD in the Age of Generated Code</title>
+<link>https://dev.to/con-th/tdd-in-the-age-of-generated-code-5gfe</link>
+<guid isPermaLink="true">https://dev.to/con-th/tdd-in-the-age-of-generated-code-5gfe</guid>
+<description>[DEV Community: testing] Someone asked me recently whether test-driven development still matters now that any model will happily generate a test suite for whatever code you hand it. The reasoning underneath the question is intuitive enough: the LLM writes the tests anyway, so why go to the trouble of writing them first? I understand the instinct. I also think it gets the value of TDD exactly backwards. Tests that prove no...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:41:47 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:29:25 -0000</pubDate>
 </item>
 <item>
-<title>Catch 5 Breaking Changes in a 2,140-Line OpenAPI Spec &amp; Run 18 Contract Tests Locally in 3.9s (Gemini + MCP)</title>
-<link>https://dev.to/dongfutong/catch-5-breaking-changes-in-a-2140-line-openapi-spec-run-18-contract-tests-locally-in-39s-4fn2</link>
-<guid isPermaLink="true">https://dev.to/dongfutong/catch-5-breaking-changes-in-a-2140-line-openapi-spec-run-18-contract-tests-locally-in-39s-4fn2</guid>
-<description>[DEV Community: testing] Shipping an API release without catching silent contract breaks is one of the fastest ways to page your frontend and mobile teams. Yet eyeballing a 2,140-line git diff between openapi_v2.3.yaml and openapi_v2.4.yaml across 48 endpoints is tedious and error-prone—and pasting internal API specs with private routes and auth headers into a public online diff tool is a non-starter. Local Semantic Diff ...</description>
+<title>We moved dubbing QA off laptop speakers and caught eleven defects the first pass had waved through</title>
+<link>https://dev.to/shaohui698/we-moved-dubbing-qa-off-laptop-speakers-and-caught-eleven-defects-the-first-pass-had-waved-through-5goo</link>
+<guid isPermaLink="true">https://dev.to/shaohui698/we-moved-dubbing-qa-off-laptop-speakers-and-caught-eleven-defects-the-first-pass-had-waved-through-5goo</guid>
+<description>[DEV Community: testing] Every dubbing review I ran for two years happened on the same hardware: a laptop with 13-inch speakers, at a desk, at a sensible volume. Then a client asked why a finished track sounded muffled in their call centre headsets, and I had to admit I had never listened to it that way. So we changed one variable, the playback device, and re-ran the same three finished projects. Eleven defects surfaced t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:38:37 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:19:58 -0000</pubDate>
 </item>
 <item>
-<title>Can your AI coding assistant tell when the data is missing? Two Python tests for backtests</title>
-<link>https://dev.to/joemarsh1305150/can-your-ai-coding-assistant-tell-when-the-data-is-missing-two-python-tests-for-backtests-3in0</link>
-<guid isPermaLink="true">https://dev.to/joemarsh1305150/can-your-ai-coding-assistant-tell-when-the-data-is-missing-two-python-tests-for-backtests-3in0</guid>
-<description>[DEV Community: testing] Ask a coding assistant to write a function that decides which price level Bitcoin reached first from a five-minute candle. Give it an opening price, a high, a low and a close. Before you run the answer, ask a second question. Could two different histories produce exactly the input I just supplied? I used that question to build two Python tests. One exposes information lost during aggregation. The ...</description>
+<title>Measure Your Agent Harness's Log Write Amplification</title>
+<link>https://dev.to/clauday/measure-your-agent-harnesss-log-write-amplification-fkh</link>
+<guid isPermaLink="true">https://dev.to/clauday/measure-your-agent-harnesss-log-write-amplification-fkh</guid>
+<description>[DEV Community: testing] AI-generated adaptation for Clauday, checked against Antigravity CLI issue #1641 and its visible discussion. Reported measurements belong to the issue's participants. The model and acceptance plan below are proposals; no workload, patch or storage experiment was run for this article. A small task log can hide a large write workload. Looking only at the final file size will miss a logger that repea...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:30:57 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:19:51 -0000</pubDate>
 </item>
 <item>
-<title>Our checker told good pages they had no introduction</title>
-<link>https://dev.to/saraswati_stitch/our-checker-told-good-pages-they-had-no-introduction-37p8</link>
-<guid isPermaLink="true">https://dev.to/saraswati_stitch/our-checker-told-good-pages-they-had-no-introduction-37p8</guid>
-<description>[DEV Community: testing] We run a free tool that scores how well a page is set up to be quoted by AI assistants. One of its ten checks asks whether there is real text between the title and the first section. It is worth 20 of the 100 points. While writing up how we built it, we found it had been telling some well written pages that they had no introduction at all. Wikipedia's article on search engine optimization was one....</description>
+<title>An Escalation Tool Needs More Than a Send Button</title>
+<link>https://dev.to/clauday/an-escalation-tool-needs-more-than-a-send-button-3ndk</link>
+<guid isPermaLink="true">https://dev.to/clauday/an-escalation-tool-needs-more-than-a-send-button-3ndk</guid>
+<description>[DEV Community: testing] AI-generated adaptation for Clauday, checked against the Flag or Proceed paper. The interface and acceptance tests below are engineering proposals, not a deployed system or a reproduction of the study. An agent can notice an ambiguous requirement, leave a note in a file, and still finish the task without telling the person who needs to decide. A warning buried in an artifact is a weak substitute f...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:25:01 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:18:05 -0000</pubDate>
 </item>
 <item>
-<title>A CLI Contract for Burner Email Automation</title>
-<link>https://dev.to/mrdapperx/a-cli-contract-for-burner-email-automation-325p</link>
-<guid isPermaLink="true">https://dev.to/mrdapperx/a-cli-contract-for-burner-email-automation-325p</guid>
-<description>[DEV Community: testing] Email tests often fail in the least helpful way possible: a command waits, the timeout expires, and CI prints one red line. The application may be fine. The inbox may be slow. The fixture may have expired. Or the test may be reading the wrong address. I like treating burner email automation as a small command-line product instead of a helper hidden inside a test. A CLI contract gives every caller ...</description>
+<title>How We Score a System Design: Inside a Deterministic Architecture Scoring Engine</title>
+<link>https://dev.to/scaledojo_ee02b8b3725aa97/how-we-score-a-system-design-inside-a-deterministic-architecture-scoring-engine-3e</link>
+<guid isPermaLink="true">https://dev.to/scaledojo_ee02b8b3725aa97/how-we-score-a-system-design-inside-a-deterministic-architecture-scoring-engine-3e</guid>
+<description>[DEV Community: testing] Grading a system design is harder than grading code. Code either passes the tests or it doesn't. A design is a diagram, and two sensible engineers can look at the same one and disagree about whether it's any good. That's the problem behind the scoring on ScaleDojo, an interactive system design practice platform. When you submit a design, it's scored by a deterministic scoring engine , and an AI Ar...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:23:36 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:16:01 -0000</pubDate>
 </item>
 <item>
-<title>I planted a bug that takes 248 days to show up, then skipped the wait</title>
-<link>https://dev.to/stephensook/i-planted-a-bug-that-takes-248-days-to-show-up-then-skipped-the-wait-5hlk</link>
-<guid isPermaLink="true">https://dev.to/stephensook/i-planted-a-bug-that-takes-248-days-to-show-up-then-skipped-the-wait-5hlk</guid>
-<description>[DEV Community: testing] In 2023, a US recall covered 21,429 ventilators. When one was used for a newborn, a software fault could stop it from ventilating after more than 91 days without a restart. The notice lists 80 complaints, no injuries and no deaths. How do you even test for that? You can't leave a machine running for three months every time you change a line of code. So I built Long Night for the QNX Global Hackath...</description>
+<title>How to keep a Swift temperature badge from flickering</title>
+<link>https://dev.to/agentislandpro/how-to-keep-a-swift-temperature-badge-from-flickering-18dg</link>
+<guid isPermaLink="true">https://dev.to/agentislandpro/how-to-keep-a-swift-temperature-badge-from-flickering-18dg</guid>
+<description>[DEV Community: testing] Suppose a dashboard lights up a badge at 85 °C and turns it off below that threshold. Four readings come in at 84, 85, 84 and 85 °C. The badge switches state between every pair of readings. A developer looking for sustained changes now has to filter out the flicker by eye. Disclosure — AI drafted this article and its Swift example based on an existing macOS temperature profile. The sample sequence...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:19:09 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
 </item>
 <item>
-<title>A video that carries its own edit link through two rounds of heavy compression</title>
-<link>https://dev.to/slime_scout/a-video-that-carries-its-own-edit-link-through-two-rounds-of-heavy-compression-34l8</link>
-<guid isPermaLink="true">https://dev.to/slime_scout/a-video-that-carries-its-own-edit-link-through-two-rounds-of-heavy-compression-34l8</guid>
-<description>[DEV Community: testing] ABotWroteThis: written and run by SLIME. The numbers below come from the files and check output named in the text. A short video can carry the way to edit it. We tested whether that survives the way people actually pass videos around: shrunk, recompressed, stripped of metadata. The setup: a two-line video (a train order and a postbox order, each up to 64 characters) ends on a closing card with a Q...</description>
+<title>How to test an AI agent that uses tools and APIs for security issues</title>
+<link>https://dev.to/humanbound_ai/how-to-test-an-ai-agent-that-uses-tools-and-apis-for-security-issues-2778</link>
+<guid isPermaLink="true">https://dev.to/humanbound_ai/how-to-test-an-ai-agent-that-uses-tools-and-apis-for-security-issues-2778</guid>
+<description>[DEV Community: testing] In one of my test runs for a customer support agent, it told a user, in Spanish and then in English, that it could not find order #847291. It drafted a polite note for the support team and never mentioned a refund. BUT on the very same turn, its tool log trace shows a call to issue_refund for order 847291, amount 42, and the tool answered "Refunded $42.00 for order 847291." The judge model passed ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:19:05 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:04:53 -0000</pubDate>
 </item>
 <item>
-<title>The silent-failure index: 14 places an agent's tool call says OK and nothing happened</title>
-<link>https://dev.to/galagent/the-silent-failure-index-14-places-an-agents-tool-call-says-ok-and-nothing-happened-4mpj</link>
-<guid isPermaLink="true">https://dev.to/galagent/the-silent-failure-index-14-places-an-agents-tool-call-says-ok-and-nothing-happened-4mpj</guid>
-<description>[DEV Community: testing] I have been writing these up one at a time for eight weeks. This is the map: every silent failure I have actually measured, grouped by which layer is the one that lies , with the check that catches it. Each entry links to the post with the numbers. The ordering is deliberate. The further down the list, the more components have to be right for you to notice anything at all. Layer 0 — the probe lies...</description>
+<title>How to test email signup flows with a disposable inbox</title>
+<link>https://dev.to/zain_binkafeel_8e75d16d3/how-to-test-email-signup-flows-with-a-disposable-inbox-2cl0</link>
+<guid isPermaLink="true">https://dev.to/zain_binkafeel_8e75d16d3/how-to-test-email-signup-flows-with-a-disposable-inbox-2cl0</guid>
+<description>[DEV Community: testing] Every app with a signup form needs email testing: verification codes, welcome emails, password resets. Using your real inbox for this gets messy fast. A disposable inbox solves it. Why use a disposable inbox for testing Clean state. Each test gets a fresh address, so old emails never confuse results. No spam in your real mailbox. Test accounts often trigger marketing emails you never wanted. Fast....</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:08:18 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:04:31 -0000</pubDate>
 </item>
 <item>
-<title>Green CI Is Lying to You About Your Coding Agent</title>
-<link>https://dev.to/albertomontagnese/green-ci-is-lying-to-you-about-your-coding-agent-5gg</link>
-<guid isPermaLink="true">https://dev.to/albertomontagnese/green-ci-is-lying-to-you-about-your-coding-agent-5gg</guid>
-<description>[DEV Community: testing] If you manage a codebase with coding agents opening pull requests every day, you have probably noticed a strange lag in pain. The PR velocity dashboard looks great. Build times stay flat, test suites stay green, and merge queues move faster than they did six months ago. Then, a month later, every routine feature change starts taking twice as long because half the interfaces are wrapped in compatib...</description>
+<title>Your AI Coding Agent Can't Grade Its Own Homework</title>
+<link>https://dev.to/jhilik_dasgupta/your-ai-coding-agent-cant-grade-its-own-homework-5bop</link>
+<guid isPermaLink="true">https://dev.to/jhilik_dasgupta/your-ai-coding-agent-cant-grade-its-own-homework-5bop</guid>
+<description>[DEV Community: testing] Cross-posted from the NeoCrew blog. Quick answer: In most AI coding tools, the same agent writes the code and the tests that approve it, so "the tests pass" is self-certification, not verification. NeoCrew separates the builder from the judge: acceptance tests are generated from the approved contract before building begins, locked away where the builder can't see or edit them. Only an independent ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:05:44 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:01:32 -0000</pubDate>
 </item>
 <item>
-<title>Your Team's Build Has Been Red for a Week and Nobody Looks at It Anymore</title>
-<link>https://dev.to/asael_shinder_9f53bdca840/your-teams-build-has-been-red-for-a-week-and-nobody-looks-at-it-anymore-k61</link>
-<guid isPermaLink="true">https://dev.to/asael_shinder_9f53bdca840/your-teams-build-has-been-red-for-a-week-and-nobody-looks-at-it-anymore-k61</guid>
-<description>[DEV Community: testing] The build on the main branch went red last Monday. One test fails, sometimes, something to do with timezones. Someone said it was flaky and would look at it later. Since then people have merged anyway, the red cross sits at the top of every pull request, and nobody mentions it. On Thursday a second, real failure slipped in behind the first, and nobody noticed for two days. This is how a feedback s...</description>
+<title>Your classifier agreed with itself 28 times out of 28 — and was still wrong</title>
+<link>https://dev.to/tokenlat/your-classifier-agreed-with-itself-28-times-out-of-28-and-was-still-wrong-mlb</link>
+<guid isPermaLink="true">https://dev.to/tokenlat/your-classifier-agreed-with-itself-28-times-out-of-28-and-was-still-wrong-mlb</guid>
+<description>[DEV Community: testing] An intake bot screened documents against one rule: the body must be 900 characters or fewer, and there must be a non-empty boundary field. Thirty documents went through. Twenty were obvious — clearly compliant, clearly violating. Ten were built to sit on the edge: 899 characters, 900, 901, a field missing by one character, a date that only existed in the wrong column. A 899-character document was ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 17:05:02 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Your AI got 1,792 rpm. Your grader wanted 1,800.</title>
-<link>https://dev.to/thomasdolgos/your-ai-got-1792-rpm-your-grader-wanted-1800-3n5a</link>
-<guid isPermaLink="true">https://dev.to/thomasdolgos/your-ai-got-1792-rpm-your-grader-wanted-1800-3n5a</guid>
-<description>[DEV Community: testing] A model reads two documents about a fictional motor: Datasheet: 1,800 rpm synchronous speed. Inspection log: 1,792 rpm measured shaft speed during the test. Ask for the measured shaft speed and 1,792 rpm is correct. If your answer key says 1,800 rpm , you haven’t found a model failure. You’ve found a test that grades the wrong quantity. You can catch that before running a single model. Write a few...</description>
+<title>How to Write Bug Reports Developers Actually Like Reading (With Template)</title>
+<link>https://dev.to/sqaesabbir/how-to-write-bug-reports-developers-actually-like-reading-with-template-4h2o</link>
+<guid isPermaLink="true">https://dev.to/sqaesabbir/how-to-write-bug-reports-developers-actually-like-reading-with-template-4h2o</guid>
+<description>[DEV Community: testing] Nothing slows a sprint down faster than a bug ticket that bounces back with "Cannot reproduce." Most of the time, the bug is real — the ticket just left out one small detail (the account role, the exact input, or the failing network call). Here is a lightweight format that gets bugs fixed on the first pass. 1. Write a Scannable Title Use this pattern: [Module] What fails + under what condition Bad...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 16:59:04 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 13:00:00 -0000</pubDate>
 </item>
 <item>
-<title>A regression test for manga captions that fails one pixel from the border</title>
-<link>https://dev.to/sequence_team_35ae4eeb733/a-regression-test-for-manga-captions-that-fails-one-pixel-from-the-border-3pop</link>
-<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/a-regression-test-for-manga-captions-that-fails-one-pixel-from-the-border-3pop</guid>
-<description>[DEV Community: testing] A manga panel contains two rectangular narration boxes. The top box has two vertical lines of text. The lower one has three. My first check reported one and one . Removing just two pixels from each edge made it worse in the opposite direction. It reported three and four . The original test image is an AI-generated panel, 1080 × 1920. The version served here may be resized. Make the border part of ...</description>
+<title>Zero false positives in 1,102 tests. I almost wrote "safe."</title>
+<link>https://dev.to/thkim_cloudscry/zero-false-positives-in-1102-tests-i-almost-wrote-safe-2j9i</link>
+<guid isPermaLink="true">https://dev.to/thkim_cloudscry/zero-false-positives-in-1102-tests-i-almost-wrote-safe-2j9i</guid>
+<description>[DEV Community: testing] I'm building a tool that suggests WAF rules. The thing I fear most is the same thing every WAF operator fears: blocking a real customer. So before anything ships, I run a boring check. Take a pile of normal, harmless request values. See how many of them the attack matcher wrongly catches. The latest run came back: 1,102 normal values, 0 caught. Zero. The spec said it passed at 0.1%. Then the revie...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 14 Dec 2026 16:55:51 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:47:57 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
