@@ -16,6 +16,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 BRT = timezone(timedelta(hours=-3))
+HISTORICO_PATH = ROOT / "postados.json"
+HISTORICO_DIAS = 30  # quanto tempo guardar um link no histórico antes de poder repetir
 
 SECOES = [
     # (arquivo, titulo, quantidade, cor, janela em horas)
@@ -23,6 +25,36 @@ SECOES = [
     ("dev-ti.xml", "💻 DEV & TI Hoje", 2, 0x3B82F6, 24),
     ("comunidade.xml", "👥 Comunidade", 1, 0x10B981, 168),  # posta menos: olha a última semana
 ]
+
+
+def carregar_historico():
+    """Links já enviados ao Discord, pra nunca repetir mesmo se ainda dentro da janela."""
+    if not HISTORICO_PATH.exists():
+        return {}
+    try:
+        return json.loads(HISTORICO_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {}
+
+
+def podar_historico(historico):
+    limite = datetime.now(timezone.utc) - timedelta(days=HISTORICO_DIAS)
+    podado = {}
+    for link, quando in historico.items():
+        try:
+            data = datetime.fromisoformat(quando)
+        except ValueError:
+            continue
+        if data >= limite:
+            podado[link] = quando
+    return podado
+
+
+def salvar_historico(historico):
+    HISTORICO_PATH.write_text(
+        json.dumps(historico, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
 
 
 def ler_feed(nome):
@@ -81,13 +113,16 @@ def curiosidade_do_dia(hoje):
     return c
 
 
-def montar_mensagem():
+def montar_mensagem(historico):
     hoje = datetime.now(BRT).date()
-    embeds, usados = [], set()
+    agora = datetime.now(timezone.utc).isoformat()
+    embeds, usados, novos = [], set(historico.keys()), {}
 
     for arquivo, titulo, qtd, cor, janela in SECOES:
         itens = escolher(ler_feed(arquivo), qtd, usados, janela)
         usados.update(i["link"] for i in itens)
+        for i in itens:
+            novos[i["link"]] = agora
         descricao = "\n".join(linha(i) for i in itens) or "_Nada novo por aqui hoje._"
         embeds.append({"title": titulo, "description": descricao, "color": cor})
 
@@ -99,12 +134,13 @@ def montar_mensagem():
         "footer": {"text": c["tag"]},
     })
 
-    return {
+    mensagem = {
         "username": "Jornal QA",
         "content": f"📰 **Jornal QA — {hoje.strftime('%d/%m/%Y')}**",
         "embeds": embeds,
         "allowed_mentions": {"parse": []},
     }
+    return mensagem, novos
 
 
 def enviar(mensagem, webhook):
@@ -127,7 +163,8 @@ def enviar(mensagem, webhook):
 
 
 def main():
-    mensagem = montar_mensagem()
+    historico = carregar_historico()
+    mensagem, novos = montar_mensagem(historico)
     if "--dry-run" in sys.argv:
         print(json.dumps(mensagem, ensure_ascii=False, indent=2))
         return
@@ -135,6 +172,10 @@ def main():
     if not webhook:
         sys.exit("Defina o secret DISCORD_WEBHOOK_URL no repositório")
     enviar(mensagem, webhook)
+    # só grava o histórico depois de confirmar o envio, pra não marcar como
+    # postado algo que falhou antes de chegar no Discord
+    historico.update(novos)
+    salvar_historico(podar_historico(historico))
 
 
 if __name__ == "__main__":
