@@ -3,86 +3,86 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 16 Dec 2026 04:43:43 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:34:28 -0000</lastBuildDate>
 <item>
-<title>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</title>
-<link>https://sparkyniner.github.io/undertone/</link>
-<guid isPermaLink="true">https://sparkyniner.github.io/undertone/</guid>
-<description>[Hacker News: Front Page] hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time sin...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 16 Dec 2026 04:43:43 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Ponto, teleprompter grátis para Android. Procuro testadores</title>
-<link>https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</guid>
-<description>[TabNews] Oi, pessoal. Fiz o Ponto, um teleprompter grátis para quem grava vídeo no celular. Você escreve o roteiro, escolhe o estilo e a velocidade, e lê olhando para a câmera enquanto grava. Exis...</description>
+<title>Construí um timer Pomodoro gamificado em um único HTML, com o Claude. Feedback?</title>
+<link>https://www.tabnews.com.br/tiagowutzke/construi-um-timer-pomodoro-gamificado-em-um-unico-html-com-o-claude-feedback</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/tiagowutzke/construi-um-timer-pomodoro-gamificado-em-um-unico-html-com-o-claude-feedback</guid>
+<description>[TabNews] O Flourish foi construído com muita ajuda do Claude. Eu defini o produto, tomei as decisões e revisei tudo. Boa parte do código e dos testes saiu de conversas com ele. O app inteiro roda...</description>
 <category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 04:29:27 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 17:34:28 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: por que limpamos o reino ao trocar de região na busca de personagens do WoW</title>
-<link>https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</guid>
-<description>[TabNews] O reino Twisting Nether aparece tanto na Europa quanto nas Américas. Isso cria uma armadilha para quem testa dois campos dependentes num formulário. Se o nome do reino continuar válido de...</description>
+<title>Pitch: Como construí um detector de malware para dependências npm</title>
+<link>https://www.tabnews.com.br/lucas95/como-construi-um-detector-de-malware-para-dependencias-npm</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/lucas95/como-construi-um-detector-de-malware-para-dependencias-npm</guid>
+<description>[TabNews] Sou o autor do projeto. É open source (MIT), gratuito e sem conta; o código e os dados dos testes estão no GitHub. Quando você roda npm install, executa código de centenas de pessoas que...</description>
 <category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 03:05:42 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 16:31:18 -0000</pubDate>
 </item>
 <item>
-<title>Way faster lossless compression with LLMs</title>
-<link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
-<guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 98 # Comments: 34</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 16 Dec 2026 01:42:12 -0000</pubDate>
+<title>Backup que nunca voltou não é backup: como testo o restore no Proxmox sem derrubar o original</title>
+<link>https://www.tabnews.com.br/bmarino01/backup-que-nunca-voltou-nao-e-backup-como-testo-o-restore-no-proxmox-sem-derrubar-o-original</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/bmarino01/backup-que-nunca-voltou-nao-e-backup-como-testo-o-restore-no-proxmox-sem-derrubar-o-original</guid>
+<description>[TabNews] Backup que nunca foi restaurado é uma esperança, não um backup. O e-mail diz "Backup OK", o arquivo está no disco, o tamanho parece certo. Mas a única prova de que ele volta é fazer ele v...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 15:23:03 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Preciso de ajuda para testar uma rede social P2P que não precisa cadastrar e não tem banco de dados no servidor</title>
+<link>https://www.tabnews.com.br/sonysantos/preciso-de-ajuda-para-testar-uma-rede-social-p2p-que-nao-precisa-cadastrar-e-nao-tem-banco-de-dados-no-servidor</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/sonysantos/preciso-de-ajuda-para-testar-uma-rede-social-p2p-que-nao-precisa-cadastrar-e-nao-tem-banco-de-dados-no-servidor</guid>
+<description>[TabNews] Há muitos anos, quando eu conheci o WebRTC e descobri que ele permite comunicação direta entre navegadores, eu fiquei maravilhado com a ideia de fazer uma rede social que pudesse trocar p...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 15:13:59 -0000</pubDate>
+</item>
+<item>
+<title>Shopify dispara volume de Pull Requests enquanto incidentes despencam para quase zero</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/shopify-dispara-volume-de-pull-requests-enquanto-incidentes-despencam-para-quase-zero</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/shopify-dispara-volume-de-pull-requests-enquanto-incidentes-despencam-para-quase-zero</guid>
+<description>[TabNews] O resultado foi celebrado pelo executivo Jean-Michel Lemieux que afirmou ter "passado 35 anos trabalhando com software sonhando com esse cenário". Ele publicou no X um gráfico que mostra...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 14:53:26 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Playwright já faz isso. Então pra que o meu script?</title>
+<link>https://www.tabnews.com.br/Josvictor22504/playwright-ja-faz-isso-entao-pra-que-o-meu-script</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Josvictor22504/playwright-ja-faz-isso-entao-pra-que-o-meu-script</guid>
+<description>[TabNews] Se você já tem testes com Playwright cobrindo essas verificações, não precisa do meu script. Com testes configurados, o Playwright controla um navegador real, clica, preenche e confere o...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 14:18:28 -0000</pubDate>
+</item>
+<item>
+<title>GPT-6.3 Astra consegue descobrir PIN de celular apenas assistindo a um vídeo</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/gpt-6-3-astra-consegue-descobrir-pin-de-celular-apenas-assistindo-a-um-video</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/gpt-6-3-astra-consegue-descobrir-pin-de-celular-apenas-assistindo-a-um-video</guid>
+<description>[TabNews] O resultado foi divulgado no X pela conta Intelligence, ligada à plataforma de testes de IA DesignArena. A equipe gravou vídeos da parte de trás do celular e parte da mão do usuário. Todo...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 13:24:23 -0000</pubDate>
+</item>
+<item>
+<title>O que aprendi gastando cerca de US$ 100 em Google Ads para divulgar um teste gratuito</title>
+<link>https://www.tabnews.com.br/ocerebroempreendedor/o-que-aprendi-gastando-cerca-de-us-100-em-google-ads-para-divulgar-um-teste-gratuito</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ocerebroempreendedor/o-que-aprendi-gastando-cerca-de-us-100-em-google-ads-para-divulgar-um-teste-gratuito</guid>
+<description>[TabNews] Há um mês colocamos no ar uma campanha pequena de anúncios de busca no Google para divulgar um teste gratuito de perfil empreendedor. O orçamento era de poucos dólares por dia. Deixo aqui...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 12:42:19 -0000</pubDate>
+</item>
+<item>
+<title>vLLM no Kubernetes: como dimensionar a GPU para servir um LLM sem tomar OOM</title>
+<link>https://www.tabnews.com.br/antikilahdjs/vllm-no-kubernetes-como-dimensionar-a-gpu-para-servir-um-llm-sem-tomar-oom</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/vllm-no-kubernetes-como-dimensionar-a-gpu-para-servir-um-llm-sem-tomar-oom</guid>
+<description>[TabNews] O erro mais comum ao colocar um LLM no Kubernetes com vLLM é olhar o tamanho dos pesos do modelo, achar uma GPU com memória parecida e mandar o deploy. O pod até pode subir, mas cai com O...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 12:14:23 -0000</pubDate>
 </item>
 <item>
 <title>Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
 <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
 <guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 493 # Comments: 101</description>
+<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 940 # Comments: 292</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 00:26:59 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Fiz um app open source de finanças e investimentos que entende a B3 e o IR, roda no seu computador e dá para testar no navegador</title>
-<link>https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</guid>
-<description>[TabNews] Fala, pessoal! Quero mostrar um projeto que fiz para resolver um problema lá de casa: eu e minha esposa queríamos ver contas, cartões e investimentos num lugar só, sem entregar nossos dad...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 00:26:54 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: uma cidade 3D no navegador, do celular de entrada ao PC gamer: orçamento por nível e qualidade automática</title>
-<link>https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</guid>
-<description>[TabNews] O Board Capitalism é um jogo de tabuleiro de investimentos: imóveis, ações e renda fixa em partidas de 20, 40 ou 60 anos. Em volta do tabuleiro há uma cidade em 3D que cresce com a partid...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 22:13:10 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Reator LLM Local: um painel para a IA que roda no seu PC, e o motor que eu quero construir para rodar modelos maiores que a RAM</title>
-<link>https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</guid>
-<description>[TabNews] Quem roda modelos de IA localmente conhece a rotina: o Ollama numa janela, o LM Studio em outra, o llama-server com uma linha de comando de três linhas que você copiou de algum lugar. E s...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 22:00:06 -0000</pubDate>
-</item>
-<item>
-<title>Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</title>
-<link>https://www.health100.com/phr_privacy_policy</link>
-<guid isPermaLink="true">https://www.health100.com/phr_privacy_policy</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 363 # Comments: 103</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 15 Dec 2026 20:48:44 -0000</pubDate>
-</item>
-<item>
-<title>PHP 8.2 perde o suporte de segurança em 31 de dezembro: como conferir seu site e migrar</title>
-<link>https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</guid>
-<description>[TabNews] O PHP 8.2 deixa de receber correções de segurança em 31 de dezembro de 2026. Depois dessa data, uma falha descoberta nessa versão não será corrigida pelo projeto PHP. O calendário oficial...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 20:47:14 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

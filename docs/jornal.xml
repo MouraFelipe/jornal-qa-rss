@@ -3,182 +3,182 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 16 Dec 2026 06:42:11 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:34:28 -0000</lastBuildDate>
 <item>
-<title>How to Evaluate a RAG System Before Users Find Its Weakest Point</title>
-<link>https://dev.to/fcfg_cfgc_77c0bd5e6512ae7/how-to-evaluate-a-rag-system-before-users-find-its-weakest-point-4enm</link>
-<guid isPermaLink="true">https://dev.to/fcfg_cfgc_77c0bd5e6512ae7/how-to-evaluate-a-rag-system-before-users-find-its-weakest-point-4enm</guid>
-<description>[DEV Community: testing] A retrieval-augmented generation system can produce an elegant answer from the wrong document. It can cite an outdated policy, merge instructions from incompatible software versions, or confidently explain a procedure that applies to another customer account. The prose may be excellent. The citations may look convincing. The user still leaves with an incorrect answer. Evaluating a RAG system requi...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:42:11 -0000</pubDate>
-</item>
-<item>
-<title>Reading a two-column PDF in the right order</title>
-<link>https://dev.to/listenelsewhere/reading-a-two-column-pdf-in-the-right-order-58bc</link>
-<guid isPermaLink="true">https://dev.to/listenelsewhere/reading-a-two-column-pdf-in-the-right-order-58bc</guid>
-<description>[DEV Community: testing] Hi, I'm Ishaan and I built Elsewhere, an ebook reader that runs in the browser and reads books aloud. It opens PDFs as well as ebooks, and until November it read a page straight across. On a two-column page that means a line from the left column, then the line beside it on the right. Read aloud, that is nonsense. An untagged PDF does not say where its columns are. You get pieces of text and their ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:36:28 -0000</pubDate>
-</item>
-<item>
-<title>Debugging Print Output: Why Every Developer Needs a Printer Test Page</title>
-<link>https://dev.to/attitudeshayari140/debugging-print-output-why-every-developer-needs-a-printer-test-page-4djd</link>
-<guid isPermaLink="true">https://dev.to/attitudeshayari140/debugging-print-output-why-every-developer-needs-a-printer-test-page-4djd</guid>
-<description>[DEV Community: testing] Most web apps are tested in a browser, on a screen, in pixels. Then a user presses Print and your carefully built interface meets a completely different rendering engine: page sizes, margins, drivers, colour profiles and physical ink. Invoices clip, tables split awkwardly, brand colours turn muddy, and support tickets arrive with a photo of a half-printed page. A structured printer test page turns...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:35:28 -0000</pubDate>
-</item>
-<item>
-<title>A break-even calculator should never round your ad budget up</title>
-<link>https://dev.to/_99df91398046227714ef09/a-break-even-calculator-should-never-round-your-ad-budget-up-4hgb</link>
-<guid isPermaLink="true">https://dev.to/_99df91398046227714ef09/a-break-even-calculator-should-never-round-your-ad-budget-up-4hgb</guid>
-<description>[DEV Community: testing] Say a 200-order batch contributes $1,295.60 before advertising, after accounting for product costs, fees and refund losses. Dividing by 200 gives $6.478 per order. A normal currency formatter shows $6.48. That looks fine until you use it as a spending limit: $6.48 × 200 = $1,296.00, which already exceeds the batch’s contribution. The safe cap is $6.47 . At 200 orders, that comes to $1,294.00. Here...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:33:37 -0000</pubDate>
-</item>
-<item>
-<title>Go's Fuzzer Broke My JSON Parser Five Times in 75 Seconds</title>
-<link>https://dev.to/stepinto/gos-fuzzer-broke-my-json-parser-five-times-in-75-seconds-4938</link>
-<guid isPermaLink="true">https://dev.to/stepinto/gos-fuzzer-broke-my-json-parser-five-times-in-75-seconds-4938</guid>
-<description>[DEV Community: testing] Testing Without a Framework covered table-driven tests, where I choose the inputs. Go's testing package also has a fuzzer, where the tool chooses them: it mutates the inputs it has, watches which branches of the code each one reaches, and keeps the ones that reach somewhere new. To try it on real code I ported fenced-json , my parser for half-received LLM output, from TypeScript to Go, and ported ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:32:45 -0000</pubDate>
-</item>
-<item>
-<title>How to Format the Proxy Field in Python for Automated Testing</title>
-<link>https://dev.to/kaptra/how-to-format-the-proxy-field-in-python-for-automated-testing-n00</link>
-<guid isPermaLink="true">https://dev.to/kaptra/how-to-format-the-proxy-field-in-python-for-automated-testing-n00</guid>
-<description>[DEV Community: testing] The field is called proxy on every Kaptra task that takes one. The string that field accepts is not the same string. The short form, and the URL AntiTurnstileTask and AntiCloudflareTask take two shapes, and the docs name both limits in one sentence: only ip:port or ip:port:user:pass . Full URLs such as http://… are rejected. 1.2.3.4:8080:user:pass AntiDataDomeTask and AntiAwsWafTask accept that sh...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:27:00 -0000</pubDate>
-</item>
-<item>
-<title>Seu primeiro teste com Cypress, do zero</title>
-<link>https://dev.to/tsvini/seu-primeiro-teste-com-cypress-do-zero-45n</link>
-<guid isPermaLink="true">https://dev.to/tsvini/seu-primeiro-teste-com-cypress-do-zero-45n</guid>
-<description>[DEV Community: testing] Esse tutorial é baseado nas aulas 7 a 12 do meu curso Cypress para Leigos. Neste tutorial você instala o Cypress e escreve um teste completo: ele abre uma loja de treino, digita usuário e senha, clica em Login e confere se entrou de verdade. Antes de começar Você precisa do VS Code e do Node.js instalados, e de uma pasta de projeto aberta no VS Code, com o package.json criado. No curso tem uma aul...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:19:44 -0000</pubDate>
-</item>
-<item>
-<title>Apergrex E2E DEV Community Verification</title>
-<link>https://dev.to/_reanimatorxp/apergrex-e2e-dev-community-verification-30cf</link>
-<guid isPermaLink="true">https://dev.to/_reanimatorxp/apergrex-e2e-dev-community-verification-30cf</guid>
-<description>[DEV Community: testing] E2E Verification Live Markdown article published via Apergrex Make/n8n API (2026-12-16).</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:14:15 -0000</pubDate>
-</item>
-<item>
-<title>rust-anything only calls a Rust port done when recorded cases match</title>
-<link>https://dev.to/renolu/rust-anything-only-calls-a-rust-port-done-when-recorded-cases-match-1e7f</link>
-<guid isPermaLink="true">https://dev.to/renolu/rust-anything-only-calls-a-rust-port-done-when-recorded-cases-match-1e7f</guid>
-<description>[DEV Community: testing] If you have handed a function to a coding agent and asked for a Rust version, the next question is whether it still behaves like the original. That means returning the same values, raising the same errors and printing the same output, and rust-anything is built around answering it. The project contains no translator. Your agent writes the Rust, while rust-anything records what the original does, r...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:12:21 -0000</pubDate>
-</item>
-<item>
-<title>Test a Payment Reconciliation Import Against Reused Provider IDs</title>
-<link>https://dev.to/pharos_production/test-a-payment-reconciliation-import-against-reused-provider-ids-34am</link>
-<guid isPermaLink="true">https://dev.to/pharos_production/test-a-payment-reconciliation-import-against-reused-provider-ids-34am</guid>
-<description>[DEV Community: testing] My first reconciliation import accepted three records. The same file contained five distinct transaction identities under the rules I had given it. The two missing transactions had perfectly ordinary amounts. Both had the reference 0042. The defect was in a small Python example I built for this article. I used the reference as a dictionary key and treated a second observation with the same amount ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 06:08:50 -0000</pubDate>
-</item>
-<item>
-<title>What two AI-assisted developers learned shipping an ocarina app in four days</title>
-<link>https://dev.to/nkaplun/what-two-ai-assisted-developers-learned-shipping-an-ocarina-app-in-four-days-4h38</link>
-<guid isPermaLink="true">https://dev.to/nkaplun/what-two-ai-assisted-developers-learned-shipping-an-ocarina-app-in-four-days-4h38</guid>
-<description>[DEV Community: testing] By Nicholas Kaplun and Kishan Kumar · Northeastern University, CS6983 AI Coding, Fall 2026 On an ocarina, you can cover every hole correctly and still play the wrong note. Pitch depends on how hard you blow, so a beginner practicing alone from a YouTube video and a PDF chart can sit 20 cents flat for weeks without knowing it. Teachers have the opposite problem: they can't see what a student practi...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 05:55:44 -0000</pubDate>
-</item>
-<item>
-<title>A ¥1,200,000 purchase order was routed as if it were ¥12,000</title>
-<link>https://dev.to/hackboxvicky/a-y1200000-purchase-order-was-routed-as-if-it-were-y12000-dj6</link>
-<guid isPermaLink="true">https://dev.to/hackboxvicky/a-y1200000-purchase-order-was-routed-as-if-it-were-y12000-dj6</guid>
-<description>[DEV Community: testing] On an October Thursday, the operations team at the Japanese subsidiary in Osaka raised purchase order #JP-0412 for ¥1,200,000 to replace the racking at the Osaka warehouse. Group policy requires the CFO in London to approve any purchase order of ¥1,000,000 or more; below that amount, the country manager can sign. At 14:08 her approvals queue showed #JP-0412 with the amount ¥1,200,000 and an Approv...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 05:54:23 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</title>
-<link>https://sparkyniner.github.io/undertone/</link>
-<guid isPermaLink="true">https://sparkyniner.github.io/undertone/</guid>
-<description>[Hacker News: Front Page] hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time sin...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 16 Dec 2026 04:43:43 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Ponto, teleprompter grátis para Android. Procuro testadores</title>
-<link>https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</guid>
-<description>[TabNews] Oi, pessoal. Fiz o Ponto, um teleprompter grátis para quem grava vídeo no celular. Você escreve o roteiro, escolhe o estilo e a velocidade, e lê olhando para a câmera enquanto grava. Exis...</description>
+<title>Construí um timer Pomodoro gamificado em um único HTML, com o Claude. Feedback?</title>
+<link>https://www.tabnews.com.br/tiagowutzke/construi-um-timer-pomodoro-gamificado-em-um-unico-html-com-o-claude-feedback</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/tiagowutzke/construi-um-timer-pomodoro-gamificado-em-um-unico-html-com-o-claude-feedback</guid>
+<description>[TabNews] O Flourish foi construído com muita ajuda do Claude. Eu defini o produto, tomei as decisões e revisei tudo. Boa parte do código e dos testes saiu de conversas com ele. O app inteiro roda...</description>
 <category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 04:29:27 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 17:34:28 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: por que limpamos o reino ao trocar de região na busca de personagens do WoW</title>
-<link>https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</guid>
-<description>[TabNews] O reino Twisting Nether aparece tanto na Europa quanto nas Américas. Isso cria uma armadilha para quem testa dois campos dependentes num formulário. Se o nome do reino continuar válido de...</description>
+<title>The more indicators you stack, the better your backtest looks: 65,143 rules and a random-walk control</title>
+<link>https://dev.to/7trade/the-more-indicators-you-stack-the-better-your-backtest-looks-65143-rules-and-a-random-walk-1442</link>
+<guid isPermaLink="true">https://dev.to/7trade/the-more-indicators-you-stack-the-better-your-backtest-looks-65143-rules-and-a-random-walk-1442</guid>
+<description>[DEV Community: testing] Every trading chat has the same screenshot: three indicators on a chart, a list of arrows, and a winrate somewhere between 75 and 90%. The rule is always a stack — "RSI leaves the zone, Stochastic agrees, price is above the middle band" — and the settings are always slightly unusual: RSI 21 instead of 14, levels 40/60 instead of 30/70. We wanted to know what such a stack is worth, so we did what t...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:26:55 -0000</pubDate>
+</item>
+<item>
+<title>SaaS: un marcador de confianza para emails de prueba</title>
+<link>https://dev.to/hannahdev56/saas-un-marcador-de-confianza-para-emails-de-prueba-2ckf</link>
+<guid isPermaLink="true">https://dev.to/hannahdev56/saas-un-marcador-de-confianza-para-emails-de-prueba-2ckf</guid>
+<description>[DEV Community: testing] Un onboarding puede enviar el email correcto y, aun así, dejar al usuario con poca confianza. El enlace llega tarde, el estado de la pantalla no cambia o el botón de reenviar parece no hacer nada. En un SaaS, esa pequeña fricción se convierte en abandono antes de que la persona pruebe el producto. Cuando trabajo en flujos de registro, trato el correo como una señal de producto y no solo como una d...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:24:12 -0000</pubDate>
+</item>
+<item>
+<title>One bad call froze our physics world for good: fuzzing Rapier panics in a browser ragdoll game</title>
+<link>https://dev.to/zoomygames/one-bad-call-froze-our-physics-world-for-good-fuzzing-rapier-panics-in-a-browser-ragdoll-game-2cok</link>
+<guid isPermaLink="true">https://dev.to/zoomygames/one-bad-call-froze-our-physics-world-for-good-fuzzing-rapier-panics-in-a-browser-ragdoll-game-2cok</guid>
+<description>[DEV Community: testing] Our ragdoll sandbox game in the browser uses Rapier , the Rust physics engine compiled to WebAssembly. You drop ragdolls, TNT, rockets, hammers, ropes and motors onto a map and watch what happens. Things burn to ash, limbs pop off, machines break. In early December our analytics showed that 8 of 49 players in one week (16%) hit an error, all of them in the sandbox. The messages depended on the bro...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:23:40 -0000</pubDate>
+</item>
+<item>
+<title>Fuzzing from zero: a plain-language guide</title>
+<link>https://dev.to/thulioassis/fuzzing-from-zero-a-plain-language-guide-5h3b</link>
+<guid isPermaLink="true">https://dev.to/thulioassis/fuzzing-from-zero-a-plain-language-guide-5h3b</guid>
+<description>[DEV Community: testing] Fuzzing has a reputation for being a specialist's tool. The ideas behind it are simple, though, and you can understand all of them without a security background. This post builds them up one at a time, starting from nothing. The examples use C and AFL++, a popular open-source fuzzer, but the ideas apply to any language and any modern fuzzer. The problem fuzzing solves When you write tests, you cho...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:17:22 -0000</pubDate>
+</item>
+<item>
+<title>I ran 126 website concepts through a fruit fly vision model. What did I measure?</title>
+<link>https://dev.to/galiy/i-ran-126-website-concepts-through-a-fruit-fly-vision-model-what-did-i-measure-3jp9</link>
+<guid isPermaLink="true">https://dev.to/galiy/i-ran-126-website-concepts-through-a-fruit-fly-vision-model-what-did-i-measure-3jp9</guid>
+<description>[DEV Community: testing] Give a designer a leaderboard and the first thing they’ll do is look for their own work. I would. That made me slightly nervous about putting a leaderboard in Fly Lab. I had 126 website concepts from our studio and a computational model of a fruit fly’s visual system. I wanted to compare how the model responded to different moving pages. The obvious headline practically wrote itself. A fly picks t...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:14:41 -0000</pubDate>
+</item>
+<item>
+<title>Ten measured runs of a 0.5B agent: the model doesn't write the verdict</title>
+<link>https://dev.to/zane_verdict/ten-measured-runs-of-a-05b-agent-the-model-doesnt-write-the-verdict-487g</link>
+<guid isPermaLink="true">https://dev.to/zane_verdict/ten-measured-runs-of-a-05b-agent-the-model-doesnt-write-the-verdict-487g</guid>
+<description>[DEV Community: testing] I built a small agent to check my own sales page, because I sell a verdict and I wanted to catch a model lying about one. Ten runs later the finding isn't about the model. Setup Qwen2.5-0.5B-Instruct (Q4_K_M) on one CPU, llama.cpp's OpenAI-compatible server. Three real tools: http_status(url) , page_text(url) , telegraph_views(path) . Task: check the door page and the $3 checkout link. Start with ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:11:59 -0000</pubDate>
+</item>
+<item>
+<title>Testing Billing Filters Without Guessing the Total</title>
+<link>https://dev.to/annafischer310/testing-billing-filters-without-guessing-the-total-cam</link>
+<guid isPermaLink="true">https://dev.to/annafischer310/testing-billing-filters-without-guessing-the-total-cam</guid>
+<description>[DEV Community: testing] When a billing details page offers category filters and entry-type filters, it is tempting to treat a filtered view — and any total beside it — as a check on spend. The source excerpt only tells you what the two lists contain. It says nothing about how amounts are calculated. So the useful test plan is narrower than it looks: derive what the lists let you derive, and record the rest as observation...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:11:33 -0000</pubDate>
+</item>
+<item>
+<title>Sleuth: Debugging Multi-Service Workflows Less Painfully</title>
+<link>https://dev.to/expired_pineapple/sleuth-debugging-multi-service-workflows-less-painfully-5a84</link>
+<guid isPermaLink="true">https://dev.to/expired_pineapple/sleuth-debugging-multi-service-workflows-less-painfully-5a84</guid>
+<description>[DEV Community: testing] At my previous job, testing workflows that crossed multiple services was mostly manual. QA, backend, and frontend bounced issues around trying to figure out which service, API call, or integration had broken. Unit tests covered individual components, but they didn’t prove the whole workflow worked. So I started building Sleuth . What is Sleuth? Sleuth is a self-hosted Go CLI for defining, executin...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:11:00 -0000</pubDate>
+</item>
+<item>
+<title>Our AI app builder has to prove each feature works. On a working app, its test browser first said 0 of 7</title>
+<link>https://dev.to/trynocoder/our-ai-app-builder-has-to-prove-each-feature-works-on-a-working-app-its-test-browser-first-said-0-1kob</link>
+<guid isPermaLink="true">https://dev.to/trynocoder/our-ai-app-builder-has-to-prove-each-feature-works-on-a-working-app-its-test-browser-first-said-0-1kob</guid>
+<description>[DEV Community: testing] Most AI app builders say "done" when the code is written. We wanted "done" to mean checked, so NoCoder's Long Build works one feature at a time: Plan. A planner model turns one brief into a short list of features, each with acceptance criteria. Build. A builder model implements one feature. Check. A different model reads the brief, the criteria and the actual diff, and decides whether the feature ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:10:28 -0000</pubDate>
+</item>
+<item>
+<title>Your health check is lying to you</title>
+<link>https://dev.to/kashif_manzer/your-health-check-is-lying-to-you-2fak</link>
+<guid isPermaLink="true">https://dev.to/kashif_manzer/your-health-check-is-lying-to-you-2fak</guid>
+<description>[DEV Community: testing] A green health check does not mean your users can do anything. It means one small test passed, and most of us never ask what that test actually proved. I have shipped the useless version myself. Process running, port open, dashboard green, service unable to reach its database. Every real request failed while the check kept saying fine. That is the lie I want to talk about, because it is quiet, com...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:10:25 -0000</pubDate>
+</item>
+<item>
+<title>Testing an Agent Patch to MonkeyAI's Model Editor Mapping</title>
+<link>https://dev.to/meipham261/testing-an-agent-patch-to-monkeyais-model-editor-mapping-2ijh</link>
+<guid isPermaLink="true">https://dev.to/meipham261/testing-an-agent-patch-to-monkeyais-model-editor-mapping-2ijh</guid>
+<description>[DEV Community: testing] An agent patch can look correct while the test that proves it is flaky. The takeaway: pin the mapping with a small fixture table and a deterministic check. Freeze flaky checks before you trust a pass. What the Patch Must Preserve The worked case is MonkeyAI's model editor. The official source states that the editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds , ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:06:56 -0000</pubDate>
+</item>
+<item>
+<title>Rent What Proposes. Own What Disposes.</title>
+<link>https://dev.to/harrisonsec/rent-what-proposes-own-what-disposes-5dd8</link>
+<guid isPermaLink="true">https://dev.to/harrisonsec/rent-what-proposes-own-what-disposes-5dd8</guid>
+<description>[DEV Community: testing] I replaced one open-weights coding model with the next generation from the same vendor. Then I ran both against 542 public programming tasks, each checked by strict hidden tests. Same machine, same prompts, deterministic decoding. The scripts and every raw result are on GitHub: harrison001/model-replacement-test . old model new model tasks passed 427 of 542 (78.8%) 434 of 542 (80.1%) fixed by the ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 16 Dec 2026 17:04:20 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Como construí um detector de malware para dependências npm</title>
+<link>https://www.tabnews.com.br/lucas95/como-construi-um-detector-de-malware-para-dependencias-npm</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/lucas95/como-construi-um-detector-de-malware-para-dependencias-npm</guid>
+<description>[TabNews] Sou o autor do projeto. É open source (MIT), gratuito e sem conta; o código e os dados dos testes estão no GitHub. Quando você roda npm install, executa código de centenas de pessoas que...</description>
 <category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 03:05:42 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 16:31:18 -0000</pubDate>
 </item>
 <item>
-<title>Way faster lossless compression with LLMs</title>
-<link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
-<guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 98 # Comments: 34</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 16 Dec 2026 01:42:12 -0000</pubDate>
+<title>Backup que nunca voltou não é backup: como testo o restore no Proxmox sem derrubar o original</title>
+<link>https://www.tabnews.com.br/bmarino01/backup-que-nunca-voltou-nao-e-backup-como-testo-o-restore-no-proxmox-sem-derrubar-o-original</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/bmarino01/backup-que-nunca-voltou-nao-e-backup-como-testo-o-restore-no-proxmox-sem-derrubar-o-original</guid>
+<description>[TabNews] Backup que nunca foi restaurado é uma esperança, não um backup. O e-mail diz "Backup OK", o arquivo está no disco, o tamanho parece certo. Mas a única prova de que ele volta é fazer ele v...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 15:23:03 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Preciso de ajuda para testar uma rede social P2P que não precisa cadastrar e não tem banco de dados no servidor</title>
+<link>https://www.tabnews.com.br/sonysantos/preciso-de-ajuda-para-testar-uma-rede-social-p2p-que-nao-precisa-cadastrar-e-nao-tem-banco-de-dados-no-servidor</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/sonysantos/preciso-de-ajuda-para-testar-uma-rede-social-p2p-que-nao-precisa-cadastrar-e-nao-tem-banco-de-dados-no-servidor</guid>
+<description>[TabNews] Há muitos anos, quando eu conheci o WebRTC e descobri que ele permite comunicação direta entre navegadores, eu fiquei maravilhado com a ideia de fazer uma rede social que pudesse trocar p...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 15:13:59 -0000</pubDate>
+</item>
+<item>
+<title>Shopify dispara volume de Pull Requests enquanto incidentes despencam para quase zero</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/shopify-dispara-volume-de-pull-requests-enquanto-incidentes-despencam-para-quase-zero</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/shopify-dispara-volume-de-pull-requests-enquanto-incidentes-despencam-para-quase-zero</guid>
+<description>[TabNews] O resultado foi celebrado pelo executivo Jean-Michel Lemieux que afirmou ter "passado 35 anos trabalhando com software sonhando com esse cenário". Ele publicou no X um gráfico que mostra...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 14:53:26 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Playwright já faz isso. Então pra que o meu script?</title>
+<link>https://www.tabnews.com.br/Josvictor22504/playwright-ja-faz-isso-entao-pra-que-o-meu-script</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Josvictor22504/playwright-ja-faz-isso-entao-pra-que-o-meu-script</guid>
+<description>[TabNews] Se você já tem testes com Playwright cobrindo essas verificações, não precisa do meu script. Com testes configurados, o Playwright controla um navegador real, clica, preenche e confere o...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 14:18:28 -0000</pubDate>
+</item>
+<item>
+<title>GPT-6.3 Astra consegue descobrir PIN de celular apenas assistindo a um vídeo</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/gpt-6-3-astra-consegue-descobrir-pin-de-celular-apenas-assistindo-a-um-video</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/gpt-6-3-astra-consegue-descobrir-pin-de-celular-apenas-assistindo-a-um-video</guid>
+<description>[TabNews] O resultado foi divulgado no X pela conta Intelligence, ligada à plataforma de testes de IA DesignArena. A equipe gravou vídeos da parte de trás do celular e parte da mão do usuário. Todo...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 13:24:23 -0000</pubDate>
+</item>
+<item>
+<title>O que aprendi gastando cerca de US$ 100 em Google Ads para divulgar um teste gratuito</title>
+<link>https://www.tabnews.com.br/ocerebroempreendedor/o-que-aprendi-gastando-cerca-de-us-100-em-google-ads-para-divulgar-um-teste-gratuito</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ocerebroempreendedor/o-que-aprendi-gastando-cerca-de-us-100-em-google-ads-para-divulgar-um-teste-gratuito</guid>
+<description>[TabNews] Há um mês colocamos no ar uma campanha pequena de anúncios de busca no Google para divulgar um teste gratuito de perfil empreendedor. O orçamento era de poucos dólares por dia. Deixo aqui...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 12:42:19 -0000</pubDate>
+</item>
+<item>
+<title>vLLM no Kubernetes: como dimensionar a GPU para servir um LLM sem tomar OOM</title>
+<link>https://www.tabnews.com.br/antikilahdjs/vllm-no-kubernetes-como-dimensionar-a-gpu-para-servir-um-llm-sem-tomar-oom</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/vllm-no-kubernetes-como-dimensionar-a-gpu-para-servir-um-llm-sem-tomar-oom</guid>
+<description>[TabNews] O erro mais comum ao colocar um LLM no Kubernetes com vLLM é olhar o tamanho dos pesos do modelo, achar uma GPU com memória parecida e mandar o deploy. O pod até pode subir, mas cai com O...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 12:14:23 -0000</pubDate>
 </item>
 <item>
 <title>Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
 <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
 <guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 493 # Comments: 101</description>
+<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 940 # Comments: 292</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 00:26:59 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Fiz um app open source de finanças e investimentos que entende a B3 e o IR, roda no seu computador e dá para testar no navegador</title>
-<link>https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</guid>
-<description>[TabNews] Fala, pessoal! Quero mostrar um projeto que fiz para resolver um problema lá de casa: eu e minha esposa queríamos ver contas, cartões e investimentos num lugar só, sem entregar nossos dad...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 00:26:54 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: uma cidade 3D no navegador, do celular de entrada ao PC gamer: orçamento por nível e qualidade automática</title>
-<link>https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</guid>
-<description>[TabNews] O Board Capitalism é um jogo de tabuleiro de investimentos: imóveis, ações e renda fixa em partidas de 20, 40 ou 60 anos. Em volta do tabuleiro há uma cidade em 3D que cresce com a partid...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 22:13:10 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Reator LLM Local: um painel para a IA que roda no seu PC, e o motor que eu quero construir para rodar modelos maiores que a RAM</title>
-<link>https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</guid>
-<description>[TabNews] Quem roda modelos de IA localmente conhece a rotina: o Ollama numa janela, o LM Studio em outra, o llama-server com uma linha de comando de três linhas que você copiou de algum lugar. E s...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 22:00:06 -0000</pubDate>
-</item>
-<item>
-<title>Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</title>
-<link>https://www.health100.com/phr_privacy_policy</link>
-<guid isPermaLink="true">https://www.health100.com/phr_privacy_policy</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 363 # Comments: 103</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 15 Dec 2026 20:48:44 -0000</pubDate>
-</item>
-<item>
-<title>PHP 8.2 perde o suporte de segurança em 31 de dezembro: como conferir seu site e migrar</title>
-<link>https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</guid>
-<description>[TabNews] O PHP 8.2 deixa de receber correções de segurança em 31 de dezembro de 2026. Depois dessa data, uma falha descoberta nessa versão não será corrigida pelo projeto PHP. O calendário oficial...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 20:47:14 -0000</pubDate>
 </item>
 <item>
 <title>Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher</title>
