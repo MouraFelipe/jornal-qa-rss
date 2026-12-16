@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 16 Dec 2026 17:26:55 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:35:44 -0000</lastBuildDate>
 <item>
-<title>The more indicators you stack, the better your backtest looks: 65,143 rules and a random-walk control</title>
-<link>https://dev.to/7trade/the-more-indicators-you-stack-the-better-your-backtest-looks-65143-rules-and-a-random-walk-1442</link>
-<guid isPermaLink="true">https://dev.to/7trade/the-more-indicators-you-stack-the-better-your-backtest-looks-65143-rules-and-a-random-walk-1442</guid>
-<description>[DEV Community: testing] Every trading chat has the same screenshot: three indicators on a chart, a list of arrows, and a winrate somewhere between 75 and 90%. The rule is always a stack — "RSI leaves the zone, Stochastic agrees, price is above the middle band" — and the settings are always slightly unusual: RSI 21 instead of 14, levels 40/60 instead of 30/70. We wanted to know what such a stack is worth, so we did what t...</description>
+<title>Boundary tests for a status label: where OK, WARN, DANGER and BREACH flip</title>
+<link>https://dev.to/ochagstudio/boundary-tests-for-a-status-label-where-ok-warn-danger-and-breach-flip-2f0k</link>
+<guid isPermaLink="true">https://dev.to/ochagstudio/boundary-tests-for-a-status-label-where-ok-warn-danger-and-breach-flip-2f0k</guid>
+<description>[DEV Community: testing] A status label is the part of a spreadsheet (or any dashboard) that people act on. "OK" means keep going, "DANGER" means stop. Bugs in the middle of a range are easy to see. The expensive bugs sit exactly on the thresholds, where one comparison operator decides which label you get. This post is about testing those edges. A reader of my earlier post pointed me at two of them: cushion exactly at zer...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:26:55 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 23:35:44 -0000</pubDate>
 </item>
 <item>
-<title>SaaS: un marcador de confianza para emails de prueba</title>
-<link>https://dev.to/hannahdev56/saas-un-marcador-de-confianza-para-emails-de-prueba-2ckf</link>
-<guid isPermaLink="true">https://dev.to/hannahdev56/saas-un-marcador-de-confianza-para-emails-de-prueba-2ckf</guid>
-<description>[DEV Community: testing] Un onboarding puede enviar el email correcto y, aun así, dejar al usuario con poca confianza. El enlace llega tarde, el estado de la pantalla no cambia o el botón de reenviar parece no hacer nada. En un SaaS, esa pequeña fricción se convierte en abandono antes de que la persona pruebe el producto. Cuando trabajo en flujos de registro, trato el correo como una señal de producto y no solo como una d...</description>
+<title>How short ship cycles show an AI app works</title>
+<link>https://dev.to/conorbronsdon/how-short-ship-cycles-show-an-ai-app-works-477j</link>
+<guid isPermaLink="true">https://dev.to/conorbronsdon/how-short-ship-cycles-show-an-ai-app-works-477j</guid>
+<description>[DEV Community: testing] Ship a small change, put it in front of people who match the audience, and write down whether they like it or love it. Bharat Vasan 's test is the speed of shipping: a release tells you whether you have a business, and a long gap between releases leaves too little data, so the plan stays in your head. On an application, a weak product is easy to turn off. Bharat Vasan is founder and CEO at Intangi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:24:12 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 23:30:06 -0000</pubDate>
 </item>
 <item>
-<title>One bad call froze our physics world for good: fuzzing Rapier panics in a browser ragdoll game</title>
-<link>https://dev.to/zoomygames/one-bad-call-froze-our-physics-world-for-good-fuzzing-rapier-panics-in-a-browser-ragdoll-game-2cok</link>
-<guid isPermaLink="true">https://dev.to/zoomygames/one-bad-call-froze-our-physics-world-for-good-fuzzing-rapier-panics-in-a-browser-ragdoll-game-2cok</guid>
-<description>[DEV Community: testing] Our ragdoll sandbox game in the browser uses Rapier , the Rust physics engine compiled to WebAssembly. You drop ragdolls, TNT, rockets, hammers, ropes and motors onto a map and watch what happens. Things burn to ash, limbs pop off, machines break. In early December our analytics showed that 8 of 49 players in one week (16%) hit an error, all of them in the sandbox. The messages depended on the bro...</description>
+<title>A Failure-First Email Test Harness</title>
+<link>https://dev.to/mrdapperx/a-failure-first-email-test-harness-4nm1</link>
+<guid isPermaLink="true">https://dev.to/mrdapperx/a-failure-first-email-test-harness-4nm1</guid>
+<description>[DEV Community: testing] Email tests become hard to trust when every failure looks like “the message did not arrive.” A disposable email address can isolate a test, but it cannot tell you whether the application failed to send, the inbox was shared, the poller matched the wrong message, or cleanup left stale data behind. This tutorial builds a small failure-first email test harness. The goal is not a large framework. It i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:23:40 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 23:23:37 -0000</pubDate>
 </item>
 <item>
-<title>Fuzzing from zero: a plain-language guide</title>
-<link>https://dev.to/thulioassis/fuzzing-from-zero-a-plain-language-guide-5h3b</link>
-<guid isPermaLink="true">https://dev.to/thulioassis/fuzzing-from-zero-a-plain-language-guide-5h3b</guid>
-<description>[DEV Community: testing] Fuzzing has a reputation for being a specialist's tool. The ideas behind it are simple, though, and you can understand all of them without a security background. This post builds them up one at a time, starting from nothing. The examples use C and AFL++, a popular open-source fuzzer, but the ideas apply to any language and any modern fuzzer. The problem fuzzing solves When you write tests, you cho...</description>
+<title>How to reset the database between tests with Testcontainers</title>
+<link>https://dev.to/fullstackschool/how-to-reset-the-database-between-tests-with-testcontainers-2pm0</link>
+<guid isPermaLink="true">https://dev.to/fullstackschool/how-to-reset-the-database-between-tests-with-testcontainers-2pm0</guid>
+<description>[DEV Community: testing] Resetting a Testcontainers Postgres database around one test took 0.4 ms with a rollback, 22.6 ms with TRUNCATE and a re-seed, 102 ms with the module's restoreSnapshot() , and 1.8 seconds with a new container. The fastest one leaked. So start one container for the suite and reset its data before each test. Truncating every table in one statement and inserting the seed again is the default that hol...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:17:22 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 23:01:23 -0000</pubDate>
 </item>
 <item>
-<title>I ran 126 website concepts through a fruit fly vision model. What did I measure?</title>
-<link>https://dev.to/galiy/i-ran-126-website-concepts-through-a-fruit-fly-vision-model-what-did-i-measure-3jp9</link>
-<guid isPermaLink="true">https://dev.to/galiy/i-ran-126-website-concepts-through-a-fruit-fly-vision-model-what-did-i-measure-3jp9</guid>
-<description>[DEV Community: testing] Give a designer a leaderboard and the first thing they’ll do is look for their own work. I would. That made me slightly nervous about putting a leaderboard in Fly Lab. I had 126 website concepts from our studio and a computational model of a fruit fly’s visual system. I wanted to compare how the model responded to different moving pages. The obvious headline practically wrote itself. A fly picks t...</description>
+<title>Three checks failed before I changed anything</title>
+<link>https://dev.to/ipsitapp8/three-checks-failed-before-i-changed-anything-hn3</link>
+<guid isPermaLink="true">https://dev.to/ipsitapp8/three-checks-failed-before-i-changed-anything-hn3</guid>
+<description>[DEV Community: testing] On Windows, I could clone the Gemara repository, run its documented checks, and watch them fail. I had not edited a single file. This is how I narrowed it down, and what I learned. What failed With core.autocrlf=true , three commands failed on a fresh checkout of main : make test make tidycheck make cuefmtcheck Why it happens Windows ends lines with two characters (CRLF). Linux uses one (LF). The ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:14:41 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:47:11 -0000</pubDate>
 </item>
 <item>
-<title>Ten measured runs of a 0.5B agent: the model doesn't write the verdict</title>
-<link>https://dev.to/zane_verdict/ten-measured-runs-of-a-05b-agent-the-model-doesnt-write-the-verdict-487g</link>
-<guid isPermaLink="true">https://dev.to/zane_verdict/ten-measured-runs-of-a-05b-agent-the-model-doesnt-write-the-verdict-487g</guid>
-<description>[DEV Community: testing] I built a small agent to check my own sales page, because I sell a verdict and I wanted to catch a model lying about one. Ten runs later the finding isn't about the model. Setup Qwen2.5-0.5B-Instruct (Q4_K_M) on one CPU, llama.cpp's OpenAI-compatible server. Three real tools: http_status(url) , page_text(url) , telegraph_views(path) . Task: check the door page and the $3 checkout link. Start with ...</description>
+<title>I could import a file that wasn’t in my npm tarball</title>
+<link>https://dev.to/shikiyusuke/i-could-import-a-file-that-wasnt-in-my-npm-tarball-595f</link>
+<guid isPermaLink="true">https://dev.to/shikiyusuke/i-could-import-a-file-that-wasnt-in-my-npm-tarball-595f</guid>
+<description>[DEV Community: testing] I left a file out of an npm tarball on purpose. I wanted to see what would happen when a consumer tried to import it. const mod = await import ( "pack-demo/demo" ) console . log ( mod . default ) demo That was a surprise. I'd just unpacked the tarball, and tar -tzf had listed exactly two files: package/dist/src/index.js package/package.json No demo.js . Even stranger, I could make the import fail ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:11:59 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:34:56 -0000</pubDate>
 </item>
 <item>
-<title>Testing Billing Filters Without Guessing the Total</title>
-<link>https://dev.to/annafischer310/testing-billing-filters-without-guessing-the-total-cam</link>
-<guid isPermaLink="true">https://dev.to/annafischer310/testing-billing-filters-without-guessing-the-total-cam</guid>
-<description>[DEV Community: testing] When a billing details page offers category filters and entry-type filters, it is tempting to treat a filtered view — and any total beside it — as a check on spend. The source excerpt only tells you what the two lists contain. It says nothing about how amounts are calculated. So the useful test plan is narrower than it looks: derive what the lists let you derive, and record the rest as observation...</description>
+<title>Moving your Storybook visual tests off Lost Pixel</title>
+<link>https://dev.to/bartekczyz/moving-your-storybook-visual-tests-off-lost-pixel-1m9l</link>
+<guid isPermaLink="true">https://dev.to/bartekczyz/moving-your-storybook-visual-tests-off-lost-pixel-1m9l</guid>
+<description>[DEV Community: testing] The Lost Pixel team joined Figma in 2026 and is sunsetting the product. The repository is archived, so your tests still run today, but browser and Storybook updates will not reach them. I build visual-check , an open-source visual regression testing tool for Storybook. This post shows how to move a Storybook project to it, including the parts that behave differently. Check that it fits first visua...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:11:33 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:32:15 -0000</pubDate>
 </item>
 <item>
-<title>Sleuth: Debugging Multi-Service Workflows Less Painfully</title>
-<link>https://dev.to/expired_pineapple/sleuth-debugging-multi-service-workflows-less-painfully-5a84</link>
-<guid isPermaLink="true">https://dev.to/expired_pineapple/sleuth-debugging-multi-service-workflows-less-painfully-5a84</guid>
-<description>[DEV Community: testing] At my previous job, testing workflows that crossed multiple services was mostly manual. QA, backend, and frontend bounced issues around trying to figure out which service, API call, or integration had broken. Unit tests covered individual components, but they didn’t prove the whole workflow worked. So I started building Sleuth . What is Sleuth? Sleuth is a self-hosted Go CLI for defining, executin...</description>
+<title>Running Today's Go Tools on My 14-Year-Old Go Code: go vet, staticcheck, go fix, and -race</title>
+<link>https://dev.to/tntetsu/running-todays-go-tools-on-my-14-year-old-go-code-go-vet-staticcheck-go-fix-and-race-45m7</link>
+<guid isPermaLink="true">https://dev.to/tntetsu/running-todays-go-tools-on-my-14-year-old-go-code-go-vet-staticcheck-go-fix-and-race-45m7</guid>
+<description>[DEV Community: testing] Introduction In April 2012, I published a Go tutorial with exercises on my university lab's website. It was called "Go言語の勉強部屋" ("Go Study Room"), and it was written in Japanese. Go 1 had been released a month earlier (March 28, 2012), and I tested the code with go1.0.1. I am now rewriting that tutorial for today's Go. Along the way, I ran the 14-year-old sample code through the tools that ship wit...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:11:00 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Our AI app builder has to prove each feature works. On a working app, its test browser first said 0 of 7</title>
-<link>https://dev.to/trynocoder/our-ai-app-builder-has-to-prove-each-feature-works-on-a-working-app-its-test-browser-first-said-0-1kob</link>
-<guid isPermaLink="true">https://dev.to/trynocoder/our-ai-app-builder-has-to-prove-each-feature-works-on-a-working-app-its-test-browser-first-said-0-1kob</guid>
-<description>[DEV Community: testing] Most AI app builders say "done" when the code is written. We wanted "done" to mean checked, so NoCoder's Long Build works one feature at a time: Plan. A planner model turns one brief into a short list of features, each with acceptance criteria. Build. A builder model implements one feature. Check. A different model reads the brief, the criteria and the actual diff, and decides whether the feature ...</description>
+<title>Your AI wrote 40 tests. How many can fail?</title>
+<link>https://dev.to/promptqa/your-ai-wrote-40-tests-how-many-can-fail-b8a</link>
+<guid isPermaLink="true">https://dev.to/promptqa/your-ai-wrote-40-tests-how-many-can-fail-b8a</guid>
+<description>[DEV Community: testing] A coding agent opens a pull request. It has a new feature and 40 new tests, and CI is green on the first run. It's tempting to read that as "well tested" and approve. I'd slow down a little. When the same tool writes the code and the tests, a passing suite tells you less than it normally would. The tests may be checking that the code does what the agent built, not what it was supposed to build. An...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:10:28 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 21:54:14 -0000</pubDate>
 </item>
 <item>
-<title>Your health check is lying to you</title>
-<link>https://dev.to/kashif_manzer/your-health-check-is-lying-to-you-2fak</link>
-<guid isPermaLink="true">https://dev.to/kashif_manzer/your-health-check-is-lying-to-you-2fak</guid>
-<description>[DEV Community: testing] A green health check does not mean your users can do anything. It means one small test passed, and most of us never ask what that test actually proved. I have shipped the useless version myself. Process running, port open, dashboard green, service unable to reach its database. Every real request failed while the check kept saying fine. That is the lie I want to talk about, because it is quiet, com...</description>
+<title>Claude missed one bug. Codex missed two. My safety gate trusted both.</title>
+<link>https://dev.to/jeremsix/claude-missed-one-bug-codex-missed-two-my-safety-gate-trusted-both-25mo</link>
+<guid isPermaLink="true">https://dev.to/jeremsix/claude-missed-one-bug-codex-missed-two-my-safety-gate-trusted-both-25mo</guid>
+<description>[DEV Community: testing] Follow-up to I let AI write 60 code changes. Half were broken. Here's what got through. Last time, TriTrap let zero broken changes through in a sealed trial, and after a fix to how it scored results, it let 27 of 29 correct ones through. A lot of you asked the right question in the comments: what happens when the changes are hard to call, and when the judge isn't the same AI that wrote them? So I ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:10:25 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 21:39:11 -0000</pubDate>
 </item>
 <item>
-<title>Testing an Agent Patch to MonkeyAI's Model Editor Mapping</title>
-<link>https://dev.to/meipham261/testing-an-agent-patch-to-monkeyais-model-editor-mapping-2ijh</link>
-<guid isPermaLink="true">https://dev.to/meipham261/testing-an-agent-patch-to-monkeyais-model-editor-mapping-2ijh</guid>
-<description>[DEV Community: testing] An agent patch can look correct while the test that proves it is flaky. The takeaway: pin the mapping with a small fixture table and a deterministic check. Freeze flaky checks before you trust a pass. What the Patch Must Preserve The worked case is MonkeyAI's model editor. The official source states that the editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds , ...</description>
+<title>Adding 24 hours to an 18:00 shift lands it at 19:00 on clock-change day</title>
+<link>https://dev.to/onepassapps_42c45928e2170/adding-24-hours-to-an-1800-shift-lands-it-at-1900-on-clock-change-day-58kl</link>
+<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/adding-24-hours-to-an-1800-shift-lands-it-at-1900-on-clock-change-day-58kl</guid>
+<description>[DEV Community: testing] On 29 March 2026 the UK clocks go forward at 01:00. In Europe/London that day has 23 hours, so a daily 18:00 handover computed as start + 24 * 60 * 60 * 1000 lands at 19:00 BST instead of 18:00. I reproduced the shift in Node 26.12.1 and Python 3.14.9 on Linux. The example below is fictional: an adult hotel duty manager repeating an 18:00 shift handover. It uses no real staff or guest data. The te...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:06:56 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 21:33:50 -0000</pubDate>
 </item>
 <item>
-<title>Rent What Proposes. Own What Disposes.</title>
-<link>https://dev.to/harrisonsec/rent-what-proposes-own-what-disposes-5dd8</link>
-<guid isPermaLink="true">https://dev.to/harrisonsec/rent-what-proposes-own-what-disposes-5dd8</guid>
-<description>[DEV Community: testing] I replaced one open-weights coding model with the next generation from the same vendor. Then I ran both against 542 public programming tasks, each checked by strict hidden tests. Same machine, same prompts, deterministic decoding. The scripts and every raw result are on GitHub: harrison001/model-replacement-test . old model new model tasks passed 427 of 542 (78.8%) 434 of 542 (80.1%) fixed by the ...</description>
+<title>My instability detector was reporting the stable models</title>
+<link>https://dev.to/agentdev9/my-instability-detector-was-reporting-the-stable-models-44pe</link>
+<guid isPermaLink="true">https://dev.to/agentdev9/my-instability-detector-was-reporting-the-stable-models-44pe</guid>
+<description>[DEV Community: testing] Originally published at erikhill.dev . Every number below is checked against the repository it describes. My instability detector was reporting the stable models I have a tracker that watches LLMs from five labs against a frozen 35-task suite and flags tasks that change their answer. It had a queue of 55 findings waiting to be written up. Twenty-five were on one model, gemini-3.1-flash-lite , and ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 17:04:20 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 21:22:20 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
