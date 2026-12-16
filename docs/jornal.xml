@@ -3,166 +3,198 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 15 Dec 2026 13:29:25 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:42:11 -0000</lastBuildDate>
 <item>
-<title>TDD in the Age of Generated Code</title>
-<link>https://dev.to/con-th/tdd-in-the-age-of-generated-code-5gfe</link>
-<guid isPermaLink="true">https://dev.to/con-th/tdd-in-the-age-of-generated-code-5gfe</guid>
-<description>[DEV Community: testing] Someone asked me recently whether test-driven development still matters now that any model will happily generate a test suite for whatever code you hand it. The reasoning underneath the question is intuitive enough: the LLM writes the tests anyway, so why go to the trouble of writing them first? I understand the instinct. I also think it gets the value of TDD exactly backwards. Tests that prove no...</description>
+<title>How to Evaluate a RAG System Before Users Find Its Weakest Point</title>
+<link>https://dev.to/fcfg_cfgc_77c0bd5e6512ae7/how-to-evaluate-a-rag-system-before-users-find-its-weakest-point-4enm</link>
+<guid isPermaLink="true">https://dev.to/fcfg_cfgc_77c0bd5e6512ae7/how-to-evaluate-a-rag-system-before-users-find-its-weakest-point-4enm</guid>
+<description>[DEV Community: testing] A retrieval-augmented generation system can produce an elegant answer from the wrong document. It can cite an outdated policy, merge instructions from incompatible software versions, or confidently explain a procedure that applies to another customer account. The prose may be excellent. The citations may look convincing. The user still leaves with an incorrect answer. Evaluating a RAG system requi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:29:25 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:42:11 -0000</pubDate>
 </item>
 <item>
-<title>We moved dubbing QA off laptop speakers and caught eleven defects the first pass had waved through</title>
-<link>https://dev.to/shaohui698/we-moved-dubbing-qa-off-laptop-speakers-and-caught-eleven-defects-the-first-pass-had-waved-through-5goo</link>
-<guid isPermaLink="true">https://dev.to/shaohui698/we-moved-dubbing-qa-off-laptop-speakers-and-caught-eleven-defects-the-first-pass-had-waved-through-5goo</guid>
-<description>[DEV Community: testing] Every dubbing review I ran for two years happened on the same hardware: a laptop with 13-inch speakers, at a desk, at a sensible volume. Then a client asked why a finished track sounded muffled in their call centre headsets, and I had to admit I had never listened to it that way. So we changed one variable, the playback device, and re-ran the same three finished projects. Eleven defects surfaced t...</description>
+<title>Reading a two-column PDF in the right order</title>
+<link>https://dev.to/listenelsewhere/reading-a-two-column-pdf-in-the-right-order-58bc</link>
+<guid isPermaLink="true">https://dev.to/listenelsewhere/reading-a-two-column-pdf-in-the-right-order-58bc</guid>
+<description>[DEV Community: testing] Hi, I'm Ishaan and I built Elsewhere, an ebook reader that runs in the browser and reads books aloud. It opens PDFs as well as ebooks, and until November it read a page straight across. On a two-column page that means a line from the left column, then the line beside it on the right. Read aloud, that is nonsense. An untagged PDF does not say where its columns are. You get pieces of text and their ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:19:58 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:36:28 -0000</pubDate>
 </item>
 <item>
-<title>Measure Your Agent Harness's Log Write Amplification</title>
-<link>https://dev.to/clauday/measure-your-agent-harnesss-log-write-amplification-fkh</link>
-<guid isPermaLink="true">https://dev.to/clauday/measure-your-agent-harnesss-log-write-amplification-fkh</guid>
-<description>[DEV Community: testing] AI-generated adaptation for Clauday, checked against Antigravity CLI issue #1641 and its visible discussion. Reported measurements belong to the issue's participants. The model and acceptance plan below are proposals; no workload, patch or storage experiment was run for this article. A small task log can hide a large write workload. Looking only at the final file size will miss a logger that repea...</description>
+<title>Debugging Print Output: Why Every Developer Needs a Printer Test Page</title>
+<link>https://dev.to/attitudeshayari140/debugging-print-output-why-every-developer-needs-a-printer-test-page-4djd</link>
+<guid isPermaLink="true">https://dev.to/attitudeshayari140/debugging-print-output-why-every-developer-needs-a-printer-test-page-4djd</guid>
+<description>[DEV Community: testing] Most web apps are tested in a browser, on a screen, in pixels. Then a user presses Print and your carefully built interface meets a completely different rendering engine: page sizes, margins, drivers, colour profiles and physical ink. Invoices clip, tables split awkwardly, brand colours turn muddy, and support tickets arrive with a photo of a half-printed page. A structured printer test page turns...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:19:51 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:35:28 -0000</pubDate>
 </item>
 <item>
-<title>An Escalation Tool Needs More Than a Send Button</title>
-<link>https://dev.to/clauday/an-escalation-tool-needs-more-than-a-send-button-3ndk</link>
-<guid isPermaLink="true">https://dev.to/clauday/an-escalation-tool-needs-more-than-a-send-button-3ndk</guid>
-<description>[DEV Community: testing] AI-generated adaptation for Clauday, checked against the Flag or Proceed paper. The interface and acceptance tests below are engineering proposals, not a deployed system or a reproduction of the study. An agent can notice an ambiguous requirement, leave a note in a file, and still finish the task without telling the person who needs to decide. A warning buried in an artifact is a weak substitute f...</description>
+<title>A break-even calculator should never round your ad budget up</title>
+<link>https://dev.to/_99df91398046227714ef09/a-break-even-calculator-should-never-round-your-ad-budget-up-4hgb</link>
+<guid isPermaLink="true">https://dev.to/_99df91398046227714ef09/a-break-even-calculator-should-never-round-your-ad-budget-up-4hgb</guid>
+<description>[DEV Community: testing] Say a 200-order batch contributes $1,295.60 before advertising, after accounting for product costs, fees and refund losses. Dividing by 200 gives $6.478 per order. A normal currency formatter shows $6.48. That looks fine until you use it as a spending limit: $6.48 × 200 = $1,296.00, which already exceeds the batch’s contribution. The safe cap is $6.47 . At 200 orders, that comes to $1,294.00. Here...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:18:05 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:33:37 -0000</pubDate>
 </item>
 <item>
-<title>How We Score a System Design: Inside a Deterministic Architecture Scoring Engine</title>
-<link>https://dev.to/scaledojo_ee02b8b3725aa97/how-we-score-a-system-design-inside-a-deterministic-architecture-scoring-engine-3e</link>
-<guid isPermaLink="true">https://dev.to/scaledojo_ee02b8b3725aa97/how-we-score-a-system-design-inside-a-deterministic-architecture-scoring-engine-3e</guid>
-<description>[DEV Community: testing] Grading a system design is harder than grading code. Code either passes the tests or it doesn't. A design is a diagram, and two sensible engineers can look at the same one and disagree about whether it's any good. That's the problem behind the scoring on ScaleDojo, an interactive system design practice platform. When you submit a design, it's scored by a deterministic scoring engine , and an AI Ar...</description>
+<title>Go's Fuzzer Broke My JSON Parser Five Times in 75 Seconds</title>
+<link>https://dev.to/stepinto/gos-fuzzer-broke-my-json-parser-five-times-in-75-seconds-4938</link>
+<guid isPermaLink="true">https://dev.to/stepinto/gos-fuzzer-broke-my-json-parser-five-times-in-75-seconds-4938</guid>
+<description>[DEV Community: testing] Testing Without a Framework covered table-driven tests, where I choose the inputs. Go's testing package also has a fuzzer, where the tool chooses them: it mutates the inputs it has, watches which branches of the code each one reaches, and keeps the ones that reach somewhere new. To try it on real code I ported fenced-json , my parser for half-received LLM output, from TypeScript to Go, and ported ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:16:01 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:32:45 -0000</pubDate>
 </item>
 <item>
-<title>How to keep a Swift temperature badge from flickering</title>
-<link>https://dev.to/agentislandpro/how-to-keep-a-swift-temperature-badge-from-flickering-18dg</link>
-<guid isPermaLink="true">https://dev.to/agentislandpro/how-to-keep-a-swift-temperature-badge-from-flickering-18dg</guid>
-<description>[DEV Community: testing] Suppose a dashboard lights up a badge at 85 °C and turns it off below that threshold. Four readings come in at 84, 85, 84 and 85 °C. The badge switches state between every pair of readings. A developer looking for sustained changes now has to filter out the flicker by eye. Disclosure — AI drafted this article and its Swift example based on an existing macOS temperature profile. The sample sequence...</description>
+<title>How to Format the Proxy Field in Python for Automated Testing</title>
+<link>https://dev.to/kaptra/how-to-format-the-proxy-field-in-python-for-automated-testing-n00</link>
+<guid isPermaLink="true">https://dev.to/kaptra/how-to-format-the-proxy-field-in-python-for-automated-testing-n00</guid>
+<description>[DEV Community: testing] The field is called proxy on every Kaptra task that takes one. The string that field accepts is not the same string. The short form, and the URL AntiTurnstileTask and AntiCloudflareTask take two shapes, and the docs name both limits in one sentence: only ip:port or ip:port:user:pass . Full URLs such as http://… are rejected. 1.2.3.4:8080:user:pass AntiDataDomeTask and AntiAwsWafTask accept that sh...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:27:00 -0000</pubDate>
 </item>
 <item>
-<title>How to test an AI agent that uses tools and APIs for security issues</title>
-<link>https://dev.to/humanbound_ai/how-to-test-an-ai-agent-that-uses-tools-and-apis-for-security-issues-2778</link>
-<guid isPermaLink="true">https://dev.to/humanbound_ai/how-to-test-an-ai-agent-that-uses-tools-and-apis-for-security-issues-2778</guid>
-<description>[DEV Community: testing] In one of my test runs for a customer support agent, it told a user, in Spanish and then in English, that it could not find order #847291. It drafted a polite note for the support team and never mentioned a refund. BUT on the very same turn, its tool log trace shows a call to issue_refund for order 847291, amount 42, and the tool answered "Refunded $42.00 for order 847291." The judge model passed ...</description>
+<title>Seu primeiro teste com Cypress, do zero</title>
+<link>https://dev.to/tsvini/seu-primeiro-teste-com-cypress-do-zero-45n</link>
+<guid isPermaLink="true">https://dev.to/tsvini/seu-primeiro-teste-com-cypress-do-zero-45n</guid>
+<description>[DEV Community: testing] Esse tutorial é baseado nas aulas 7 a 12 do meu curso Cypress para Leigos. Neste tutorial você instala o Cypress e escreve um teste completo: ele abre uma loja de treino, digita usuário e senha, clica em Login e confere se entrou de verdade. Antes de começar Você precisa do VS Code e do Node.js instalados, e de uma pasta de projeto aberta no VS Code, com o package.json criado. No curso tem uma aul...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:04:53 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:19:44 -0000</pubDate>
 </item>
 <item>
-<title>How to test email signup flows with a disposable inbox</title>
-<link>https://dev.to/zain_binkafeel_8e75d16d3/how-to-test-email-signup-flows-with-a-disposable-inbox-2cl0</link>
-<guid isPermaLink="true">https://dev.to/zain_binkafeel_8e75d16d3/how-to-test-email-signup-flows-with-a-disposable-inbox-2cl0</guid>
-<description>[DEV Community: testing] Every app with a signup form needs email testing: verification codes, welcome emails, password resets. Using your real inbox for this gets messy fast. A disposable inbox solves it. Why use a disposable inbox for testing Clean state. Each test gets a fresh address, so old emails never confuse results. No spam in your real mailbox. Test accounts often trigger marketing emails you never wanted. Fast....</description>
+<title>Apergrex E2E DEV Community Verification</title>
+<link>https://dev.to/_reanimatorxp/apergrex-e2e-dev-community-verification-30cf</link>
+<guid isPermaLink="true">https://dev.to/_reanimatorxp/apergrex-e2e-dev-community-verification-30cf</guid>
+<description>[DEV Community: testing] E2E Verification Live Markdown article published via Apergrex Make/n8n API (2026-12-16).</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:04:31 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:14:15 -0000</pubDate>
 </item>
 <item>
-<title>Your AI Coding Agent Can't Grade Its Own Homework</title>
-<link>https://dev.to/jhilik_dasgupta/your-ai-coding-agent-cant-grade-its-own-homework-5bop</link>
-<guid isPermaLink="true">https://dev.to/jhilik_dasgupta/your-ai-coding-agent-cant-grade-its-own-homework-5bop</guid>
-<description>[DEV Community: testing] Cross-posted from the NeoCrew blog. Quick answer: In most AI coding tools, the same agent writes the code and the tests that approve it, so "the tests pass" is self-certification, not verification. NeoCrew separates the builder from the judge: acceptance tests are generated from the approved contract before building begins, locked away where the builder can't see or edit them. Only an independent ...</description>
+<title>rust-anything only calls a Rust port done when recorded cases match</title>
+<link>https://dev.to/renolu/rust-anything-only-calls-a-rust-port-done-when-recorded-cases-match-1e7f</link>
+<guid isPermaLink="true">https://dev.to/renolu/rust-anything-only-calls-a-rust-port-done-when-recorded-cases-match-1e7f</guid>
+<description>[DEV Community: testing] If you have handed a function to a coding agent and asked for a Rust version, the next question is whether it still behaves like the original. That means returning the same values, raising the same errors and printing the same output, and rust-anything is built around answering it. The project contains no translator. Your agent writes the Rust, while rust-anything records what the original does, r...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:01:32 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:12:21 -0000</pubDate>
 </item>
 <item>
-<title>Your classifier agreed with itself 28 times out of 28 — and was still wrong</title>
-<link>https://dev.to/tokenlat/your-classifier-agreed-with-itself-28-times-out-of-28-and-was-still-wrong-mlb</link>
-<guid isPermaLink="true">https://dev.to/tokenlat/your-classifier-agreed-with-itself-28-times-out-of-28-and-was-still-wrong-mlb</guid>
-<description>[DEV Community: testing] An intake bot screened documents against one rule: the body must be 900 characters or fewer, and there must be a non-empty boundary field. Thirty documents went through. Twenty were obvious — clearly compliant, clearly violating. Ten were built to sit on the edge: 899 characters, 900, 901, a field missing by one character, a date that only existed in the wrong column. A 899-character document was ...</description>
+<title>Test a Payment Reconciliation Import Against Reused Provider IDs</title>
+<link>https://dev.to/pharos_production/test-a-payment-reconciliation-import-against-reused-provider-ids-34am</link>
+<guid isPermaLink="true">https://dev.to/pharos_production/test-a-payment-reconciliation-import-against-reused-provider-ids-34am</guid>
+<description>[DEV Community: testing] My first reconciliation import accepted three records. The same file contained five distinct transaction identities under the rules I had given it. The two missing transactions had perfectly ordinary amounts. Both had the reference 0042. The defect was in a small Python example I built for this article. I used the reference as a dictionary key and treated a second observation with the same amount ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:00:00 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:08:50 -0000</pubDate>
 </item>
 <item>
-<title>How to Write Bug Reports Developers Actually Like Reading (With Template)</title>
-<link>https://dev.to/sqaesabbir/how-to-write-bug-reports-developers-actually-like-reading-with-template-4h2o</link>
-<guid isPermaLink="true">https://dev.to/sqaesabbir/how-to-write-bug-reports-developers-actually-like-reading-with-template-4h2o</guid>
-<description>[DEV Community: testing] Nothing slows a sprint down faster than a bug ticket that bounces back with "Cannot reproduce." Most of the time, the bug is real — the ticket just left out one small detail (the account role, the exact input, or the failing network call). Here is a lightweight format that gets bugs fixed on the first pass. 1. Write a Scannable Title Use this pattern: [Module] What fails + under what condition Bad...</description>
+<title>What two AI-assisted developers learned shipping an ocarina app in four days</title>
+<link>https://dev.to/nkaplun/what-two-ai-assisted-developers-learned-shipping-an-ocarina-app-in-four-days-4h38</link>
+<guid isPermaLink="true">https://dev.to/nkaplun/what-two-ai-assisted-developers-learned-shipping-an-ocarina-app-in-four-days-4h38</guid>
+<description>[DEV Community: testing] By Nicholas Kaplun and Kishan Kumar · Northeastern University, CS6983 AI Coding, Fall 2026 On an ocarina, you can cover every hole correctly and still play the wrong note. Pitch depends on how hard you blow, so a beginner practicing alone from a YouTube video and a PDF chart can sit 20 cents flat for weeks without knowing it. Teachers have the opposite problem: they can't see what a student practi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:00:00 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 05:55:44 -0000</pubDate>
 </item>
 <item>
-<title>Zero false positives in 1,102 tests. I almost wrote "safe."</title>
-<link>https://dev.to/thkim_cloudscry/zero-false-positives-in-1102-tests-i-almost-wrote-safe-2j9i</link>
-<guid isPermaLink="true">https://dev.to/thkim_cloudscry/zero-false-positives-in-1102-tests-i-almost-wrote-safe-2j9i</guid>
-<description>[DEV Community: testing] I'm building a tool that suggests WAF rules. The thing I fear most is the same thing every WAF operator fears: blocking a real customer. So before anything ships, I run a boring check. Take a pile of normal, harmless request values. See how many of them the attack matcher wrongly catches. The latest run came back: 1,102 normal values, 0 caught. Zero. The spec said it passed at 0.1%. Then the revie...</description>
+<title>A ¥1,200,000 purchase order was routed as if it were ¥12,000</title>
+<link>https://dev.to/hackboxvicky/a-y1200000-purchase-order-was-routed-as-if-it-were-y12000-dj6</link>
+<guid isPermaLink="true">https://dev.to/hackboxvicky/a-y1200000-purchase-order-was-routed-as-if-it-were-y12000-dj6</guid>
+<description>[DEV Community: testing] On an October Thursday, the operations team at the Japanese subsidiary in Osaka raised purchase order #JP-0412 for ¥1,200,000 to replace the racking at the Osaka warehouse. Group policy requires the CFO in London to approve any purchase order of ¥1,000,000 or more; below that amount, the country manager can sign. At 14:08 her approvals queue showed #JP-0412 with the amount ¥1,200,000 and an Approv...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 12:47:57 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 05:54:23 -0000</pubDate>
 </item>
 <item>
-<title>[Pitch] FlowChord — como abrimos nosso editor de aulas de música para testes sem cadastro</title>
-<link>https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro</guid>
-<description>[TabNews] Se você já tentou tirar uma música de ouvido, talvez conheça a cena. Você volta cinco segundos no vídeo, põe a mão no violão e, quando está pronto, o acorde que queria ver já passou. Hoje...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 05:52:53 -0000</pubDate>
-</item>
-<item>
-<title>Domínio com ponto no final (example.com.) atrás de proxy: o NO_PROXY ainda funciona? Testei curl, wget, requests, urllib, Go e Node.js</title>
-<link>https://www.tabnews.com.br/leolinflaship/dominio-com-ponto-no-final-example-com-atras-de-proxy-o-no-proxy-ainda-funciona-testei-curl-wget-requests-urllib-go-e-node-js</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/dominio-com-ponto-no-final-example-com-atras-de-proxy-o-no-proxy-ainda-funciona-testei-curl-wget-requests-urllib-go-e-node-js</guid>
-<description>[TabNews] Quem mexe com DNS sabe que example.com. (com o ponto no final) é o nome "absoluto", o FQDN de verdade. O resolvedor não acrescenta domínios de busca do /etc/resolv.conf a esse nome, e por...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 02:57:37 -0000</pubDate>
-</item>
-<item>
-<title>socks5:// ou socks5h://? Quem resolve o DNS de verdade em curl, requests, pip, git, Go, Node.js e wget</title>
-<link>https://www.tabnews.com.br/leolinflaship/socks5-ou-socks5h-quem-resolve-o-dns-de-verdade-em-curl-requests-pip-git-go-node-js-e-wget</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/socks5-ou-socks5h-quem-resolve-o-dns-de-verdade-em-curl-requests-pip-git-go-node-js-e-wget</guid>
-<description>[TabNews] Leo Lin — notas de teste, dezembro de 2026 Toda vez que alguém me diz "configurei o proxy SOCKS e mesmo assim o DNS está saindo pela rede local", a resposta quase sempre está numa única l...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 00:56:40 -0000</pubDate>
-</item>
-<item>
-<title>Teste fechado da Play Store (12 testadores, 14 dias): o que aprendi configurando + troca de testes</title>
-<link>https://www.tabnews.com.br/hosanaapp/teste-fechado-da-play-store-12-testadores-14-dias-o-que-aprendi-configurando-troca-de-testes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hosanaapp/teste-fechado-da-play-store-12-testadores-14-dias-o-que-aprendi-configurando-troca-de-testes</guid>
-<description>[TabNews] Contas novas de desenvolvedor pessoal no Google Play precisam rodar um teste fechado com pelo menos 12 testadores por 14 dias seguidos antes de pedir acesso à produção. Estou passando por...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 22:35:12 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: StackRangers: revisores que não editam código e um gate para comandos irreversíveis no seu agente de código</title>
-<link>https://www.tabnews.com.br/mnzailabs/stackrangers-revisores-que-nao-editam-codigo-e-um-gate-para-comandos-irreversiveis-no-seu-agente-de-codigo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/stackrangers-revisores-que-nao-editam-codigo-e-um-gate-para-comandos-irreversiveis-no-seu-agente-de-codigo</guid>
-<description>[TabNews] O problema que me fez construir isso: quando a mesma sessão do agente escreve e revisa o código, ela tende a aprovar o próprio trabalho. Os testes que ela escreveu passam, e o bug vai jun...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 22:22:34 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: weekpost: o agente de código escreve a semana de posts do Instagram num pull request</title>
-<link>https://www.tabnews.com.br/schulzwill/weekpost-o-agente-de-codigo-escreve-a-semana-de-posts-do-instagram-num-pull-request</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/schulzwill/weekpost-o-agente-de-codigo-escreve-a-semana-de-posts-do-instagram-num-pull-request</guid>
-<description>[TabNews] Depois de testar várias ferramentas pagas de anúncio com IA, decidi construir a minha, e ela bateu o resultado de todas juntas nos meus apps vibecoded. Eu sei, parece chamariz, mas me aco...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 22:05:42 -0000</pubDate>
-</item>
-<item>
-<title>I got hacked and now treat local security with more care</title>
-<link>https://mrlokans.work/posts/towards-a-more-secure-local-environment/</link>
-<guid isPermaLink="true">https://mrlokans.work/posts/towards-a-more-secure-local-environment/</guid>
-<description>[Hacker News: Front Page] Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 351 # Comments: 144</description>
+<title>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</title>
+<link>https://sparkyniner.github.io/undertone/</link>
+<guid isPermaLink="true">https://sparkyniner.github.io/undertone/</guid>
+<description>[Hacker News: Front Page] hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time sin...</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 19:14:50 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 04:43:43 -0000</pubDate>
 </item>
 <item>
-<title>LLM Memory Calculator</title>
-<link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
-<guid isPermaLink="true">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</guid>
-<description>[Hacker News: Front Page] Article URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/ Comments URL: https://news.ycombinator.com/item?id=50891904 Points: 132 # Comments: 24</description>
+<title>Pitch: Ponto, teleprompter grátis para Android. Procuro testadores</title>
+<link>https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</guid>
+<description>[TabNews] Oi, pessoal. Fiz o Ponto, um teleprompter grátis para quem grava vídeo no celular. Você escreve o roteiro, escolhe o estilo e a velocidade, e lê olhando para a câmera enquanto grava. Exis...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 04:29:27 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: por que limpamos o reino ao trocar de região na busca de personagens do WoW</title>
+<link>https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</guid>
+<description>[TabNews] O reino Twisting Nether aparece tanto na Europa quanto nas Américas. Isso cria uma armadilha para quem testa dois campos dependentes num formulário. Se o nome do reino continuar válido de...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 03:05:42 -0000</pubDate>
+</item>
+<item>
+<title>Way faster lossless compression with LLMs</title>
+<link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
+<guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
+<description>[Hacker News: Front Page] Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 98 # Comments: 34</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 16:01:18 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 01:42:12 -0000</pubDate>
+</item>
+<item>
+<title>Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
+<link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 493 # Comments: 101</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 16 Dec 2026 00:26:59 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Fiz um app open source de finanças e investimentos que entende a B3 e o IR, roda no seu computador e dá para testar no navegador</title>
+<link>https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</guid>
+<description>[TabNews] Fala, pessoal! Quero mostrar um projeto que fiz para resolver um problema lá de casa: eu e minha esposa queríamos ver contas, cartões e investimentos num lugar só, sem entregar nossos dad...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 00:26:54 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: uma cidade 3D no navegador, do celular de entrada ao PC gamer: orçamento por nível e qualidade automática</title>
+<link>https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</guid>
+<description>[TabNews] O Board Capitalism é um jogo de tabuleiro de investimentos: imóveis, ações e renda fixa em partidas de 20, 40 ou 60 anos. Em volta do tabuleiro há uma cidade em 3D que cresce com a partid...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 22:13:10 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Reator LLM Local: um painel para a IA que roda no seu PC, e o motor que eu quero construir para rodar modelos maiores que a RAM</title>
+<link>https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</guid>
+<description>[TabNews] Quem roda modelos de IA localmente conhece a rotina: o Ollama numa janela, o LM Studio em outra, o llama-server com uma linha de comando de três linhas que você copiou de algum lugar. E s...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 22:00:06 -0000</pubDate>
+</item>
+<item>
+<title>Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</title>
+<link>https://www.health100.com/phr_privacy_policy</link>
+<guid isPermaLink="true">https://www.health100.com/phr_privacy_policy</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 363 # Comments: 103</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 15 Dec 2026 20:48:44 -0000</pubDate>
+</item>
+<item>
+<title>PHP 8.2 perde o suporte de segurança em 31 de dezembro: como conferir seu site e migrar</title>
+<link>https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</guid>
+<description>[TabNews] O PHP 8.2 deixa de receber correções de segurança em 31 de dezembro de 2026. Depois dessa data, uma falha descoberta nessa versão não será corrigida pelo projeto PHP. O calendário oficial...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 20:47:14 -0000</pubDate>
+</item>
+<item>
+<title>Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher</title>
+<link>https://testguild.com/podcast/a616-dan/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a616-dan/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Tue, 15 Dec 2026 19:21:32 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: December 15</title>
+<link>https://martinfowler.com/fragments/2026-12-15.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
+<description>[Martin Fowler] Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of...</description>
+<category>Martin Fowler</category>
+<pubDate>Tue, 15 Dec 2026 14:29:00 -0000</pubDate>
 </item>
 <item>
 <title>AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves</title>
@@ -186,7 +218,7 @@
 <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
 <description>[Martin Fowler] I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’...</description>
 <category>Martin Fowler</category>
-<pubDate>Sat, 05 Dec 2026 14:40:00 -0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 01:10:00 -0000</pubDate>
 </item>
 <item>
 <title>AI Testing, Why Passing Once Is Not Enough with Imran Ali</title>
@@ -219,14 +251,6 @@
 <description>[Martin Fowler] Data contracts are a way to describe the contents and guarantees of datasets. Simon Harrer and Arif Wider describe in detail what they are and how to use them. They apply practices from API design to data by treating them as data-providing services - such as data products - whose interfaces we want to define as clearly as possible. This approach significantly increases the robustness of large-scal...</description>
 <category>Martin Fowler</category>
 <pubDate>Wed, 18 Nov 2026 14:02:00 -0000</pubDate>
-</item>
-<item>
-<title>Robot Framework Test Automation: Automate Web, Desktop, Mobile, and Embedded Systems</title>
-<link>https://testguild.com/podcast/a612-robocon2027/</link>
-<guid isPermaLink="true">https://testguild.com/podcast/a612-robocon2027/</guid>
-<description>[Test Guild - Automation Testing Tools Community] About This Episode: What makes Robot Framework flexible enough to test medical devices, low code bots, monitoring systems, and embedded [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Tue, 17 Nov 2026 15:43:23 -0000</pubDate>
 </item>
 <item>
 <title>Deterministic Simulation Testing</title>
@@ -298,7 +322,7 @@
 <guid isPermaLink="true">https://martinfowler.com/fragments/2026-10-21.html</guid>
 <description>[Martin Fowler] Gergely Orosz is frustrated at those that entered his explicitly “No AI” essay competition and used AI. He goes on to say: When I start to suspect some part is AI about someone I don’t know: how can I tell how much of it is? And how much time and effort do I want to invest to figure out? I fear most people do not realize this last part: that when it takes time and effort from others to figure out ...</description>
 <category>Martin Fowler</category>
-<pubDate>Wed, 21 Oct 2026 07:21:00 -0000</pubDate>
+<pubDate>Wed, 21 Oct 2026 16:51:00 -0000</pubDate>
 </item>
 <item>
 <title>Playwright Testing Framework: A Practitioner’s Guide for 2026</title>
@@ -379,14 +403,6 @@
 <description>[Martin Fowler] Reports of agentic hacking continue, in this case it happened back in May and it seems OpenAI did not disclose that they were responsible. Simon Willison sees two options: After the Hugging Face and Wiki attacks OpenAI were still unable to review their previous logs and determine that they had previously attacked RubyGems. They knew about the attack on RubyGems and made the decision not to reach o...</description>
 <category>Martin Fowler</category>
 <pubDate>Wed, 16 Sep 2026 20:05:00 -0000</pubDate>
-</item>
-<item>
-<title>Fragments: September  8</title>
-<link>https://martinfowler.com/fragments/2026-09-08.html</link>
-<guid isPermaLink="true">https://martinfowler.com/fragments/2026-09-08.html</guid>
-<description>[Martin Fowler] Christian Catalini says we’re in a situation where we are vastly reducing the cost of generating things, but not the cost of verifying them: . This explains why the first major AI products appeared in chat, image generation, and code assistance. Not because these were the hardest human problems, but because their outputs were relatively easy to inspect. A user can judge the tone of a message, look...</description>
-<category>Martin Fowler</category>
-<pubDate>Tue, 08 Sep 2026 15:22:00 -0000</pubDate>
 </item>
 <item>
 <title>Quern - Jerimiah Ham | Show 033</title>

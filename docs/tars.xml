@@ -3,7 +3,15 @@
 <title>TARS - Python, PyInstaller e Robot Framework</title>
 <description>Python Insider e releases do PyInstaller e do Robot Framework</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 -0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:00:00 -0000</lastBuildDate>
+<item>
+<title>Python 3.16.0 alpha 3 is now available</title>
+<link>https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/</link>
+<guid isPermaLink="true">https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/</guid>
+<description>[Python Insider] Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.</description>
+<category>Python Insider</category>
+<pubDate>Tue, 15 Dec 2026 00:00:00 -0000</pubDate>
+</item>
 <item>
 <title>Stable ABI for Free-Threaded Builds</title>
 <link>https://blog.python.org/2026/12/abi3t/</link>
@@ -395,13 +403,5 @@
 <description>[Python Insider] The propreantepenultimate 3.15 beta is out!</description>
 <category>Python Insider</category>
 <pubDate>Thu, 07 May 2026 00:00:00 -0000</pubDate>
-</item>
-<item>
-<title>Python 3.14.5 release candidate</title>
-<link>https://blog.python.org/2026/05/python-3145rc1/</link>
-<guid isPermaLink="true">https://blog.python.org/2026/05/python-3145rc1/</guid>
-<description>[Python Insider] A special release candidate with a new (old) garbage collector.</description>
-<category>Python Insider</category>
-<pubDate>Mon, 04 May 2026 00:00:00 -0000</pubDate>
 </item>
 </channel></rss>

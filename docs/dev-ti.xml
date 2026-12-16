@@ -3,70 +3,94 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 15 Dec 2026 05:52:53 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 04:43:43 -0000</lastBuildDate>
 <item>
-<title>[Pitch] FlowChord — como abrimos nosso editor de aulas de música para testes sem cadastro</title>
-<link>https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro</guid>
-<description>[TabNews] Se você já tentou tirar uma música de ouvido, talvez conheça a cena. Você volta cinco segundos no vídeo, põe a mão no violão e, quando está pronto, o acorde que queria ver já passou. Hoje...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 05:52:53 -0000</pubDate>
-</item>
-<item>
-<title>Domínio com ponto no final (example.com.) atrás de proxy: o NO_PROXY ainda funciona? Testei curl, wget, requests, urllib, Go e Node.js</title>
-<link>https://www.tabnews.com.br/leolinflaship/dominio-com-ponto-no-final-example-com-atras-de-proxy-o-no-proxy-ainda-funciona-testei-curl-wget-requests-urllib-go-e-node-js</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/dominio-com-ponto-no-final-example-com-atras-de-proxy-o-no-proxy-ainda-funciona-testei-curl-wget-requests-urllib-go-e-node-js</guid>
-<description>[TabNews] Quem mexe com DNS sabe que example.com. (com o ponto no final) é o nome "absoluto", o FQDN de verdade. O resolvedor não acrescenta domínios de busca do /etc/resolv.conf a esse nome, e por...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 02:57:37 -0000</pubDate>
-</item>
-<item>
-<title>socks5:// ou socks5h://? Quem resolve o DNS de verdade em curl, requests, pip, git, Go, Node.js e wget</title>
-<link>https://www.tabnews.com.br/leolinflaship/socks5-ou-socks5h-quem-resolve-o-dns-de-verdade-em-curl-requests-pip-git-go-node-js-e-wget</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/leolinflaship/socks5-ou-socks5h-quem-resolve-o-dns-de-verdade-em-curl-requests-pip-git-go-node-js-e-wget</guid>
-<description>[TabNews] Leo Lin — notas de teste, dezembro de 2026 Toda vez que alguém me diz "configurei o proxy SOCKS e mesmo assim o DNS está saindo pela rede local", a resposta quase sempre está numa única l...</description>
-<category>TabNews</category>
-<pubDate>Tue, 15 Dec 2026 00:56:40 -0000</pubDate>
-</item>
-<item>
-<title>Teste fechado da Play Store (12 testadores, 14 dias): o que aprendi configurando + troca de testes</title>
-<link>https://www.tabnews.com.br/hosanaapp/teste-fechado-da-play-store-12-testadores-14-dias-o-que-aprendi-configurando-troca-de-testes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hosanaapp/teste-fechado-da-play-store-12-testadores-14-dias-o-que-aprendi-configurando-troca-de-testes</guid>
-<description>[TabNews] Contas novas de desenvolvedor pessoal no Google Play precisam rodar um teste fechado com pelo menos 12 testadores por 14 dias seguidos antes de pedir acesso à produção. Estou passando por...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 22:35:12 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: StackRangers: revisores que não editam código e um gate para comandos irreversíveis no seu agente de código</title>
-<link>https://www.tabnews.com.br/mnzailabs/stackrangers-revisores-que-nao-editam-codigo-e-um-gate-para-comandos-irreversiveis-no-seu-agente-de-codigo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/stackrangers-revisores-que-nao-editam-codigo-e-um-gate-para-comandos-irreversiveis-no-seu-agente-de-codigo</guid>
-<description>[TabNews] O problema que me fez construir isso: quando a mesma sessão do agente escreve e revisa o código, ela tende a aprovar o próprio trabalho. Os testes que ela escreveu passam, e o bug vai jun...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 22:22:34 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: weekpost: o agente de código escreve a semana de posts do Instagram num pull request</title>
-<link>https://www.tabnews.com.br/schulzwill/weekpost-o-agente-de-codigo-escreve-a-semana-de-posts-do-instagram-num-pull-request</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/schulzwill/weekpost-o-agente-de-codigo-escreve-a-semana-de-posts-do-instagram-num-pull-request</guid>
-<description>[TabNews] Depois de testar várias ferramentas pagas de anúncio com IA, decidi construir a minha, e ela bateu o resultado de todas juntas nos meus apps vibecoded. Eu sei, parece chamariz, mas me aco...</description>
-<category>TabNews</category>
-<pubDate>Mon, 14 Dec 2026 22:05:42 -0000</pubDate>
-</item>
-<item>
-<title>I got hacked and now treat local security with more care</title>
-<link>https://mrlokans.work/posts/towards-a-more-secure-local-environment/</link>
-<guid isPermaLink="true">https://mrlokans.work/posts/towards-a-more-secure-local-environment/</guid>
-<description>[Hacker News: Front Page] Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 351 # Comments: 144</description>
+<title>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</title>
+<link>https://sparkyniner.github.io/undertone/</link>
+<guid isPermaLink="true">https://sparkyniner.github.io/undertone/</guid>
+<description>[Hacker News: Front Page] hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time sin...</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 19:14:50 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 04:43:43 -0000</pubDate>
 </item>
 <item>
-<title>LLM Memory Calculator</title>
-<link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
-<guid isPermaLink="true">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</guid>
-<description>[Hacker News: Front Page] Article URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/ Comments URL: https://news.ycombinator.com/item?id=50891904 Points: 132 # Comments: 24</description>
+<title>Pitch: Ponto, teleprompter grátis para Android. Procuro testadores</title>
+<link>https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/gpaiva/pitch-ponto-teleprompter-gratis-para-android-procuro-testadores</guid>
+<description>[TabNews] Oi, pessoal. Fiz o Ponto, um teleprompter grátis para quem grava vídeo no celular. Você escreve o roteiro, escolhe o estilo e a velocidade, e lê olhando para a câmera enquanto grava. Exis...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 04:29:27 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: por que limpamos o reino ao trocar de região na busca de personagens do WoW</title>
+<link>https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow</guid>
+<description>[TabNews] O reino Twisting Nether aparece tanto na Europa quanto nas Américas. Isso cria uma armadilha para quem testa dois campos dependentes num formulário. Se o nome do reino continuar válido de...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 03:05:42 -0000</pubDate>
+</item>
+<item>
+<title>Way faster lossless compression with LLMs</title>
+<link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
+<guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
+<description>[Hacker News: Front Page] Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 98 # Comments: 34</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Mon, 14 Dec 2026 16:01:18 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 01:42:12 -0000</pubDate>
+</item>
+<item>
+<title>Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
+<link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 493 # Comments: 101</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 16 Dec 2026 00:26:59 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Fiz um app open source de finanças e investimentos que entende a B3 e o IR, roda no seu computador e dá para testar no navegador</title>
+<link>https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/lgili/fiz-um-app-open-source-de-financas-e-investimentos-que-entende-a-b3-e-o-ir-roda-no-seu-computador-e-da-para-testar-no-navegador</guid>
+<description>[TabNews] Fala, pessoal! Quero mostrar um projeto que fiz para resolver um problema lá de casa: eu e minha esposa queríamos ver contas, cartões e investimentos num lugar só, sem entregar nossos dad...</description>
+<category>TabNews</category>
+<pubDate>Wed, 16 Dec 2026 00:26:54 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: uma cidade 3D no navegador, do celular de entrada ao PC gamer: orçamento por nível e qualidade automática</title>
+<link>https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/BoardCapitalism/pitch-uma-cidade-3d-no-navegador-do-celular-de-entrada-ao-pc-gamer-orcamento-por-nivel-e-qualidade-automatica</guid>
+<description>[TabNews] O Board Capitalism é um jogo de tabuleiro de investimentos: imóveis, ações e renda fixa em partidas de 20, 40 ou 60 anos. Em volta do tabuleiro há uma cidade em 3D que cresce com a partid...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 22:13:10 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Reator LLM Local: um painel para a IA que roda no seu PC, e o motor que eu quero construir para rodar modelos maiores que a RAM</title>
+<link>https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Guimrds/reator-llm-local-um-painel-para-a-ia-que-roda-no-seu-pc-e-o-motor-que-eu-quero-construir-para-rodar-modelos-maiores-que-a-ram</guid>
+<description>[TabNews] Quem roda modelos de IA localmente conhece a rotina: o Ollama numa janela, o LM Studio em outra, o llama-server com uma linha de comando de três linhas que você copiou de algum lugar. E s...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 22:00:06 -0000</pubDate>
+</item>
+<item>
+<title>Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</title>
+<link>https://www.health100.com/phr_privacy_policy</link>
+<guid isPermaLink="true">https://www.health100.com/phr_privacy_policy</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 363 # Comments: 103</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 15 Dec 2026 20:48:44 -0000</pubDate>
+</item>
+<item>
+<title>PHP 8.2 perde o suporte de segurança em 31 de dezembro: como conferir seu site e migrar</title>
+<link>https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/attackscout/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-como-conferir-seu-site-e-migrar</guid>
+<description>[TabNews] O PHP 8.2 deixa de receber correções de segurança em 31 de dezembro de 2026. Depois dessa data, uma falha descoberta nessa versão não será corrigida pelo projeto PHP. O calendário oficial...</description>
+<category>TabNews</category>
+<pubDate>Tue, 15 Dec 2026 20:47:14 -0000</pubDate>
+</item>
+<item>
+<title>Fragments: December 15</title>
+<link>https://martinfowler.com/fragments/2026-12-15.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-15.html</guid>
+<description>[Martin Fowler] Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of...</description>
+<category>Martin Fowler</category>
+<pubDate>Tue, 15 Dec 2026 14:29:00 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December  5</title>
@@ -74,7 +98,7 @@
 <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
 <description>[Martin Fowler] I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’...</description>
 <category>Martin Fowler</category>
-<pubDate>Sat, 05 Dec 2026 14:40:00 -0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 01:10:00 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: November 20</title>
@@ -154,7 +178,7 @@
 <guid isPermaLink="true">https://martinfowler.com/fragments/2026-10-21.html</guid>
 <description>[Martin Fowler] Gergely Orosz is frustrated at those that entered his explicitly “No AI” essay competition and used AI. He goes on to say: When I start to suspect some part is AI about someone I don’t know: how can I tell how much of it is? And how much time and effort do I want to invest to figure out? I fear most people do not realize this last part: that when it takes time and effort from others to figure out ...</description>
 <category>Martin Fowler</category>
-<pubDate>Wed, 21 Oct 2026 07:21:00 -0000</pubDate>
+<pubDate>Wed, 21 Oct 2026 16:51:00 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: October  4</title>
@@ -195,13 +219,5 @@
 <description>[Martin Fowler] Reports of agentic hacking continue, in this case it happened back in May and it seems OpenAI did not disclose that they were responsible. Simon Willison sees two options: After the Hugging Face and Wiki attacks OpenAI were still unable to review their previous logs and determine that they had previously attacked RubyGems. They knew about the attack on RubyGems and made the decision not to reach o...</description>
 <category>Martin Fowler</category>
 <pubDate>Wed, 16 Sep 2026 20:05:00 -0000</pubDate>
-</item>
-<item>
-<title>Fragments: September  8</title>
-<link>https://martinfowler.com/fragments/2026-09-08.html</link>
-<guid isPermaLink="true">https://martinfowler.com/fragments/2026-09-08.html</guid>
-<description>[Martin Fowler] Christian Catalini says we’re in a situation where we are vastly reducing the cost of generating things, but not the cost of verifying them: . This explains why the first major AI products appeared in chat, image generation, and code assistance. Not because these were the hardest human problems, but because their outputs were relatively easy to inspect. A user can judge the tone of a message, look...</description>
-<category>Martin Fowler</category>
-<pubDate>Tue, 08 Sep 2026 15:22:00 -0000</pubDate>
 </item>
 </channel></rss>

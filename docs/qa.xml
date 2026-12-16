@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 15 Dec 2026 13:29:25 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:42:11 -0000</lastBuildDate>
 <item>
-<title>TDD in the Age of Generated Code</title>
-<link>https://dev.to/con-th/tdd-in-the-age-of-generated-code-5gfe</link>
-<guid isPermaLink="true">https://dev.to/con-th/tdd-in-the-age-of-generated-code-5gfe</guid>
-<description>[DEV Community: testing] Someone asked me recently whether test-driven development still matters now that any model will happily generate a test suite for whatever code you hand it. The reasoning underneath the question is intuitive enough: the LLM writes the tests anyway, so why go to the trouble of writing them first? I understand the instinct. I also think it gets the value of TDD exactly backwards. Tests that prove no...</description>
+<title>How to Evaluate a RAG System Before Users Find Its Weakest Point</title>
+<link>https://dev.to/fcfg_cfgc_77c0bd5e6512ae7/how-to-evaluate-a-rag-system-before-users-find-its-weakest-point-4enm</link>
+<guid isPermaLink="true">https://dev.to/fcfg_cfgc_77c0bd5e6512ae7/how-to-evaluate-a-rag-system-before-users-find-its-weakest-point-4enm</guid>
+<description>[DEV Community: testing] A retrieval-augmented generation system can produce an elegant answer from the wrong document. It can cite an outdated policy, merge instructions from incompatible software versions, or confidently explain a procedure that applies to another customer account. The prose may be excellent. The citations may look convincing. The user still leaves with an incorrect answer. Evaluating a RAG system requi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:29:25 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:42:11 -0000</pubDate>
 </item>
 <item>
-<title>We moved dubbing QA off laptop speakers and caught eleven defects the first pass had waved through</title>
-<link>https://dev.to/shaohui698/we-moved-dubbing-qa-off-laptop-speakers-and-caught-eleven-defects-the-first-pass-had-waved-through-5goo</link>
-<guid isPermaLink="true">https://dev.to/shaohui698/we-moved-dubbing-qa-off-laptop-speakers-and-caught-eleven-defects-the-first-pass-had-waved-through-5goo</guid>
-<description>[DEV Community: testing] Every dubbing review I ran for two years happened on the same hardware: a laptop with 13-inch speakers, at a desk, at a sensible volume. Then a client asked why a finished track sounded muffled in their call centre headsets, and I had to admit I had never listened to it that way. So we changed one variable, the playback device, and re-ran the same three finished projects. Eleven defects surfaced t...</description>
+<title>Reading a two-column PDF in the right order</title>
+<link>https://dev.to/listenelsewhere/reading-a-two-column-pdf-in-the-right-order-58bc</link>
+<guid isPermaLink="true">https://dev.to/listenelsewhere/reading-a-two-column-pdf-in-the-right-order-58bc</guid>
+<description>[DEV Community: testing] Hi, I'm Ishaan and I built Elsewhere, an ebook reader that runs in the browser and reads books aloud. It opens PDFs as well as ebooks, and until November it read a page straight across. On a two-column page that means a line from the left column, then the line beside it on the right. Read aloud, that is nonsense. An untagged PDF does not say where its columns are. You get pieces of text and their ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:19:58 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:36:28 -0000</pubDate>
 </item>
 <item>
-<title>Measure Your Agent Harness's Log Write Amplification</title>
-<link>https://dev.to/clauday/measure-your-agent-harnesss-log-write-amplification-fkh</link>
-<guid isPermaLink="true">https://dev.to/clauday/measure-your-agent-harnesss-log-write-amplification-fkh</guid>
-<description>[DEV Community: testing] AI-generated adaptation for Clauday, checked against Antigravity CLI issue #1641 and its visible discussion. Reported measurements belong to the issue's participants. The model and acceptance plan below are proposals; no workload, patch or storage experiment was run for this article. A small task log can hide a large write workload. Looking only at the final file size will miss a logger that repea...</description>
+<title>Debugging Print Output: Why Every Developer Needs a Printer Test Page</title>
+<link>https://dev.to/attitudeshayari140/debugging-print-output-why-every-developer-needs-a-printer-test-page-4djd</link>
+<guid isPermaLink="true">https://dev.to/attitudeshayari140/debugging-print-output-why-every-developer-needs-a-printer-test-page-4djd</guid>
+<description>[DEV Community: testing] Most web apps are tested in a browser, on a screen, in pixels. Then a user presses Print and your carefully built interface meets a completely different rendering engine: page sizes, margins, drivers, colour profiles and physical ink. Invoices clip, tables split awkwardly, brand colours turn muddy, and support tickets arrive with a photo of a half-printed page. A structured printer test page turns...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:19:51 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:35:28 -0000</pubDate>
 </item>
 <item>
-<title>An Escalation Tool Needs More Than a Send Button</title>
-<link>https://dev.to/clauday/an-escalation-tool-needs-more-than-a-send-button-3ndk</link>
-<guid isPermaLink="true">https://dev.to/clauday/an-escalation-tool-needs-more-than-a-send-button-3ndk</guid>
-<description>[DEV Community: testing] AI-generated adaptation for Clauday, checked against the Flag or Proceed paper. The interface and acceptance tests below are engineering proposals, not a deployed system or a reproduction of the study. An agent can notice an ambiguous requirement, leave a note in a file, and still finish the task without telling the person who needs to decide. A warning buried in an artifact is a weak substitute f...</description>
+<title>A break-even calculator should never round your ad budget up</title>
+<link>https://dev.to/_99df91398046227714ef09/a-break-even-calculator-should-never-round-your-ad-budget-up-4hgb</link>
+<guid isPermaLink="true">https://dev.to/_99df91398046227714ef09/a-break-even-calculator-should-never-round-your-ad-budget-up-4hgb</guid>
+<description>[DEV Community: testing] Say a 200-order batch contributes $1,295.60 before advertising, after accounting for product costs, fees and refund losses. Dividing by 200 gives $6.478 per order. A normal currency formatter shows $6.48. That looks fine until you use it as a spending limit: $6.48 × 200 = $1,296.00, which already exceeds the batch’s contribution. The safe cap is $6.47 . At 200 orders, that comes to $1,294.00. Here...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:18:05 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:33:37 -0000</pubDate>
 </item>
 <item>
-<title>How We Score a System Design: Inside a Deterministic Architecture Scoring Engine</title>
-<link>https://dev.to/scaledojo_ee02b8b3725aa97/how-we-score-a-system-design-inside-a-deterministic-architecture-scoring-engine-3e</link>
-<guid isPermaLink="true">https://dev.to/scaledojo_ee02b8b3725aa97/how-we-score-a-system-design-inside-a-deterministic-architecture-scoring-engine-3e</guid>
-<description>[DEV Community: testing] Grading a system design is harder than grading code. Code either passes the tests or it doesn't. A design is a diagram, and two sensible engineers can look at the same one and disagree about whether it's any good. That's the problem behind the scoring on ScaleDojo, an interactive system design practice platform. When you submit a design, it's scored by a deterministic scoring engine , and an AI Ar...</description>
+<title>Go's Fuzzer Broke My JSON Parser Five Times in 75 Seconds</title>
+<link>https://dev.to/stepinto/gos-fuzzer-broke-my-json-parser-five-times-in-75-seconds-4938</link>
+<guid isPermaLink="true">https://dev.to/stepinto/gos-fuzzer-broke-my-json-parser-five-times-in-75-seconds-4938</guid>
+<description>[DEV Community: testing] Testing Without a Framework covered table-driven tests, where I choose the inputs. Go's testing package also has a fuzzer, where the tool chooses them: it mutates the inputs it has, watches which branches of the code each one reaches, and keeps the ones that reach somewhere new. To try it on real code I ported fenced-json , my parser for half-received LLM output, from TypeScript to Go, and ported ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:16:01 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:32:45 -0000</pubDate>
 </item>
 <item>
-<title>How to keep a Swift temperature badge from flickering</title>
-<link>https://dev.to/agentislandpro/how-to-keep-a-swift-temperature-badge-from-flickering-18dg</link>
-<guid isPermaLink="true">https://dev.to/agentislandpro/how-to-keep-a-swift-temperature-badge-from-flickering-18dg</guid>
-<description>[DEV Community: testing] Suppose a dashboard lights up a badge at 85 °C and turns it off below that threshold. Four readings come in at 84, 85, 84 and 85 °C. The badge switches state between every pair of readings. A developer looking for sustained changes now has to filter out the flicker by eye. Disclosure — AI drafted this article and its Swift example based on an existing macOS temperature profile. The sample sequence...</description>
+<title>How to Format the Proxy Field in Python for Automated Testing</title>
+<link>https://dev.to/kaptra/how-to-format-the-proxy-field-in-python-for-automated-testing-n00</link>
+<guid isPermaLink="true">https://dev.to/kaptra/how-to-format-the-proxy-field-in-python-for-automated-testing-n00</guid>
+<description>[DEV Community: testing] The field is called proxy on every Kaptra task that takes one. The string that field accepts is not the same string. The short form, and the URL AntiTurnstileTask and AntiCloudflareTask take two shapes, and the docs name both limits in one sentence: only ip:port or ip:port:user:pass . Full URLs such as http://… are rejected. 1.2.3.4:8080:user:pass AntiDataDomeTask and AntiAwsWafTask accept that sh...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:27:00 -0000</pubDate>
 </item>
 <item>
-<title>How to test an AI agent that uses tools and APIs for security issues</title>
-<link>https://dev.to/humanbound_ai/how-to-test-an-ai-agent-that-uses-tools-and-apis-for-security-issues-2778</link>
-<guid isPermaLink="true">https://dev.to/humanbound_ai/how-to-test-an-ai-agent-that-uses-tools-and-apis-for-security-issues-2778</guid>
-<description>[DEV Community: testing] In one of my test runs for a customer support agent, it told a user, in Spanish and then in English, that it could not find order #847291. It drafted a polite note for the support team and never mentioned a refund. BUT on the very same turn, its tool log trace shows a call to issue_refund for order 847291, amount 42, and the tool answered "Refunded $42.00 for order 847291." The judge model passed ...</description>
+<title>Seu primeiro teste com Cypress, do zero</title>
+<link>https://dev.to/tsvini/seu-primeiro-teste-com-cypress-do-zero-45n</link>
+<guid isPermaLink="true">https://dev.to/tsvini/seu-primeiro-teste-com-cypress-do-zero-45n</guid>
+<description>[DEV Community: testing] Esse tutorial é baseado nas aulas 7 a 12 do meu curso Cypress para Leigos. Neste tutorial você instala o Cypress e escreve um teste completo: ele abre uma loja de treino, digita usuário e senha, clica em Login e confere se entrou de verdade. Antes de começar Você precisa do VS Code e do Node.js instalados, e de uma pasta de projeto aberta no VS Code, com o package.json criado. No curso tem uma aul...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:04:53 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:19:44 -0000</pubDate>
 </item>
 <item>
-<title>How to test email signup flows with a disposable inbox</title>
-<link>https://dev.to/zain_binkafeel_8e75d16d3/how-to-test-email-signup-flows-with-a-disposable-inbox-2cl0</link>
-<guid isPermaLink="true">https://dev.to/zain_binkafeel_8e75d16d3/how-to-test-email-signup-flows-with-a-disposable-inbox-2cl0</guid>
-<description>[DEV Community: testing] Every app with a signup form needs email testing: verification codes, welcome emails, password resets. Using your real inbox for this gets messy fast. A disposable inbox solves it. Why use a disposable inbox for testing Clean state. Each test gets a fresh address, so old emails never confuse results. No spam in your real mailbox. Test accounts often trigger marketing emails you never wanted. Fast....</description>
+<title>Apergrex E2E DEV Community Verification</title>
+<link>https://dev.to/_reanimatorxp/apergrex-e2e-dev-community-verification-30cf</link>
+<guid isPermaLink="true">https://dev.to/_reanimatorxp/apergrex-e2e-dev-community-verification-30cf</guid>
+<description>[DEV Community: testing] E2E Verification Live Markdown article published via Apergrex Make/n8n API (2026-12-16).</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:04:31 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:14:15 -0000</pubDate>
 </item>
 <item>
-<title>Your AI Coding Agent Can't Grade Its Own Homework</title>
-<link>https://dev.to/jhilik_dasgupta/your-ai-coding-agent-cant-grade-its-own-homework-5bop</link>
-<guid isPermaLink="true">https://dev.to/jhilik_dasgupta/your-ai-coding-agent-cant-grade-its-own-homework-5bop</guid>
-<description>[DEV Community: testing] Cross-posted from the NeoCrew blog. Quick answer: In most AI coding tools, the same agent writes the code and the tests that approve it, so "the tests pass" is self-certification, not verification. NeoCrew separates the builder from the judge: acceptance tests are generated from the approved contract before building begins, locked away where the builder can't see or edit them. Only an independent ...</description>
+<title>rust-anything only calls a Rust port done when recorded cases match</title>
+<link>https://dev.to/renolu/rust-anything-only-calls-a-rust-port-done-when-recorded-cases-match-1e7f</link>
+<guid isPermaLink="true">https://dev.to/renolu/rust-anything-only-calls-a-rust-port-done-when-recorded-cases-match-1e7f</guid>
+<description>[DEV Community: testing] If you have handed a function to a coding agent and asked for a Rust version, the next question is whether it still behaves like the original. That means returning the same values, raising the same errors and printing the same output, and rust-anything is built around answering it. The project contains no translator. Your agent writes the Rust, while rust-anything records what the original does, r...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:01:32 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:12:21 -0000</pubDate>
 </item>
 <item>
-<title>Your classifier agreed with itself 28 times out of 28 — and was still wrong</title>
-<link>https://dev.to/tokenlat/your-classifier-agreed-with-itself-28-times-out-of-28-and-was-still-wrong-mlb</link>
-<guid isPermaLink="true">https://dev.to/tokenlat/your-classifier-agreed-with-itself-28-times-out-of-28-and-was-still-wrong-mlb</guid>
-<description>[DEV Community: testing] An intake bot screened documents against one rule: the body must be 900 characters or fewer, and there must be a non-empty boundary field. Thirty documents went through. Twenty were obvious — clearly compliant, clearly violating. Ten were built to sit on the edge: 899 characters, 900, 901, a field missing by one character, a date that only existed in the wrong column. A 899-character document was ...</description>
+<title>Test a Payment Reconciliation Import Against Reused Provider IDs</title>
+<link>https://dev.to/pharos_production/test-a-payment-reconciliation-import-against-reused-provider-ids-34am</link>
+<guid isPermaLink="true">https://dev.to/pharos_production/test-a-payment-reconciliation-import-against-reused-provider-ids-34am</guid>
+<description>[DEV Community: testing] My first reconciliation import accepted three records. The same file contained five distinct transaction identities under the rules I had given it. The two missing transactions had perfectly ordinary amounts. Both had the reference 0042. The defect was in a small Python example I built for this article. I used the reference as a dictionary key and treated a second observation with the same amount ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:00:00 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:08:50 -0000</pubDate>
 </item>
 <item>
-<title>How to Write Bug Reports Developers Actually Like Reading (With Template)</title>
-<link>https://dev.to/sqaesabbir/how-to-write-bug-reports-developers-actually-like-reading-with-template-4h2o</link>
-<guid isPermaLink="true">https://dev.to/sqaesabbir/how-to-write-bug-reports-developers-actually-like-reading-with-template-4h2o</guid>
-<description>[DEV Community: testing] Nothing slows a sprint down faster than a bug ticket that bounces back with "Cannot reproduce." Most of the time, the bug is real — the ticket just left out one small detail (the account role, the exact input, or the failing network call). Here is a lightweight format that gets bugs fixed on the first pass. 1. Write a Scannable Title Use this pattern: [Module] What fails + under what condition Bad...</description>
+<title>What two AI-assisted developers learned shipping an ocarina app in four days</title>
+<link>https://dev.to/nkaplun/what-two-ai-assisted-developers-learned-shipping-an-ocarina-app-in-four-days-4h38</link>
+<guid isPermaLink="true">https://dev.to/nkaplun/what-two-ai-assisted-developers-learned-shipping-an-ocarina-app-in-four-days-4h38</guid>
+<description>[DEV Community: testing] By Nicholas Kaplun and Kishan Kumar · Northeastern University, CS6983 AI Coding, Fall 2026 On an ocarina, you can cover every hole correctly and still play the wrong note. Pitch depends on how hard you blow, so a beginner practicing alone from a YouTube video and a PDF chart can sit 20 cents flat for weeks without knowing it. Teachers have the opposite problem: they can't see what a student practi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 13:00:00 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 05:55:44 -0000</pubDate>
 </item>
 <item>
-<title>Zero false positives in 1,102 tests. I almost wrote "safe."</title>
-<link>https://dev.to/thkim_cloudscry/zero-false-positives-in-1102-tests-i-almost-wrote-safe-2j9i</link>
-<guid isPermaLink="true">https://dev.to/thkim_cloudscry/zero-false-positives-in-1102-tests-i-almost-wrote-safe-2j9i</guid>
-<description>[DEV Community: testing] I'm building a tool that suggests WAF rules. The thing I fear most is the same thing every WAF operator fears: blocking a real customer. So before anything ships, I run a boring check. Take a pile of normal, harmless request values. See how many of them the attack matcher wrongly catches. The latest run came back: 1,102 normal values, 0 caught. Zero. The spec said it passed at 0.1%. Then the revie...</description>
+<title>A ¥1,200,000 purchase order was routed as if it were ¥12,000</title>
+<link>https://dev.to/hackboxvicky/a-y1200000-purchase-order-was-routed-as-if-it-were-y12000-dj6</link>
+<guid isPermaLink="true">https://dev.to/hackboxvicky/a-y1200000-purchase-order-was-routed-as-if-it-were-y12000-dj6</guid>
+<description>[DEV Community: testing] On an October Thursday, the operations team at the Japanese subsidiary in Osaka raised purchase order #JP-0412 for ¥1,200,000 to replace the racking at the Osaka warehouse. Group policy requires the CFO in London to approve any purchase order of ¥1,000,000 or more; below that amount, the country manager can sign. At 14:08 her approvals queue showed #JP-0412 with the amount ¥1,200,000 and an Approv...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 15 Dec 2026 12:47:57 -0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 05:54:23 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
