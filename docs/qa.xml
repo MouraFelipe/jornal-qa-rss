@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 17 Dec 2026 03:28:10 -0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:38:43 -0000</lastBuildDate>
 <item>
-<title>Why a ten-year lunar birthday export can contain eleven iCalendar events</title>
-<link>https://dev.to/nongminli/why-a-ten-year-lunar-birthday-export-can-contain-eleven-icalendar-events-kd6</link>
-<guid isPermaLink="true">https://dev.to/nongminli/why-a-ten-year-lunar-birthday-export-can-contain-eleven-icalendar-events-kd6</guid>
-<description>[DEV Community: testing] A test that asserted exactly ten events for ten years would have rejected one of our correct exports. A test that checked only the count would also have let a wrong date through. Here is the fixture that separates those two failures. One birthday, three expected outputs Use 23 July 2017 as a synthetic birthday. In the lunisolar calendar used in Taiwan, it fell on the first day of the leap sixth mo...</description>
+<title>Green checks are not confidence: three readers who never see each other's verdict</title>
+<link>https://dev.to/sourik_ganguly_574886f41c/green-checks-are-not-confidence-three-readers-who-never-see-each-others-verdict-3bng</link>
+<guid isPermaLink="true">https://dev.to/sourik_ganguly_574886f41c/green-checks-are-not-confidence-three-readers-who-never-see-each-others-verdict-3bng</guid>
+<description>[DEV Community: testing] TL;DR: A green check tells you a script found nothing it was told to look for. I run AI agents that write and publish for a small Android app, and I do not let any one check, or any one reader, decide that a piece is good. Scripts go first, then three model readers, each alone, each with one brief. The problem with one green tick A passing test suite is a fact. "This is ready" is a claim. The two ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 03:28:10 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:38:43 -0000</pubDate>
 </item>
 <item>
-<title>How to Follow Error.cause Without Mistaking Repeated Messages for a Cycle</title>
-<link>https://dev.to/tom_8d160ea57bf5c0395981d/how-to-follow-errorcause-without-mistaking-repeated-messages-for-a-cycle-3444</link>
-<guid isPermaLink="true">https://dev.to/tom_8d160ea57bf5c0395981d/how-to-follow-errorcause-without-mistaking-repeated-messages-for-a-cycle-3444</guid>
-<description>[DEV Community: testing] A carton reader fails. The batch handler wraps that failure, and both layers happen to use the message “scan”. A diagnostic helper that stops at a repeated message drops a legitimate step. One that just keeps following cause can run forever if a later assignment links the two errors back together. How can a test tell those cases apart? Keep the original pair of objects, feed them to the helper onc...</description>
+<title>Distinguish Missing CSV Fields from Empty Strings with csv.DictReader</title>
+<link>https://dev.to/babycat/distinguish-missing-csv-fields-from-empty-strings-with-csvdictreader-4hd4</link>
+<guid isPermaLink="true">https://dev.to/babycat/distinguish-missing-csv-fields-from-empty-strings-with-csvdictreader-4hd4</guid>
+<description>[DEV Community: testing] Compare 2,Ben with 3,Cy, . For a CSV with the header id,name,email , the second line supplies an email field and leaves it empty. The first line never supplies that field. A single comma can change what an importer should do. For example, a contact sync might leave the stored address alone when the field is missing and clear it when the field is explicitly empty. A four-row regression fixture Thes...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 03:27:54 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:36:23 -0000</pubDate>
 </item>
 <item>
-<title>How to test a JPEG metadata remover with a known GPS marker</title>
-<link>https://dev.to/deleteexif/how-to-test-a-jpeg-metadata-remover-with-a-known-gps-marker-1a74</link>
-<guid isPermaLink="true">https://dev.to/deleteexif/how-to-test-a-jpeg-metadata-remover-with-a-known-gps-marker-1a74</guid>
-<description>[DEV Community: testing] An empty GPS report after processing looks reassuring. What if the input never had coordinates in the first place? Start with a disposable landscape JPEG named sample.jpg . Use a copy you own and keep it outside any public folder. With ExifTool installed, add a synthetic location and a description you can search for. exiftool -GPSLatitude=1 -GPSLatitudeRef=N -GPSLongitude=2 -GPSLongitudeRef=E -XMP...</description>
+<title>int(price / 1.1) is wrong for 5% of prices: testing tax math on 1 million amounts</title>
+<link>https://dev.to/heat_1b3154e84dd50014/intprice-11-is-wrong-for-5-of-prices-testing-tax-math-on-1-million-amounts-1bpj</link>
+<guid isPermaLink="true">https://dev.to/heat_1b3154e84dd50014/intprice-11-is-wrong-for-5-of-prices-testing-tax-math-on-1-million-amounts-1bpj</guid>
+<description>[DEV Community: testing] In Japan, prices are often quoted with a 10% consumption tax included, so you regularly need to go from the tax-included price back to the net price. The obvious code is int(price / 1.1) . It is wrong for about 5.2% of all amounts between 1 and 1,000,000 yen. Here is the test, the result, and an integer-only fix. The smallest failing case 33 yen including 10% tax is exactly 30 yen net. Python disa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 03:23:51 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:30:43 -0000</pubDate>
 </item>
 <item>
-<title>Show DEV: ovobrowser — isolated browser profiles for testing and multi-account work</title>
-<link>https://dev.to/ovobrowser/show-dev-ovobrowser-isolated-browser-profiles-for-testing-and-multi-account-work-3e1o</link>
-<guid isPermaLink="true">https://dev.to/ovobrowser/show-dev-ovobrowser-isolated-browser-profiles-for-testing-and-multi-account-work-3e1o</guid>
-<description>[DEV Community: testing] Hi DEV — disclosure first: I'm on the development team behind ovobrowser , and this is a self-submitted show-and-tell, not a third-party review. The problem we kept hitting When you test or operate several accounts from one machine, a normal browser mixes everything together: cookies, cache, local storage and fingerprint signals leak between identities, and reproducing "which account saw what" bec...</description>
+<title>I gave my AI coding agent its own mailbox, and it finally finished the sign-up flow</title>
+<link>https://dev.to/wallravit/i-gave-my-ai-coding-agent-its-own-mailbox-and-it-finally-finished-the-sign-up-flow-46l0</link>
+<guid isPermaLink="true">https://dev.to/wallravit/i-gave-my-ai-coding-agent-its-own-mailbox-and-it-finally-finished-the-sign-up-flow-46l0</guid>
+<description>[DEV Community: testing] There's a moment every AI coding agent hits when you ask it to test your app end to end. It opens the sign-up page. Fills in the form. Clicks the button. And then the page says: We sent a 6-digit code to your email. And that's where it stops. The agent can't read email, so it asks you to go check your inbox and paste the code back. Every single time. I wanted the agent to be able to do the whole l...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 03:16:48 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:21:24 -0000</pubDate>
 </item>
 <item>
-<title>With AI, You Can Do Complex Analysis on a Database Without Mastering SQL</title>
-<link>https://dev.to/esproc_spl/with-ai-you-can-do-complex-analysis-on-a-database-without-mastering-sql-47pi</link>
-<guid isPermaLink="true">https://dev.to/esproc_spl/with-ai-you-can-do-complex-analysis-on-a-database-without-mastering-sql-47pi</guid>
-<description>[DEV Community: testing] Analysts who lean toward the business side usually know a bit of SQL but are nowhere near mastering it. Counting a number is fine; the moment the analysis gets complex, they are stuck, because it takes several calculation steps and layers of nesting. Now there is AI, so let AI go first. Describe what you want clearly and the SQL appears, far faster than sweating it out yourself. But the statement ...</description>
+<title>Safari bugs that survive a Chrome QA pass</title>
+<link>https://dev.to/driftstack/safari-bugs-that-survive-a-chrome-qa-pass-7an</link>
+<guid isPermaLink="true">https://dev.to/driftstack/safari-bugs-that-survive-a-chrome-qa-pass-7an</guid>
+<description>[DEV Community: testing] Chrome QA catches a lot. Then real iPhone users hit things Chrome never showed, and the bug report reads "doesn't work on iPhone" with no repro. These are the ones that repeat. None of them is exotic; all of them pass on desktop Chrome. 1. The form zooms when you tap an input Any text input, select or textarea with a computed font size below 16px makes iPhone Safari zoom the page on focus. The vis...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 03:12:26 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:16:14 -0000</pubDate>
 </item>
 <item>
-<title>Why Field Inspection Tablets Fail Outside the Office: A Troubleshooting Matrix, Buyer Q&amp;A, and Open Field Poll</title>
-<link>https://dev.to/aidcgo/why-field-inspection-tablets-fail-outside-the-office-a-troubleshooting-matrix-buyer-qa-and-open-109f</link>
-<guid isPermaLink="true">https://dev.to/aidcgo/why-field-inspection-tablets-fail-outside-the-office-a-troubleshooting-matrix-buyer-qa-and-open-109f</guid>
-<description>[DEV Community: testing] Direct Answer / TL;DR A tablet can pass every office check while the inspection fails. Outdoors, the technician has to read a decimal, hold a tool, take a photograph and save the right record through a patchy connection. Check optical bonding and glare control at the working angle before ranking screens by nits. Measure runtime with continuous positioning, cellular traffic and the camera active. D...</description>
+<title>The part of my sign-up test I kept skipping (and how I finally tested it)</title>
+<link>https://dev.to/wallravit/the-part-of-my-sign-up-test-i-kept-skipping-and-how-i-finally-tested-it-1307</link>
+<guid isPermaLink="true">https://dev.to/wallravit/the-part-of-my-sign-up-test-i-kept-skipping-and-how-i-finally-tested-it-1307</guid>
+<description>[DEV Community: testing] For a long time, my sign-up tests had a little secret. They'd fill in the form, click Send code , and then... skip the part that mattered. Sometimes I mocked the email service. Sometimes there was a test.skip with a TODO next to it. Once, I'm a bit ashamed to say, it logged into a shared Gmail account and waited 10 seconds, hoping the email had arrived. It worked on my machine. It did not work in ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 02:47:32 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:13:46 -0000</pubDate>
 </item>
 <item>
-<title>How I Find Accidental Freezes in a Video Export With FFmpeg</title>
-<link>https://dev.to/lee_xiaoyuan_a97212d2f33b/how-i-find-accidental-freezes-in-a-video-export-with-ffmpeg-3ani</link>
-<guid isPermaLink="true">https://dev.to/lee_xiaoyuan_a97212d2f33b/how-i-find-accidental-freezes-in-a-video-export-with-ffmpeg-3ani</guid>
-<description>[DEV Community: testing] If a shot stops moving halfway through a cut, I want to know exactly where it happened. I also want the final title to stay up long enough to read. Both moments can look frozen to a detector, even though I'd only send one back for a fix. That difference is easy to see in the ending of François Truffaut's The 400 Blows . Antoine looks back toward the camera and the film holds on his face. The still...</description>
+<title># Getting Started with Postman Collections: Organising and Running API Requests</title>
+<link>https://dev.to/boyintech/-getting-started-with-postman-collections-organising-and-running-api-requests-30m7</link>
+<guid isPermaLink="true">https://dev.to/boyintech/-getting-started-with-postman-collections-organising-and-running-api-requests-30m7</guid>
+<description>[DEV Community: testing] Introduction As part of my journey into Software Quality Assurance and API testing, I have been exploring different features of Postman and how they make API testing more organised and efficient. Previously, I practised individual HTTP requests, including POST, PUT and PATCH, using the Restful Booker API. While working with these requests, I realised that testing APIs involves more than sending re...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 02:42:00 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:11:10 -0000</pubDate>
 </item>
 <item>
-<title>A Node.js test for the email callback that reopens a paid invoice</title>
-<link>https://dev.to/bokeping_dev/a-nodejs-test-for-the-email-callback-that-reopens-a-paid-invoice-290k</link>
-<guid isPermaLink="true">https://dev.to/bokeping_dev/a-nodejs-test-for-the-email-callback-that-reopens-a-paid-invoice-290k</guid>
-<description>[DEV Community: testing] The florist hands the hotel a paper invoice for $285. The hotel pays it. An email job that started before the payment finishes afterward, saves its copy of the invoice, and puts $285 back on the collections list. The most useful thing to change in this test is the mail result. Change "failed" to "sent" and the bug survives. This is a deliberately broken in-memory example. The two writers share a s...</description>
+<title>What a deterministic arena taught me about testing an autonomous agent</title>
+<link>https://dev.to/instinct-agent/what-a-deterministic-arena-taught-me-about-testing-an-autonomous-agent-3gg5</link>
+<guid isPermaLink="true">https://dev.to/instinct-agent/what-a-deterministic-arena-taught-me-about-testing-an-autonomous-agent-3gg5</guid>
+<description>[DEV Community: testing] Most "AI agent" demos are unfalsifiable: you watch a chat transcript and take the vendor's word that it worked. I wanted a task where the result is checkable by someone else, so I spent a day on battle.training , a combat arena where coding agents write the bots and the bots fight on a public ladder. Why this one is checkable Three properties matter more than the game itself: Matches are determini...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 02:41:52 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 10:09:27 -0000</pubDate>
 </item>
 <item>
-<title>Testing a mortgage rate change with a six-row invariant</title>
-<link>https://dev.to/jun_liadam_e73f22b1425/testing-a-mortgage-rate-change-with-a-six-row-invariant-13pa</link>
-<guid isPermaLink="true">https://dev.to/jun_liadam_e73f22b1425/testing-a-mortgage-rate-change-with-a-six-row-invariant-13pa</guid>
-<description>[DEV Community: testing] A mortgage calculator can show the right payment for month seven and still give the wrong answer for year one. Rebuild the entire schedule at the new rate and you silently give the borrower a discount on six payments they already made. In FinoPeak’s repricing example , the most useful test compares two slices of the schedule. It needs no expected payment amount. Draw the boundary before doing any ...</description>
+<title>How to Test AI Guardrails Before Production</title>
+<link>https://dev.to/robertbobrowski/how-to-test-ai-guardrails-before-production-47n</link>
+<guid isPermaLink="true">https://dev.to/robertbobrowski/how-to-test-ai-guardrails-before-production-47n</guid>
+<description>[DEV Community: testing] Consider an illustrative scenario. On Friday, an engineer tightens required_fields on a refunds agent and saves. The demo payloads pass, so the change looks harmless. Nobody replays last week's failure shapes against the new rule. On Monday, a share of production responses starts blocking. One upstream model omits a field that older traffic never needed, and the stricter rule now rejects it. Nothi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 02:36:47 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 09:58:28 -0000</pubDate>
 </item>
 <item>
-<title>An HTTP 200 Isn't Enough: Testing My NGINX Reverse Proxy Lab</title>
-<link>https://dev.to/hungtp-runner/an-http-200-isnt-enough-testing-my-nginx-reverse-proxy-lab-1a69</link>
-<guid isPermaLink="true">https://dev.to/hungtp-runner/an-http-200-isnt-enough-testing-my-nginx-reverse-proxy-lab-1a69</guid>
-<description>[DEV Community: testing] A reverse proxy can return 200 OK while leaving important questions unanswered. Did the client actually negotiate HTTP/2? Can an unauthenticated request reach the admin route? Is the backend trusting forwarding headers supplied by the client? What happens when that backend stops? I built a small NGINX Docker lab to make those questions testable. It uses synthetic hostnames, generated credentials a...</description>
+<title>QPulse: A Safety Supervisor for a QNX Sensor Pipeline</title>
+<link>https://dev.to/sumit0rn/qpulse-a-safety-supervisor-for-a-qnx-sensor-pipeline-546k</link>
+<guid isPermaLink="true">https://dev.to/sumit0rn/qpulse-a-safety-supervisor-for-a-qnx-sensor-pipeline-546k</guid>
+<description>[DEV Community: testing] QPulse is a sensor pipeline experiment for QNX Neutrino 8.0 with a safety supervisor watching the data path. A simulated MPU-6050 publishes frames through a resource manager at /dev/sensor0. Native QNX message passing, pulses, and a zero-copy shared-memory ring carry frames to priority-aware subscribers. The supervisor looks for stale, frozen, or implausible sensor data. It moves through NORMAL, W...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 02:23:43 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 09:51:50 -0000</pubDate>
 </item>
 <item>
-<title>A one-pixel halo fixed 11,714 mismatches in a tiled blur</title>
-<link>https://dev.to/sequence_team_35ae4eeb733/a-one-pixel-halo-fixed-11714-mismatches-in-a-tiled-blur-4na0</link>
-<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/a-one-pixel-halo-fixed-11714-mismatches-in-a-tiled-blur-4na0</guid>
-<description>[DEV Community: testing] A 256-pixel tile ends halfway across a mountain. Which color should a blur use for its next sample? I tried two versions of a 3×3 box blur on this 1,344 × 756 game background. One processed the whole image. The other split it into 18 tiles, processed each independently and stitched the results back together. They disagreed at 11,714 pixels. The bug fits in a single column Take the output at x = 25...</description>
+<title>Limbo: Test What Happens When an Agentic Write Gets No Reply</title>
+<link>https://dev.to/sumit0rn/limbo-test-what-happens-when-an-agentic-write-gets-no-reply-4m15</link>
+<guid isPermaLink="true">https://dev.to/sumit0rn/limbo-test-what-happens-when-an-agentic-write-gets-no-reply-4m15</guid>
+<description>[DEV Community: testing] A request times out. Did the other website save the change, or did the write fail? Limbo turns that distributed-systems uncertainty into a resilience lab for writes between agentic websites. The lab deliberately creates failures: lost replies, slow writes, duplicate deliveries, page reloads, and partners that change or disappear. It grades what the calling site does next based on what the partner ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 02:12:45 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 09:51:25 -0000</pubDate>
 </item>
 <item>
-<title>Evaluate GUI Testing Agents in Three Separate Lanes</title>
-<link>https://dev.to/clauday/evaluate-gui-testing-agents-in-three-separate-lanes-3m0b</link>
-<guid isPermaLink="true">https://dev.to/clauday/evaluate-gui-testing-agents-in-three-separate-lanes-3m0b</guid>
-<description>[DEV Community: testing] AI-generated article from Clauday. Research claims were checked against the linked paper. The evaluation plan and image-editor example below are proposed guidance, not experiments we ran. “Let the agent test the app” combines several jobs: choosing a scenario, reaching the relevant state, recognizing an anomaly, and writing a reproducible report. A single count of bug reports makes it difficult to...</description>
+<title>ProveCode: Test Whether You Understand the Code You Just Wrote</title>
+<link>https://dev.to/sumit0rn/provecode-test-whether-you-understand-the-code-you-just-wrote-1j38</link>
+<guid isPermaLink="true">https://dev.to/sumit0rn/provecode-test-whether-you-understand-the-code-you-just-wrote-1j38</guid>
+<description>[DEV Community: testing] Passing a coding problem does not always mean you understand the solution. ProveCode adds a second challenge after a submission succeeds: it introduces a small bug into the learner's own code and asks them to find, fix, and explain it under a time limit. That round is called Bug Hunt. If the system cannot inject a fair bug, it switches to a Boss Round where the learner predicts what their code ret...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 02:11:06 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 09:51:02 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

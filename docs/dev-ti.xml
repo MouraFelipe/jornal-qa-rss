@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 17 Dec 2026 01:09:15 -0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:19:50 -0000</lastBuildDate>
+<item>
+<title>Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?</title>
+<link>https://news.ycombinator.com/item?id=50933620</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50933620</guid>
+<description>[Hacker News: Front Page] It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual "see y...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 17 Dec 2026 10:19:50 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como testar o login por SMS (OTP) do Supabase sem depender do seu chip</title>
+<link>https://www.tabnews.com.br/IIolaser/pitch-como-testar-o-login-por-sms-otp-do-supabase-sem-depender-do-seu-chip</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/IIolaser/pitch-como-testar-o-login-por-sms-otp-do-supabase-sem-depender-do-seu-chip</guid>
+<description>[TabNews] Transparência: Trabalho na HeroSMS, um dos serviços de números virtuais citados no item 4. Texto escrito com ferramentas de IA. Se o seu app usa login por telefone no Supabase Auth, o flu...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 07:41:54 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: PlotReview — como testar se uma IA citou o parágrafo certo de um romance</title>
+<link>https://www.tabnews.com.br/plotreview/pitch-plotreview-como-testar-se-uma-ia-citou-o-paragrafo-certo-de-um-romance</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/plotreview/pitch-plotreview-como-testar-se-uma-ia-citou-o-paragrafo-certo-de-um-romance</guid>
+<description>[TabNews] Quando um modelo diz que uma personagem mudou de ideia no capítulo 7, qual é a primeira coisa que você confere? Eu começaria pela frase que ele usou como evidência. Uma citação inventada...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 05:57:19 -0000</pubDate>
+</item>
 <item>
 <title>Testamos mais 4 enfeites de currículo no leitor de PDF: título espaçado e barrinha de nível somem</title>
 <link>https://www.tabnews.com.br/headhuntai/testamos-mais-4-enfeites-de-curriculo-no-leitor-de-pdf-titulo-espacado-e-barrinha-de-nivel-somem</link>
@@ -21,34 +45,18 @@
 <pubDate>Wed, 16 Dec 2026 23:44:46 -0000</pubDate>
 </item>
 <item>
-<title>Google lança Gemini Titanium, modelo de IA voltado para defesa cibernética</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/google-lanca-gemini-titanium-modelo-de-ia-voltado-para-defesa-cibernetica</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-lanca-gemini-titanium-modelo-de-ia-voltado-para-defesa-cibernetica</guid>
-<description>[TabNews] O modelo foi projetado para descobrir e corrigir vulnerabilidades, realizar testes de invasão, fazer engenharia reversa de malware, apoiar operações de segurança e executar red teaming em...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 20:29:12 -0000</pubDate>
-</item>
-<item>
 <title>Upcoming Critical PHP Security Release</title>
 <link>https://www.php.net/archive/2026.php</link>
 <guid isPermaLink="true">https://www.php.net/archive/2026.php</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 168 # Comments: 100</description>
+<description>[Hacker News: Front Page] Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 285 # Comments: 171</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 19:56:01 -0000</pubDate>
-</item>
-<item>
-<title>14,77 bilhões de tokens em 30 dias: o que aprendi roteando LLMs sem aceitar resposta vazia</title>
-<link>https://www.tabnews.com.br/SamuelFmedeiros/14-77-bilhoes-de-tokens-em-30-dias-o-que-aprendi-roteando-llms-sem-aceitar-resposta-vazia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/SamuelFmedeiros/14-77-bilhoes-de-tokens-em-30-dias-o-que-aprendi-roteando-llms-sem-aceitar-resposta-vazia</guid>
-<description>[TabNews] Em 30 dias, o combo tatu-moedas executou 235.894 requisições e processou 14.775.914.885 tokens. O equivalente por tarifas públicas ficou entre US$ 1.365,61 e US$ 1.961,10, conforme o prov...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 19:34:26 -0000</pubDate>
 </item>
 <item>
 <title>Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</title>
 <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
 <guid isPermaLink="true">https://redis.io/blog/security-incident-redis-development-systems-122026/</guid>
-<description>[Hacker News: Front Page] Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 294 # Comments: 79</description>
+<description>[Hacker News: Front Page] Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 367 # Comments: 90</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 18:45:47 -0000</pubDate>
 </item>
