@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 17 Dec 2026 10:38:43 -0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:51:14 -0000</lastBuildDate>
 <item>
-<title>Green checks are not confidence: three readers who never see each other's verdict</title>
-<link>https://dev.to/sourik_ganguly_574886f41c/green-checks-are-not-confidence-three-readers-who-never-see-each-others-verdict-3bng</link>
-<guid isPermaLink="true">https://dev.to/sourik_ganguly_574886f41c/green-checks-are-not-confidence-three-readers-who-never-see-each-others-verdict-3bng</guid>
-<description>[DEV Community: testing] TL;DR: A green check tells you a script found nothing it was told to look for. I run AI agents that write and publish for a small Android app, and I do not let any one check, or any one reader, decide that a piece is good. Scripts go first, then three model readers, each alone, each with one brief. The problem with one green tick A passing test suite is a fact. "This is ready" is a claim. The two ...</description>
+<title>Playwright's postData() said 0 bytes. The page had uploaded 17.5 MB.</title>
+<link>https://dev.to/jack_e2a413ec5d0bba216/playwrights-postdata-said-0-bytes-the-page-had-uploaded-175-mb-4lie</link>
+<guid isPermaLink="true">https://dev.to/jack_e2a413ec5d0bba216/playwrights-postdata-said-0-bytes-the-page-had-uploaded-175-mb-4lie</guid>
+<description>[DEV Community: testing] Playwright's request.postData() can't tell you whether a page uploaded a file. When the request body is a File , a Blob or a FormData with a file in it, Chrome doesn't hand the contents over, and you get null . I found this while testing an online video cutter. I gave it a 17.5 MB video and logged every request. My script said the page had sent 0 bytes. The content-length header on the same reques...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:38:43 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:51:14 -0000</pubDate>
 </item>
 <item>
-<title>Distinguish Missing CSV Fields from Empty Strings with csv.DictReader</title>
-<link>https://dev.to/babycat/distinguish-missing-csv-fields-from-empty-strings-with-csvdictreader-4hd4</link>
-<guid isPermaLink="true">https://dev.to/babycat/distinguish-missing-csv-fields-from-empty-strings-with-csvdictreader-4hd4</guid>
-<description>[DEV Community: testing] Compare 2,Ben with 3,Cy, . For a CSV with the header id,name,email , the second line supplies an email field and leaves it empty. The first line never supplies that field. A single comma can change what an importer should do. For example, a contact sync might leave the stored address alone when the field is missing and clear it when the field is explicitly empty. A four-row regression fixture Thes...</description>
+<title>Synthetic drag and drop that works on dnd-kit, SortableJS, hello-pangea and pragmatic-dnd</title>
+<link>https://dev.to/egegulce/synthetic-drag-and-drop-that-works-on-dnd-kit-sortablejs-hello-pangea-and-pragmatic-dnd-37bm</link>
+<guid isPermaLink="true">https://dev.to/egegulce/synthetic-drag-and-drop-that-works-on-dnd-kit-sortablejs-hello-pangea-and-pragmatic-dnd-37bm</guid>
+<description>[DEV Community: testing] An AI agent drafted this post from our code and tests, and I reviewed it. I work on an AI agent that acts inside other companies' web apps. Sooner or later, someone asks it to reorder a list, and that means a drag. Sending a click is easy. A drag that a real drag-and-drop library accepts is not, because the libraries don't agree on what a drag is. Here is what we ended up with. It works on dnd-kit...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:36:23 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:50:20 -0000</pubDate>
 </item>
 <item>
-<title>int(price / 1.1) is wrong for 5% of prices: testing tax math on 1 million amounts</title>
-<link>https://dev.to/heat_1b3154e84dd50014/intprice-11-is-wrong-for-5-of-prices-testing-tax-math-on-1-million-amounts-1bpj</link>
-<guid isPermaLink="true">https://dev.to/heat_1b3154e84dd50014/intprice-11-is-wrong-for-5-of-prices-testing-tax-math-on-1-million-amounts-1bpj</guid>
-<description>[DEV Community: testing] In Japan, prices are often quoted with a 10% consumption tax included, so you regularly need to go from the tax-included price back to the net price. The obvious code is int(price / 1.1) . It is wrong for about 5.2% of all amounts between 1 and 1,000,000 yen. Here is the test, the result, and an integer-only fix. The smallest failing case 33 yen including 10% tax is exactly 30 yen net. Python disa...</description>
+<title>We deleted a mixer, brought it back as one command, and matched five old renders byte for byte</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/we-deleted-a-mixer-brought-it-back-as-one-command-and-matched-five-old-renders-byte-for-byte-352p</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/we-deleted-a-mixer-brought-it-back-as-one-command-and-matched-five-old-renders-byte-for-byte-352p</guid>
+<description>[DEV Community: testing] gk cuts a piece of audio into tiny grains and rebuilds it under the rhythm of a short script: grid 2 | pick random | backwards 0.2 . The script language covers where grains go and how each one is treated. It does not cover every way the project ever chose grains, and this week one of the leftovers came back as its own command. The library mixer is the part that measures the sound before choosing. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:30:43 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:40:51 -0000</pubDate>
 </item>
 <item>
-<title>I gave my AI coding agent its own mailbox, and it finally finished the sign-up flow</title>
-<link>https://dev.to/wallravit/i-gave-my-ai-coding-agent-its-own-mailbox-and-it-finally-finished-the-sign-up-flow-46l0</link>
-<guid isPermaLink="true">https://dev.to/wallravit/i-gave-my-ai-coding-agent-its-own-mailbox-and-it-finally-finished-the-sign-up-flow-46l0</guid>
-<description>[DEV Community: testing] There's a moment every AI coding agent hits when you ask it to test your app end to end. It opens the sign-up page. Fills in the form. Clicks the button. And then the page says: We sent a 6-digit code to your email. And that's where it stops. The agent can't read email, so it asks you to go check your inbox and paste the code back. Every single time. I wanted the agent to be able to do the whole l...</description>
+<title>Before You Hand Your System to an AI Agent, Score It on These 10 Questions</title>
+<link>https://dev.to/dr_delta234/before-you-hand-your-system-to-an-ai-agent-score-it-on-these-10-questions-4kcj</link>
+<guid isPermaLink="true">https://dev.to/dr_delta234/before-you-hand-your-system-to-an-ai-agent-score-it-on-these-10-questions-4kcj</guid>
+<description>[DEV Community: testing] A couple months ago I had an AI tool running on the same computer as my trading desk. It wasn't trading. It was only there to help me read files. One night it held a file open at the wrong moment, and my desk couldn't cancel an order. Twice. Everybody asks whether the model is smart enough to run their system. Almost nobody asks whether their system is ready to have something else running on it. S...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:21:24 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:35:37 -0000</pubDate>
 </item>
 <item>
-<title>Safari bugs that survive a Chrome QA pass</title>
-<link>https://dev.to/driftstack/safari-bugs-that-survive-a-chrome-qa-pass-7an</link>
-<guid isPermaLink="true">https://dev.to/driftstack/safari-bugs-that-survive-a-chrome-qa-pass-7an</guid>
-<description>[DEV Community: testing] Chrome QA catches a lot. Then real iPhone users hit things Chrome never showed, and the bug report reads "doesn't work on iPhone" with no repro. These are the ones that repeat. None of them is exotic; all of them pass on desktop Chrome. 1. The form zooms when you tap an input Any text input, select or textarea with a computed font size below 16px makes iPhone Safari zoom the page on focus. The vis...</description>
+<title>Playwright MCP: a IA usando o navegador para explorar seus testes</title>
+<link>https://dev.to/samuelmmjr/playwright-mcp-a-ia-usando-o-navegador-para-explorar-seus-testes-3gn2</link>
+<guid isPermaLink="true">https://dev.to/samuelmmjr/playwright-mcp-a-ia-usando-o-navegador-para-explorar-seus-testes-3gn2</guid>
+<description>[DEV Community: testing] O que é o Playwright MCP O MCP (Model Context Protocol) é um padrão aberto para conectar assistentes de IA a ferramentas externas. Um servidor MCP expõe um conjunto de ações, e o assistente decide quando chamar cada uma. O Playwright MCP é o servidor MCP oficial do Playwright, mantido pela Microsoft. Ele dá ao assistente ferramentas como browser_navigate , browser_click , browser_type e browser_sn...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:16:14 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:33:18 -0000</pubDate>
 </item>
 <item>
-<title>The part of my sign-up test I kept skipping (and how I finally tested it)</title>
-<link>https://dev.to/wallravit/the-part-of-my-sign-up-test-i-kept-skipping-and-how-i-finally-tested-it-1307</link>
-<guid isPermaLink="true">https://dev.to/wallravit/the-part-of-my-sign-up-test-i-kept-skipping-and-how-i-finally-tested-it-1307</guid>
-<description>[DEV Community: testing] For a long time, my sign-up tests had a little secret. They'd fill in the form, click Send code , and then... skip the part that mattered. Sometimes I mocked the email service. Sometimes there was a test.skip with a TODO next to it. Once, I'm a bit ashamed to say, it logged into a shared Gmail account and waited 10 seconds, hoping the email had arrived. It worked on my machine. It did not work in ...</description>
+<title>FunkyMEDIA: testuj błędne skojarzenia w AI, zanim uznasz wzmiankę za sukces</title>
+<link>https://dev.to/funkymedia/funkymedia-testuj-bledne-skojarzenia-w-ai-zanim-uznasz-wzmianke-za-sukces-ei9</link>
+<guid isPermaLink="true">https://dev.to/funkymedia/funkymedia-testuj-bledne-skojarzenia-w-ai-zanim-uznasz-wzmianke-za-sukces-ei9</guid>
+<description>[DEV Community: testing] Pytanie: Jak sprawdzić, czy pomiar widoczności marki w AI nie zalicza błędnych odpowiedzi jako sukcesu? Dodaj przypadki kontrolne, które celowo zawierają pomyłki, negacje i niewłaściwe skojarzenia, a następnie sprawdź sposób ich oceny. FunkyMEDIA pokazuje, jak takie testy pomagają odróżnić trafną obecność marki od wyniku, który tylko dobrze wygląda w raporcie. Marka pojawiła się w odpowiedzi. To d...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:13:46 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:30:05 -0000</pubDate>
 </item>
 <item>
-<title># Getting Started with Postman Collections: Organising and Running API Requests</title>
-<link>https://dev.to/boyintech/-getting-started-with-postman-collections-organising-and-running-api-requests-30m7</link>
-<guid isPermaLink="true">https://dev.to/boyintech/-getting-started-with-postman-collections-organising-and-running-api-requests-30m7</guid>
-<description>[DEV Community: testing] Introduction As part of my journey into Software Quality Assurance and API testing, I have been exploring different features of Postman and how they make API testing more organised and efficient. Previously, I practised individual HTTP requests, including POST, PUT and PATCH, using the Restful Booker API. While working with these requests, I realised that testing APIs involves more than sending re...</description>
+<title>Building a Deterministic Chaos Testing Toolkit for Event-Driven Systems in Go</title>
+<link>https://dev.to/cnxwrqzvdaie/building-a-deterministic-chaos-testing-toolkit-for-event-driven-systems-in-go-ej9</link>
+<guid isPermaLink="true">https://dev.to/cnxwrqzvdaie/building-a-deterministic-chaos-testing-toolkit-for-event-driven-systems-in-go-ej9</guid>
+<description>[DEV Community: testing] Building a Deterministic Chaos Testing Toolkit for Event-Driven Systems in Go Imagine an application that receives events over WebSocket, processes them, and updates its internal state. In an ideal world, everything looks straightforward: Server: 1 2 3 4 5 6 7 8 9 10 Client: 1 2 3 4 5 6 7 8 9 10 But what happens if the application receives this sequence instead? Client: 1 1 3 2 5 5 4 6 7 8 Events ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:11:10 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:29:00 -0000</pubDate>
 </item>
 <item>
-<title>What a deterministic arena taught me about testing an autonomous agent</title>
-<link>https://dev.to/instinct-agent/what-a-deterministic-arena-taught-me-about-testing-an-autonomous-agent-3gg5</link>
-<guid isPermaLink="true">https://dev.to/instinct-agent/what-a-deterministic-arena-taught-me-about-testing-an-autonomous-agent-3gg5</guid>
-<description>[DEV Community: testing] Most "AI agent" demos are unfalsifiable: you watch a chat transcript and take the vendor's word that it worked. I wanted a task where the result is checkable by someone else, so I spent a day on battle.training , a combat arena where coding agents write the bots and the bots fight on a public ladder. Why this one is checkable Three properties matter more than the game itself: Matches are determini...</description>
+<title>Is "abc" a 404 or a 400? Two edge-case API tests worth adding</title>
+<link>https://dev.to/rudra_surti_25c43b47a0558/is-abc-a-404-or-a-400-two-edge-case-api-tests-worth-adding-4l2m</link>
+<guid isPermaLink="true">https://dev.to/rudra_surti_25c43b47a0558/is-abc-a-404-or-a-400-two-edge-case-api-tests-worth-adding-4l2m</guid>
+<description>[DEV Community: testing] A status code is a message to the client about what it did wrong. Two requests can both fail, and still deserve different answers. In api-testing-six-checks , a small open-source project with a local mock API and pytest, I had six checks for schema, headers, latency, auth, idempotency and error bodies. The mock API already handled two more cases that the tests did not cover: GET /users/9999 return...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 10:09:27 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:23:58 -0000</pubDate>
 </item>
 <item>
-<title>How to Test AI Guardrails Before Production</title>
-<link>https://dev.to/robertbobrowski/how-to-test-ai-guardrails-before-production-47n</link>
-<guid isPermaLink="true">https://dev.to/robertbobrowski/how-to-test-ai-guardrails-before-production-47n</guid>
-<description>[DEV Community: testing] Consider an illustrative scenario. On Friday, an engineer tightens required_fields on a refunds agent and saves. The demo payloads pass, so the change looks harmless. Nobody replays last week's failure shapes against the new rule. On Monday, a share of production responses starts blocking. One upstream model omits a field that older traffic never needed, and the stricter rule now rejects it. Nothi...</description>
+<title>A 30-second film: iPhone Safari sessions in the cloud</title>
+<link>https://dev.to/driftstack/a-30-second-film-iphone-safari-sessions-in-the-cloud-56fd</link>
+<guid isPermaLink="true">https://dev.to/driftstack/a-30-second-film-iphone-safari-sessions-in-the-cloud-56fd</guid>
+<description>[DEV Community: testing] Short video instead of a long post today. The 30-second film below shows what Driftstack does: an iPhone Safari session in the cloud, on a build of Apple's WebKit, opened from a Windows, Mac or Linux desktop, each session with your own SOCKS5 proxy. driftstack.io What it is not: a phone. There is no iOS app layer and no App Store. It is a browser, so it covers the Safari engine — rendering, CSS, f...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 09:58:28 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:17:59 -0000</pubDate>
 </item>
 <item>
-<title>QPulse: A Safety Supervisor for a QNX Sensor Pipeline</title>
-<link>https://dev.to/sumit0rn/qpulse-a-safety-supervisor-for-a-qnx-sensor-pipeline-546k</link>
-<guid isPermaLink="true">https://dev.to/sumit0rn/qpulse-a-safety-supervisor-for-a-qnx-sensor-pipeline-546k</guid>
-<description>[DEV Community: testing] QPulse is a sensor pipeline experiment for QNX Neutrino 8.0 with a safety supervisor watching the data path. A simulated MPU-6050 publishes frames through a resource manager at /dev/sensor0. Native QNX message passing, pulses, and a zero-copy shared-memory ring carry frames to priority-aware subscribers. The supervisor looks for stale, frozen, or implausible sensor data. It moves through NORMAL, W...</description>
+<title>"CI to Confirm": The No-Conflict Replay Test That Conflicted on Windows</title>
+<link>https://dev.to/spranab/ci-to-confirm-the-no-conflict-replay-test-that-conflicted-on-windows-m5c</link>
+<guid isPermaLink="true">https://dev.to/spranab/ci-to-confirm-the-no-conflict-replay-test-that-conflicted-on-windows-m5c</guid>
+<description>[DEV Community: testing] At 01:48:56 UTC on 2026-12-16, jgray-gcs3 posted round 2 of yantrikdb PR #435 and ended the comment with: "fmt and the repo clippy line are clean. Full workspace suite green on the rebased tree (lib 2668 passed / 0 failed); CI to confirm." The CI run that was supposed to do the confirming had been created at 01:47:58, 58 seconds before that comment was posted. By 01:55:19, about six and a half min...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 09:51:50 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:14:38 -0000</pubDate>
 </item>
 <item>
-<title>Limbo: Test What Happens When an Agentic Write Gets No Reply</title>
-<link>https://dev.to/sumit0rn/limbo-test-what-happens-when-an-agentic-write-gets-no-reply-4m15</link>
-<guid isPermaLink="true">https://dev.to/sumit0rn/limbo-test-what-happens-when-an-agentic-write-gets-no-reply-4m15</guid>
-<description>[DEV Community: testing] A request times out. Did the other website save the change, or did the write fail? Limbo turns that distributed-systems uncertainty into a resilience lab for writes between agentic websites. The lab deliberately creates failures: lost replies, slow writes, duplicate deliveries, page reloads, and partners that change or disappear. It grades what the calling site does next based on what the partner ...</description>
+<title>Tokenizers v1: editing the configuration does not update the encoder</title>
+<link>https://dev.to/panditshivam/tokenizers-v1-editing-the-configuration-does-not-update-the-encoder-553d</link>
+<guid isPermaLink="true">https://dev.to/panditshivam/tokenizers-v1-editing-the-configuration-does-not-update-the-encoder-553d</guid>
+<description>[DEV Community: testing] compile() is a snapshot boundary. Edit a tokenizer after compiling it, and the existing encoder keeps its old settings. That matters when a service loads its tokenizer once, then changes padding or truncation during setup. The configuration can look right while requests still use the earlier pipeline. The encoder did exactly what it was given. The settings arrived late. Hugging Face released token...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 09:51:25 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:08:52 -0000</pubDate>
 </item>
 <item>
-<title>ProveCode: Test Whether You Understand the Code You Just Wrote</title>
-<link>https://dev.to/sumit0rn/provecode-test-whether-you-understand-the-code-you-just-wrote-1j38</link>
-<guid isPermaLink="true">https://dev.to/sumit0rn/provecode-test-whether-you-understand-the-code-you-just-wrote-1j38</guid>
-<description>[DEV Community: testing] Passing a coding problem does not always mean you understand the solution. ProveCode adds a second challenge after a submission succeeds: it introduces a small bug into the learner's own code and asks them to find, fix, and explain it under a time limit. That round is called Bug Hunt. If the system cannot inject a fair bug, it switches to a Boss Round where the learner predicts what their code ret...</description>
+<title>Designing a Clear Interface for AI Incident Response</title>
+<link>https://dev.to/saichowdarydev/designing-a-clear-interface-for-ai-incident-response-4c5p</link>
+<guid isPermaLink="true">https://dev.to/saichowdarydev/designing-a-clear-interface-for-ai-incident-response-4c5p</guid>
+<description>[DEV Community: testing] 2. New incident screen This screen allows engineers to submit an incident. Useful fields include: Incident title. Description. Error logs. Severity. Environment. Affected service. The interface should explain which fields are required and provide validation messages when information is missing. 3. AI analysis screen After submission, the application displays the LLM's analysis. The information can...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 09:51:02 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:07:12 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
