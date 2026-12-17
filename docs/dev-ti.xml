@@ -3,7 +3,47 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 17 Dec 2026 16:57:02 -0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:23:32 -0000</lastBuildDate>
+<item>
+<title>Node.js 26.15.1 corrige vulnerabilidade crítica no JSON.parse que permite execução remota de código</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/node-js-26-15-1-corrige-vulnerabilidade-critica-no-json-parse-que-permite-execucao-remota-de-codigo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/node-js-26-15-1-corrige-vulnerabilidade-critica-no-json-parse-que-permite-execucao-remota-de-codigo</guid>
+<description>[TabNews] A falha, registrada como CVE-2026-143945, ocorre quando o parser rejeita certos documentos JSON malformados e profundamente aninhados. O erro SyntaxError é lançado normalmente, mas o proc...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 20:23:32 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei sozinha um app Android minimalista para checar como alguém próximo está sem abrir chat (buscando testers)</title>
+<link>https://www.tabnews.com.br/senzogram/pitch-criei-sozinha-um-app-android-minimalista-para-checar-como-alguem-proximo-esta-sem-abrir-chat-buscando-testers</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/senzogram/pitch-criei-sozinha-um-app-android-minimalista-para-checar-como-alguem-proximo-esta-sem-abrir-chat-buscando-testers</guid>
+<description>[TabNews] Olá! Sou desenvolvedora independente e fiz o Senzogram (Android) para quem quer saber como alguém próximo está no dia a dia sem começar uma conversa longa. Como funciona: a pessoa toca em...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 19:58:14 -0000</pubDate>
+</item>
+<item>
+<title>O que aprendemos ajudando apps Android a passar no teste fechado de 12 testadores por 14 dias no Google Play</title>
+<link>https://www.tabnews.com.br/testersplay/o-que-aprendemos-ajudando-apps-android-a-passar-no-teste-fechado-de-12-testadores-por-14-dias-no-google-play</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/testersplay/o-que-aprendemos-ajudando-apps-android-a-passar-no-teste-fechado-de-12-testadores-por-14-dias-no-google-play</guid>
+<description>[TabNews] Desde novembro de 2023, contas pessoais novas de desenvolvedor no Google Play precisam rodar um teste fechado com pelo menos 12 testadores inscritos durante 14 dias seguidos antes de pedi...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 19:05:58 -0000</pubDate>
+</item>
+<item>
+<title>Engenharia de Prompts para Investimentos: como estruturamos 5 rituais de análise com LLM (sem alucinações e com privacidade)</title>
+<link>https://www.tabnews.com.br/marcioreck/engenharia-de-prompts-para-investimentos-como-estruturamos-5-rituais-de-analise-com-llm-sem-alucinacoes-e-com-privacidade</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/marcioreck/engenharia-de-prompts-para-investimentos-como-estruturamos-5-rituais-de-analise-com-llm-sem-alucinacoes-e-com-privacidade</guid>
+<description>[TabNews] Olá, pessoal! Há algumas semanas compartilhei aqui a arquitetura do Global Yield Today (nosso app open/BYO-LLM para investidores de dividendos) e como enriquecemos os dados de carteira co...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 18:39:48 -0000</pubDate>
+</item>
+<item>
+<title>1Password autofill leaked name, email and partial card numbers</title>
+<link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
+<guid isPermaLink="true">https://www.terra.security/blog/1leak-1password-autofill-leak</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 149 # Comments: 77</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 17 Dec 2026 17:43:42 -0000</pubDate>
+</item>
 <item>
 <title>Achei o culpado do meu jogo travar em 30 FPS no celular. Um teste A/B mostrou que não era ele</title>
 <link>https://www.tabnews.com.br/Marcone/achei-o-culpado-do-meu-jogo-travar-em-30-fps-no-celular-um-teste-a-b-mostrou-que-nao-era-ele</link>
@@ -21,84 +61,36 @@
 <pubDate>Thu, 17 Dec 2026 16:15:33 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Zap Cloud, infraestrutura cloud até 80% mais barata e sem taxas de tráfego (US$ 20 grátis para testar)</title>
-<link>https://www.tabnews.com.br/zapcloud/pitch-zap-cloud-infraestrutura-cloud-ate-80-por-cento-mais-barata-e-sem-taxas-de-trafego-us-20-gratis-para-testar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/zapcloud/pitch-zap-cloud-infraestrutura-cloud-ate-80-por-cento-mais-barata-e-sem-taxas-de-trafego-us-20-gratis-para-testar</guid>
-<description>[TabNews] Olá pessoal do TabNews! Para quem desenvolve projetos próprios, micro-SaaS ou lidera startups pequenas, a conta em dólar das grandes clouds (AWS, GCP, Azure) pesa muito no orçamento, prin...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 16:07:07 -0000</pubDate>
+<title>Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench</title>
+<link>https://www.impulselabs.ai/</link>
+<guid isPermaLink="true">https://www.impulselabs.ai/</guid>
+<description>[Hacker News: Front Page] Hi HN, I'm Eshan, founder &amp; CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are great at writing the training code part. But...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 17 Dec 2026 15:08:05 -0000</pubDate>
 </item>
 <item>
-<title>Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About</title>
-<link>https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/</link>
-<guid isPermaLink="true">https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 106 # Comments: 9</description>
+<title>Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM</title>
+<link>https://openii.gs/</link>
+<guid isPermaLink="true">https://openii.gs/</guid>
+<description>[Hacker News: Front Page] This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech/Las...</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 14:45:10 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 14:31:16 -0000</pubDate>
+</item>
+<item>
+<title>Bill C-22's passage is a generational mistake</title>
+<link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
+<guid isPermaLink="true">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</guid>
+<description>[Hacker News: Front Page] See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 995 # Comments: 271</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 17 Dec 2026 14:24:52 -0000</pubDate>
 </item>
 <item>
 <title>CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection</title>
 <link>https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</link>
 <guid isPermaLink="true">https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</guid>
-<description>[Hacker News: Front Page] Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 130 # Comments: 45</description>
+<description>[Hacker News: Front Page] Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 196 # Comments: 73</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Thu, 17 Dec 2026 14:22:02 -0000</pubDate>
-</item>
-<item>
-<title>PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)</title>
-<link>https://news.ycombinator.com/item?id=50936068</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50936068</guid>
-<description>[Hacker News: Front Page] https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37 https://www.php.net/ChangeLog-8.php#PHP_8_6 https://www.php.net/ChangeLog-8.php#PHP_8_5 https://www.php.net/ChangeLog-8.php#PH...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 14:18:13 -0000</pubDate>
-</item>
-<item>
-<title>Google passa a exigir login para ver mais de 30 resultados de busca</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/google-passa-a-exigir-login-para-ver-mais-de-30-resultados-de-busca</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-passa-a-exigir-login-para-ver-mais-de-30-resultados-de-busca</guid>
-<description>[TabNews] A mudança atinge tanto quem navega sem conta quanto quem usa o modo anônimo do navegador. Em testes independentes, a passagem da primeira para a segunda página ocorreu normalmente. Da seg...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 13:08:05 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Como tiramos a verificação de leis e súmulas da mão do LLM em um assistente jurídico (e deixamos o verificador aberto sem cadastro)</title>
-<link>https://www.tabnews.com.br/pierrondi/pitch-como-tiramos-a-verificacao-de-leis-e-sumulas-da-mao-do-llm-em-um-assistente-juridico-e-deixamos-o-verificador-aberto-sem-cadastro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/pierrondi/pitch-como-tiramos-a-verificacao-de-leis-e-sumulas-da-mao-do-llm-em-um-assistente-juridico-e-deixamos-o-verificador-aberto-sem-cadastro</guid>
-<description>[TabNews] Nos últimos meses construí o AssisteJus, um assistente jurídico em Python/FastAPI para advogados brasileiros montarem peças a partir dos autos do processo (PDF com OCR, ZIP do PJe/eProc,...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 12:53:09 -0000</pubDate>
-</item>
-<item>
-<title>PHP lançará hoje atualização de segurança que corrige falhas críticas</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/php-lancara-hoje-atualizacao-de-seguranca-que-corrige-falhas-criticas</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/php-lancara-hoje-atualizacao-de-seguranca-que-corrige-falhas-criticas</guid>
-<description>[TabNews] As novas versões vão corrigir vulnerabilidades com o nível de gravidade mais alto, classificado como crítico, segundo a equipe de segurança da linguagem. O lançamento está previsto para e...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 11:48:09 -0000</pubDate>
-</item>
-<item>
-<title>The case of the bug that caused network cards to catch fire</title>
-<link>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</link>
-<guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</guid>
-<description>[Hacker News: Front Page] Article URL: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/ Comments URL: https://news.ycombinator.com/item?id=50932698 Points: 75 # Comments: 33</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 08:25:49 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como testar o login por SMS (OTP) do Supabase sem depender do seu chip</title>
-<link>https://www.tabnews.com.br/IIolaser/pitch-como-testar-o-login-por-sms-otp-do-supabase-sem-depender-do-seu-chip</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/IIolaser/pitch-como-testar-o-login-por-sms-otp-do-supabase-sem-depender-do-seu-chip</guid>
-<description>[TabNews] Transparência: Trabalho na HeroSMS, um dos serviços de números virtuais citados no item 4. Texto escrito com ferramentas de IA. Se o seu app usa login por telefone no Supabase Auth, o flu...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 07:41:54 -0000</pubDate>
-</item>
-<item>
-<title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
-<link>https://news.ycombinator.com/item?id=50927980</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50927980</guid>
-<description>[Hacker News: Front Page] According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 16 Dec 2026 23:44:46 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
