@@ -3,7 +3,23 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 16 Dec 2026 20:29:12 -0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 01:09:15 -0000</lastBuildDate>
+<item>
+<title>Testamos mais 4 enfeites de currículo no leitor de PDF: título espaçado e barrinha de nível somem</title>
+<link>https://www.tabnews.com.br/headhuntai/testamos-mais-4-enfeites-de-curriculo-no-leitor-de-pdf-titulo-espacado-e-barrinha-de-nivel-somem</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/headhuntai/testamos-mais-4-enfeites-de-curriculo-no-leitor-de-pdf-titulo-espacado-e-barrinha-de-nivel-somem</guid>
+<description>[TabNews] No dia 8 publicamos aqui um teste mostrando que currículo em duas colunas sai embaralhado quando o ATS extrai o texto. Faltava olhar os outros "enfeites" comuns em modelos de currículo pr...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 01:09:15 -0000</pubDate>
+</item>
+<item>
+<title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
+<link>https://news.ycombinator.com/item?id=50927980</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50927980</guid>
+<description>[Hacker News: Front Page] According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 16 Dec 2026 23:44:46 -0000</pubDate>
+</item>
 <item>
 <title>Google lança Gemini Titanium, modelo de IA voltado para defesa cibernética</title>
 <link>https://www.tabnews.com.br/NewsletterOficial/google-lanca-gemini-titanium-modelo-de-ia-voltado-para-defesa-cibernetica</link>
@@ -16,7 +32,7 @@
 <title>Upcoming Critical PHP Security Release</title>
 <link>https://www.php.net/archive/2026.php</link>
 <guid isPermaLink="true">https://www.php.net/archive/2026.php</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 7 # Comments: 0</description>
+<description>[Hacker News: Front Page] Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 168 # Comments: 100</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 19:56:01 -0000</pubDate>
 </item>
@@ -29,26 +45,10 @@
 <pubDate>Wed, 16 Dec 2026 19:34:26 -0000</pubDate>
 </item>
 <item>
-<title>Falha de 24 anos no Oracle Database permite que hackers executem comandos remotamente sem autenticação</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/falha-de-24-anos-no-oracle-database-permite-que-hackers-executem-comandos-remotamente-sem-autenticacao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-de-24-anos-no-oracle-database-permite-que-hackers-executem-comandos-remotamente-sem-autenticacao</guid>
-<description>[TabNews] A vulnerabilidade crítica estava escondida na configuração padrão do banco de dados desde a versão 9.2.0.1, lançada em 2002, e persistiu até o Oracle Database Free 23.26.3.0. Batizada de...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 19:15:55 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] Criei plataforma gratuita aprender programação celular</title>
-<link>https://www.tabnews.com.br/andersonpereira/pitch-criei-plataforma-gratuita-aprender-programacao-celular</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andersonpereira/pitch-criei-plataforma-gratuita-aprender-programacao-celular</guid>
-<description>[TabNews] Fala pessoal! Sou desenvolvedor Full Stack, vim da segurança pública e aprendi pelo celular. Criei a Anderson Dev Academy, gratuita: 12 trilhas, 45 lições, 450 exercícios, editor JavaScri...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 19:03:01 -0000</pubDate>
-</item>
-<item>
 <title>Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</title>
 <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
 <guid isPermaLink="true">https://redis.io/blog/security-incident-redis-development-systems-122026/</guid>
-<description>[Hacker News: Front Page] Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 213 # Comments: 61</description>
+<description>[Hacker News: Front Page] Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 294 # Comments: 79</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 18:45:47 -0000</pubDate>
 </item>

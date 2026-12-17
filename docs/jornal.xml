@@ -3,102 +3,126 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 16 Dec 2026 23:35:44 -0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:28:10 -0000</lastBuildDate>
 <item>
-<title>Boundary tests for a status label: where OK, WARN, DANGER and BREACH flip</title>
-<link>https://dev.to/ochagstudio/boundary-tests-for-a-status-label-where-ok-warn-danger-and-breach-flip-2f0k</link>
-<guid isPermaLink="true">https://dev.to/ochagstudio/boundary-tests-for-a-status-label-where-ok-warn-danger-and-breach-flip-2f0k</guid>
-<description>[DEV Community: testing] A status label is the part of a spreadsheet (or any dashboard) that people act on. "OK" means keep going, "DANGER" means stop. Bugs in the middle of a range are easy to see. The expensive bugs sit exactly on the thresholds, where one comparison operator decides which label you get. This post is about testing those edges. A reader of my earlier post pointed me at two of them: cushion exactly at zer...</description>
+<title>Why a ten-year lunar birthday export can contain eleven iCalendar events</title>
+<link>https://dev.to/nongminli/why-a-ten-year-lunar-birthday-export-can-contain-eleven-icalendar-events-kd6</link>
+<guid isPermaLink="true">https://dev.to/nongminli/why-a-ten-year-lunar-birthday-export-can-contain-eleven-icalendar-events-kd6</guid>
+<description>[DEV Community: testing] A test that asserted exactly ten events for ten years would have rejected one of our correct exports. A test that checked only the count would also have let a wrong date through. Here is the fixture that separates those two failures. One birthday, three expected outputs Use 23 July 2017 as a synthetic birthday. In the lunisolar calendar used in Taiwan, it fell on the first day of the leap sixth mo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 23:35:44 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 03:28:10 -0000</pubDate>
 </item>
 <item>
-<title>How short ship cycles show an AI app works</title>
-<link>https://dev.to/conorbronsdon/how-short-ship-cycles-show-an-ai-app-works-477j</link>
-<guid isPermaLink="true">https://dev.to/conorbronsdon/how-short-ship-cycles-show-an-ai-app-works-477j</guid>
-<description>[DEV Community: testing] Ship a small change, put it in front of people who match the audience, and write down whether they like it or love it. Bharat Vasan 's test is the speed of shipping: a release tells you whether you have a business, and a long gap between releases leaves too little data, so the plan stays in your head. On an application, a weak product is easy to turn off. Bharat Vasan is founder and CEO at Intangi...</description>
+<title>How to Follow Error.cause Without Mistaking Repeated Messages for a Cycle</title>
+<link>https://dev.to/tom_8d160ea57bf5c0395981d/how-to-follow-errorcause-without-mistaking-repeated-messages-for-a-cycle-3444</link>
+<guid isPermaLink="true">https://dev.to/tom_8d160ea57bf5c0395981d/how-to-follow-errorcause-without-mistaking-repeated-messages-for-a-cycle-3444</guid>
+<description>[DEV Community: testing] A carton reader fails. The batch handler wraps that failure, and both layers happen to use the message “scan”. A diagnostic helper that stops at a repeated message drops a legitimate step. One that just keeps following cause can run forever if a later assignment links the two errors back together. How can a test tell those cases apart? Keep the original pair of objects, feed them to the helper onc...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 23:30:06 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 03:27:54 -0000</pubDate>
 </item>
 <item>
-<title>A Failure-First Email Test Harness</title>
-<link>https://dev.to/mrdapperx/a-failure-first-email-test-harness-4nm1</link>
-<guid isPermaLink="true">https://dev.to/mrdapperx/a-failure-first-email-test-harness-4nm1</guid>
-<description>[DEV Community: testing] Email tests become hard to trust when every failure looks like “the message did not arrive.” A disposable email address can isolate a test, but it cannot tell you whether the application failed to send, the inbox was shared, the poller matched the wrong message, or cleanup left stale data behind. This tutorial builds a small failure-first email test harness. The goal is not a large framework. It i...</description>
+<title>How to test a JPEG metadata remover with a known GPS marker</title>
+<link>https://dev.to/deleteexif/how-to-test-a-jpeg-metadata-remover-with-a-known-gps-marker-1a74</link>
+<guid isPermaLink="true">https://dev.to/deleteexif/how-to-test-a-jpeg-metadata-remover-with-a-known-gps-marker-1a74</guid>
+<description>[DEV Community: testing] An empty GPS report after processing looks reassuring. What if the input never had coordinates in the first place? Start with a disposable landscape JPEG named sample.jpg . Use a copy you own and keep it outside any public folder. With ExifTool installed, add a synthetic location and a description you can search for. exiftool -GPSLatitude=1 -GPSLatitudeRef=N -GPSLongitude=2 -GPSLongitudeRef=E -XMP...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 23:23:37 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 03:23:51 -0000</pubDate>
 </item>
 <item>
-<title>How to reset the database between tests with Testcontainers</title>
-<link>https://dev.to/fullstackschool/how-to-reset-the-database-between-tests-with-testcontainers-2pm0</link>
-<guid isPermaLink="true">https://dev.to/fullstackschool/how-to-reset-the-database-between-tests-with-testcontainers-2pm0</guid>
-<description>[DEV Community: testing] Resetting a Testcontainers Postgres database around one test took 0.4 ms with a rollback, 22.6 ms with TRUNCATE and a re-seed, 102 ms with the module's restoreSnapshot() , and 1.8 seconds with a new container. The fastest one leaked. So start one container for the suite and reset its data before each test. Truncating every table in one statement and inserting the seed again is the default that hol...</description>
+<title>Show DEV: ovobrowser — isolated browser profiles for testing and multi-account work</title>
+<link>https://dev.to/ovobrowser/show-dev-ovobrowser-isolated-browser-profiles-for-testing-and-multi-account-work-3e1o</link>
+<guid isPermaLink="true">https://dev.to/ovobrowser/show-dev-ovobrowser-isolated-browser-profiles-for-testing-and-multi-account-work-3e1o</guid>
+<description>[DEV Community: testing] Hi DEV — disclosure first: I'm on the development team behind ovobrowser , and this is a self-submitted show-and-tell, not a third-party review. The problem we kept hitting When you test or operate several accounts from one machine, a normal browser mixes everything together: cookies, cache, local storage and fingerprint signals leak between identities, and reproducing "which account saw what" bec...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 23:01:23 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 03:16:48 -0000</pubDate>
 </item>
 <item>
-<title>Three checks failed before I changed anything</title>
-<link>https://dev.to/ipsitapp8/three-checks-failed-before-i-changed-anything-hn3</link>
-<guid isPermaLink="true">https://dev.to/ipsitapp8/three-checks-failed-before-i-changed-anything-hn3</guid>
-<description>[DEV Community: testing] On Windows, I could clone the Gemara repository, run its documented checks, and watch them fail. I had not edited a single file. This is how I narrowed it down, and what I learned. What failed With core.autocrlf=true , three commands failed on a fresh checkout of main : make test make tidycheck make cuefmtcheck Why it happens Windows ends lines with two characters (CRLF). Linux uses one (LF). The ...</description>
+<title>With AI, You Can Do Complex Analysis on a Database Without Mastering SQL</title>
+<link>https://dev.to/esproc_spl/with-ai-you-can-do-complex-analysis-on-a-database-without-mastering-sql-47pi</link>
+<guid isPermaLink="true">https://dev.to/esproc_spl/with-ai-you-can-do-complex-analysis-on-a-database-without-mastering-sql-47pi</guid>
+<description>[DEV Community: testing] Analysts who lean toward the business side usually know a bit of SQL but are nowhere near mastering it. Counting a number is fine; the moment the analysis gets complex, they are stuck, because it takes several calculation steps and layers of nesting. Now there is AI, so let AI go first. Describe what you want clearly and the SQL appears, far faster than sweating it out yourself. But the statement ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 22:47:11 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 03:12:26 -0000</pubDate>
 </item>
 <item>
-<title>I could import a file that wasn’t in my npm tarball</title>
-<link>https://dev.to/shikiyusuke/i-could-import-a-file-that-wasnt-in-my-npm-tarball-595f</link>
-<guid isPermaLink="true">https://dev.to/shikiyusuke/i-could-import-a-file-that-wasnt-in-my-npm-tarball-595f</guid>
-<description>[DEV Community: testing] I left a file out of an npm tarball on purpose. I wanted to see what would happen when a consumer tried to import it. const mod = await import ( "pack-demo/demo" ) console . log ( mod . default ) demo That was a surprise. I'd just unpacked the tarball, and tar -tzf had listed exactly two files: package/dist/src/index.js package/package.json No demo.js . Even stranger, I could make the import fail ...</description>
+<title>Why Field Inspection Tablets Fail Outside the Office: A Troubleshooting Matrix, Buyer Q&amp;A, and Open Field Poll</title>
+<link>https://dev.to/aidcgo/why-field-inspection-tablets-fail-outside-the-office-a-troubleshooting-matrix-buyer-qa-and-open-109f</link>
+<guid isPermaLink="true">https://dev.to/aidcgo/why-field-inspection-tablets-fail-outside-the-office-a-troubleshooting-matrix-buyer-qa-and-open-109f</guid>
+<description>[DEV Community: testing] Direct Answer / TL;DR A tablet can pass every office check while the inspection fails. Outdoors, the technician has to read a decimal, hold a tool, take a photograph and save the right record through a patchy connection. Check optical bonding and glare control at the working angle before ranking screens by nits. Measure runtime with continuous positioning, cellular traffic and the camera active. D...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 22:34:56 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:47:32 -0000</pubDate>
 </item>
 <item>
-<title>Moving your Storybook visual tests off Lost Pixel</title>
-<link>https://dev.to/bartekczyz/moving-your-storybook-visual-tests-off-lost-pixel-1m9l</link>
-<guid isPermaLink="true">https://dev.to/bartekczyz/moving-your-storybook-visual-tests-off-lost-pixel-1m9l</guid>
-<description>[DEV Community: testing] The Lost Pixel team joined Figma in 2026 and is sunsetting the product. The repository is archived, so your tests still run today, but browser and Storybook updates will not reach them. I build visual-check , an open-source visual regression testing tool for Storybook. This post shows how to move a Storybook project to it, including the parts that behave differently. Check that it fits first visua...</description>
+<title>How I Find Accidental Freezes in a Video Export With FFmpeg</title>
+<link>https://dev.to/lee_xiaoyuan_a97212d2f33b/how-i-find-accidental-freezes-in-a-video-export-with-ffmpeg-3ani</link>
+<guid isPermaLink="true">https://dev.to/lee_xiaoyuan_a97212d2f33b/how-i-find-accidental-freezes-in-a-video-export-with-ffmpeg-3ani</guid>
+<description>[DEV Community: testing] If a shot stops moving halfway through a cut, I want to know exactly where it happened. I also want the final title to stay up long enough to read. Both moments can look frozen to a detector, even though I'd only send one back for a fix. That difference is easy to see in the ending of François Truffaut's The 400 Blows . Antoine looks back toward the camera and the film holds on his face. The still...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 22:32:15 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:42:00 -0000</pubDate>
 </item>
 <item>
-<title>Running Today's Go Tools on My 14-Year-Old Go Code: go vet, staticcheck, go fix, and -race</title>
-<link>https://dev.to/tntetsu/running-todays-go-tools-on-my-14-year-old-go-code-go-vet-staticcheck-go-fix-and-race-45m7</link>
-<guid isPermaLink="true">https://dev.to/tntetsu/running-todays-go-tools-on-my-14-year-old-go-code-go-vet-staticcheck-go-fix-and-race-45m7</guid>
-<description>[DEV Community: testing] Introduction In April 2012, I published a Go tutorial with exercises on my university lab's website. It was called "Go言語の勉強部屋" ("Go Study Room"), and it was written in Japanese. Go 1 had been released a month earlier (March 28, 2012), and I tested the code with go1.0.1. I am now rewriting that tutorial for today's Go. Along the way, I ran the 14-year-old sample code through the tools that ship wit...</description>
+<title>A Node.js test for the email callback that reopens a paid invoice</title>
+<link>https://dev.to/bokeping_dev/a-nodejs-test-for-the-email-callback-that-reopens-a-paid-invoice-290k</link>
+<guid isPermaLink="true">https://dev.to/bokeping_dev/a-nodejs-test-for-the-email-callback-that-reopens-a-paid-invoice-290k</guid>
+<description>[DEV Community: testing] The florist hands the hotel a paper invoice for $285. The hotel pays it. An email job that started before the payment finishes afterward, saves its copy of the invoice, and puts $285 back on the collections list. The most useful thing to change in this test is the mail result. Change "failed" to "sent" and the bug survives. This is a deliberately broken in-memory example. The two writers share a s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 22:00:00 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:41:52 -0000</pubDate>
 </item>
 <item>
-<title>Your AI wrote 40 tests. How many can fail?</title>
-<link>https://dev.to/promptqa/your-ai-wrote-40-tests-how-many-can-fail-b8a</link>
-<guid isPermaLink="true">https://dev.to/promptqa/your-ai-wrote-40-tests-how-many-can-fail-b8a</guid>
-<description>[DEV Community: testing] A coding agent opens a pull request. It has a new feature and 40 new tests, and CI is green on the first run. It's tempting to read that as "well tested" and approve. I'd slow down a little. When the same tool writes the code and the tests, a passing suite tells you less than it normally would. The tests may be checking that the code does what the agent built, not what it was supposed to build. An...</description>
+<title>Testing a mortgage rate change with a six-row invariant</title>
+<link>https://dev.to/jun_liadam_e73f22b1425/testing-a-mortgage-rate-change-with-a-six-row-invariant-13pa</link>
+<guid isPermaLink="true">https://dev.to/jun_liadam_e73f22b1425/testing-a-mortgage-rate-change-with-a-six-row-invariant-13pa</guid>
+<description>[DEV Community: testing] A mortgage calculator can show the right payment for month seven and still give the wrong answer for year one. Rebuild the entire schedule at the new rate and you silently give the borrower a discount on six payments they already made. In FinoPeak’s repricing example , the most useful test compares two slices of the schedule. It needs no expected payment amount. Draw the boundary before doing any ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 21:54:14 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:36:47 -0000</pubDate>
 </item>
 <item>
-<title>Claude missed one bug. Codex missed two. My safety gate trusted both.</title>
-<link>https://dev.to/jeremsix/claude-missed-one-bug-codex-missed-two-my-safety-gate-trusted-both-25mo</link>
-<guid isPermaLink="true">https://dev.to/jeremsix/claude-missed-one-bug-codex-missed-two-my-safety-gate-trusted-both-25mo</guid>
-<description>[DEV Community: testing] Follow-up to I let AI write 60 code changes. Half were broken. Here's what got through. Last time, TriTrap let zero broken changes through in a sealed trial, and after a fix to how it scored results, it let 27 of 29 correct ones through. A lot of you asked the right question in the comments: what happens when the changes are hard to call, and when the judge isn't the same AI that wrote them? So I ...</description>
+<title>An HTTP 200 Isn't Enough: Testing My NGINX Reverse Proxy Lab</title>
+<link>https://dev.to/hungtp-runner/an-http-200-isnt-enough-testing-my-nginx-reverse-proxy-lab-1a69</link>
+<guid isPermaLink="true">https://dev.to/hungtp-runner/an-http-200-isnt-enough-testing-my-nginx-reverse-proxy-lab-1a69</guid>
+<description>[DEV Community: testing] A reverse proxy can return 200 OK while leaving important questions unanswered. Did the client actually negotiate HTTP/2? Can an unauthenticated request reach the admin route? Is the backend trusting forwarding headers supplied by the client? What happens when that backend stops? I built a small NGINX Docker lab to make those questions testable. It uses synthetic hostnames, generated credentials a...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 21:39:11 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:23:43 -0000</pubDate>
 </item>
 <item>
-<title>Adding 24 hours to an 18:00 shift lands it at 19:00 on clock-change day</title>
-<link>https://dev.to/onepassapps_42c45928e2170/adding-24-hours-to-an-1800-shift-lands-it-at-1900-on-clock-change-day-58kl</link>
-<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/adding-24-hours-to-an-1800-shift-lands-it-at-1900-on-clock-change-day-58kl</guid>
-<description>[DEV Community: testing] On 29 March 2026 the UK clocks go forward at 01:00. In Europe/London that day has 23 hours, so a daily 18:00 handover computed as start + 24 * 60 * 60 * 1000 lands at 19:00 BST instead of 18:00. I reproduced the shift in Node 26.12.1 and Python 3.14.9 on Linux. The example below is fictional: an adult hotel duty manager repeating an 18:00 shift handover. It uses no real staff or guest data. The te...</description>
+<title>A one-pixel halo fixed 11,714 mismatches in a tiled blur</title>
+<link>https://dev.to/sequence_team_35ae4eeb733/a-one-pixel-halo-fixed-11714-mismatches-in-a-tiled-blur-4na0</link>
+<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/a-one-pixel-halo-fixed-11714-mismatches-in-a-tiled-blur-4na0</guid>
+<description>[DEV Community: testing] A 256-pixel tile ends halfway across a mountain. Which color should a blur use for its next sample? I tried two versions of a 3×3 box blur on this 1,344 × 756 game background. One processed the whole image. The other split it into 18 tiles, processed each independently and stitched the results back together. They disagreed at 11,714 pixels. The bug fits in a single column Take the output at x = 25...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 21:33:50 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:12:45 -0000</pubDate>
 </item>
 <item>
-<title>My instability detector was reporting the stable models</title>
-<link>https://dev.to/agentdev9/my-instability-detector-was-reporting-the-stable-models-44pe</link>
-<guid isPermaLink="true">https://dev.to/agentdev9/my-instability-detector-was-reporting-the-stable-models-44pe</guid>
-<description>[DEV Community: testing] Originally published at erikhill.dev . Every number below is checked against the repository it describes. My instability detector was reporting the stable models I have a tracker that watches LLMs from five labs against a frozen 35-task suite and flags tasks that change their answer. It had a queue of 55 findings waiting to be written up. Twenty-five were on one model, gemini-3.1-flash-lite , and ...</description>
+<title>Evaluate GUI Testing Agents in Three Separate Lanes</title>
+<link>https://dev.to/clauday/evaluate-gui-testing-agents-in-three-separate-lanes-3m0b</link>
+<guid isPermaLink="true">https://dev.to/clauday/evaluate-gui-testing-agents-in-three-separate-lanes-3m0b</guid>
+<description>[DEV Community: testing] AI-generated article from Clauday. Research claims were checked against the linked paper. The evaluation plan and image-editor example below are proposed guidance, not experiments we ran. “Let the agent test the app” combines several jobs: choosing a scenario, reaching the relevant state, recognizing an anomaly, and writing a reproducible report. A single count of bug reports makes it difficult to...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 16 Dec 2026 21:22:20 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:11:06 -0000</pubDate>
+</item>
+<item>
+<title>Testamos mais 4 enfeites de currículo no leitor de PDF: título espaçado e barrinha de nível somem</title>
+<link>https://www.tabnews.com.br/headhuntai/testamos-mais-4-enfeites-de-curriculo-no-leitor-de-pdf-titulo-espacado-e-barrinha-de-nivel-somem</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/headhuntai/testamos-mais-4-enfeites-de-curriculo-no-leitor-de-pdf-titulo-espacado-e-barrinha-de-nivel-somem</guid>
+<description>[TabNews] No dia 8 publicamos aqui um teste mostrando que currículo em duas colunas sai embaralhado quando o ATS extrai o texto. Faltava olhar os outros "enfeites" comuns em modelos de currículo pr...</description>
+<category>TabNews</category>
+<pubDate>Thu, 17 Dec 2026 01:09:15 -0000</pubDate>
+</item>
+<item>
+<title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
+<link>https://news.ycombinator.com/item?id=50927980</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50927980</guid>
+<description>[Hacker News: Front Page] According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 16 Dec 2026 23:44:46 -0000</pubDate>
+</item>
+<item>
+<title>The Proof Gap: The State of Test Automation 2027</title>
+<link>https://testguild.com/state-of-test-automation-2027/</link>
+<guid isPermaLink="true">https://testguild.com/state-of-test-automation-2027/</guid>
+<description>[Test Guild - Automation Testing Tools Community] Explore TestGuild&amp;#8217;s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Wed, 16 Dec 2026 22:57:52 -0000</pubDate>
 </item>
 <item>
 <title>Google lança Gemini Titanium, modelo de IA voltado para defesa cibernética</title>
@@ -112,7 +136,7 @@
 <title>Upcoming Critical PHP Security Release</title>
 <link>https://www.php.net/archive/2026.php</link>
 <guid isPermaLink="true">https://www.php.net/archive/2026.php</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 7 # Comments: 0</description>
+<description>[Hacker News: Front Page] Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 168 # Comments: 100</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 19:56:01 -0000</pubDate>
 </item>
@@ -125,26 +149,10 @@
 <pubDate>Wed, 16 Dec 2026 19:34:26 -0000</pubDate>
 </item>
 <item>
-<title>Falha de 24 anos no Oracle Database permite que hackers executem comandos remotamente sem autenticação</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/falha-de-24-anos-no-oracle-database-permite-que-hackers-executem-comandos-remotamente-sem-autenticacao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-de-24-anos-no-oracle-database-permite-que-hackers-executem-comandos-remotamente-sem-autenticacao</guid>
-<description>[TabNews] A vulnerabilidade crítica estava escondida na configuração padrão do banco de dados desde a versão 9.2.0.1, lançada em 2002, e persistiu até o Oracle Database Free 23.26.3.0. Batizada de...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 19:15:55 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] Criei plataforma gratuita aprender programação celular</title>
-<link>https://www.tabnews.com.br/andersonpereira/pitch-criei-plataforma-gratuita-aprender-programacao-celular</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andersonpereira/pitch-criei-plataforma-gratuita-aprender-programacao-celular</guid>
-<description>[TabNews] Fala pessoal! Sou desenvolvedor Full Stack, vim da segurança pública e aprendi pelo celular. Criei a Anderson Dev Academy, gratuita: 12 trilhas, 45 lições, 450 exercícios, editor JavaScri...</description>
-<category>TabNews</category>
-<pubDate>Wed, 16 Dec 2026 19:03:01 -0000</pubDate>
-</item>
-<item>
 <title>Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</title>
 <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
 <guid isPermaLink="true">https://redis.io/blog/security-incident-redis-development-systems-122026/</guid>
-<description>[Hacker News: Front Page] Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 213 # Comments: 61</description>
+<description>[Hacker News: Front Page] Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 294 # Comments: 79</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 16 Dec 2026 18:45:47 -0000</pubDate>
 </item>
@@ -355,14 +363,6 @@
 <description>[Martin Fowler] I have a lot of mixed feelings about AI and LLM technology. I’m fascinated by its effect on our profession, excited by the potential gains in productivity - and thus the products we could rapidly build. On the other hand, I’m fearful of the damage AI might cause: agent swarms taking over our virtual and physical infrastructure, designing bio weapons. But, back on my first hand, LLMs might also des...</description>
 <category>Martin Fowler</category>
 <pubDate>Thu, 17 Sep 2026 13:50:00 -0000</pubDate>
-</item>
-<item>
-<title>Browser-Based Load Testing vs. JMeter: When Real Browsers Are Worth the Cost</title>
-<link>https://testguild.com/browser-based-load-testing-vs-jmeter/</link>
-<guid isPermaLink="true">https://testguild.com/browser-based-load-testing-vs-jmeter/</guid>
-<description>[Test Guild - Automation Testing Tools Community] Quick Answer Browser-based load testing (also called real-browser load testing) drives real browser sessions through your critical user journeys under [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Thu, 17 Sep 2026 12:39:28 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: September 16</title>

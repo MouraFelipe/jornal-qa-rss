@@ -3,7 +3,15 @@
 <title>Jornal QA - Comunidade</title>
 <description>r/QualityAssurance e TestGuild</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 15 Dec 2026 19:21:32 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 22:57:52 -0000</lastBuildDate>
+<item>
+<title>The Proof Gap: The State of Test Automation 2027</title>
+<link>https://testguild.com/state-of-test-automation-2027/</link>
+<guid isPermaLink="true">https://testguild.com/state-of-test-automation-2027/</guid>
+<description>[Test Guild - Automation Testing Tools Community] Explore TestGuild&amp;#8217;s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Wed, 16 Dec 2026 22:57:52 -0000</pubDate>
+</item>
 <item>
 <title>Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher</title>
 <link>https://testguild.com/podcast/a616-dan/</link>
@@ -75,13 +83,5 @@
 <description>[Test Guild - Automation Testing Tools Community] Last updated: October 2026. Quick answer: Cypress testing means end-to-end testing for the browser, written in JavaScript or TypeScript, where [&amp;hellip;]</description>
 <category>Test Guild - Automation Testing Tools Community</category>
 <pubDate>Wed, 14 Oct 2026 11:48:33 -0000</pubDate>
-</item>
-<item>
-<title>Browser-Based Load Testing vs. JMeter: When Real Browsers Are Worth the Cost</title>
-<link>https://testguild.com/browser-based-load-testing-vs-jmeter/</link>
-<guid isPermaLink="true">https://testguild.com/browser-based-load-testing-vs-jmeter/</guid>
-<description>[Test Guild - Automation Testing Tools Community] Quick Answer Browser-based load testing (also called real-browser load testing) drives real browser sessions through your critical user journeys under [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Thu, 17 Sep 2026 12:39:28 -0000</pubDate>
 </item>
 </channel></rss>
