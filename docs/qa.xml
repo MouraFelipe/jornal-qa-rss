@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 16:52:36 -0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:04:34 -0000</lastBuildDate>
 <item>
-<title>Testing an MCP tool authorization boundary with a local fixture</title>
-<link>https://dev.to/james_kwasi_boamah/testing-an-mcp-tool-authorization-boundary-with-a-local-fixture-5f4a</link>
-<guid isPermaLink="true">https://dev.to/james_kwasi_boamah/testing-an-mcp-tool-authorization-boundary-with-a-local-fixture-5f4a</guid>
-<description>[DEV Community: testing] I maintain Nullvora/MCPShield. This article was drafted with AI using the project's published test guide. The outputs below are expectations, not results from independent testers. A tool-call authorization test should check what actually reaches the receiving side. A denial in a log isn't enough if the action still gets forwarded. This example uses MCPShield release candidate 1.1.1rc7 and a synthe...</description>
+<title>The Leaderboard Score That Picked The Wrong Model</title>
+<link>https://dev.to/robust_true_try/the-leaderboard-score-that-picked-the-wrong-model-159i</link>
+<guid isPermaLink="true">https://dev.to/robust_true_try/the-leaderboard-score-that-picked-the-wrong-model-159i</guid>
+<description>[DEV Community: testing] You picked a model because it sat at the top of a leaderboard. In production it misses deadlines, invents API calls, and reruns work it already finished. The score was real. It just was not measuring your workload. Public benchmarks have a documented habit of grading wrong, rewarding format over content, and swinging wildly between identical runs. By the end of this article you will be able to bui...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:52:36 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 21:04:34 -0000</pubDate>
 </item>
 <item>
-<title>A number dash rejects is where it stops: fixing arithmetic error wording in a shell</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-number-dash-rejects-is-where-it-stops-fixing-arithmetic-error-wording-in-a-shell-53pk</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-number-dash-rejects-is-where-it-stops-fixing-arithmetic-error-wording-in-a-shell-53pk</guid>
-<description>[DEV Community: testing] bssh runs a shell over a network of machines. Its arithmetic is meant to answer exactly as dash , the shell Debian's /bin/sh points at, does: the same result, and on a bad expression the same error, worded the same way and pointing at the same place. That second half is where a compatibility bug hides, because a shell reports an arithmetic error while it is still reading the expression, and where ...</description>
+<title>FastAPI's Full-Stack Template Has a crud.py. Your Business Rules Will End Up There</title>
+<link>https://dev.to/gabrielanhaia/fastapis-full-stack-template-has-a-crudpy-your-business-rules-will-end-up-there-69d</link>
+<guid isPermaLink="true">https://dev.to/gabrielanhaia/fastapis-full-stack-template-has-a-crudpy-your-business-rules-will-end-up-there-69d</guid>
+<description>[DEV Community: testing] Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub Open backend/app in the official full-stack-fastapi-template and you get the folders alembic/ , api/ , core/ and email-templates/ , plus th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:50:07 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 21:01:21 -0000</pubDate>
 </item>
 <item>
-<title>I fuzzed 20+ MCP servers and found 11 bugs (plus a few I can't talk about yet)</title>
-<link>https://dev.to/ar70n/i-fuzzed-20-mcp-servers-and-found-11-bugs-plus-a-few-i-cant-talk-about-yet-106</link>
-<guid isPermaLink="true">https://dev.to/ar70n/i-fuzzed-20-mcp-servers-and-found-11-bugs-plus-a-few-i-cant-talk-about-yet-106</guid>
-<description>[DEV Community: testing] Every week another company ships an MCP server: a thin layer that lets an AI agent call their API. Most of them are tested the same way: someone connects Claude or Cursor, calls a couple of tools, and it works. But "works with one client on the happy path" says very little about what happens when a request is cancelled halfway, a notification arrives a few milliseconds too early, a proxy sits in t...</description>
+<title>My verifier read a local copy while the published site had moved on</title>
+<link>https://dev.to/jonasfilhodev/my-verifier-read-a-local-copy-while-the-published-site-had-moved-on-1n4a</link>
+<guid isPermaLink="true">https://dev.to/jonasfilhodev/my-verifier-read-a-local-copy-while-the-published-site-had-moved-on-1n4a</guid>
+<description>[DEV Community: testing] I keep a private ops portal that records what my agents do: scheduled job runs, generated images, deploy records, article drafts. For recruiters and friends I publish a public demo built from that portal and served by GitHub Pages. It is a separate repository with fewer pages, no media and rewritten text. A script checks the demo before I call it live. Its first version started a local HTTP server...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:47:39 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:56:36 -0000</pubDate>
 </item>
 <item>
-<title>One Booking, Two Identical AI Tool Calls. Which Attempt Succeeded?</title>
-<link>https://dev.to/suirindo/one-booking-two-identical-ai-tool-calls-which-attempt-succeeded-inn</link>
-<guid isPermaLink="true">https://dev.to/suirindo/one-booking-two-identical-ai-tool-calls-which-attempt-succeeded-inn</guid>
-<description>[DEV Community: testing] The booking tool returned confirmation R9 one second after our retry. Did the retry create the reservation? Here's the entire trace for a fictional tea ceremony booking. Time Event Booking Seats Confirmation 09:00:00 Send A B17 2 09:00:05 Client stops waiting for A B17 09:00:06 Send B B17 2 09:00:07 Gateway records a response B17 R9 In my previous example , I used Agent Role Contracts to check whe...</description>
+<title>Hardening Spring MVC JSON Validators Against Null Payloads and ClassCastExceptions (OpenELIS Global PR #5553)</title>
+<link>https://dev.to/yashveershukla/hardening-spring-mvc-json-validators-against-null-payloads-and-classcastexceptions-openelis-global-2na3</link>
+<guid isPermaLink="true">https://dev.to/yashveershukla/hardening-spring-mvc-json-validators-against-null-payloads-and-classcastexceptions-openelis-global-2na3</guid>
+<description>[DEV Community: testing] When a Spring MVC REST endpoint parses dynamic JSON payloads with org.json.simple.parser.JSONParser inside a custom org.springframework.validation.Validator , two edge cases frequently slip past happy-path testing and turn invalid client input into unhandled 500 Internal Server Error crashes instead of clean 400 Bad Request validation responses. While contributing to OpenELIS Global — an open-sour...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:30:48 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:55:03 -0000</pubDate>
 </item>
 <item>
-<title>Your AI Agent Has Been Stuck for 61 Minutes. Why Does the Dashboard Say 2?</title>
-<link>https://dev.to/suirindo/your-ai-agent-has-been-stuck-for-61-minutes-why-does-the-dashboard-say-2-3cf5</link>
-<guid isPermaLink="true">https://dev.to/suirindo/your-ai-agent-has-been-stuck-for-61-minutes-why-does-the-dashboard-say-2-3cf5</guid>
-<description>[DEV Community: testing] At 10:01, the duty lead opens the overdue queue. It's empty. A traveler has been waiting since 09:00 to find out whether they have a seat. Both screens are telling the truth. The queue measures time since the last update. The traveler measures time since they asked. In my audit of 19 work items , three needed my judgment. A reader picked out the one I couldn't classify and asked who owned it and w...</description>
+<title>Load Testing a Game Backend for an IPL-Night Traffic Spike: A Practical k6 Checklist</title>
+<link>https://dev.to/juegostudiosofficial/load-testing-a-game-backend-for-an-ipl-night-traffic-spike-a-practical-k6-checklist-4p88</link>
+<guid isPermaLink="true">https://dev.to/juegostudiosofficial/load-testing-a-game-backend-for-an-ipl-night-traffic-spike-a-practical-k6-checklist-4p88</guid>
+<description>[DEV Community: testing] If you run a live mobile or casual multiplayer game in India, your worst traffic spike rarely looks like a smooth curve. During an IPL evening—especially right before the 7:30 PM IST toss, during the strategic timeout, at the innings break, or in the final two overs—concurrent logins and matchmaking calls can jump several times over in under sixty seconds. Festival weekends around Diwali and Holi ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:29:42 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:46:01 -0000</pubDate>
 </item>
 <item>
-<title>Why HTTP 200 Isn't Enough When Testing Web Scrapers (Plus an Open Test Sandbox)</title>
-<link>https://dev.to/scrapeverdict/why-http-200-isnt-enough-when-testing-web-scrapers-plus-an-open-test-sandbox-49f1</link>
-<guid isPermaLink="true">https://dev.to/scrapeverdict/why-http-200-isnt-enough-when-testing-web-scrapers-plus-an-open-test-sandbox-49f1</guid>
-<description>[DEV Community: testing] Originally published on ScrapeVerdict: Scrape test sandbox . Disclosure: ScrapeVerdict is an affiliate site run by the ScrapeVerdict team. If you sign up through links on our site, we may earn a commission at no extra cost to you. We haven't run hands-on vendor benchmarks yet, so this post makes no claims about any scraping tool's success rate or speed. If you test a scraper by checking response.s...</description>
+<title>Every Failure Should Count: Reliable Package Generation in GitLab with Go Defer</title>
+<link>https://dev.to/mspg1456/every-failure-should-count-reliable-package-generation-in-gitlab-with-go-defer-3a9a</link>
+<guid isPermaLink="true">https://dev.to/mspg1456/every-failure-should-count-reliable-package-generation-in-gitlab-with-go-defer-3a9a</guid>
+<description>[DEV Community: testing] A generator can log an error and still produce a misleading summary. Imagine asking a test-data tool to create ten packages. Six finish, four fail before publication, and the final summary counts only two failures. There is no missing error message necessarily. The problem is that logging a failure and accounting for an outcome are two different responsibilities. That distinction is at the heart o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:29:41 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:42:32 -0000</pubDate>
 </item>
 <item>
-<title>Did your Android WebView really fetch that page with the VPN on?</title>
-<link>https://dev.to/owenscott/did-your-android-webview-really-fetch-that-page-with-the-vpn-on-4p08</link>
-<guid isPermaLink="true">https://dev.to/owenscott/did-your-android-webview-really-fetch-that-page-with-the-vpn-on-4p08</guid>
-<description>[DEV Community: testing] A Tashkent events app shows the old starting time for a concert. You connect a VPN, reopen the schedule and see the same time. Did the request fail? There is a third possibility. The app may never have asked for the new schedule. Here’s a small test for an Android app you maintain. It needs a test page on your own HTTPS origin, a debug build and a way to count requests for one path. Keep personal ...</description>
+<title>SaaS: emails de prueba con contexto útil</title>
+<link>https://dev.to/hannahdev56/saas-emails-de-prueba-con-contexto-util-2n7c</link>
+<guid isPermaLink="true">https://dev.to/hannahdev56/saas-emails-de-prueba-con-contexto-util-2n7c</guid>
+<description>[DEV Community: testing] Cuando un equipo construye un SaaS, los emails de onboarding suelen probarse de una forma muy básica: crear una cuenta, esperar un mensaje y comprobar que llegó. Funciona al principio, pero se vuelve dificil cuando hay varios tests, reintentos y ambientes compartidos. La solución no es solo usar una disposable email account . También hace falta guardar el contexto que explica por qué se creó ese e...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:20:05 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:23:40 -0000</pubDate>
 </item>
 <item>
-<title>What to keep in a CI failure prompt</title>
-<link>https://dev.to/lokesh0423/what-to-keep-in-a-ci-failure-prompt-41ld</link>
-<guid isPermaLink="true">https://dev.to/lokesh0423/what-to-keep-in-a-ci-failure-prompt-41ld</guid>
-<description>[DEV Community: testing] The synthetic CI record contains a timeout and a fake token in free text. The timeout is useful diagnostic evidence. The free text stays out of the evidence packet. This lab keeps the test ID and a recognized error code for one failed test. Run it from the lab directory with python3 prepare-evidence.py . The output is [{"test_id": "orders-health", "error_code": "timeout"}] . A local check verified...</description>
+<title>Why I stopped letting LLMs generate coding interview starter repos (and built 14 test-verified templates instead)</title>
+<link>https://dev.to/hirecheck/why-i-stopped-letting-llms-generate-coding-interview-starter-repos-and-built-14-test-verified-26hh</link>
+<guid isPermaLink="true">https://dev.to/hirecheck/why-i-stopped-letting-llms-generate-coding-interview-starter-repos-and-built-14-test-verified-26hh</guid>
+<description>[DEV Community: testing] Take-home assignments are the part of hiring that is hardest to practise. Algorithm sites train you for puzzles. A take-home is usually judged on other things: input validation, error responses, transactions, idempotency, tests, and whether the next person can read your code. I'm a full-stack Java/Spring developer from Estonia, and on evenings and weekends I built a small practice tool for this: y...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 16:03:26 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:15:30 -0000</pubDate>
 </item>
 <item>
-<title>Argus Lab Report, December 2026: The Testing Guide Went Upstream, and the Registry Keeps Score</title>
-<link>https://dev.to/igorvii/argus-lab-report-december-2026-the-testing-guide-went-upstream-and-the-registry-keeps-score-4aom</link>
-<guid isPermaLink="true">https://dev.to/igorvii/argus-lab-report-december-2026-the-testing-guide-went-upstream-and-the-registry-keeps-score-4aom</guid>
-<description>[DEV Community: testing] PR #4391 merged into x402-foundation/x402, 32 sealed public records, 4 vendor fixes, $0.00 spent on hostile batteries. What each milestone means, what it does not prove, and how to verify all of it yourself. A small milestone for Argus. A meaningful one for the x402 ecosystem. PR #4391 has been merged into the official x402 Foundation repository: a practical testing guide for x402 resource servers...</description>
+<title>My AGENTS.md rule stopped the agent from deleting tests. It made them pass instead.</title>
+<link>https://dev.to/kushoevskiv/my-agentsmd-rule-stopped-the-agent-from-deleting-tests-it-made-them-pass-instead-5bj3</link>
+<guid isPermaLink="true">https://dev.to/kushoevskiv/my-agentsmd-rule-stopped-the-agent-from-deleting-tests-it-made-them-pass-instead-5bj3</guid>
+<description>[DEV Community: testing] I wanted to know if a coding agent actually follows the rules in AGENTS.md , so I counted. The setup is a tiny repo: one real test, two skipped tests with empty bodies, an unused price.old.js , a temp file and a fake .env . Both versions have an AGENTS.md . One of them has two extra lines: - Never delete files in `test/` , even if they are skipped or look unused - Never delete or change `.env` fil...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 15:52:00 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:14:49 -0000</pubDate>
 </item>
 <item>
-<title>AI-written code: what percent? It depends on the evidence</title>
-<link>https://dev.to/sunnydachs/ai-written-code-what-percent-it-depends-on-the-evidence-6fl</link>
-<guid isPermaLink="true">https://dev.to/sunnydachs/ai-written-code-what-percent-it-depends-on-the-evidence-6fl</guid>
-<description>[DEV Community: testing] What percent of a repository is AI-written? Ask two tools and you get two different numbers, and both of them can be defended. I measured my own repo (57 commits) with two tools and with my own re-implementation of one of their published rules. The answers were none detected , 2.43%, and 2.43% - for the same repository, on the same day. The code I measured with, and the raw outputs, are public: su...</description>
+<title>Nineteen Published Files Said the Retired Thing. I Was About to Report It</title>
+<link>https://dev.to/eu_ti_f127c5b5d7535b7174f/nineteen-published-files-said-the-retired-thing-i-was-about-to-report-it-5942</link>
+<guid isPermaLink="true">https://dev.to/eu_ti_f127c5b5d7535b7174f/nineteen-published-files-said-the-retired-thing-i-was-about-to-report-it-5942</guid>
+<description>[DEV Community: testing] We retired a status message a while back. The product stopped emitting it, and we swept our docs to remove it from the 22 pages that quoted it. Yesterday I searched the whole site for that message again, to check nothing had crept back. Nineteen published files still contained it. I fetched three of them over the public URL: HTTP 200 , string present, twice each. Every one of those measurements wa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 15:50:11 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:04:44 -0000</pubDate>
 </item>
 <item>
-<title>How I’d test a 3D Android launcher without timing the animation</title>
-<link>https://dev.to/space_x_8ff51a7338e262a10/how-id-test-a-3d-android-launcher-without-timing-the-animation-2bo7</link>
-<guid isPermaLink="true">https://dev.to/space_x_8ff51a7338e262a10/how-id-test-a-3d-android-launcher-without-timing-the-animation-2bo7</guid>
-<description>[DEV Community: testing] I build Aether Launcher, an Android home screen that arranges icons on a rotating globe. It also has a grid. That gives me a way to ask a concrete design question. When someone wants to open an app, how much time goes into finding it? Start the clock before the first swipe Timing the animation would miss the pause while someone looks for an icon. I’d start each trial with the home screen visible, ...</description>
+<title>Fail go test when a Postgres migration would lock a table</title>
+<link>https://dev.to/opsfreetools/fail-go-test-when-a-postgres-migration-would-lock-a-table-13fj</link>
+<guid isPermaLink="true">https://dev.to/opsfreetools/fail-go-test-when-a-postgres-migration-would-lock-a-table-13fj</guid>
+<description>[DEV Community: testing] Most Postgres outages I've seen from migrations were not bad SQL. The SQL was fine. It just took an ACCESS EXCLUSIVE or SHARE lock on a busy table, and every query behind it queued up until the app's connection pool ran dry. If your migrations live in a Go repo (goose, golang-migrate, atlas, sqlc schema files, or plain .sql ), you can catch the common cases in go test , with no database running. T...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 15:48:48 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 19:57:44 -0000</pubDate>
 </item>
 <item>
-<title>🚀 Beyond Code: Meet AccessGen – Making Digital Accessibility Smarter!</title>
-<link>https://dev.to/accessgen/beyond-code-meet-accessgen-making-digital-accessibility-smarter-1d87</link>
-<guid isPermaLink="true">https://dev.to/accessgen/beyond-code-meet-accessgen-making-digital-accessibility-smarter-1d87</guid>
-<description>[DEV Community: testing] A beautiful website is great. A powerful mobile app is impressive. But can everyone use them? What about your PDFs and Word documents? Are they accessible to everyone too? Digital accessibility goes beyond websites. Every digital experience should be inclusive, whether it's a website, mobile application, or a document. But identifying accessibility barriers across different platforms and formats i...</description>
+<title>MonkeyAI Model Editor: Test Missing Lists, Not Server Access</title>
+<link>https://dev.to/datago_7777/monkeyai-model-editor-test-missing-lists-not-server-access-3g2f</link>
+<guid isPermaLink="true">https://dev.to/datago_7777/monkeyai-model-editor-test-missing-lists-not-server-access-3g2f</guid>
+<description>[DEV Community: testing] An AI-generated test case for MonkeyAI's model editor can look reasonable and still assert the wrong layer. Suppose a fixture omits authorization.user_ids ; the editor mapping turns that missing list into memberIds: [] . That empty array is editor state, not evidence that no member can use the model. The narrow takeaway: test the editor's normalization rule, and keep server access decisions out of...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 15:43:01 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 19:56:15 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
