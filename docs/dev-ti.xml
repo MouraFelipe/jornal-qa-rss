@@ -3,7 +3,39 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 10:08:47 -0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:31:04 -0000</lastBuildDate>
+<item>
+<title>Ask HN: Intentional Typos on HN?</title>
+<link>https://news.ycombinator.com/item?id=50953555</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50953555</guid>
+<description>[Hacker News: Front Page] Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second let...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 18 Dec 2026 16:31:04 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Tirei o .env do disco e a IA passou a ver só o nome das chaves</title>
+<link>https://www.tabnews.com.br/LeomarMiranda/pitch-tirei-o-env-do-disco-e-a-ia-passou-a-ver-so-o-nome-das-chaves</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/LeomarMiranda/pitch-tirei-o-env-do-disco-e-a-ia-passou-a-ver-so-o-nome-das-chaves</guid>
+<description>[TabNews] Você pede ao Claude Code ou ao Cursor para arrumar a integração com a Stripe. Eles dizem que evitam abrir o .env… mas quem garante? Basta um "descobre por que o pagamento falha" e a chave...</description>
+<category>TabNews</category>
+<pubDate>Fri, 18 Dec 2026 16:29:47 -0000</pubDate>
+</item>
+<item>
+<title>Spec2Repo: agentes de IA passam em 91,9% dos testes, mas só 8,7% dos projetos saem completos</title>
+<link>https://www.tabnews.com.br/antikilahdjs/spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos</guid>
+<description>[TabNews] Quem já pediu para um agente de IA criar um projeto do zero conhece a cena: o código compila, os testes que o próprio agente escreveu passam, e mesmo assim alguma coisa importante não fun...</description>
+<category>TabNews</category>
+<pubDate>Fri, 18 Dec 2026 14:58:47 -0000</pubDate>
+</item>
+<item>
+<title>Como testar quando a entrega expressa deixa de estar disponível</title>
+<link>https://www.tabnews.com.br/CarlosWilliam342/como-testar-quando-a-entrega-expressa-deixa-de-estar-disponivel</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/CarlosWilliam342/como-testar-quando-a-entrega-expressa-deixa-de-estar-disponivel</guid>
+<description>[TabNews] Nesse teste, o CEP não muda. O que muda é a disponibilidade depois que o comprador já escolheu uma modalidade. A ideia é conferir se ele percebe a troca de prazo antes de pagar. Em homolo...</description>
+<category>TabNews</category>
+<pubDate>Fri, 18 Dec 2026 13:11:25 -0000</pubDate>
+</item>
 <item>
 <title>Pitch — Como um cliente de IA perdeu 10 tokens ao ler um evento SSE linha por linha</title>
 <link>https://www.tabnews.com.br/Kunavo/pitch-como-um-cliente-de-ia-perdeu-10-tokens-ao-ler-um-evento-sse-linha-por-linha</link>
@@ -21,60 +53,12 @@
 <pubDate>Fri, 18 Dec 2026 09:35:02 -0000</pubDate>
 </item>
 <item>
-<title>Formally Verifying Signal's Security at the Machine-Code Level</title>
-<link>https://arxiv.org/abs/2612.26424</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.26424</guid>
-<description>[Hacker News: Front Page] Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 115 # Comments: 26</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 18 Dec 2026 02:53:49 -0000</pubDate>
-</item>
-<item>
 <title>[Pitch] Como uma pergunta sobre 30% enganou a busca por cortes do meu editor</title>
 <link>https://www.tabnews.com.br/giovannesartor/pitch-como-uma-pergunta-sobre-30-por-cento-enganou-a-busca-por-cortes-do-meu-editor</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/giovannesartor/pitch-como-uma-pergunta-sobre-30-por-cento-enganou-a-busca-por-cortes-do-meu-editor</guid>
 <description>[TabNews] Fiz um teste no Vimezzo, o editor de vídeo que estou desenvolvendo, e consegui mudar o resultado de uma busca apagando uma única palavra da transcrição. O tópico do roteiro era “reduzir c...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 01:53:20 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] Corrigimos as falhas de segurança do seu app Lovable + Supabase por US$29 (com scan grátis antes)</title>
-<link>https://www.tabnews.com.br/launchlatam/pitch-corrigimos-as-falhas-de-seguranca-do-seu-app-lovable-supabase-por-us29-com-scan-gratis-antes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/launchlatam/pitch-corrigimos-as-falhas-de-seguranca-do-seu-app-lovable-supabase-por-us29-com-scan-gratis-antes</guid>
-<description>[TabNews] O LaunchLatam é para quem construiu um app com Lovable, Bolt ou Cursor e quer cobrar sem deixar o banco aberto. Como funciona: Scan grátis, sem cadastro: cole o repo público do GitHub ou...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 01:20:57 -0000</pubDate>
-</item>
-<item>
-<title>As IAs da Anthropic criaram a própria burocracia e fizeram 61.435 pedidos de permissão em um dia</title>
-<link>https://www.tabnews.com.br/CacaDEia/as-ias-da-anthropic-criaram-a-propria-burocracia-e-fizeram-61-435-pedidos-de-permissao-em-um-dia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/CacaDEia/as-ias-da-anthropic-criaram-a-propria-burocracia-e-fizeram-61-435-pedidos-de-permissao-em-um-dia</guid>
-<description>[TabNews] Uma equipe interna de agentes Claude passou a exigir, para cada comando simples, um script próprio, número de versão, memorando de planejamento, teste prévio e relatório final. Em um únic...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 21:31:15 -0000</pubDate>
-</item>
-<item>
-<title>Keycloak authentication bypass/account takeover vulnerability</title>
-<link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
-<guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/cve-2026-127227</guid>
-<description>[Hacker News: Front Page] https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 390 # Comments: 115</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 20:44:55 -0000</pubDate>
-</item>
-<item>
-<title>Node.js 26.15.1 corrige vulnerabilidade crítica no JSON.parse que permite execução remota de código</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/node-js-26-15-1-corrige-vulnerabilidade-critica-no-json-parse-que-permite-execucao-remota-de-codigo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/node-js-26-15-1-corrige-vulnerabilidade-critica-no-json-parse-que-permite-execucao-remota-de-codigo</guid>
-<description>[TabNews] A falha, registrada como CVE-2026-143945, ocorre quando o parser rejeita certos documentos JSON malformados e profundamente aninhados. O erro SyntaxError é lançado normalmente, mas o proc...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 20:23:32 -0000</pubDate>
-</item>
-<item>
-<title>1Password autofill leaked name, email and partial card numbers</title>
-<link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
-<guid isPermaLink="true">https://www.terra.security/blog/1leak-1password-autofill-leak</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 489 # Comments: 241</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 17:43:42 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

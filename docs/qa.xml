@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 11:37:34 -0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:52:36 -0000</lastBuildDate>
 <item>
-<title>AI Generated Your Playwright Tests. Would They Survive A Second Run?</title>
-<link>https://dev.to/muhammad_usman_sqa/ai-generated-your-playwright-tests-would-they-survive-a-second-run-3hbg</link>
-<guid isPermaLink="true">https://dev.to/muhammad_usman_sqa/ai-generated-your-playwright-tests-would-they-survive-a-second-run-3hbg</guid>
-<description>[DEV Community: testing] An AI agent can open your web app, click through it, and hand you a Playwright suite in a few minutes. The suite looks clean. It passes on the first run. The question I ask next is simple: did anyone check that these tests still pass tomorrow, and that they fail when the product breaks? AI Test Generation is one of the fastest growing uses of AI in QA. It is also where teams get fooled most easily...</description>
+<title>Testing an MCP tool authorization boundary with a local fixture</title>
+<link>https://dev.to/james_kwasi_boamah/testing-an-mcp-tool-authorization-boundary-with-a-local-fixture-5f4a</link>
+<guid isPermaLink="true">https://dev.to/james_kwasi_boamah/testing-an-mcp-tool-authorization-boundary-with-a-local-fixture-5f4a</guid>
+<description>[DEV Community: testing] I maintain Nullvora/MCPShield. This article was drafted with AI using the project's published test guide. The outputs below are expectations, not results from independent testers. A tool-call authorization test should check what actually reaches the receiving side. A denial in a log isn't enough if the action still gets forwarded. This example uses MCPShield release candidate 1.1.1rc7 and a synthe...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:37:34 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:52:36 -0000</pubDate>
 </item>
 <item>
-<title>We replaced six [slug] routes with 56 folders of about nine lines each, and a 42-line test keeps the folders and the data in step</title>
-<link>https://dev.to/daniel_pertu/we-replaced-six-slug-routes-with-56-folders-of-about-nine-lines-each-and-a-42-line-test-keeps-393j</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/we-replaced-six-slug-routes-with-56-folders-of-about-nine-lines-each-and-a-42-line-test-keeps-393j</guid>
-<description>[DEV Community: testing] CogniPrep Assess has a lot of small public pages that all look alike: a glossary term, an industry, a competitor comparison, a role template, a skill we measure. They are the same component with different data. The obvious Next.js answer is one dynamic route per kind: glossary/[slug]/page.tsx , with generateStaticParams listing the slugs. I had exactly that. Earlier this month I removed all six of...</description>
+<title>A number dash rejects is where it stops: fixing arithmetic error wording in a shell</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-number-dash-rejects-is-where-it-stops-fixing-arithmetic-error-wording-in-a-shell-53pk</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-number-dash-rejects-is-where-it-stops-fixing-arithmetic-error-wording-in-a-shell-53pk</guid>
+<description>[DEV Community: testing] bssh runs a shell over a network of machines. Its arithmetic is meant to answer exactly as dash , the shell Debian's /bin/sh points at, does: the same result, and on a bad expression the same error, worded the same way and pointing at the same place. That second half is where a compatibility bug hides, because a shell reports an arithmetic error while it is still reading the expression, and where ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:36:10 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:50:07 -0000</pubDate>
 </item>
 <item>
-<title>Our role editor has no Save button: 30 clicks in 6 seconds become 4 saves, and the logic is one file with a fake clock</title>
-<link>https://dev.to/daniel_pertu/our-role-editor-has-no-save-button-30-clicks-in-6-seconds-become-4-saves-and-the-logic-is-one-4c2p</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/our-role-editor-has-no-save-button-30-clicks-in-6-seconds-become-4-saves-and-the-logic-is-one-4c2p</guid>
-<description>[DEV Community: testing] CogniPrep Assess is the hiring assessment product I build. Its role editor (the screen where an employer says what a job needs) used to end in a Save changes button and a Discard changes button. This week I deleted both. The form now saves itself, and a line at the bottom of the screen says where that stands. An autosave sounds like a useEffect and a setTimeout . It isn't, once you list what can g...</description>
+<title>I fuzzed 20+ MCP servers and found 11 bugs (plus a few I can't talk about yet)</title>
+<link>https://dev.to/ar70n/i-fuzzed-20-mcp-servers-and-found-11-bugs-plus-a-few-i-cant-talk-about-yet-106</link>
+<guid isPermaLink="true">https://dev.to/ar70n/i-fuzzed-20-mcp-servers-and-found-11-bugs-plus-a-few-i-cant-talk-about-yet-106</guid>
+<description>[DEV Community: testing] Every week another company ships an MCP server: a thin layer that lets an AI agent call their API. Most of them are tested the same way: someone connects Claude or Cursor, calls a couple of tools, and it works. But "works with one client on the happy path" says very little about what happens when a request is cancelled halfway, a notification arrives a few milliseconds too early, a proxy sits in t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:31:41 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:47:39 -0000</pubDate>
 </item>
 <item>
-<title>A TypeScript Inbox Contract for React E2E Tests</title>
-<link>https://dev.to/ryanlee91/a-typescript-inbox-contract-for-react-e2e-tests-2549</link>
-<guid isPermaLink="true">https://dev.to/ryanlee91/a-typescript-inbox-contract-for-react-e2e-tests-2549</guid>
-<description>[DEV Community: testing] A TypeScript Inbox Contract for React E2E Tests Email verification is where a polished React signup flow often meets a very unpolished test failure. The form submits, an inbox eventually receives a message, the test polls for a link, and CI reports only “timed out.” That tells you the result, but not what actually happened. I like to solve this with a small TypeScript inbox contract. The React scr...</description>
+<title>One Booking, Two Identical AI Tool Calls. Which Attempt Succeeded?</title>
+<link>https://dev.to/suirindo/one-booking-two-identical-ai-tool-calls-which-attempt-succeeded-inn</link>
+<guid isPermaLink="true">https://dev.to/suirindo/one-booking-two-identical-ai-tool-calls-which-attempt-succeeded-inn</guid>
+<description>[DEV Community: testing] The booking tool returned confirmation R9 one second after our retry. Did the retry create the reservation? Here's the entire trace for a fictional tea ceremony booking. Time Event Booking Seats Confirmation 09:00:00 Send A B17 2 09:00:05 Client stops waiting for A B17 09:00:06 Send B B17 2 09:00:07 Gateway records a response B17 R9 In my previous example , I used Agent Role Contracts to check whe...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:23:53 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:30:48 -0000</pubDate>
 </item>
 <item>
-<title>What fuzzing, mutation testing and other people's tools found in my .NET PDF library</title>
-<link>https://dev.to/wolfgang_mitterbucher/what-fuzzing-mutation-testing-and-other-peoples-tools-found-in-my-net-pdf-library-4iho</link>
-<guid isPermaLink="true">https://dev.to/wolfgang_mitterbucher/what-fuzzing-mutation-testing-and-other-peoples-tools-found-in-my-net-pdf-library-4iho</guid>
-<description>[DEV Community: testing] A PDF library on a server opens PDFs that anyone can send: uploads, e-mail attachments. A single page of such a file can be built to take all the memory of the process. It signs documents that must still verify in ten years. And it writes documents that must pass PDF/A, PDF/UA and e-invoice validators that its author does not control. I write miPDFlib , an Apache-2.0 PDF library for .NET in pure m...</description>
+<title>Your AI Agent Has Been Stuck for 61 Minutes. Why Does the Dashboard Say 2?</title>
+<link>https://dev.to/suirindo/your-ai-agent-has-been-stuck-for-61-minutes-why-does-the-dashboard-say-2-3cf5</link>
+<guid isPermaLink="true">https://dev.to/suirindo/your-ai-agent-has-been-stuck-for-61-minutes-why-does-the-dashboard-say-2-3cf5</guid>
+<description>[DEV Community: testing] At 10:01, the duty lead opens the overdue queue. It's empty. A traveler has been waiting since 09:00 to find out whether they have a seat. Both screens are telling the truth. The queue measures time since the last update. The traveler measures time since they asked. In my audit of 19 work items , three needed my judgment. A reader picked out the one I couldn't classify and asked who owned it and w...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:17:00 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:29:42 -0000</pubDate>
 </item>
 <item>
-<title>Tests Were Green. Bugs Kept Coming Back. Here's What We Changed.</title>
-<link>https://dev.to/lemind/tests-were-green-bugs-kept-coming-back-heres-what-we-changed-2bgh</link>
-<guid isPermaLink="true">https://dev.to/lemind/tests-were-green-bugs-kept-coming-back-heres-what-we-changed-2bgh</guid>
-<description>[DEV Community: testing] Vaticeno is a bot on X. Tag it under a post that predicts something ("BTC closes above 160k by end of 2026") and it writes the prediction down as a contract: what counts as yes, the deadline, the source, and what "no" looks like. Fifteen minutes later the contract locks. At the deadline the bot checks the evidence and replies once in the thread: HIT , MISS or VOID . By early December, 540 tests pa...</description>
+<title>Why HTTP 200 Isn't Enough When Testing Web Scrapers (Plus an Open Test Sandbox)</title>
+<link>https://dev.to/scrapeverdict/why-http-200-isnt-enough-when-testing-web-scrapers-plus-an-open-test-sandbox-49f1</link>
+<guid isPermaLink="true">https://dev.to/scrapeverdict/why-http-200-isnt-enough-when-testing-web-scrapers-plus-an-open-test-sandbox-49f1</guid>
+<description>[DEV Community: testing] Originally published on ScrapeVerdict: Scrape test sandbox . Disclosure: ScrapeVerdict is an affiliate site run by the ScrapeVerdict team. If you sign up through links on our site, we may earn a commission at no extra cost to you. We haven't run hands-on vendor benchmarks yet, so this post makes no claims about any scraping tool's success rate or speed. If you test a scraper by checking response.s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:15:02 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:29:41 -0000</pubDate>
 </item>
 <item>
-<title>The Free plan's limit of 20 is on one pricing card four times, and only one of the four is typed by hand, spelled "twenty"</title>
-<link>https://dev.to/daniel_pertu/the-free-plans-limit-of-20-is-on-one-pricing-card-four-times-and-only-one-of-the-four-is-typed-by-4195</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/the-free-plans-limit-of-20-is-on-one-pricing-card-four-times-and-only-one-of-the-four-is-typed-by-4195</guid>
-<description>[DEV Community: testing] On nakodo.app/pricing , the Free card has a short list of lines. Read them top to bottom and the number 20 turns up more than you would expect: Try it on your first twenty creators. 1 campaign at a time 20 creators contacted a month 20 AI email drafts a day See the best 20 creators per campaign That is four 20s on one card, and they are not the same 20. The first line is a tagline. The next three ...</description>
+<title>Did your Android WebView really fetch that page with the VPN on?</title>
+<link>https://dev.to/owenscott/did-your-android-webview-really-fetch-that-page-with-the-vpn-on-4p08</link>
+<guid isPermaLink="true">https://dev.to/owenscott/did-your-android-webview-really-fetch-that-page-with-the-vpn-on-4p08</guid>
+<description>[DEV Community: testing] A Tashkent events app shows the old starting time for a concert. You connect a VPN, reopen the schedule and see the same time. Did the request fail? There is a third possibility. The app may never have asked for the new schedule. Here’s a small test for an Android app you maintain. It needs a test page on your own HTTPS origin, a debug build and a way to count requests for one path. Keep personal ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:12:42 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:20:05 -0000</pubDate>
 </item>
 <item>
-<title>I verified an offline invoice kit with 40 checks. One of them honestly says NOT VERIFIED.</title>
-<link>https://dev.to/technotesdaily/i-verified-an-offline-invoice-kit-with-40-checks-one-of-them-honestly-says-not-verified-d01</link>
-<guid isPermaLink="true">https://dev.to/technotesdaily/i-verified-an-offline-invoice-kit-with-40-checks-one-of-them-honestly-says-not-verified-d01</guid>
-<description>[DEV Community: testing] I recently built a small offline invoice kit: a single-file HTML invoice generator plus a set of spreadsheet templates (invoice, timesheet, milestone, retainer, estimate-to-invoice, receipt, payment tracker), packed into one ZIP with exactly 17 files. There is no server and no account. The generator runs entirely in the browser, a logo upload stays local via FileReader, and the spreadsheets are pl...</description>
+<title>What to keep in a CI failure prompt</title>
+<link>https://dev.to/lokesh0423/what-to-keep-in-a-ci-failure-prompt-41ld</link>
+<guid isPermaLink="true">https://dev.to/lokesh0423/what-to-keep-in-a-ci-failure-prompt-41ld</guid>
+<description>[DEV Community: testing] The synthetic CI record contains a timeout and a fake token in free text. The timeout is useful diagnostic evidence. The free text stays out of the evidence packet. This lab keeps the test ID and a recognized error code for one failed test. Run it from the lab directory with python3 prepare-evidence.py . The output is [{"test_id": "orders-health", "error_code": "timeout"}] . A local check verified...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:08:17 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:03:26 -0000</pubDate>
 </item>
 <item>
-<title>Saved answers match on trim and lowercase, and a 2,000-character slice can cut an emoji in half before Postgres sees it</title>
-<link>https://dev.to/daniel_pertu/saved-answers-match-on-trim-and-lowercase-and-a-2000-character-slice-can-cut-an-emoji-in-half-47h2</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/saved-answers-match-on-trim-and-lowercase-and-a-2000-character-slice-can-cut-an-emoji-in-half-47h2</guid>
-<description>[DEV Community: testing] When a creator asks something Nakodo cannot answer from the brand's settings, such as "do you ship to Ireland?", the conversation waits for the brand. The brand writes an answer and can tick a box to keep it. A kept answer is stored with the campaign, so the next creator who asks the same thing gets the same answer without the brand being asked again. That makes the saved answers a small database ...</description>
+<title>Argus Lab Report, December 2026: The Testing Guide Went Upstream, and the Registry Keeps Score</title>
+<link>https://dev.to/igorvii/argus-lab-report-december-2026-the-testing-guide-went-upstream-and-the-registry-keeps-score-4aom</link>
+<guid isPermaLink="true">https://dev.to/igorvii/argus-lab-report-december-2026-the-testing-guide-went-upstream-and-the-registry-keeps-score-4aom</guid>
+<description>[DEV Community: testing] PR #4391 merged into x402-foundation/x402, 32 sealed public records, 4 vendor fixes, $0.00 spent on hostile batteries. What each milestone means, what it does not prove, and how to verify all of it yourself. A small milestone for Argus. A meaningful one for the x402 ecosystem. PR #4391 has been merged into the official x402 Foundation repository: a practical testing guide for x402 resource servers...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:08:12 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 15:52:00 -0000</pubDate>
 </item>
 <item>
-<title>A sponsorship fee split into "when we agree" and "once it's live", rounded to the nearest 5, and a sweep of 10,000 pairs</title>
-<link>https://dev.to/daniel_pertu/a-sponsorship-fee-split-into-when-we-agree-and-once-its-live-rounded-to-the-nearest-5-and-a-g3f</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/a-sponsorship-fee-split-into-when-we-agree-and-once-its-live-rounded-to-the-nearest-5-and-a-g3f</guid>
-<description>[DEV Community: testing] A creator who says yes to a paid sponsorship wants one answer more than any other: how much, and when? Nakodo answers that from the brand's own settings, and one function does the arithmetic. It splits a fee into "when we agree" and "once it's live". Splitting money sounds like fee * percent / 100 . It is not, and the function shows why. Here is paymentSplit from src/lib/proposal/details.ts : // A...</description>
+<title>AI-written code: what percent? It depends on the evidence</title>
+<link>https://dev.to/sunnydachs/ai-written-code-what-percent-it-depends-on-the-evidence-6fl</link>
+<guid isPermaLink="true">https://dev.to/sunnydachs/ai-written-code-what-percent-it-depends-on-the-evidence-6fl</guid>
+<description>[DEV Community: testing] What percent of a repository is AI-written? Ask two tools and you get two different numbers, and both of them can be defended. I measured my own repo (57 commits) with two tools and with my own re-implementation of one of their published rules. The answers were none detected , 2.43%, and 2.43% - for the same repository, on the same day. The code I measured with, and the raw outputs, are public: su...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:06:00 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 15:50:11 -0000</pubDate>
 </item>
 <item>
-<title>How to Turn an Accessibility Audit Finding into a Playwright Regression Test</title>
-<link>https://dev.to/auditzo/how-to-turn-an-accessibility-audit-finding-into-a-playwright-regression-test-icd</link>
-<guid isPermaLink="true">https://dev.to/auditzo/how-to-turn-an-accessibility-audit-finding-into-a-playwright-regression-test-icd</guid>
-<description>[DEV Community: testing] A developer fixes an accessibility issue, the ticket is closed, and the website is deployed. A few weeks later, a component update introduces the same issue again. This is one reason accessibility audit findings should be treated as more than a list of defects. Some of them can become repeatable regression tests. Start with a reproducible finding Imagine a product page with a modal dialog that dis...</description>
+<title>How I’d test a 3D Android launcher without timing the animation</title>
+<link>https://dev.to/space_x_8ff51a7338e262a10/how-id-test-a-3d-android-launcher-without-timing-the-animation-2bo7</link>
+<guid isPermaLink="true">https://dev.to/space_x_8ff51a7338e262a10/how-id-test-a-3d-android-launcher-without-timing-the-animation-2bo7</guid>
+<description>[DEV Community: testing] I build Aether Launcher, an Android home screen that arranges icons on a rotating globe. It also has a grid. That gives me a way to ask a concrete design question. When someone wants to open an app, how much time goes into finding it? Start the clock before the first swipe Timing the animation would miss the pause while someone looks for an icon. I’d start each trial with the home screen visible, ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 11:01:37 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 15:48:48 -0000</pubDate>
 </item>
 <item>
-<title>Diffing Two Test Builds: Catch Missing Assets and Size Regressions Before QA Does</title>
-<link>https://dev.to/alexcarterfinance2027/diffing-two-test-builds-catch-missing-assets-and-size-regressions-before-qa-does-2pa9</link>
-<guid isPermaLink="true">https://dev.to/alexcarterfinance2027/diffing-two-test-builds-catch-missing-assets-and-size-regressions-before-qa-does-2pa9</guid>
-<description>[DEV Community: testing] Every Android developer knows the sinking feeling: QA reports a crash, and the cause turns out to be a config file that never made it into the build, or a library that silently grew by megabytes. Comparing two builds by eye is slow, but a build is just an archive with a file listing, and listings can be diffed by code. This article shows a small JavaScript workflow for comparing the contents of yo...</description>
+<title>🚀 Beyond Code: Meet AccessGen – Making Digital Accessibility Smarter!</title>
+<link>https://dev.to/accessgen/beyond-code-meet-accessgen-making-digital-accessibility-smarter-1d87</link>
+<guid isPermaLink="true">https://dev.to/accessgen/beyond-code-meet-accessgen-making-digital-accessibility-smarter-1d87</guid>
+<description>[DEV Community: testing] A beautiful website is great. A powerful mobile app is impressive. But can everyone use them? What about your PDFs and Word documents? Are they accessible to everyone too? Digital accessibility goes beyond websites. Every digital experience should be inclusive, whether it's a website, mobile application, or a document. But identifying accessibility barriers across different platforms and formats i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 10:38:21 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 15:43:01 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
