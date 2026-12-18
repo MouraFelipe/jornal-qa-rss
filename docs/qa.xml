@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 00:11:08 -0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:28:24 -0000</lastBuildDate>
 <item>
-<title>Preview Database Branch vs Shared Data — Isolated Tests Need 3 Checks</title>
-<link>https://dev.to/nilsberg2187/preview-database-branch-vs-shared-data-isolated-tests-need-3-checks-467h</link>
-<guid isPermaLink="true">https://dev.to/nilsberg2187/preview-database-branch-vs-shared-data-isolated-tests-need-3-checks-467h</guid>
-<description>[DEV Community: testing] An expired download link does not prove that a private upload has been deleted. That distinction changes how I would design an e-commerce preview: use an isolated database branch and disposable upload fixtures, then check access expiry, object deletion, and database cleanup separately. Short answer: prefer branches over shared fixtures whenever tests can change retention records or authorize delet...</description>
+<title>The tests passed. But did they run on this change?</title>
+<link>https://dev.to/thedaybreak0117/the-tests-passed-but-did-they-run-on-this-change-4i4k</link>
+<guid isPermaLink="true">https://dev.to/thedaybreak0117/the-tests-passed-but-did-they-run-on-this-change-4i4k</guid>
+<description>[DEV Community: testing] Earlier in this series, an agent reported "Fixed. Tests pass too." — and the tool was not fixed. I log the work I delegate: across 290 delegated tasks, 7.2% failed and 0.7% had to be re-requested. (Figures from my own work log of 290 tasks delegated to AI tools; not an independent study. The 7.2% counts delegation calls that failed, not results rejected on review; the criteria used at the time can...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 00:11:08 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:28:24 -0000</pubDate>
 </item>
 <item>
-<title>My Solana Pay checkout got the price right and the ticker wrong</title>
-<link>https://dev.to/offcanon_studio/my-solana-pay-checkout-got-the-price-right-and-the-ticker-wrong-3d0p</link>
-<guid isPermaLink="true">https://dev.to/offcanon_studio/my-solana-pay-checkout-got-the-price-right-and-the-ticker-wrong-3d0p</guid>
-<description>[DEV Community: testing] Here are three fields from a payment request I generated while testing PayFair . amount 80.12 spl-token mintPear message $20.00 USD (80.12 TEA) — Offline The wallet reads the token ID on the second line. A customer reading the third line sees a bill for 80.12 TEA. Where did PEAR go? PEAR and TEA are fictional. I used placeholder addresses and simulated the API responses on my machine. No wallet wa...</description>
+<title>A Dry-Run Contract for Email Automation</title>
+<link>https://dev.to/mrdapperx/a-dry-run-contract-for-email-automation-3591</link>
+<guid isPermaLink="true">https://dev.to/mrdapperx/a-dry-run-contract-for-email-automation-3591</guid>
+<description>[DEV Community: testing] Email automation often starts as a few lines of code: create an inbox, trigger a signup, poll for a message, and click a verification link. It works in a local terminal, then becomes surprisingly hard to trust when several CI jobs run together. The missing piece is usually a dry-run contract. Before an automation flow talks to a real service, it should be able to explain which mailbox it will use,...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 00:10:00 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:23:33 -0000</pubDate>
 </item>
 <item>
-<title>An invite link for hana+night@example.com arrives as "hana night@example.com"</title>
-<link>https://dev.to/onepassapps_42c45928e2170/an-invite-link-for-hananightexamplecom-arrives-as-hana-nightexamplecom-2g3f</link>
-<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/an-invite-link-for-hananightexamplecom-arrives-as-hana-nightexamplecom-2g3f</guid>
-<description>[DEV Community: testing] In Node 26.12.1, an invite link built with a template string, `https://app.example.test/invite?email=${email}` , delivers hana+night@example.com as hana night@example.com once the page reads the parameter with new URL(link).searchParams.get('email') . A lookup against the account's stored address then finds nothing. new URLSearchParams({ email }).toString() encodes the + as %2B and returns the add...</description>
+<title>When a lab sample arrives 40 minutes before it was collected</title>
+<link>https://dev.to/nanchuangresearch/when-a-lab-sample-arrives-40-minutes-before-it-was-collected-44gf</link>
+<guid isPermaLink="true">https://dev.to/nanchuangresearch/when-a-lab-sample-arrives-40-minutes-before-it-was-collected-44gf</guid>
+<description>[DEV Community: testing] A specimen export lists collection at 01:50 and receipt at 01:10. The turnaround dashboard flags a negative interval. Before deleting the row, look at the offsets: this synthetic example crosses the autumn clock change in New York. Event Recorded locally UTC Collected 2024-11-03 01:50 −04:00 05:50 Received 2024-11-03 01:10 −05:00 06:10 Compare just the clock faces and you get −40 minutes. Compare ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 00:04:16 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:05:22 -0000</pubDate>
 </item>
 <item>
-<title>pytest monkeypatch.delenv Restored the Variable I Was Cleaning Up</title>
-<link>https://dev.to/hexisteme/pytest-monkeypatchdelenv-restored-the-variable-i-was-cleaning-up-3la2</link>
-<guid isPermaLink="true">https://dev.to/hexisteme/pytest-monkeypatchdelenv-restored-the-variable-i-was-cleaning-up-3la2</guid>
-<description>[DEV Community: testing] Originally published on hexisteme notes . After I wrote about a local .env file changing a later pytest test, a reader suggested a direct check: snapshot os.environ around every test and name the test that leaks. I built it. A first run over 3,469 tests, with a one-off plugin that only recorded names, found two leaks. Both came from monkeypatch.delenv , in lines that were there to clean up. The gu...</description>
+<title>How to Export Garmin Activity Data for AI Analysis</title>
+<link>https://dev.to/d3b0c6fdf612/how-to-export-garmin-activity-data-for-ai-analysis-497h</link>
+<guid isPermaLink="true">https://dev.to/d3b0c6fdf612/how-to-export-garmin-activity-data-for-ai-analysis-497h</guid>
+<description>[DEV Community: testing] If you split the last row of a Garmin export in two, should your average pace change? The distance and time are identical. Yet a simple mean of lap paces can turn a 5:20/km run into 5:00/km, then 4:45/km, just by changing the rows. Here’s a small test you can use to check an AI answer. AI wrote this guide and generated the diagram. The JavaScript was tested in Node.js with fictional data. No perso...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 00:00:03 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:02:53 -0000</pubDate>
 </item>
 <item>
-<title>31 N+1 fixes in 30 open-source Python projects: what kept repeating</title>
-<link>https://dev.to/maciejziel/31-n1-fixes-in-30-open-source-python-projects-what-kept-repeating-dl6</link>
-<guid isPermaLink="true">https://dev.to/maciejziel/31-n1-fixes-in-30-open-source-python-projects-what-kept-repeating-dl6</guid>
-<description>[DEV Community: testing] I maintain pytest-queryguard , a pytest plugin that fails a test when the code under test sends one query per row. Since November I have been pointing it at other people's test suites instead of my own fixtures: Django forums and wikis, an e-commerce framework, a ticket shop, an archiving tool, a Stripe integration, recipe managers, a baby tracker, a CTF platform, a forum, an annotation tool, Djan...</description>
+<title>Why Your AI Coding Agent Keeps Shipping Broken Code (And the Gate Pattern That Fixes It)</title>
+<link>https://dev.to/lijing8lgtm/why-your-ai-coding-agent-keeps-shipping-broken-code-and-the-gate-pattern-that-fixes-it-3c4n</link>
+<guid isPermaLink="true">https://dev.to/lijing8lgtm/why-your-ai-coding-agent-keeps-shipping-broken-code-and-the-gate-pattern-that-fixes-it-3c4n</guid>
+<description>[DEV Community: testing] Every team that adopts an AI coding agent hits the same wall. The first demo is magical: a whole feature in minutes. Then reality arrives. The agent hallucinates an API that does not exist, skips the edge case you care about, and "fixes" one handler by quietly breaking three others. You spend the next hour undoing the last ten minutes. The problem is not model intelligence. It is that a raw agent ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 23:59:15 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:59:26 -0000</pubDate>
 </item>
 <item>
-<title>Before you launch, give your app a second customer</title>
-<link>https://dev.to/insulatedev/before-you-launch-give-your-app-a-second-customer-27f3</link>
-<guid isPermaLink="true">https://dev.to/insulatedev/before-you-launch-give-your-app-a-second-customer-27f3</guid>
-<description>[DEV Community: testing] A customer signs in, opens their dashboard and finds their quote. Great. Now give your app a second customer. Imagine you built a small quoting portal for roofing crews. Cedar Roofing and Pine Roofing both have customer accounts. Both can sign in. Both should be able to open their own quotes. If Pine opens its dashboard and sees Cedar’s quote, you have a permissions problem even though every login...</description>
+<title>114 AI-agent PRs said "tests pass". 27 had no CI evidence for it.</title>
+<link>https://dev.to/abheesht_builds/114-ai-agent-prs-said-tests-pass-27-had-no-ci-evidence-for-it-5d7a</link>
+<guid isPermaLink="true">https://dev.to/abheesht_builds/114-ai-agent-prs-said-tests-pass-27-had-no-ci-evidence-for-it-5d7a</guid>
+<description>[DEV Community: testing] AI coding agents end their pull requests the same way: "All tests pass ✅". I wanted to know how often CI can back that up, so I looked at real public PRs opened by Claude Code, GitHub Copilot's coding agent, Cursor, Devin and the Claude GitHub app. Short answer: of 114 PRs where the agent said the tests, CI or the build pass, 27 (24%) had no CI evidence for it on that commit. I checked every one o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 23:57:03 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:58:45 -0000</pubDate>
 </item>
 <item>
-<title>Your Agent's Tests Hit 95.6% Coverage and Killed 0 of 21 Mutants. The Oracle Came From the Code.</title>
-<link>https://dev.to/yuya_ai_lab/your-agents-tests-hit-956-coverage-and-killed-0-of-21-mutants-the-oracle-came-from-the-code-k13</link>
-<guid isPermaLink="true">https://dev.to/yuya_ai_lab/your-agents-tests-hit-956-coverage-and-killed-0-of-21-mutants-the-oracle-came-from-the-code-k13</guid>
-<description>[DEV Community: testing] A pricing engine, nine rules, and an agent asked to "write tests for this". It produced 40 tests, all green, and coverage came back at 95.6%. The shipping rule was wrong for 4 of the 40 orders those tests were built from, and the suite was still green. The tests were not broken. They had no oracle. Each one called price() twice and compared the results to each other, or checked that the total was ...</description>
+<title>Compare Window Quotes When One Lists Ug and the Other Uw</title>
+<link>https://dev.to/isabelle_dubuis_d858453d7/compare-window-quotes-when-one-lists-ug-and-the-other-uw-7hj</link>
+<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/compare-window-quotes-when-one-lists-ug-and-the-other-uw-7hj</guid>
+<description>[DEV Community: testing] A window quote that lists a glazing value cannot be compared directly with one that lists a whole-window value. Ask both installers for the performance of the complete unit at the dimensions in your opening. If one supplier provides only a glass specification, mark the comparison incomplete and request the missing evidence before ranking the offers. The window quotation page for Ecublens is a star...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 23:55:18 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:55:29 -0000</pubDate>
 </item>
 <item>
-<title>MonkeyAI Billing Filters: An Empty Result Is Not Zero Activity</title>
-<link>https://dev.to/jiwoozhang577/monkeyai-billing-filters-an-empty-result-is-not-zero-activity-4aga</link>
-<guid isPermaLink="true">https://dev.to/jiwoozhang577/monkeyai-billing-filters-an-empty-result-is-not-zero-activity-4aga</guid>
-<description>[DEV Community: testing] An empty billing view is easy to misread as “no activity.” That inference is unsafe when two filter dimensions are active at once. A developer or admin preparing a billing report faces this problem: the billing details page defines category filters for model, tool, environment, and other, and separately defines entry type filters for charge, grant, reset, refund, and adjustment; those filter lists...</description>
+<title>LLM Answers Change Every Run. Here's How to Measure Visibility Anyway</title>
+<link>https://dev.to/trackmyvisibility/llm-answers-change-every-run-heres-how-to-measure-visibility-anyway-423f</link>
+<guid isPermaLink="true">https://dev.to/trackmyvisibility/llm-answers-change-every-run-heres-how-to-measure-visibility-anyway-423f</guid>
+<description>[DEV Community: testing] Run the same prompt through ChatGPT twice and you'll often get two different answers. Different wording, different order, sometimes different brands. That's fine for a chat. It's a problem if you're trying to measure something. If your brand appears in run 1 and vanishes in run 2, are you visible or not? This post covers why AI answers vary, how much that variation affects your numbers, and how to...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 23:50:41 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:48:15 -0000</pubDate>
 </item>
 <item>
-<title>A millisecond that depends on how you multiply: fixing timing drift in gk's slot grids</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-millisecond-that-depends-on-how-you-multiply-fixing-timing-drift-in-gks-slot-grids-59ap</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-millisecond-that-depends-on-how-you-multiply-fixing-timing-drift-in-gks-slot-grids-59ap</guid>
-<description>[DEV Community: testing] gk turns a source recording into a new rhythm by cutting it into grains and placing them with a short script. The placement operators ( grid , pat , euclid , poly ) and the transforms that edit their times ( mute , mirror ) all work on the same kind of object: a grid of slots inside a cycle. Times are stored as whole milliseconds, rounded once per placement, half a millisecond away from zero. That...</description>
+<title>A shell that answers for a network: three fixes from a day of making bssh speak like dash</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-shell-that-answers-for-a-network-three-fixes-from-a-day-of-making-bssh-speak-like-dash-3il5</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-shell-that-answers-for-a-network-three-fixes-from-a-day-of-making-bssh-speak-like-dash-3il5</guid>
+<description>[DEV Community: testing] bssh makes several computers behave like one machine: you run commands in one shell and /&amp;lt;name&amp;gt; is another machine's filesystem. Its README has one narrow promise, rule 5: on a single machine it should behave like plain sh , as far as a test corpus can check. That word "as far as" is where the work is. dash is the reference, and every difference the corpus finds is written into tests/corpus/...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 23:49:39 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:38:07 -0000</pubDate>
 </item>
 <item>
-<title>DeepL's free translator stopped at 1,500 characters. We pasted 1,660</title>
-<link>https://dev.to/fromtechie/deepls-free-translator-stopped-at-1500-characters-we-pasted-1660-om9</link>
-<guid isPermaLink="true">https://dev.to/fromtechie/deepls-free-translator-stopped-at-1500-characters-we-pasted-1660-om9</guid>
-<description>[DEV Community: testing] We wrote a 1,660-character welcome note for an imaginary guest house and entered it in DeepL Translator without signing in. The page translated the first 1,500 characters, stopped in the middle of a sentence, and said a free sign-up allows up to 5,000 characters at a time. We did not sign up, so we did not test the higher limit. The risk is that the last part is silently missing: check the end of ...</description>
+<title>Multi-Device Sync Conflict: When Both Phones Modified the Finance Database Offline</title>
+<link>https://dev.to/devanshu_patil/multi-device-sync-conflict-when-both-phones-modified-the-finance-database-offline-3cg</link>
+<guid isPermaLink="true">https://dev.to/devanshu_patil/multi-device-sync-conflict-when-both-phones-modified-the-finance-database-offline-3cg</guid>
+<description>[DEV Community: testing] Consider this realistic multi-device scenario: A user creates an encrypted cloud backup from their primary Android phone on Monday morning. On Monday evening, they log three cash transactions on their secondary Android tablet while offline. On Tuesday morning, they open FinLedger on their phone, which detects a conflicting cloud snapshot. What should the software do? Overwrite the phone with the c...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 23:42:19 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:30:00 -0000</pubDate>
 </item>
 <item>
-<title>I benchmarked Chrome vs Lightpanda on 228 Rails system specs. Four workers won.</title>
-<link>https://dev.to/navidemad/i-benchmarked-chrome-vs-lightpanda-on-228-rails-system-specs-four-workers-won-4cco</link>
-<guid isPermaLink="true">https://dev.to/navidemad/i-benchmarked-chrome-vs-lightpanda-on-228-rails-system-specs-four-workers-won-4cco</guid>
-<description>[DEV Community: testing] Forem was fastest at four workers with both Chrome and Lightpanda A reader asked me the question my first post left open. If a browser takes 17 MB instead of 280 MB, how many more Rails test workers can you fit on one CI runner? I tried 1, 2, 4 and 8 workers. The fastest run for each browser used four . At that point Lightpanda saved 40.39 seconds . I never ran out of memory. First, a correction I...</description>
+<title>Fixing Testcontainers HTTP 400 on Docker Engine 29 (API 1.40) and macOS in Spring Boot 3.5</title>
+<link>https://dev.to/autorun/fixing-testcontainers-http-400-on-docker-engine-29-api-140-and-macos-in-spring-boot-35-3j7c</link>
+<guid isPermaLink="true">https://dev.to/autorun/fixing-testcontainers-http-400-on-docker-engine-29-api-140-and-macos-in-spring-boot-35-3j7c</guid>
+<description>[DEV Community: testing] Upgrading Docker Desktop on a macOS workstation often breaks older Spring Boot integration test suites before a single JUnit method runs. Instead of a container startup failure or a missing image error, Maven prints Could not find a valid Docker environment , while debug logs bury a terse: Status 400: client version 1.32 is too old. Minimum supported API version is 1.40 Two separate changes collid...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 23:01:53 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:20:47 -0000</pubDate>
 </item>
 <item>
-<title>Retire a Spreadsheet Handoff Without Losing or Duplicating SME Orders</title>
-<link>https://dev.to/isabelle_dubuis_d858453d7/retire-a-spreadsheet-handoff-without-losing-or-duplicating-sme-orders-4oa4</link>
-<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/retire-a-spreadsheet-handoff-without-losing-or-duplicating-sme-orders-4oa4</guid>
-<description>[DEV Community: testing] Retire a Spreadsheet Handoff Without Losing or Duplicating SME Orders If a small business moves an order register from a shared spreadsheet into a workflow, keep the old register available for a controlled comparison until the team can account for every eligible order. Test identity and status as well as totals. A workflow that creates a second order after a timeout is not ready to replace the han...</description>
+<title>Alat Load Testing WebSocket: Perbandingan 5 Tools dengan Contoh k6</title>
+<link>https://dev.to/walse/alat-load-testing-websocket-perbandingan-5-tools-dengan-contoh-k6-4anm</link>
+<guid isPermaLink="true">https://dev.to/walse/alat-load-testing-websocket-perbandingan-5-tools-dengan-contoh-k6-4anm</guid>
+<description>[DEV Community: testing] Alat Load Testing WebSocket: k6, Artillery, Gatling, Locust, dan Apidog dalam Uji Nyata Alat load testing WebSocket harus mampu menahan ribuan socket tetap terbuka serta melaporkan waktu koneksi, latensi pesan, dan error—hal yang tidak dilakukan oleh load tester HTTP biasa. k6, Artillery, dan Gatling mendukung WebSocket secara langsung, sedangkan Locust membutuhkan library pembungkus. Di bawah ini...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 22:55:59 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 04:15:49 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
