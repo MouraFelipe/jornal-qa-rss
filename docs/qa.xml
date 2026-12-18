@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 17 Dec 2026 20:39:19 -0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:11:08 -0000</lastBuildDate>
 <item>
-<title>Why the same football fixture belongs to two different days</title>
-<link>https://dev.to/oddsbook/why-the-same-football-fixture-belongs-to-two-different-days-5b62</link>
-<guid isPermaLink="true">https://dev.to/oddsbook/why-the-same-football-fixture-belongs-to-two-different-days-5b62</guid>
-<description>[DEV Community: testing] A supporter in São Paulo opens the fixture list for Saturday. A friend in Tokyo opens the same app, looks under Saturday and cannot find the game. Both users are looking at a perfectly healthy feed. The bug lives in the link one friend sent the other. Imagine a kickoff at 23:30 UTC on Saturday, 14 March 2026. A publisher in Brazil puts the match in a newsletter and links to the Saturday schedule. ...</description>
+<title>Preview Database Branch vs Shared Data — Isolated Tests Need 3 Checks</title>
+<link>https://dev.to/nilsberg2187/preview-database-branch-vs-shared-data-isolated-tests-need-3-checks-467h</link>
+<guid isPermaLink="true">https://dev.to/nilsberg2187/preview-database-branch-vs-shared-data-isolated-tests-need-3-checks-467h</guid>
+<description>[DEV Community: testing] An expired download link does not prove that a private upload has been deleted. That distinction changes how I would design an e-commerce preview: use an isolated database branch and disposable upload fixtures, then check access expiry, object deletion, and database cleanup separately. Short answer: prefer branches over shared fixtures whenever tests can change retention records or authorize delet...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 20:39:19 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:11:08 -0000</pubDate>
 </item>
 <item>
-<title>Enforcing RFC 8594 Sunset, RFC 9745 Deprecation &amp; Retired /api/v0/ Contracts Across 7 Repos (Batch #180)</title>
-<link>https://dev.to/kanta13jp1/enforcing-rfc-8594-sunset-rfc-9745-deprecation-retired-apiv0-contracts-across-7-repos-batch-463k</link>
-<guid isPermaLink="true">https://dev.to/kanta13jp1/enforcing-rfc-8594-sunset-rfc-9745-deprecation-retired-apiv0-contracts-across-7-repos-batch-463k</guid>
-<description>[DEV Community: testing] Instead of letting deprecated endpoints linger or silently vanish as ambiguous 404 responses, our Batch #180 Wave 2 run added seven non-duplicate contract checks across isolated repository worktrees and clean branches (reported strictly anonymized) covering RFC 9745 @timestamp formatting, RFC 8594 Sunset HTTP-dates, SemVer manifest constraints, and closed status rejection ( &amp;gt;= 400 ) on retired ...</description>
+<title>My Solana Pay checkout got the price right and the ticker wrong</title>
+<link>https://dev.to/offcanon_studio/my-solana-pay-checkout-got-the-price-right-and-the-ticker-wrong-3d0p</link>
+<guid isPermaLink="true">https://dev.to/offcanon_studio/my-solana-pay-checkout-got-the-price-right-and-the-ticker-wrong-3d0p</guid>
+<description>[DEV Community: testing] Here are three fields from a payment request I generated while testing PayFair . amount 80.12 spl-token mintPear message $20.00 USD (80.12 TEA) — Offline The wallet reads the token ID on the second line. A customer reading the third line sees a bill for 80.12 TEA. Where did PEAR go? PEAR and TEA are fictional. I used placeholder addresses and simulated the API responses on my machine. No wallet wa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 20:29:34 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:10:00 -0000</pubDate>
 </item>
 <item>
-<title>Playwright Email Tests: Keep Failure Evidence</title>
-<link>https://dev.to/silviutech/playwright-email-tests-keep-failure-evidence-3lh2</link>
-<guid isPermaLink="true">https://dev.to/silviutech/playwright-email-tests-keep-failure-evidence-3lh2</guid>
-<description>[DEV Community: testing] An end-to-end signup test can fail at the least helpful moment: the browser is waiting for a verification email, the inbox stays empty, and the final report says only “timeout.” That result does not tell a QA engineer whether the application failed to send, the test opened the wrong temp mailbox, or the message arrived but the polling code missed it. The fix is to treat failure evidence as part of...</description>
+<title>An invite link for hana+night@example.com arrives as "hana night@example.com"</title>
+<link>https://dev.to/onepassapps_42c45928e2170/an-invite-link-for-hananightexamplecom-arrives-as-hana-nightexamplecom-2g3f</link>
+<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/an-invite-link-for-hananightexamplecom-arrives-as-hana-nightexamplecom-2g3f</guid>
+<description>[DEV Community: testing] In Node 26.12.1, an invite link built with a template string, `https://app.example.test/invite?email=${email}` , delivers hana+night@example.com as hana night@example.com once the page reads the parameter with new URL(link).searchParams.get('email') . A lookup against the account's stored address then finds nothing. new URLSearchParams({ email }).toString() encodes the + as %2B and returns the add...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 20:23:30 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:04:16 -0000</pubDate>
 </item>
 <item>
-<title>One Missing List Can Hide Another in a Model-Editor Contract Test</title>
-<link>https://dev.to/hackrs_3352/one-missing-list-can-hide-another-in-a-model-editor-contract-test-130g</link>
-<guid isPermaLink="true">https://dev.to/hackrs_3352/one-missing-list-can-hide-another-in-a-model-editor-contract-test-130g</guid>
-<description>[DEV Community: testing] A model-editor payload can look complete while one authorization list is absent. The useful reader task is narrower than deciding whether a member can use a model: check that a small mapping contract handles both list fields and the separate enabled flag. In MonkeyAI's model editor, authorization.group_ids maps to groupIds , authorization.user_ids maps to memberIds , a missing list becomes [] , an...</description>
+<title>pytest monkeypatch.delenv Restored the Variable I Was Cleaning Up</title>
+<link>https://dev.to/hexisteme/pytest-monkeypatchdelenv-restored-the-variable-i-was-cleaning-up-3la2</link>
+<guid isPermaLink="true">https://dev.to/hexisteme/pytest-monkeypatchdelenv-restored-the-variable-i-was-cleaning-up-3la2</guid>
+<description>[DEV Community: testing] Originally published on hexisteme notes . After I wrote about a local .env file changing a later pytest test, a reader suggested a direct check: snapshot os.environ around every test and name the test that leaks. I built it. A first run over 3,469 tests, with a one-off plugin that only recorded names, found two leaks. Both came from monkeypatch.delenv , in lines that were there to clean up. The gu...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 20:04:58 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:00:03 -0000</pubDate>
 </item>
 <item>
-<title>Cracking Google Play: Ensure Compliance for Your Android App</title>
-<link>https://dev.to/mabualzait/cracking-google-play-ensure-compliance-for-your-android-app-2pd9</link>
-<guid isPermaLink="true">https://dev.to/mabualzait/cracking-google-play-ensure-compliance-for-your-android-app-2pd9</guid>
-<description>[DEV Community: testing] Built for Google Play Compliance: 14-Day, 12-Tester Requirement for Android App Publishing Understanding the New Google Play Store Policy As an Android developer, you're likely familiar with the constant evolution of the Google Play Store's policies. With the introduction of the 14-day, 12-tester requirement, the stakes have never been higher for new personal developer accounts. Created after Nove...</description>
+<title>31 N+1 fixes in 30 open-source Python projects: what kept repeating</title>
+<link>https://dev.to/maciejziel/31-n1-fixes-in-30-open-source-python-projects-what-kept-repeating-dl6</link>
+<guid isPermaLink="true">https://dev.to/maciejziel/31-n1-fixes-in-30-open-source-python-projects-what-kept-repeating-dl6</guid>
+<description>[DEV Community: testing] I maintain pytest-queryguard , a pytest plugin that fails a test when the code under test sends one query per row. Since November I have been pointing it at other people's test suites instead of my own fixtures: Django forums and wikis, an e-commerce framework, a ticket shop, an archiving tool, a Stripe integration, recipe managers, a baby tracker, a CTF platform, a forum, an annotation tool, Djan...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 20:01:11 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:59:15 -0000</pubDate>
 </item>
 <item>
-<title>Checklist QA pentru testarea formularelor românești cu date CNP sintetice</title>
-<link>https://dev.to/hassyhsib_27866f0e0525b24/checklist-qa-pentru-testarea-formularelor-romanesti-cu-date-cnp-sintetice-29nm</link>
-<guid isPermaLink="true">https://dev.to/hassyhsib_27866f0e0525b24/checklist-qa-pentru-testarea-formularelor-romanesti-cu-date-cnp-sintetice-29nm</guid>
-<description>[DEV Community: testing] Cum testezi validarea CNP cu un Generator CNP și cazuri pozitive și negative și de limită fără date personale reale Testarea formularelor românești pare simplă până când un câmp CNP trebuie verificat serios într-un produs real. Echipa introduce treisprezece cifre și formularul acceptă sau respinge valoarea. În spatele acestui comportament aparent banal se află reguli despre structură și dată de na...</description>
+<title>Before you launch, give your app a second customer</title>
+<link>https://dev.to/insulatedev/before-you-launch-give-your-app-a-second-customer-27f3</link>
+<guid isPermaLink="true">https://dev.to/insulatedev/before-you-launch-give-your-app-a-second-customer-27f3</guid>
+<description>[DEV Community: testing] A customer signs in, opens their dashboard and finds their quote. Great. Now give your app a second customer. Imagine you built a small quoting portal for roofing crews. Cedar Roofing and Pine Roofing both have customer accounts. Both can sign in. Both should be able to open their own quotes. If Pine opens its dashboard and sees Cedar’s quote, you have a permissions problem even though every login...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 19:56:35 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:57:03 -0000</pubDate>
 </item>
 <item>
-<title>Validare CNP în PHP pentru formulare WordPress și date sintetice de test</title>
-<link>https://dev.to/hassyhsib_27866f0e0525b24/validare-cnp-in-php-pentru-formulare-wordpress-si-date-sintetice-de-test-2mm6</link>
-<guid isPermaLink="true">https://dev.to/hassyhsib_27866f0e0525b24/validare-cnp-in-php-pentru-formulare-wordpress-si-date-sintetice-de-test-2mm6</guid>
-<description>[DEV Community: testing] Ghid practic de validare CNP pe server pentru site-uri românești sigure și rapide Validarea CNP în PHP pare o sarcină mică atunci când privești un formular WordPress din exterior. Utilizatorul scrie treisprezece cifre, apasă butonul de trimitere și primește fie un mesaj de succes, fie o eroare. În spatele acestui moment simplu există însă reguli despre structură, data nașterii, codul de județ sau ...</description>
+<title>Your Agent's Tests Hit 95.6% Coverage and Killed 0 of 21 Mutants. The Oracle Came From the Code.</title>
+<link>https://dev.to/yuya_ai_lab/your-agents-tests-hit-956-coverage-and-killed-0-of-21-mutants-the-oracle-came-from-the-code-k13</link>
+<guid isPermaLink="true">https://dev.to/yuya_ai_lab/your-agents-tests-hit-956-coverage-and-killed-0-of-21-mutants-the-oracle-came-from-the-code-k13</guid>
+<description>[DEV Community: testing] A pricing engine, nine rules, and an agent asked to "write tests for this". It produced 40 tests, all green, and coverage came back at 95.6%. The shipping rule was wrong for 4 of the 40 orders those tests were built from, and the suite was still green. The tests were not broken. They had no oracle. Each one called price() twice and compared the results to each other, or checked that the total was ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 19:52:16 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:55:18 -0000</pubDate>
 </item>
 <item>
-<title>MonkeyAI Model Editor: Test Enabled Independently of Lists</title>
-<link>https://dev.to/apppro_4800/monkeyai-model-editor-test-enabled-independently-of-lists-5h0b</link>
-<guid isPermaLink="true">https://dev.to/apppro_4800/monkeyai-model-editor-test-enabled-independently-of-lists-5h0b</guid>
-<description>[DEV Community: testing] If you write a UI test for MonkeyAI's model editor, a common mistake is to treat an empty group or member list as evidence that a model is disabled. The editor code maps authorization.group_ids to groupIds and authorization.user_ids to memberIds , uses [] when either list is missing, and reads enabled separately ( source ). The takeaway: test list normalization and the enabled flag as two independ...</description>
+<title>MonkeyAI Billing Filters: An Empty Result Is Not Zero Activity</title>
+<link>https://dev.to/jiwoozhang577/monkeyai-billing-filters-an-empty-result-is-not-zero-activity-4aga</link>
+<guid isPermaLink="true">https://dev.to/jiwoozhang577/monkeyai-billing-filters-an-empty-result-is-not-zero-activity-4aga</guid>
+<description>[DEV Community: testing] An empty billing view is easy to misread as “no activity.” That inference is unsafe when two filter dimensions are active at once. A developer or admin preparing a billing report faces this problem: the billing details page defines category filters for model, tool, environment, and other, and separately defines entry type filters for charge, grant, reset, refund, and adjustment; those filter lists...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 19:49:05 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:50:41 -0000</pubDate>
 </item>
 <item>
-<title>The 10 Best Playwright Alternatives in 2027: AI Testing Tools With No Scripts to Maintain</title>
-<link>https://dev.to/faithkovi/the-10-best-playwright-alternatives-in-2027-ai-testing-tools-with-no-scripts-to-maintain-27dp</link>
-<guid isPermaLink="true">https://dev.to/faithkovi/the-10-best-playwright-alternatives-in-2027-ai-testing-tools-with-no-scripts-to-maintain-27dp</guid>
-<description>[DEV Community: testing] Playwright itself is an excellent framework. Teams look for alternatives because someone has to write, review and repair every spec. The best Playwright alternatives in 2027 are QA.tech, Momentic, Checksum, Shiplight, mabl, testRigor, QA Wolf, Cypress, WebdriverIO and Selenium. If upkeep is your problem, QA.tech is the strongest pick: it runs goal-based AI tests on every PR preview, so there are n...</description>
+<title>A millisecond that depends on how you multiply: fixing timing drift in gk's slot grids</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-millisecond-that-depends-on-how-you-multiply-fixing-timing-drift-in-gks-slot-grids-59ap</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-millisecond-that-depends-on-how-you-multiply-fixing-timing-drift-in-gks-slot-grids-59ap</guid>
+<description>[DEV Community: testing] gk turns a source recording into a new rhythm by cutting it into grains and placing them with a short script. The placement operators ( grid , pat , euclid , poly ) and the transforms that edit their times ( mute , mirror ) all work on the same kind of object: a grid of slots inside a cycle. Times are stored as whole milliseconds, rounded once per placement, half a millisecond away from zero. That...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 19:43:36 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:49:39 -0000</pubDate>
 </item>
 <item>
-<title>9 Stripe Checkout bugs to test before your first Next.js sale</title>
-<link>https://dev.to/mattythebaddy/9-stripe-checkout-bugs-to-test-before-your-first-nextjs-sale-2b70</link>
-<guid isPermaLink="true">https://dev.to/mattythebaddy/9-stripe-checkout-bugs-to-test-before-your-first-nextjs-sale-2b70</guid>
-<description>[DEV Community: testing] Your first sale is the one you can't test with a real customer. You click Buy on your laptop, pay with 4242 4242 4242 4242 , land on the success page, download the file. Everything works. Then a buyer on a phone taps Buy and nothing happens. Below are the nine bugs I'd check before putting a price on a one-time download sold with Stripe Checkout in a Next.js App Router app. Most of them don't show...</description>
+<title>DeepL's free translator stopped at 1,500 characters. We pasted 1,660</title>
+<link>https://dev.to/fromtechie/deepls-free-translator-stopped-at-1500-characters-we-pasted-1660-om9</link>
+<guid isPermaLink="true">https://dev.to/fromtechie/deepls-free-translator-stopped-at-1500-characters-we-pasted-1660-om9</guid>
+<description>[DEV Community: testing] We wrote a 1,660-character welcome note for an imaginary guest house and entered it in DeepL Translator without signing in. The page translated the first 1,500 characters, stopped in the middle of a sentence, and said a free sign-up allows up to 5,000 characters at a time. We did not sign up, so we did not test the higher limit. The risk is that the last part is silently missing: check the end of ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 19:41:17 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:42:19 -0000</pubDate>
 </item>
 <item>
-<title>Your Change Control Has a Blind Spot: Text That Changes Behavior</title>
-<link>https://dev.to/oren_cohen_c89d87588dff94/your-change-control-has-a-blind-spot-text-that-changes-behavior-o1d</link>
-<guid isPermaLink="true">https://dev.to/oren_cohen_c89d87588dff94/your-change-control-has-a-blind-spot-text-that-changes-behavior-o1d</guid>
-<description>[DEV Community: testing] In regulated environments, the rule is simple and old. Nothing reaches production without a ticket, an approval, a test record and a tested way back. Auditors check it. Release managers live by it. It works because it rests on one quiet assumption: if the system's behavior changed, some code changed, and code goes through the gate. AI features break that assumption. Here is the short version of wh...</description>
+<title>I benchmarked Chrome vs Lightpanda on 228 Rails system specs. Four workers won.</title>
+<link>https://dev.to/navidemad/i-benchmarked-chrome-vs-lightpanda-on-228-rails-system-specs-four-workers-won-4cco</link>
+<guid isPermaLink="true">https://dev.to/navidemad/i-benchmarked-chrome-vs-lightpanda-on-228-rails-system-specs-four-workers-won-4cco</guid>
+<description>[DEV Community: testing] Forem was fastest at four workers with both Chrome and Lightpanda A reader asked me the question my first post left open. If a browser takes 17 MB instead of 280 MB, how many more Rails test workers can you fit on one CI runner? I tried 1, 2, 4 and 8 workers. The fastest run for each browser used four . At that point Lightpanda saved 40.39 seconds . I never ran out of memory. First, a correction I...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 19:38:54 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:01:53 -0000</pubDate>
 </item>
 <item>
-<title>CNP Validation in JavaScript for Romanian Forms and Synthetic Test Data</title>
-<link>https://dev.to/hassyhsib_27866f0e0525b24/cnp-validation-in-javascript-for-romanian-forms-and-synthetic-test-data-3h2e</link>
-<guid isPermaLink="true">https://dev.to/hassyhsib_27866f0e0525b24/cnp-validation-in-javascript-for-romanian-forms-and-synthetic-test-data-3h2e</guid>
-<description>[DEV Community: testing] A practical Generator CNP guide to structure checks and date rules and county codes and the control digit Romanian form validation looks simple until a real product has to handle it well. A field accepts thirteen digits and the interface either accepts the value or shows an error. Behind that small interaction sits a set of rules about structure and birth date and county or sector code and a mathe...</description>
+<title>Retire a Spreadsheet Handoff Without Losing or Duplicating SME Orders</title>
+<link>https://dev.to/isabelle_dubuis_d858453d7/retire-a-spreadsheet-handoff-without-losing-or-duplicating-sme-orders-4oa4</link>
+<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/retire-a-spreadsheet-handoff-without-losing-or-duplicating-sme-orders-4oa4</guid>
+<description>[DEV Community: testing] Retire a Spreadsheet Handoff Without Losing or Duplicating SME Orders If a small business moves an order register from a shared spreadsheet into a workflow, keep the old register available for a controlled comparison until the team can account for every eligible order. Test identity and status as well as totals. A workflow that creates a second order after a timeout is not ready to replace the han...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 17 Dec 2026 19:37:44 -0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 22:55:59 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
