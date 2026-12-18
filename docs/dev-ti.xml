@@ -3,12 +3,28 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 02:53:49 -0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:08:47 -0000</lastBuildDate>
+<item>
+<title>Pitch — Como um cliente de IA perdeu 10 tokens ao ler um evento SSE linha por linha</title>
+<link>https://www.tabnews.com.br/Kunavo/pitch-como-um-cliente-de-ia-perdeu-10-tokens-ao-ler-um-evento-sse-linha-por-linha</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Kunavo/pitch-como-um-cliente-de-ia-perdeu-10-tokens-ao-ler-um-evento-sse-linha-por-linha</guid>
+<description>[TabNews] Opero o Kunavo, um gateway de APIs de IA. Usei o Codex para testar este caso e preparar o texto. Ao verificar uma integração com o AIPlug, encontrei um jeito de receber a resposta inteira...</description>
+<category>TabNews</category>
+<pubDate>Fri, 18 Dec 2026 10:08:47 -0000</pubDate>
+</item>
+<item>
+<title>O que realmente mudou na engenharia e arquitetura de IA em 2026?</title>
+<link>https://www.tabnews.com.br/semk/o-que-realmente-mudou-na-engenharia-e-arquitetura-de-ia-em-2026-da-euforia-dos-llms-a-maturidade-dos-sistemas</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/semk/o-que-realmente-mudou-na-engenharia-e-arquitetura-de-ia-em-2026-da-euforia-dos-llms-a-maturidade-dos-sistemas</guid>
+<description>[TabNews] Imagem de capa Não sei você, mas eu vi (ainda vejo) muita euforia sobre LLMs, muito delírio místico dos coachs e dos cracudos de IA. Na nossa bolha, tecnicamente teve uma maturidade dos s...</description>
+<category>TabNews</category>
+<pubDate>Fri, 18 Dec 2026 09:35:02 -0000</pubDate>
+</item>
 <item>
 <title>Formally Verifying Signal's Security at the Machine-Code Level</title>
 <link>https://arxiv.org/abs/2612.26424</link>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.26424</guid>
-<description>[Hacker News: Front Page] Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 33 # Comments: 7</description>
+<description>[Hacker News: Front Page] Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 115 # Comments: 26</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 18 Dec 2026 02:53:49 -0000</pubDate>
 </item>
@@ -40,7 +56,7 @@
 <title>Keycloak authentication bypass/account takeover vulnerability</title>
 <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
 <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/cve-2026-127227</guid>
-<description>[Hacker News: Front Page] https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 320 # Comments: 96</description>
+<description>[Hacker News: Front Page] https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 390 # Comments: 115</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Thu, 17 Dec 2026 20:44:55 -0000</pubDate>
 </item>
@@ -53,52 +69,12 @@
 <pubDate>Thu, 17 Dec 2026 20:23:32 -0000</pubDate>
 </item>
 <item>
-<title>Show HN: Whiteboard (YC W26) – code review for the 10k-line PR</title>
-<link>https://whiteboard.build/</link>
-<guid isPermaLink="true">https://whiteboard.build/</guid>
-<description>[Hacker News: Front Page] Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our webs...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 19:35:30 -0000</pubDate>
-</item>
-<item>
-<title>O que aprendemos ajudando apps Android a passar no teste fechado de 12 testadores por 14 dias no Google Play</title>
-<link>https://www.tabnews.com.br/testersplay/o-que-aprendemos-ajudando-apps-android-a-passar-no-teste-fechado-de-12-testadores-por-14-dias-no-google-play</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/testersplay/o-que-aprendemos-ajudando-apps-android-a-passar-no-teste-fechado-de-12-testadores-por-14-dias-no-google-play</guid>
-<description>[TabNews] Desde novembro de 2023, contas pessoais novas de desenvolvedor no Google Play precisam rodar um teste fechado com pelo menos 12 testadores inscritos durante 14 dias seguidos antes de pedi...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 19:05:58 -0000</pubDate>
-</item>
-<item>
-<title>Engenharia de Prompts para Investimentos: como estruturamos 5 rituais de análise com LLM (sem alucinações e com privacidade)</title>
-<link>https://www.tabnews.com.br/marcioreck/engenharia-de-prompts-para-investimentos-como-estruturamos-5-rituais-de-analise-com-llm-sem-alucinacoes-e-com-privacidade</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/marcioreck/engenharia-de-prompts-para-investimentos-como-estruturamos-5-rituais-de-analise-com-llm-sem-alucinacoes-e-com-privacidade</guid>
-<description>[TabNews] Olá, pessoal! Há algumas semanas compartilhei aqui a arquitetura do Global Yield Today (nosso app open/BYO-LLM para investidores de dividendos) e como enriquecemos os dados de carteira co...</description>
-<category>TabNews</category>
-<pubDate>Thu, 17 Dec 2026 18:39:48 -0000</pubDate>
-</item>
-<item>
 <title>1Password autofill leaked name, email and partial card numbers</title>
 <link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
 <guid isPermaLink="true">https://www.terra.security/blog/1leak-1password-autofill-leak</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 394 # Comments: 190</description>
+<description>[Hacker News: Front Page] Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 489 # Comments: 241</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Thu, 17 Dec 2026 17:43:42 -0000</pubDate>
-</item>
-<item>
-<title>Bill C-22's passage is a generational mistake</title>
-<link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
-<guid isPermaLink="true">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</guid>
-<description>[Hacker News: Front Page] See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1385 # Comments: 387</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 14:24:52 -0000</pubDate>
-</item>
-<item>
-<title>CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection</title>
-<link>https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</link>
-<guid isPermaLink="true">https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</guid>
-<description>[Hacker News: Front Page] Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 232 # Comments: 98</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 17 Dec 2026 14:22:02 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

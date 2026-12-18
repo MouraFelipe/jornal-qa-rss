@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 05:28:24 -0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:37:34 -0000</lastBuildDate>
 <item>
-<title>The tests passed. But did they run on this change?</title>
-<link>https://dev.to/thedaybreak0117/the-tests-passed-but-did-they-run-on-this-change-4i4k</link>
-<guid isPermaLink="true">https://dev.to/thedaybreak0117/the-tests-passed-but-did-they-run-on-this-change-4i4k</guid>
-<description>[DEV Community: testing] Earlier in this series, an agent reported "Fixed. Tests pass too." — and the tool was not fixed. I log the work I delegate: across 290 delegated tasks, 7.2% failed and 0.7% had to be re-requested. (Figures from my own work log of 290 tasks delegated to AI tools; not an independent study. The 7.2% counts delegation calls that failed, not results rejected on review; the criteria used at the time can...</description>
+<title>AI Generated Your Playwright Tests. Would They Survive A Second Run?</title>
+<link>https://dev.to/muhammad_usman_sqa/ai-generated-your-playwright-tests-would-they-survive-a-second-run-3hbg</link>
+<guid isPermaLink="true">https://dev.to/muhammad_usman_sqa/ai-generated-your-playwright-tests-would-they-survive-a-second-run-3hbg</guid>
+<description>[DEV Community: testing] An AI agent can open your web app, click through it, and hand you a Playwright suite in a few minutes. The suite looks clean. It passes on the first run. The question I ask next is simple: did anyone check that these tests still pass tomorrow, and that they fail when the product breaks? AI Test Generation is one of the fastest growing uses of AI in QA. It is also where teams get fooled most easily...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 05:28:24 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:37:34 -0000</pubDate>
 </item>
 <item>
-<title>A Dry-Run Contract for Email Automation</title>
-<link>https://dev.to/mrdapperx/a-dry-run-contract-for-email-automation-3591</link>
-<guid isPermaLink="true">https://dev.to/mrdapperx/a-dry-run-contract-for-email-automation-3591</guid>
-<description>[DEV Community: testing] Email automation often starts as a few lines of code: create an inbox, trigger a signup, poll for a message, and click a verification link. It works in a local terminal, then becomes surprisingly hard to trust when several CI jobs run together. The missing piece is usually a dry-run contract. Before an automation flow talks to a real service, it should be able to explain which mailbox it will use,...</description>
+<title>We replaced six [slug] routes with 56 folders of about nine lines each, and a 42-line test keeps the folders and the data in step</title>
+<link>https://dev.to/daniel_pertu/we-replaced-six-slug-routes-with-56-folders-of-about-nine-lines-each-and-a-42-line-test-keeps-393j</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/we-replaced-six-slug-routes-with-56-folders-of-about-nine-lines-each-and-a-42-line-test-keeps-393j</guid>
+<description>[DEV Community: testing] CogniPrep Assess has a lot of small public pages that all look alike: a glossary term, an industry, a competitor comparison, a role template, a skill we measure. They are the same component with different data. The obvious Next.js answer is one dynamic route per kind: glossary/[slug]/page.tsx , with generateStaticParams listing the slugs. I had exactly that. Earlier this month I removed all six of...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 05:23:33 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:36:10 -0000</pubDate>
 </item>
 <item>
-<title>When a lab sample arrives 40 minutes before it was collected</title>
-<link>https://dev.to/nanchuangresearch/when-a-lab-sample-arrives-40-minutes-before-it-was-collected-44gf</link>
-<guid isPermaLink="true">https://dev.to/nanchuangresearch/when-a-lab-sample-arrives-40-minutes-before-it-was-collected-44gf</guid>
-<description>[DEV Community: testing] A specimen export lists collection at 01:50 and receipt at 01:10. The turnaround dashboard flags a negative interval. Before deleting the row, look at the offsets: this synthetic example crosses the autumn clock change in New York. Event Recorded locally UTC Collected 2024-11-03 01:50 −04:00 05:50 Received 2024-11-03 01:10 −05:00 06:10 Compare just the clock faces and you get −40 minutes. Compare ...</description>
+<title>Our role editor has no Save button: 30 clicks in 6 seconds become 4 saves, and the logic is one file with a fake clock</title>
+<link>https://dev.to/daniel_pertu/our-role-editor-has-no-save-button-30-clicks-in-6-seconds-become-4-saves-and-the-logic-is-one-4c2p</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/our-role-editor-has-no-save-button-30-clicks-in-6-seconds-become-4-saves-and-the-logic-is-one-4c2p</guid>
+<description>[DEV Community: testing] CogniPrep Assess is the hiring assessment product I build. Its role editor (the screen where an employer says what a job needs) used to end in a Save changes button and a Discard changes button. This week I deleted both. The form now saves itself, and a line at the bottom of the screen says where that stands. An autosave sounds like a useEffect and a setTimeout . It isn't, once you list what can g...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 05:05:22 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:31:41 -0000</pubDate>
 </item>
 <item>
-<title>How to Export Garmin Activity Data for AI Analysis</title>
-<link>https://dev.to/d3b0c6fdf612/how-to-export-garmin-activity-data-for-ai-analysis-497h</link>
-<guid isPermaLink="true">https://dev.to/d3b0c6fdf612/how-to-export-garmin-activity-data-for-ai-analysis-497h</guid>
-<description>[DEV Community: testing] If you split the last row of a Garmin export in two, should your average pace change? The distance and time are identical. Yet a simple mean of lap paces can turn a 5:20/km run into 5:00/km, then 4:45/km, just by changing the rows. Here’s a small test you can use to check an AI answer. AI wrote this guide and generated the diagram. The JavaScript was tested in Node.js with fictional data. No perso...</description>
+<title>A TypeScript Inbox Contract for React E2E Tests</title>
+<link>https://dev.to/ryanlee91/a-typescript-inbox-contract-for-react-e2e-tests-2549</link>
+<guid isPermaLink="true">https://dev.to/ryanlee91/a-typescript-inbox-contract-for-react-e2e-tests-2549</guid>
+<description>[DEV Community: testing] A TypeScript Inbox Contract for React E2E Tests Email verification is where a polished React signup flow often meets a very unpolished test failure. The form submits, an inbox eventually receives a message, the test polls for a link, and CI reports only “timed out.” That tells you the result, but not what actually happened. I like to solve this with a small TypeScript inbox contract. The React scr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 05:02:53 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:23:53 -0000</pubDate>
 </item>
 <item>
-<title>Why Your AI Coding Agent Keeps Shipping Broken Code (And the Gate Pattern That Fixes It)</title>
-<link>https://dev.to/lijing8lgtm/why-your-ai-coding-agent-keeps-shipping-broken-code-and-the-gate-pattern-that-fixes-it-3c4n</link>
-<guid isPermaLink="true">https://dev.to/lijing8lgtm/why-your-ai-coding-agent-keeps-shipping-broken-code-and-the-gate-pattern-that-fixes-it-3c4n</guid>
-<description>[DEV Community: testing] Every team that adopts an AI coding agent hits the same wall. The first demo is magical: a whole feature in minutes. Then reality arrives. The agent hallucinates an API that does not exist, skips the edge case you care about, and "fixes" one handler by quietly breaking three others. You spend the next hour undoing the last ten minutes. The problem is not model intelligence. It is that a raw agent ...</description>
+<title>What fuzzing, mutation testing and other people's tools found in my .NET PDF library</title>
+<link>https://dev.to/wolfgang_mitterbucher/what-fuzzing-mutation-testing-and-other-peoples-tools-found-in-my-net-pdf-library-4iho</link>
+<guid isPermaLink="true">https://dev.to/wolfgang_mitterbucher/what-fuzzing-mutation-testing-and-other-peoples-tools-found-in-my-net-pdf-library-4iho</guid>
+<description>[DEV Community: testing] A PDF library on a server opens PDFs that anyone can send: uploads, e-mail attachments. A single page of such a file can be built to take all the memory of the process. It signs documents that must still verify in ten years. And it writes documents that must pass PDF/A, PDF/UA and e-invoice validators that its author does not control. I write miPDFlib , an Apache-2.0 PDF library for .NET in pure m...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:59:26 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:17:00 -0000</pubDate>
 </item>
 <item>
-<title>114 AI-agent PRs said "tests pass". 27 had no CI evidence for it.</title>
-<link>https://dev.to/abheesht_builds/114-ai-agent-prs-said-tests-pass-27-had-no-ci-evidence-for-it-5d7a</link>
-<guid isPermaLink="true">https://dev.to/abheesht_builds/114-ai-agent-prs-said-tests-pass-27-had-no-ci-evidence-for-it-5d7a</guid>
-<description>[DEV Community: testing] AI coding agents end their pull requests the same way: "All tests pass ✅". I wanted to know how often CI can back that up, so I looked at real public PRs opened by Claude Code, GitHub Copilot's coding agent, Cursor, Devin and the Claude GitHub app. Short answer: of 114 PRs where the agent said the tests, CI or the build pass, 27 (24%) had no CI evidence for it on that commit. I checked every one o...</description>
+<title>Tests Were Green. Bugs Kept Coming Back. Here's What We Changed.</title>
+<link>https://dev.to/lemind/tests-were-green-bugs-kept-coming-back-heres-what-we-changed-2bgh</link>
+<guid isPermaLink="true">https://dev.to/lemind/tests-were-green-bugs-kept-coming-back-heres-what-we-changed-2bgh</guid>
+<description>[DEV Community: testing] Vaticeno is a bot on X. Tag it under a post that predicts something ("BTC closes above 160k by end of 2026") and it writes the prediction down as a contract: what counts as yes, the deadline, the source, and what "no" looks like. Fifteen minutes later the contract locks. At the deadline the bot checks the evidence and replies once in the thread: HIT , MISS or VOID . By early December, 540 tests pa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:58:45 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:15:02 -0000</pubDate>
 </item>
 <item>
-<title>Compare Window Quotes When One Lists Ug and the Other Uw</title>
-<link>https://dev.to/isabelle_dubuis_d858453d7/compare-window-quotes-when-one-lists-ug-and-the-other-uw-7hj</link>
-<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/compare-window-quotes-when-one-lists-ug-and-the-other-uw-7hj</guid>
-<description>[DEV Community: testing] A window quote that lists a glazing value cannot be compared directly with one that lists a whole-window value. Ask both installers for the performance of the complete unit at the dimensions in your opening. If one supplier provides only a glass specification, mark the comparison incomplete and request the missing evidence before ranking the offers. The window quotation page for Ecublens is a star...</description>
+<title>The Free plan's limit of 20 is on one pricing card four times, and only one of the four is typed by hand, spelled "twenty"</title>
+<link>https://dev.to/daniel_pertu/the-free-plans-limit-of-20-is-on-one-pricing-card-four-times-and-only-one-of-the-four-is-typed-by-4195</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/the-free-plans-limit-of-20-is-on-one-pricing-card-four-times-and-only-one-of-the-four-is-typed-by-4195</guid>
+<description>[DEV Community: testing] On nakodo.app/pricing , the Free card has a short list of lines. Read them top to bottom and the number 20 turns up more than you would expect: Try it on your first twenty creators. 1 campaign at a time 20 creators contacted a month 20 AI email drafts a day See the best 20 creators per campaign That is four 20s on one card, and they are not the same 20. The first line is a tagline. The next three ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:55:29 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:12:42 -0000</pubDate>
 </item>
 <item>
-<title>LLM Answers Change Every Run. Here's How to Measure Visibility Anyway</title>
-<link>https://dev.to/trackmyvisibility/llm-answers-change-every-run-heres-how-to-measure-visibility-anyway-423f</link>
-<guid isPermaLink="true">https://dev.to/trackmyvisibility/llm-answers-change-every-run-heres-how-to-measure-visibility-anyway-423f</guid>
-<description>[DEV Community: testing] Run the same prompt through ChatGPT twice and you'll often get two different answers. Different wording, different order, sometimes different brands. That's fine for a chat. It's a problem if you're trying to measure something. If your brand appears in run 1 and vanishes in run 2, are you visible or not? This post covers why AI answers vary, how much that variation affects your numbers, and how to...</description>
+<title>I verified an offline invoice kit with 40 checks. One of them honestly says NOT VERIFIED.</title>
+<link>https://dev.to/technotesdaily/i-verified-an-offline-invoice-kit-with-40-checks-one-of-them-honestly-says-not-verified-d01</link>
+<guid isPermaLink="true">https://dev.to/technotesdaily/i-verified-an-offline-invoice-kit-with-40-checks-one-of-them-honestly-says-not-verified-d01</guid>
+<description>[DEV Community: testing] I recently built a small offline invoice kit: a single-file HTML invoice generator plus a set of spreadsheet templates (invoice, timesheet, milestone, retainer, estimate-to-invoice, receipt, payment tracker), packed into one ZIP with exactly 17 files. There is no server and no account. The generator runs entirely in the browser, a logo upload stays local via FileReader, and the spreadsheets are pl...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:48:15 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:08:17 -0000</pubDate>
 </item>
 <item>
-<title>A shell that answers for a network: three fixes from a day of making bssh speak like dash</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-shell-that-answers-for-a-network-three-fixes-from-a-day-of-making-bssh-speak-like-dash-3il5</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-shell-that-answers-for-a-network-three-fixes-from-a-day-of-making-bssh-speak-like-dash-3il5</guid>
-<description>[DEV Community: testing] bssh makes several computers behave like one machine: you run commands in one shell and /&amp;lt;name&amp;gt; is another machine's filesystem. Its README has one narrow promise, rule 5: on a single machine it should behave like plain sh , as far as a test corpus can check. That word "as far as" is where the work is. dash is the reference, and every difference the corpus finds is written into tests/corpus/...</description>
+<title>Saved answers match on trim and lowercase, and a 2,000-character slice can cut an emoji in half before Postgres sees it</title>
+<link>https://dev.to/daniel_pertu/saved-answers-match-on-trim-and-lowercase-and-a-2000-character-slice-can-cut-an-emoji-in-half-47h2</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/saved-answers-match-on-trim-and-lowercase-and-a-2000-character-slice-can-cut-an-emoji-in-half-47h2</guid>
+<description>[DEV Community: testing] When a creator asks something Nakodo cannot answer from the brand's settings, such as "do you ship to Ireland?", the conversation waits for the brand. The brand writes an answer and can tick a box to keep it. A kept answer is stored with the campaign, so the next creator who asks the same thing gets the same answer without the brand being asked again. That makes the saved answers a small database ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:38:07 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:08:12 -0000</pubDate>
 </item>
 <item>
-<title>Multi-Device Sync Conflict: When Both Phones Modified the Finance Database Offline</title>
-<link>https://dev.to/devanshu_patil/multi-device-sync-conflict-when-both-phones-modified-the-finance-database-offline-3cg</link>
-<guid isPermaLink="true">https://dev.to/devanshu_patil/multi-device-sync-conflict-when-both-phones-modified-the-finance-database-offline-3cg</guid>
-<description>[DEV Community: testing] Consider this realistic multi-device scenario: A user creates an encrypted cloud backup from their primary Android phone on Monday morning. On Monday evening, they log three cash transactions on their secondary Android tablet while offline. On Tuesday morning, they open FinLedger on their phone, which detects a conflicting cloud snapshot. What should the software do? Overwrite the phone with the c...</description>
+<title>A sponsorship fee split into "when we agree" and "once it's live", rounded to the nearest 5, and a sweep of 10,000 pairs</title>
+<link>https://dev.to/daniel_pertu/a-sponsorship-fee-split-into-when-we-agree-and-once-its-live-rounded-to-the-nearest-5-and-a-g3f</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/a-sponsorship-fee-split-into-when-we-agree-and-once-its-live-rounded-to-the-nearest-5-and-a-g3f</guid>
+<description>[DEV Community: testing] A creator who says yes to a paid sponsorship wants one answer more than any other: how much, and when? Nakodo answers that from the brand's own settings, and one function does the arithmetic. It splits a fee into "when we agree" and "once it's live". Splitting money sounds like fee * percent / 100 . It is not, and the function shows why. Here is paymentSplit from src/lib/proposal/details.ts : // A...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:30:00 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:06:00 -0000</pubDate>
 </item>
 <item>
-<title>Fixing Testcontainers HTTP 400 on Docker Engine 29 (API 1.40) and macOS in Spring Boot 3.5</title>
-<link>https://dev.to/autorun/fixing-testcontainers-http-400-on-docker-engine-29-api-140-and-macos-in-spring-boot-35-3j7c</link>
-<guid isPermaLink="true">https://dev.to/autorun/fixing-testcontainers-http-400-on-docker-engine-29-api-140-and-macos-in-spring-boot-35-3j7c</guid>
-<description>[DEV Community: testing] Upgrading Docker Desktop on a macOS workstation often breaks older Spring Boot integration test suites before a single JUnit method runs. Instead of a container startup failure or a missing image error, Maven prints Could not find a valid Docker environment , while debug logs bury a terse: Status 400: client version 1.32 is too old. Minimum supported API version is 1.40 Two separate changes collid...</description>
+<title>How to Turn an Accessibility Audit Finding into a Playwright Regression Test</title>
+<link>https://dev.to/auditzo/how-to-turn-an-accessibility-audit-finding-into-a-playwright-regression-test-icd</link>
+<guid isPermaLink="true">https://dev.to/auditzo/how-to-turn-an-accessibility-audit-finding-into-a-playwright-regression-test-icd</guid>
+<description>[DEV Community: testing] A developer fixes an accessibility issue, the ticket is closed, and the website is deployed. A few weeks later, a component update introduces the same issue again. This is one reason accessibility audit findings should be treated as more than a list of defects. Some of them can become repeatable regression tests. Start with a reproducible finding Imagine a product page with a modal dialog that dis...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:20:47 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 11:01:37 -0000</pubDate>
 </item>
 <item>
-<title>Alat Load Testing WebSocket: Perbandingan 5 Tools dengan Contoh k6</title>
-<link>https://dev.to/walse/alat-load-testing-websocket-perbandingan-5-tools-dengan-contoh-k6-4anm</link>
-<guid isPermaLink="true">https://dev.to/walse/alat-load-testing-websocket-perbandingan-5-tools-dengan-contoh-k6-4anm</guid>
-<description>[DEV Community: testing] Alat Load Testing WebSocket: k6, Artillery, Gatling, Locust, dan Apidog dalam Uji Nyata Alat load testing WebSocket harus mampu menahan ribuan socket tetap terbuka serta melaporkan waktu koneksi, latensi pesan, dan error—hal yang tidak dilakukan oleh load tester HTTP biasa. k6, Artillery, dan Gatling mendukung WebSocket secara langsung, sedangkan Locust membutuhkan library pembungkus. Di bawah ini...</description>
+<title>Diffing Two Test Builds: Catch Missing Assets and Size Regressions Before QA Does</title>
+<link>https://dev.to/alexcarterfinance2027/diffing-two-test-builds-catch-missing-assets-and-size-regressions-before-qa-does-2pa9</link>
+<guid isPermaLink="true">https://dev.to/alexcarterfinance2027/diffing-two-test-builds-catch-missing-assets-and-size-regressions-before-qa-does-2pa9</guid>
+<description>[DEV Community: testing] Every Android developer knows the sinking feeling: QA reports a crash, and the cause turns out to be a config file that never made it into the build, or a library that silently grew by megabytes. Comparing two builds by eye is slow, but a build is just an archive with a file listing, and listings can be diffed by code. This article shows a small JavaScript workflow for comparing the contents of yo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 04:15:49 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 10:38:21 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
