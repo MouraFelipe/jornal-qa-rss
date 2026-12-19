@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 19 Dec 2026 10:47:04 -0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:49:42 -0000</lastBuildDate>
+<item>
+<title>Não rode um LLM Coder 7B local: como 124 MB de containers MCP determinísticos cortaram de 60% a 98% de tokens</title>
+<link>https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</guid>
+<description>[TabNews] Por que delegar leitura estrutural (AST), análise estática e relatórios de testes para coprocessadores Docker em C/Rust supera rodar um modelo 7B numa GPU de 8 GB — com benchmarks reais e...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 15:49:42 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Fiz um teste de teclado ABNT2 que roda só no navegador: como detectar se o Windows está com o layout errado</title>
+<link>https://www.tabnews.com.br/MubasharIqbal/fiz-um-teste-de-teclado-abnt2-que-roda-so-no-navegador-como-detectar-se-o-windows-esta-com-o-layout-errado</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MubasharIqbal/fiz-um-teste-de-teclado-abnt2-que-roda-so-no-navegador-como-detectar-se-o-windows-esta-com-o-layout-errado</guid>
+<description>[TabNews] Fiz o peritester.com, um site com testes de periféricos (teclado, microfone, controle, webcam, mouse) que rodam direto no navegador. Quero mostrar uma parte que deu mais trabalho do que p...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 14:35:31 -0000</pubDate>
+</item>
+<item>
+<title>O agente disse que clicou no Android. O InputDispatcher disse que não.</title>
+<link>https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</guid>
+<description>[TabNews] Durante um teste de aceitação em um Redmi K20 Pro com Android 11, meu agente operava uma tela virtual em segundo plano. O comando de clique terminava com sucesso, o helper HTTP respondia...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 11:28:32 -0000</pubDate>
+</item>
 <item>
 <title>[Pitch] Como testei a reimportação de 57.500 perfis sem perder grupos e marcações</title>
 <link>https://www.tabnews.com.br/CirculoApp/pitch-como-testei-a-reimportacao-de-57-500-perfis-sem-perder-grupos-e-marcacoes</link>
@@ -16,7 +40,7 @@
 <title>Three bugs in Anthropic's verified Rattle parser</title>
 <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
 <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 479 # Comments: 116</description>
+<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 525 # Comments: 137</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 18 Dec 2026 23:17:24 -0000</pubDate>
 </item>
@@ -51,14 +75,6 @@
 <description>[TabNews] A empresa publicou a análise da causa raiz do incidente, divulgado no mês passado. Tudo começou quando um desenvolvedor foi abordado no LinkedIn por um falso recrutador, que oferecia uma...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 19:47:01 -0000</pubDate>
-</item>
-<item>
-<title>Anthropic disponibiliza Rattle, linguagem inspirada em Rust com verificação formal de ponta a ponta</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/anthropic-disponibiliza-rattle-linguagem-inspirada-em-rust-com-verificacao-formal-de-ponta-a-ponta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/anthropic-disponibiliza-rattle-linguagem-inspirada-em-rust-com-verificacao-formal-de-ponta-a-ponta</guid>
-<description>[TabNews] O projeto é uma prévia de pesquisa, não recebe manutenção nem aceita contribuições. Ele também não passou por auditoria de segurança, por isso não deve ser usado em produção nem para veri...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 18:02:19 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

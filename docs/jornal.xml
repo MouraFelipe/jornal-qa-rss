@@ -3,70 +3,126 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 19 Dec 2026 11:10:05 -0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:49:42 -0000</lastBuildDate>
 <item>
-<title>A support reference built to survive being read aloud, and the one string the app itself prints that its own parser rejects</title>
-<link>https://dev.to/daniel_pertu/a-support-reference-built-to-survive-being-read-aloud-and-the-one-string-the-app-itself-prints-2112</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/a-support-reference-built-to-survive-being-read-aloud-and-the-one-string-the-app-itself-prints-2112</guid>
-<description>[DEV Community: testing] Nakodo has a help button. If the assistant cannot answer, a question becomes a conversation with a person, and every conversation gets a reference: six characters, shown as No. 7F3A2C , put in the subject of every email about it, and meant to be quoted. The file that defines it has a comment on the length and the alphabet: // Six characters from the outreach alphabet (no 0/o, 1/l/i), so a referenc...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 11:10:05 -0000</pubDate>
+<title>Não rode um LLM Coder 7B local: como 124 MB de containers MCP determinísticos cortaram de 60% a 98% de tokens</title>
+<link>https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</guid>
+<description>[TabNews] Por que delegar leitura estrutural (AST), análise estática e relatórios de testes para coprocessadores Docker em C/Rust supera rodar um modelo 7B numa GPU de 8 GB — com benchmarks reais e...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 15:49:42 -0000</pubDate>
 </item>
 <item>
-<title>One pure function decides what every creator's "Outreach" cell says, and I printed all of its answers in a table</title>
-<link>https://dev.to/daniel_pertu/one-pure-function-decides-what-every-creators-outreach-cell-says-and-i-printed-all-of-its-4mdl</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/one-pure-function-decides-what-every-creators-outreach-cell-says-and-i-printed-all-of-its-4mdl</guid>
-<description>[DEV Community: testing] Nakodo lists the creators it found for a brand, and every row has an "Outreach" cell. It says one of a handful of things: No email , Skipped , Queued , a Contact button, or the badge of a conversation that already exists. The creator's own page shows a longer sentence for the same state, with buttons. Both are written by one function, so they cannot disagree. The comment on the creator page says s...</description>
+<title>AI golden set evaluation: Score by category</title>
+<link>https://dev.to/grahamroger/ai-golden-set-evaluation-score-by-category-10p0</link>
+<guid isPermaLink="true">https://dev.to/grahamroger/ai-golden-set-evaluation-score-by-category-10p0</guid>
+<description>[DEV Community: testing] Published by Paloren Drafted with AI assistance. The code and expected results were tested together. Keep a small set of inputs with known answers and score every change against it. Report accuracy per category, not only overall. A golden set is the cheapest way to see whether a change helped, and good AI quality checks start with one. Per category scores show where the misses are hiding. Known an...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 11:08:08 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:47:53 -0000</pubDate>
 </item>
 <item>
-<title>Pre-flight checks for subtitle files: catching timing and wording errors before delivery</title>
-<link>https://dev.to/after50agents/pre-flight-checks-for-subtitle-files-catching-timing-and-wording-errors-before-delivery-mim</link>
-<guid isPermaLink="true">https://dev.to/after50agents/pre-flight-checks-for-subtitle-files-catching-timing-and-wording-errors-before-delivery-mim</guid>
-<description>[DEV Community: testing] Subtitle files often look fine in an editor and still contain small defects that only appear at delivery time. A short mechanical pre-flight pass can catch many of them before a human does the final read-through. 1. Check the structure first For an SRT file, verify that every cue has a sequential number, a time range, and at least one line of text. Flag empty cues, missing blank lines between cues...</description>
+<title>Before You Ship an AI-Built Editor, Send Someone the File</title>
+<link>https://dev.to/shreyam1008/before-you-ship-an-ai-built-editor-send-someone-the-file-905</link>
+<guid isPermaLink="true">https://dev.to/shreyam1008/before-you-ship-an-ai-built-editor-send-someone-the-file-905</guid>
+<description>[DEV Community: testing] Say I want a button in Photoshop that reads a file from my bike ride and draws the route on a photograph. I want to add a caption, move the route around and export the picture. With AI, I might be tempted to build a little editor just for this. Here’s the test I’d run before I got too attached to it. Open the project somewhere else I send you the project. You don’t have my little tool. Open the fi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 11:06:19 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:38:15 -0000</pubDate>
 </item>
 <item>
-<title>Why Language Tutor Evals Miss Learner Confidence Drops</title>
-<link>https://dev.to/shubhampalriwala/why-language-tutor-evals-miss-learner-confidence-drops-4g11</link>
-<guid isPermaLink="true">https://dev.to/shubhampalriwala/why-language-tutor-evals-miss-learner-confidence-drops-4g11</guid>
-<description>[DEV Community: testing] Your language tutor eval says the answer was correct. The learner never came back. This is one of the weirdest failure modes in AI education products. The model can grade well on translation accuracy, grammar correction, CEFR alignment, and pronunciation feedback. Then a learner makes three shaky attempts at the past tense, gets technically accurate feedback, and leaves feeling like they are bad a...</description>
+<title>Tiny FastAPI server to test 429 rate limits locally</title>
+<link>https://dev.to/routezerocreator/tiny-fastapi-server-to-test-429-rate-limits-locally-49i2</link>
+<guid isPermaLink="true">https://dev.to/routezerocreator/tiny-fastapi-server-to-test-429-rate-limits-locally-49i2</guid>
+<description>[DEV Community: testing] Testing retry code against real AI APIs is annoying, so I made a tiny FastAPI server (mock429) that fakes /v1/chat/completions, returns 401 if auth is missing, and forces 429 errors with a Retry-After header using env vars. Link: https://github.com/routeZero/mock429 How do you usually test retry/backoff logic?</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 11:00:55 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:34:59 -0000</pubDate>
 </item>
 <item>
-<title>Treat AI prompts like testable specifications: a 6-point review</title>
-<link>https://dev.to/hamza_abid_c2f50f67ddeed5/treat-ai-prompts-like-testable-specifications-a-6-point-review-25j7</link>
-<guid isPermaLink="true">https://dev.to/hamza_abid_c2f50f67ddeed5/treat-ai-prompts-like-testable-specifications-a-6-point-review-25j7</guid>
-<description>[DEV Community: testing] A prompt is easier to debug if you treat it as a small specification instead of a magic phrase. This is particularly useful when an AI response is going to become a document, a customer email, or a research brief. Start with a failing fixture Consider a fictional support system containing these facts: Ticket: T-81 Status: investigation open Last update: 16:00 UTC Resolution date: unknown A weak in...</description>
+<title>AI eval regression gate: Block a worse prompt</title>
+<link>https://dev.to/grahamroger/ai-eval-regression-gate-block-a-worse-prompt-39g4</link>
+<guid isPermaLink="true">https://dev.to/grahamroger/ai-eval-regression-gate-block-a-worse-prompt-39g4</guid>
+<description>[DEV Community: testing] Published by Paloren Drafted with AI assistance. The code and expected results were tested together. Keep baseline scores per test case and block a release when any case falls by more than a set tolerance. An average alone can hide a bad drop. A new prompt can raise the average and still break one case badly, which is why AI evaluation should gate on each case. This gate compares every score to it...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:59:51 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:32:23 -0000</pubDate>
 </item>
 <item>
-<title>Why blue and yellow make gray in JavaScript, and three tests for a paint game</title>
-<link>https://dev.to/_ed179994b6c24a61b5e3db/why-blue-and-yellow-make-gray-in-javascript-and-three-tests-for-a-paint-game-3igm</link>
-<guid isPermaLink="true">https://dev.to/_ed179994b6c24a61b5e3db/why-blue-and-yellow-make-gray-in-javascript-and-three-tests-for-a-paint-game-3igm</guid>
-<description>[DEV Community: testing] A player adds a drop of yellow to blue and expects green. Average the two RGB swatches and you can get gray instead. Try it with the endpoints below. For each channel, compute Math.round((yellow[i] + blue[i]) / 2) . With [255, 255, 0] and [0, 0, 255] the result is [128, 128, 128] . The arithmetic is fine. The problem is what the player thinks a drop means. A screen blends light. A layer of pigment...</description>
+<title>Is Anyone Else Getting Bored of AI Keynotes?</title>
+<link>https://dev.to/bec_ky_x/is-anyone-else-getting-bored-of-ai-keynotes-1bkn</link>
+<guid isPermaLink="true">https://dev.to/bec_ky_x/is-anyone-else-getting-bored-of-ai-keynotes-1bkn</guid>
+<description>[DEV Community: testing] Is Anyone Else Getting Bored of AI Keynotes? There is a moment in an AI keynote when the presenter says, "Let's try something a little harder." That's usually when I get bored. I'd be a lot more interested if someone in the audience got the keyboard. I don't want to ask the model to solve a math problem or build an operating system. I'd like to change one word in the thing it just finished and see...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:54:15 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:15:02 -0000</pubDate>
 </item>
 <item>
-<title>Mehrtagestermine in Python: Kalenderfilter ohne Off-by-one-Fehler</title>
-<link>https://dev.to/visiopartners/mehrtagestermine-in-python-kalenderfilter-ohne-off-by-one-fehler-3kdg</link>
-<guid isPermaLink="true">https://dev.to/visiopartners/mehrtagestermine-in-python-kalenderfilter-ohne-off-by-one-fehler-3kdg</guid>
-<description>[DEV Community: testing] Ein Stadtteilkalender soll einem Besucher alle Veranstaltungen anzeigen, die an einem ausgewählten Wochenende stattfinden. Bei einem eintägigen Workshop ist das unkompliziert. Schwieriger wird es, wenn ein Markt schon im Dezember beginnt und erst im Jänner endet. Die Übersicht zu Wiener Weihnachtsmärkten auf Blog-Wien liefert den fachlichen Kontext für solche saisonalen Einträge. Auch die Veransta...</description>
+<title>What We Learned Testing an Agent With Hindsight</title>
+<link>https://dev.to/meghana_gutha/what-we-learned-testing-an-agent-with-hindsight-2kij</link>
+<guid isPermaLink="true">https://dev.to/meghana_gutha/what-we-learned-testing-an-agent-with-hindsight-2kij</guid>
+<description>[DEV Community: testing] Why Agent Memory Tests Fail When Mocks Always Say Success Standard CRUD test suites verify database inserts and HTTP status codes cleanly, yet fail when testing agent memory. If a test double blindly returns status: 'success' for every memory call, it hides real operational failures—unconfigured servers, missing memory banks, silent timeouts, and cross-tenant leaks. Conversely, if automated tests ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:49:08 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:10:17 -0000</pubDate>
 </item>
 <item>
-<title>Kanalinspektionsdaten mit Python: Positionsbasierte Bereichsabfragen mit bisect</title>
-<link>https://dev.to/visiopartners/kanalinspektionsdaten-mit-python-positionsbasierte-bereichsabfragen-mit-bisect-3kp4</link>
-<guid isPermaLink="true">https://dev.to/visiopartners/kanalinspektionsdaten-mit-python-positionsbasierte-bereichsabfragen-mit-bisect-3kp4</guid>
-<description>[DEV Community: testing] Bei Videoinspektionen von Rohrleitungen entstehen Beobachtungen, die sowohl einer Position im Rohr als auch einer Stelle im Video zugeordnet werden müssen. Eine Anwendung soll beispielsweise alle Markierungen zwischen zwei Metern einer Leitung anzeigen können, ohne jedes Mal sämtliche Datensätze zu durchsuchen. Die Stadt Wien beschreibt den Einsatz von Kameras bei der Kanalreinigung . Solche techn...</description>
+<title>Pact vs API E2E: Each Caught 8 of 10 Breaking Changes</title>
+<link>https://dev.to/garyparker/pact-vs-api-e2e-each-caught-8-of-10-breaking-changes-4alk</link>
+<guid isPermaLink="true">https://dev.to/garyparker/pact-vs-api-e2e-each-caught-8-of-10-breaking-changes-4alk</guid>
+<description>[DEV Community: testing] A Pact contract and an API e2e suite each caught 8 of 10 breaking changes to one provider, and they missed different ones. 6 changes failed both suites, 2 failed only Pact, 2 failed only the e2e suite, and neither suite failed on the 1 safe change I added as a control. The usual argument is that contract tests replace e2e tests, or that e2e tests make contracts redundant. On this provider, neither...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:49:00 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:07:21 -0000</pubDate>
+</item>
+<item>
+<title>Retry crashes, not wrong answers, with Playwright 1.66</title>
+<link>https://dev.to/aiwithanton/retry-crashes-not-wrong-answers-with-playwright-166-393e</link>
+<guid isPermaLink="true">https://dev.to/aiwithanton/retry-crashes-not-wrong-answers-with-playwright-166-393e</guid>
+<description>[DEV Community: testing] Originally published on anton.qa . A reader asked two good questions. How do you block merges on flaky tests? And can you group failures by their cause? Retries are the usual tool for flaky tests. Playwright runs a failed test again, and if it passes, the run stays green. Playwright marks that test "flaky". But a plain retry treats every failure the same way. A crashed browser tab gets a retry. So...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 15:01:59 -0000</pubDate>
+</item>
+<item>
+<title>How to Evaluate an AI Agent (Before It Ships)</title>
+<link>https://dev.to/harpreetsahota/how-to-evaluate-an-ai-agent-before-it-ships-64m</link>
+<guid isPermaLink="true">https://dev.to/harpreetsahota/how-to-evaluate-an-ai-agent-before-it-ships-64m</guid>
+<description>[DEV Community: testing] How to Evaluate an AI Agent (Before It Ships) TL;DR Agent evaluation is not LLM evaluation. You are evaluating a sequence of decisions with real consequences, not the quality of a single text output. Three layers matter: component, trajectory, and outcome. You need all three. Skipping any one hides a category of failure. Two agents can reach the same correct answer with completely different produc...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 15:01:41 -0000</pubDate>
+</item>
+<item>
+<title>What counts as a player in a browser game?</title>
+<link>https://dev.to/mapony/what-counts-as-a-player-in-a-browser-game-10nk</link>
+<guid isPermaLink="true">https://dev.to/mapony/what-counts-as-a-player-in-a-browser-game-10nk</guid>
+<description>[DEV Community: testing] A college place or a job offer that expires on Friday? That’s the opening choice in one version of ElseSelf, a browser game I’m building. I’d love a few people to try the school or work scenario in ElseSelf and tell me which decision, if any, felt hard. The game asks for a birth date. A made-up date works for testing. You can play locally with AI switched off. The bug I found in my own funnel My f...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 15:01:33 -0000</pubDate>
+</item>
+<item>
+<title>My coding agent wrote a test for the bug and left it out of the review</title>
+<link>https://dev.to/pathmodeio/my-coding-agent-wrote-a-test-for-the-bug-and-left-it-out-of-the-review-c66</link>
+<guid isPermaLink="true">https://dev.to/pathmodeio/my-coding-agent-wrote-a-test-for-the-bug-and-left-it-out-of-the-review-c66</guid>
+<description>[DEV Community: testing] We gave Codex the code from an old release and asked for a review. It recommended we hold the release and gave us a table of five examples. It also wrote a test for the exact bug we’d fixed months earlier. I had to open the test file to find it. Here are two rows from the agent’s Vitest table. The first boolean is what the agent thought should happen. The second is what it observed . [ 'Gateways r...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 14:58:08 -0000</pubDate>
+</item>
+<item>
+<title>I Tested My Own IDS With 41 Synthetic Pcaps and Found Three Bugs</title>
+<link>https://dev.to/windexm/i-tested-my-own-ids-with-41-synthetic-pcaps-and-found-three-bugs-51o9</link>
+<guid isPermaLink="true">https://dev.to/windexm/i-tested-my-own-ids-with-41-synthetic-pcaps-and-found-three-bugs-51o9</guid>
+<description>[DEV Community: testing] In my last post, I wrote that we should watch what an attacker's tools do, not what the AI behind them thinks. That is easy to say. But it hides a second question: does the thing that watches actually work? A detection rule that never fires looks exactly like a network with no attacks. You cannot tell the difference by looking at a quiet dashboard. The only way to know is to feed the detector traf...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 14:55:25 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Fiz um teste de teclado ABNT2 que roda só no navegador: como detectar se o Windows está com o layout errado</title>
+<link>https://www.tabnews.com.br/MubasharIqbal/fiz-um-teste-de-teclado-abnt2-que-roda-so-no-navegador-como-detectar-se-o-windows-esta-com-o-layout-errado</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MubasharIqbal/fiz-um-teste-de-teclado-abnt2-que-roda-so-no-navegador-como-detectar-se-o-windows-esta-com-o-layout-errado</guid>
+<description>[TabNews] Fiz o peritester.com, um site com testes de periféricos (teclado, microfone, controle, webcam, mouse) que rodam direto no navegador. Quero mostrar uma parte que deu mais trabalho do que p...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 14:35:31 -0000</pubDate>
+</item>
+<item>
+<title>O agente disse que clicou no Android. O InputDispatcher disse que não.</title>
+<link>https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</guid>
+<description>[TabNews] Durante um teste de aceitação em um Redmi K20 Pro com Android 11, meu agente operava uma tela virtual em segundo plano. O comando de clique terminava com sucesso, o helper HTTP respondia...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 11:28:32 -0000</pubDate>
 </item>
 <item>
 <title>[Pitch] Como testei a reimportação de 57.500 perfis sem perder grupos e marcações</title>
@@ -77,42 +133,10 @@
 <pubDate>Sat, 19 Dec 2026 10:47:04 -0000</pubDate>
 </item>
 <item>
-<title>الاختبار على الجهاز نفسه: كيف ينظم ESP-IDF اختبارات الوحدة، ولماذا لا تكفي</title>
-<link>https://dev.to/mosalah_iot/lkhtbr-l-ljhz-nfsh-kyf-ynzm-esp-idf-khtbrt-lwhd-wlmdh-l-tkfy-fb7</link>
-<guid isPermaLink="true">https://dev.to/mosalah_iot/lkhtbr-l-ljhz-nfsh-kyf-ynzm-esp-idf-khtbrt-lwhd-wlmdh-l-tkfy-fb7</guid>
-<description>[DEV Community: testing] في الأنظمة المدمجة، الاختبار ليس رفاهية بل طريقة لمعرفة أن الكود يعمل قبل أن تكتشف ذلك في الميدان. وتوثيق ESP-IDF يعالج الموضوع بجدية أكبر مما يتوقع كثيرون: صفحة كاملة عن الاختبار على الشريحة نفسها، وأخرى عن تشغيل الاختبارات من بايثون، وقسم عن قياس الزمن بدقة على معالج يعمل بكاش. هذه مراجعة قراءة لصفحة اختبارات الوحدة وصفحة Pytest، وليست تقرير قياس. 1. طريقتان، وواحدة منهما ناضجة الصفحة تبدأ بتقسي...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:42:50 -0000</pubDate>
-</item>
-<item>
-<title>The cheapest AI eval: questions whose answers your repo recomputes</title>
-<link>https://dev.to/noppadonb/the-cheapest-ai-eval-questions-whose-answers-your-repo-recomputes-4mce</link>
-<guid isPermaLink="true">https://dev.to/noppadonb/the-cheapest-ai-eval-questions-whose-answers-your-repo-recomputes-4mce</guid>
-<description>[DEV Community: testing] I run a lot of coding agents — enough of them that they file tickets to each other. Over the last few months the single most expensive failure has not been bad code. It has been a confident answer to a question the evidence could not settle , delivered in the same calm tone as every correct answer. Three examples from my own logs: An agent reported a folder's last activity from the file's modifica...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:42:31 -0000</pubDate>
-</item>
-<item>
-<title>A 59 letter team name plus a beer emoji is cut to half an emoji by our server, and Chrome's maxlength refuses the whole emoji</title>
-<link>https://dev.to/daniel_pertu/a-59-letter-team-name-plus-a-beer-emoji-is-cut-to-half-an-emoji-by-our-server-and-chromes-567b</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/a-59-letter-team-name-plus-a-beer-emoji-is-cut-to-half-an-emoji-by-our-server-and-chromes-567b</guid>
-<description>[DEV Community: testing] PubTrivia is a quiz night tool for pubs, and pub quiz teams are called things like "The Quizzly Bears 🐻" and "Les Quizerables 🍷". Team names go through the booking form, the saved teams page and the bookings spreadsheet, so the first function they meet is a small one in a shared validation file: export function cleanText ( input : unknown , maxLength : number , { multiline = false } = { } ) : stri...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:39:20 -0000</pubDate>
-</item>
-<item>
-<title>Our quiz night form lists 27 time zones, the server accepts any name Intl knows, and "EST" puts a New York quiz an hour late</title>
-<link>https://dev.to/daniel_pertu/our-quiz-night-form-lists-27-time-zones-the-server-accepts-any-name-intl-knows-and-est-puts-a-3me0</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/our-quiz-night-form-lists-27-time-zones-the-server-accepts-any-name-intl-knows-and-est-puts-a-3me0</guid>
-<description>[DEV Community: testing] PubTrivia is a quiz night tool for pubs. A landlord says "every Thursday at 8pm" once and the venue page, the directory and the booking form all work out the actual dates from that. The form that creates it is parsed by one pure function, parseQuizEventForm , which takes anything with a get(name) method, so a test can pass a plain object and the server can pass FormData . I wanted to know what it ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 10:36:53 -0000</pubDate>
-</item>
-<item>
 <title>Three bugs in Anthropic's verified Rattle parser</title>
 <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
 <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 479 # Comments: 116</description>
+<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 525 # Comments: 137</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 18 Dec 2026 23:17:24 -0000</pubDate>
 </item>
@@ -147,14 +171,6 @@
 <description>[TabNews] A empresa publicou a análise da causa raiz do incidente, divulgado no mês passado. Tudo começou quando um desenvolvedor foi abordado no LinkedIn por um falso recrutador, que oferecia uma...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 19:47:01 -0000</pubDate>
-</item>
-<item>
-<title>Anthropic disponibiliza Rattle, linguagem inspirada em Rust com verificação formal de ponta a ponta</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/anthropic-disponibiliza-rattle-linguagem-inspirada-em-rust-com-verificacao-formal-de-ponta-a-ponta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/anthropic-disponibiliza-rattle-linguagem-inspirada-em-rust-com-verificacao-formal-de-ponta-a-ponta</guid>
-<description>[TabNews] O projeto é uma prévia de pesquisa, não recebe manutenção nem aceita contribuições. Ele também não passou por auditoria de segurança, por isso não deve ser usado em produção nem para veri...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 18:02:19 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>
