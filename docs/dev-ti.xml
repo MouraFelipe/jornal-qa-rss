@@ -3,12 +3,20 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 23:17:24 -0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:47:04 -0000</lastBuildDate>
+<item>
+<title>[Pitch] Como testei a reimportação de 57.500 perfis sem perder grupos e marcações</title>
+<link>https://www.tabnews.com.br/CirculoApp/pitch-como-testei-a-reimportacao-de-57-500-perfis-sem-perder-grupos-e-marcacoes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/CirculoApp/pitch-como-testei-a-reimportacao-de-57-500-perfis-sem-perder-grupos-e-marcacoes</guid>
+<description>[TabNews] Uma cliente mostrou uma leitura que parou em 9.309 perfis. A conta indicava cerca de 57,5 mil. Ela já tinha uma lista parcial. Eu queria importar o arquivo exportado pelo Instagram sem pe...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 10:47:04 -0000</pubDate>
+</item>
 <item>
 <title>Three bugs in Anthropic's verified Rattle parser</title>
 <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
 <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 391 # Comments: 91</description>
+<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 479 # Comments: 116</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 18 Dec 2026 23:17:24 -0000</pubDate>
 </item>
@@ -51,14 +59,6 @@
 <description>[TabNews] O projeto é uma prévia de pesquisa, não recebe manutenção nem aceita contribuições. Ele também não passou por auditoria de segurança, por isso não deve ser usado em produção nem para veri...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 18:02:19 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Tirei o .env do disco e a IA passou a ver só o nome das chaves</title>
-<link>https://www.tabnews.com.br/LeomarMiranda/pitch-tirei-o-env-do-disco-e-a-ia-passou-a-ver-so-o-nome-das-chaves</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/LeomarMiranda/pitch-tirei-o-env-do-disco-e-a-ia-passou-a-ver-so-o-nome-das-chaves</guid>
-<description>[TabNews] Você pede ao Claude Code ou ao Cursor para arrumar a integração com a Stripe. Eles dizem que evitam abrir o .env… mas quem garante? Basta um "descobre por que o pagamento falha" e a chave...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 16:29:47 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
