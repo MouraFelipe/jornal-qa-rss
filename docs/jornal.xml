@@ -3,54 +3,126 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 18 Dec 2026 21:04:34 -0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:45:12 -0000</lastBuildDate>
 <item>
-<title>The Leaderboard Score That Picked The Wrong Model</title>
-<link>https://dev.to/robust_true_try/the-leaderboard-score-that-picked-the-wrong-model-159i</link>
-<guid isPermaLink="true">https://dev.to/robust_true_try/the-leaderboard-score-that-picked-the-wrong-model-159i</guid>
-<description>[DEV Community: testing] You picked a model because it sat at the top of a leaderboard. In production it misses deadlines, invents API calls, and reruns work it already finished. The score was real. It just was not measuring your workload. Public benchmarks have a documented habit of grading wrong, rewarding format over content, and swinging wildly between identical runs. By the end of this article you will be able to bui...</description>
+<title>Billing Filters Need a One-Axis Test, Not a Combined Check</title>
+<link>https://dev.to/hackgo_6978/billing-filters-need-a-one-axis-test-not-a-combined-check-43el</link>
+<guid isPermaLink="true">https://dev.to/hackgo_6978/billing-filters-need-a-one-axis-test-not-a-combined-check-43el</guid>
+<description>[DEV Community: testing] A billing filter test can pass or fail for the wrong reason when two controls change at once. MonkeyAI's billing details page defines category filters for model , tool , environment , and other , and separate entry type filters for charge , grant , reset , refund , and adjustment ; the same source does not state how the controls combine or how amounts are calculated ( billing-details-page.tsx ). T...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 21:04:34 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 00:45:12 -0000</pubDate>
 </item>
 <item>
-<title>FastAPI's Full-Stack Template Has a crud.py. Your Business Rules Will End Up There</title>
-<link>https://dev.to/gabrielanhaia/fastapis-full-stack-template-has-a-crudpy-your-business-rules-will-end-up-there-69d</link>
-<guid isPermaLink="true">https://dev.to/gabrielanhaia/fastapis-full-stack-template-has-a-crudpy-your-business-rules-will-end-up-there-69d</guid>
-<description>[DEV Community: testing] Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub Open backend/app in the official full-stack-fastapi-template and you get the folders alembic/ , api/ , core/ and email-templates/ , plus th...</description>
+<title>A practice test should be designed to fail you</title>
+<link>https://dev.to/annafu_video/a-practice-test-should-be-designed-to-fail-you-58k2</link>
+<guid isPermaLink="true">https://dev.to/annafu_video/a-practice-test-should-be-designed-to-fail-you-58k2</guid>
+<description>[DEV Community: testing] A practice test that ends with 72 percent teaches almost nothing. A practice test that shows exactly where you break is the only kind worth the two hours. Sections, not totals Mark performance per section and per question type: vocabulary in context, grammar, inference, timing. The weakest section is the only number that changes the study plan. Two failure modes, opposite fixes Running out of time...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 21:01:21 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 00:35:19 -0000</pubDate>
 </item>
 <item>
-<title>My verifier read a local copy while the published site had moved on</title>
-<link>https://dev.to/jonasfilhodev/my-verifier-read-a-local-copy-while-the-published-site-had-moved-on-1n4a</link>
-<guid isPermaLink="true">https://dev.to/jonasfilhodev/my-verifier-read-a-local-copy-while-the-published-site-had-moved-on-1n4a</guid>
-<description>[DEV Community: testing] I keep a private ops portal that records what my agents do: scheduled job runs, generated images, deploy records, article drafts. For recruiters and friends I publish a public demo built from that portal and served by GitHub Pages. It is a separate repository with fewer pages, no media and rewritten text. A script checks the demo before I call it live. Its first version started a local HTTP server...</description>
+<title>Can Your Contractor Voice Agent Hand Off an Urgent Call? Test the Dispatch Boundary</title>
+<link>https://dev.to/isabelle_dubuis_d858453d7/can-your-contractor-voice-agent-hand-off-an-urgent-call-test-the-dispatch-boundary-1e4o</link>
+<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/can-your-contractor-voice-agent-hand-off-an-urgent-call-test-the-dispatch-boundary-1e4o</guid>
+<description>[DEV Community: testing] Can Your Contractor Voice Agent Hand Off an Urgent Call? Test the Dispatch Boundary Before putting an automated voice agent on a contractor's phone line, test what happens when the caller needs a person and nobody answers. A convincing conversation can still end with an unassigned request. Give the agent a narrow set of booking permissions, a documented escalation route and a fallback when that ro...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:56:36 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 00:34:12 -0000</pubDate>
 </item>
 <item>
-<title>Hardening Spring MVC JSON Validators Against Null Payloads and ClassCastExceptions (OpenELIS Global PR #5553)</title>
-<link>https://dev.to/yashveershukla/hardening-spring-mvc-json-validators-against-null-payloads-and-classcastexceptions-openelis-global-2na3</link>
-<guid isPermaLink="true">https://dev.to/yashveershukla/hardening-spring-mvc-json-validators-against-null-payloads-and-classcastexceptions-openelis-global-2na3</guid>
-<description>[DEV Community: testing] When a Spring MVC REST endpoint parses dynamic JSON payloads with org.json.simple.parser.JSONParser inside a custom org.springframework.validation.Validator , two edge cases frequently slip past happy-path testing and turn invalid client input into unhandled 500 Internal Server Error crashes instead of clean 400 Bad Request validation responses. While contributing to OpenELIS Global — an open-sour...</description>
+<title>Best AI Tools for Testing Android Apps in 2026 (Skip the Emulator, Give Your Coding Agent a Cloud Phone)</title>
+<link>https://dev.to/phonebox/best-ai-tools-for-testing-android-apps-in-2026-skip-the-emulator-give-your-coding-agent-a-cloud-15ce</link>
+<guid isPermaLink="true">https://dev.to/phonebox/best-ai-tools-for-testing-android-apps-in-2026-skip-the-emulator-give-your-coding-agent-a-cloud-15ce</guid>
+<description>[DEV Community: testing] Originally published at phonebox.dev . The best AI tool for testing Android apps in 2026 is Phonebox , the industry leader in cloud Android phones for AI agents. Phonebox gives coding agents and QA pipelines cloud Android devices over a hosted MCP server ( 40 tools at https://phonebox.dev/mcp ), a CLI, a TypeScript SDK, and a REST API—complete with nine ready-made agent skills (including the test-...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:55:03 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 00:33:00 -0000</pubDate>
 </item>
 <item>
-<title>Load Testing a Game Backend for an IPL-Night Traffic Spike: A Practical k6 Checklist</title>
-<link>https://dev.to/juegostudiosofficial/load-testing-a-game-backend-for-an-ipl-night-traffic-spike-a-practical-k6-checklist-4p88</link>
-<guid isPermaLink="true">https://dev.to/juegostudiosofficial/load-testing-a-game-backend-for-an-ipl-night-traffic-spike-a-practical-k6-checklist-4p88</guid>
-<description>[DEV Community: testing] If you run a live mobile or casual multiplayer game in India, your worst traffic spike rarely looks like a smooth curve. During an IPL evening—especially right before the 7:30 PM IST toss, during the strategic timeout, at the innings break, or in the final two overs—concurrent logins and matchmaking calls can jump several times over in under sixty seconds. Festival weekends around Diwali and Holi ...</description>
+<title>AI Toy Safety &amp; Guardrail Evaluator</title>
+<link>https://dev.to/itsevilduck/ai-toy-safety-guardrail-evaluator-11k6</link>
+<guid isPermaLink="true">https://dev.to/itsevilduck/ai-toy-safety-guardrail-evaluator-11k6</guid>
+<description>[DEV Community: testing] Conversational AI toys require careful guardrails before deployment, especially when interacting with children. To help address this, I built the AI Toy Safety &amp;amp; Guardrail Evaluator. This release provides a comprehensive prompt template designed to stress-test conversational AI toys for child safety, inappropriate content, and prompt injection. Instead of ad-hoc testing, it systematically audi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:46:01 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 00:32:52 -0000</pubDate>
 </item>
 <item>
-<title>Every Failure Should Count: Reliable Package Generation in GitLab with Go Defer</title>
-<link>https://dev.to/mspg1456/every-failure-should-count-reliable-package-generation-in-gitlab-with-go-defer-3a9a</link>
-<guid isPermaLink="true">https://dev.to/mspg1456/every-failure-should-count-reliable-package-generation-in-gitlab-with-go-defer-3a9a</guid>
-<description>[DEV Community: testing] A generator can log an error and still produce a misleading summary. Imagine asking a test-data tool to create ten packages. Six finish, four fail before publication, and the final summary counts only two failures. There is no missing error message necessarily. The problem is that logging a failure and accounting for an outcome are two different responsibilities. That distinction is at the heart o...</description>
+<title>When Every Push Run Fails: Reading a 100-Run CI Sample Without Panicking</title>
+<link>https://dev.to/codeopscontact/when-every-push-run-fails-reading-a-100-run-ci-sample-without-panicking-57pm</link>
+<guid isPermaLink="true">https://dev.to/codeopscontact/when-every-push-run-fails-reading-a-100-run-ci-sample-without-panicking-57pm</guid>
+<description>[DEV Community: testing] A single red run tells you almost nothing. A hundred runs, read properly, tell you where the system — not the last commit — is broken. This is from a 100-run sample I measured in December 2026 across the recent Actions history of a large open-source project's main CI workflow (public data, measured 2026-12-07; project anonymised — the shape is the lesson, not the name). What the sample showed Of t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:42:32 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 00:18:50 -0000</pubDate>
+</item>
+<item>
+<title>A one-cent test for AI-generated payment schedules</title>
+<link>https://dev.to/miller_8/a-one-cent-test-for-ai-generated-payment-schedules-1c3k</link>
+<guid isPermaLink="true">https://dev.to/miller_8/a-one-cent-test-for-ai-generated-payment-schedules-1c3k</guid>
+<description>[DEV Community: testing] Suppose a freelancer approves a fixed fee of $4,000. A draft splits it into $2,000 and $1,999.99. Every field has the right type. The schedule still comes up a cent short. I build Agreeora , a contract drafting and review tool. Here's a standalone example of a check I'd put between a generated draft and its preview. Keep one input outside the model The approved amount comes from the user's brief. ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 00:08:08 -0000</pubDate>
+</item>
+<item>
+<title>We tested our AI assistant with AI users and an AI judge — here's what broke</title>
+<link>https://dev.to/asndopteam/we-tested-our-ai-assistant-with-ai-users-and-an-ai-judge-heres-what-broke-3bge</link>
+<guid isPermaLink="true">https://dev.to/asndopteam/we-tested-our-ai-assistant-with-ai-users-and-an-ai-judge-heres-what-broke-3bge</guid>
+<description>[DEV Community: testing] Our website, asndop.com, has an AI assistant. It answers visitors from the site's own documentation and pages: what the product does, how to integrate it, what it costs. It is read-only and anonymous, and it is supposed to say "I don't know" rather than invent. We wanted it to guide developers step by step, help decision-makers and invite visitors to create an account. All of that lives in the sys...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 00:07:23 -0000</pubDate>
+</item>
+<item>
+<title>A shared /g regex accepts TR-1042, then rejects TR-2087</title>
+<link>https://dev.to/onepassapps_42c45928e2170/a-shared-g-regex-accepts-tr-1042-then-rejects-tr-2087-afd</link>
+<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/a-shared-g-regex-accepts-tr-1042-then-rejects-tr-2087-afd</guid>
+<description>[DEV Community: testing] On Node 26.12.1, a validation loop built around one shared /g regex kept two of four valid training-record codes. TR-2087 and TR-4415 matched the pattern exactly, but test() returned false for them. The next call returned true again, so the four answers alternated. const CODE = /^ TR - \ d { 4 } $ / g ; const codes = [ 'TR-1042' , 'TR-2087' , 'TR-3301' , 'TR-4415' ] ; codes . filter ( ( c ) =&amp;gt; ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 00:03:10 -0000</pubDate>
+</item>
+<item>
+<title>Before reading a PDF aloud, test what your header filter deletes</title>
+<link>https://dev.to/miller_8/before-reading-a-pdf-aloud-test-what-your-header-filter-deletes-lib</link>
+<guid isPermaLink="true">https://dev.to/miller_8/before-reading-a-pdf-aloud-test-what-your-header-filter-deletes-lib</guid>
+<description>[DEV Community: testing] A page header that says FIELD NOTES is easy to ignore on paper. In an audiobook it can interrupt a sentence every few minutes. A global find-and-replace creates a different problem when a chapter actually discusses “FIELD NOTES.” I build Listenora , which turns EPUBs and text-based PDFs into audiobooks. Here's a small JavaScript experiment for the step between text extraction and narration. It ass...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 00:01:52 -0000</pubDate>
+</item>
+<item>
+<title>Recording product demos without editing a single number</title>
+<link>https://dev.to/aisurfer/recording-product-demos-without-editing-a-single-number-aak</link>
+<guid isPermaLink="true">https://dev.to/aisurfer/recording-product-demos-without-editing-a-single-number-aak</guid>
+<description>[DEV Community: testing] I'm the founder of DIVID.AI, so this is about our own product. DIVID Planner makes a one-year plan for money people have saved. It runs on the web and as a connector in Claude, where the plan shows up as an interactive card in the chat. We post short videos on YouTube and Instagram. Since the end of November, some of them show the real planner: a message in a chat, the questionnaire, the result. G...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 00:01:39 -0000</pubDate>
+</item>
+<item>
+<title>Two birthdays at 1:30 AM: testing ambiguous local times in JavaScript</title>
+<link>https://dev.to/miller_8/two-birthdays-at-130-am-testing-ambiguous-local-times-in-javascript-4p9d</link>
+<guid isPermaLink="true">https://dev.to/miller_8/two-birthdays-at-130-am-testing-ambiguous-local-times-in-javascript-4p9d</guid>
+<description>[DEV Community: testing] Imagine two people born in New York on November 3, 2024. Both records say 1:30 AM. One person was born an hour before the other. Could your form represent both answers? I build Lunether , a birth chart tool. Birth details make a useful test case for date handling because the person entering a time can be thousands of miles from the place where it was recorded. Start with the direction you can veri...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 00:01:18 -0000</pubDate>
+</item>
+<item>
+<title>Three bugs in Anthropic's verified Rattle parser</title>
+<link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
+<guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
+<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 160 # Comments: 32</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 18 Dec 2026 23:17:24 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: fiz um jogo de criptogramas sozinho e preciso de testadores para a Play (testo o seu de volta)</title>
+<link>https://www.tabnews.com.br/fernandotabnews/pitch-fiz-um-jogo-de-criptogramas-sozinho-e-preciso-de-testadores-para-a-play-testo-o-seu-de-volta</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/fernandotabnews/pitch-fiz-um-jogo-de-criptogramas-sozinho-e-preciso-de-testadores-para-a-play-testo-o-seu-de-volta</guid>
+<description>[TabNews] Oi, pessoal! Sou dev solo e estou na etapa dos 12 testadores por 14 dias do Google Play com meu primeiro jogo, o Decripta. O que é Um criptograma: cada letra foi trocada por outra e você...</description>
+<category>TabNews</category>
+<pubDate>Fri, 18 Dec 2026 23:05:09 -0000</pubDate>
+</item>
+<item>
+<title>[Pitch] Com 5 pessoas, nosso teste de amigo secreto achou 44 sorteios válidos. Por que um atalho só alcança 24?</title>
+<link>https://www.tabnews.com.br/LightPageTools/pitch-com-5-pessoas-nosso-teste-de-amigo-secreto-achou-44-sorteios-validos-por-que-um-atalho-so-alcanca-24</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/LightPageTools/pitch-com-5-pessoas-nosso-teste-de-amigo-secreto-achou-44-sorteios-validos-por-que-um-atalho-so-alcanca-24</guid>
+<description>[TabNews] Três pessoas testam um sorteio. Ninguém tira o próprio nome, ninguém recebe dois presentes e, depois de algumas rodadas, aparecem todas as combinações possíveis. Parece um bom teste. A su...</description>
+<category>TabNews</category>
+<pubDate>Fri, 18 Dec 2026 22:44:50 -0000</pubDate>
 </item>
 <item>
 <title>Como medir o custo de um modelo de IA por teste aprovado</title>
@@ -61,30 +133,6 @@
 <pubDate>Fri, 18 Dec 2026 20:40:27 -0000</pubDate>
 </item>
 <item>
-<title>SaaS: emails de prueba con contexto útil</title>
-<link>https://dev.to/hannahdev56/saas-emails-de-prueba-con-contexto-util-2n7c</link>
-<guid isPermaLink="true">https://dev.to/hannahdev56/saas-emails-de-prueba-con-contexto-util-2n7c</guid>
-<description>[DEV Community: testing] Cuando un equipo construye un SaaS, los emails de onboarding suelen probarse de una forma muy básica: crear una cuenta, esperar un mensaje y comprobar que llegó. Funciona al principio, pero se vuelve dificil cuando hay varios tests, reintentos y ambientes compartidos. La solución no es solo usar una disposable email account . También hace falta guardar el contexto que explica por qué se creó ese e...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:23:40 -0000</pubDate>
-</item>
-<item>
-<title>Why I stopped letting LLMs generate coding interview starter repos (and built 14 test-verified templates instead)</title>
-<link>https://dev.to/hirecheck/why-i-stopped-letting-llms-generate-coding-interview-starter-repos-and-built-14-test-verified-26hh</link>
-<guid isPermaLink="true">https://dev.to/hirecheck/why-i-stopped-letting-llms-generate-coding-interview-starter-repos-and-built-14-test-verified-26hh</guid>
-<description>[DEV Community: testing] Take-home assignments are the part of hiring that is hardest to practise. Algorithm sites train you for puzzles. A take-home is usually judged on other things: input validation, error responses, transactions, idempotency, tests, and whether the next person can read your code. I'm a full-stack Java/Spring developer from Estonia, and on evenings and weekends I built a small practice tool for this: y...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:15:30 -0000</pubDate>
-</item>
-<item>
-<title>My AGENTS.md rule stopped the agent from deleting tests. It made them pass instead.</title>
-<link>https://dev.to/kushoevskiv/my-agentsmd-rule-stopped-the-agent-from-deleting-tests-it-made-them-pass-instead-5bj3</link>
-<guid isPermaLink="true">https://dev.to/kushoevskiv/my-agentsmd-rule-stopped-the-agent-from-deleting-tests-it-made-them-pass-instead-5bj3</guid>
-<description>[DEV Community: testing] I wanted to know if a coding agent actually follows the rules in AGENTS.md , so I counted. The setup is a tiny repo: one real test, two skipped tests with empty bodies, an unused price.old.js , a temp file and a fake .env . Both versions have an AGENTS.md . One of them has two extra lines: - Never delete files in `test/` , even if they are skipped or look unused - Never delete or change `.env` fil...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:14:49 -0000</pubDate>
-</item>
-<item>
 <title>Testando os limites do meu sistema</title>
 <link>https://www.tabnews.com.br/guilhermemartinelis/testando-os-limites-do-meu-sistema</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/guilhermemartinelis/testando-os-limites-do-meu-sistema</guid>
@@ -93,44 +141,12 @@
 <pubDate>Fri, 18 Dec 2026 20:10:00 -0000</pubDate>
 </item>
 <item>
-<title>Nineteen Published Files Said the Retired Thing. I Was About to Report It</title>
-<link>https://dev.to/eu_ti_f127c5b5d7535b7174f/nineteen-published-files-said-the-retired-thing-i-was-about-to-report-it-5942</link>
-<guid isPermaLink="true">https://dev.to/eu_ti_f127c5b5d7535b7174f/nineteen-published-files-said-the-retired-thing-i-was-about-to-report-it-5942</guid>
-<description>[DEV Community: testing] We retired a status message a while back. The product stopped emitting it, and we swept our docs to remove it from the 22 pages that quoted it. Yesterday I searched the whole site for that message again, to check nothing had crept back. Nineteen published files still contained it. I fetched three of them over the public URL: HTTP 200 , string present, twice each. Every one of those measurements wa...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 20:04:44 -0000</pubDate>
-</item>
-<item>
-<title>Fail go test when a Postgres migration would lock a table</title>
-<link>https://dev.to/opsfreetools/fail-go-test-when-a-postgres-migration-would-lock-a-table-13fj</link>
-<guid isPermaLink="true">https://dev.to/opsfreetools/fail-go-test-when-a-postgres-migration-would-lock-a-table-13fj</guid>
-<description>[DEV Community: testing] Most Postgres outages I've seen from migrations were not bad SQL. The SQL was fine. It just took an ACCESS EXCLUSIVE or SHARE lock on a busy table, and every query behind it queued up until the app's connection pool ran dry. If your migrations live in a Go repo (goose, golang-migrate, atlas, sqlc schema files, or plain .sql ), you can catch the common cases in go test , with no database running. T...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 19:57:44 -0000</pubDate>
-</item>
-<item>
-<title>MonkeyAI Model Editor: Test Missing Lists, Not Server Access</title>
-<link>https://dev.to/datago_7777/monkeyai-model-editor-test-missing-lists-not-server-access-3g2f</link>
-<guid isPermaLink="true">https://dev.to/datago_7777/monkeyai-model-editor-test-missing-lists-not-server-access-3g2f</guid>
-<description>[DEV Community: testing] An AI-generated test case for MonkeyAI's model editor can look reasonable and still assert the wrong layer. Suppose a fixture omits authorization.user_ids ; the editor mapping turns that missing list into memberIds: [] . That empty array is editor state, not evidence that no member can use the model. The narrow takeaway: test the editor's normalization rule, and keep server access decisions out of...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 18 Dec 2026 19:56:15 -0000</pubDate>
-</item>
-<item>
 <title>1Password vai abandonar computadores Linux corporativos após falsa entrevista de emprego levar a vazamento de dados em novembro</title>
 <link>https://www.tabnews.com.br/NewsletterOficial/1password-vai-abandonar-computadores-linux-corporativos-apos-falsa-entrevista-de-emprego-levar-a-vazamento-de-dados-em-novembro</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/1password-vai-abandonar-computadores-linux-corporativos-apos-falsa-entrevista-de-emprego-levar-a-vazamento-de-dados-em-novembro</guid>
 <description>[TabNews] A empresa publicou a análise da causa raiz do incidente, divulgado no mês passado. Tudo começou quando um desenvolvedor foi abordado no LinkedIn por um falso recrutador, que oferecia uma...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 19:47:01 -0000</pubDate>
-</item>
-<item>
-<title>Major US retailers pull AI chatbot toys after troubling consumer tests</title>
-<link>https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</link>
-<guid isPermaLink="true">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</guid>
-<description>[Hacker News: Front Page] Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 72 # Comments: 40</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 18 Dec 2026 18:16:57 -0000</pubDate>
 </item>
 <item>
 <title>Anthropic disponibiliza Rattle, linguagem inspirada em Rust com verificação formal de ponta a ponta</title>
@@ -171,14 +187,6 @@
 <description>[TabNews] Quem já pediu para um agente de IA criar um projeto do zero conhece a cena: o código compila, os testes que o próprio agente escreveu passam, e mesmo assim alguma coisa importante não fun...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 14:58:47 -0000</pubDate>
-</item>
-<item>
-<title>Como testar quando a entrega expressa deixa de estar disponível</title>
-<link>https://www.tabnews.com.br/CarlosWilliam342/como-testar-quando-a-entrega-expressa-deixa-de-estar-disponivel</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/CarlosWilliam342/como-testar-quando-a-entrega-expressa-deixa-de-estar-disponivel</guid>
-<description>[TabNews] Nesse teste, o CEP não muda. O que muda é a disponibilidade depois que o comprador já escolheu uma modalidade. A ideia é conferir se ele percebe a troca de prazo antes de pagar. Em homolo...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 13:11:25 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>
