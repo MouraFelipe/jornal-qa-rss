@@ -3,7 +3,127 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 19 Dec 2026 15:49:42 -0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:07:00 -0000</lastBuildDate>
+<item>
+<title>API Testing Trello with Postman</title>
+<link>https://dev.to/hassanelsayed30/chaining-27-trello-api-requests-in-postman-planning-variables-and-78-tests-3nj5</link>
+<guid isPermaLink="true">https://dev.to/hassanelsayed30/chaining-27-trello-api-requests-in-postman-planning-variables-and-78-tests-3nj5</guid>
+<description>[DEV Community: testing] Introduction After testing the Reqres API, I wanted a harder API project: one where every request depends on the one before it. I chose the Trello REST API and built a Postman collection of 27 requests and 78 automated tests . The collection, the test plan, and a README are in my repository: https://github.com/Hassanelsayed14/manual-software-testing/tree/main/api-testing/trello Step 1: Plan Before...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 19:07:00 -0000</pubDate>
+</item>
+<item>
+<title>What we check before every release: monitor many client sites from one workspace with team seats</title>
+<link>https://dev.to/anascharfi/what-we-check-before-every-release-monitor-many-client-sites-from-one-workspace-with-team-seats-2coa</link>
+<guid isPermaLink="true">https://dev.to/anascharfi/what-we-check-before-every-release-monitor-many-client-sites-from-one-workspace-with-team-seats-2coa</guid>
+<description>[DEV Community: testing] A release can pass its build checks and still leave a client with a broken page. An open tab may keep working because the browser already has the JavaScript it needs. A visitor who follows a bookmark after deployment gets a fresh page that asks for a script the host no longer serves. The release dashboard says the deployment finished. Neither the dashboard nor the open tab tells you whether that b...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 18:58:16 -0000</pubDate>
+</item>
+<item>
+<title>I gave 3 free AI models a ROS 2 safety node. All passed. One would still have hit an obstacle.</title>
+<link>https://dev.to/mansaf2022/i-gave-3-free-ai-models-a-ros-2-safety-node-all-passed-one-would-still-have-hit-an-obstacle-150d</link>
+<guid isPermaLink="true">https://dev.to/mansaf2022/i-gave-3-free-ai-models-a-ros-2-safety-node-all-passed-one-would-still-have-hit-an-obstacle-150d</guid>
+<description>[DEV Community: testing] Most AI coding benchmarks are web apps, Python puzzles or GitHub issues. I work in automation and robotics, and I kept wondering about something those benchmarks don't really answer: How well do the free AI models handle a real engineering problem? I don't mean a coding puzzle. I mean something with sensors, edge cases and safety implications, the kind of code where a test can pass and the robot c...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 18:53:08 -0000</pubDate>
+</item>
+<item>
+<title>Running four parallel PRs on my open-source repo with Capy Swarms</title>
+<link>https://dev.to/priyanshu_jha_eee132b17e5/running-four-parallel-prs-on-my-open-source-repo-with-capy-swarms-5e2a</link>
+<guid isPermaLink="true">https://dev.to/priyanshu_jha_eee132b17e5/running-four-parallel-prs-on-my-open-source-repo-with-capy-swarms-5e2a</guid>
+<description>[DEV Community: testing] Disclosure: I'm a Capy Ambassador and get Capy Max free. Try Capy here: https://capy.ai/?ref=01M9CGSW7GZ0D1CA2H4M11NN5B I maintain Mutiny , a behavioral fuzz-testing engine for AI agents. It checks agents for policy violations, verifies tool calls, and replays saved failures as regression tests. Like most side projects, it had a backlog of small but useful issues that kept slipping: friendlier CLI...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 18:52:44 -0000</pubDate>
+</item>
+<item>
+<title>Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code</title>
+<link>https://news.ycombinator.com/item?id=50968353</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
+<description>[Hacker News: Front Page] I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 19 Dec 2026 18:29:30 -0000</pubDate>
+</item>
+<item>
+<title>Production AI Evals: How Engineering Teams Catch LLM Hallucinations Before Users Do</title>
+<link>https://dev.to/vitraga_solution_9ee62510/production-ai-evals-how-engineering-teams-catch-llm-hallucinations-before-users-do-2m3e</link>
+<guid isPermaLink="true">https://dev.to/vitraga_solution_9ee62510/production-ai-evals-how-engineering-teams-catch-llm-hallucinations-before-users-do-2m3e</guid>
+<description>[DEV Community: testing] Most teams start shipping LLM features by "vibe-checking" five prompts in a playground and deploying straight to production. That works right up until a subtle prompt tweak, model upgrade, or edge-case user input causes silent hallucinations, broken JSON schemas, or skyrocketing token bills. Why Manual Prompt Testing Breaks in Production LLMs are stochastic systems wrapped inside deterministic sof...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 18:28:31 -0000</pubDate>
+</item>
+<item>
+<title>The form said “Saved.” Did the test hit the right API?</title>
+<link>https://dev.to/nima000006/the-form-said-saved-did-the-test-hit-the-right-api-3e99</link>
+<guid isPermaLink="true">https://dev.to/nima000006/the-form-said-saved-did-the-test-hit-the-right-api-3e99</guid>
+<description>[DEV Community: testing] A save test has two separate jobs: check what the user sees, and check that the expected request actually happened. A “Saved” message only answers the first question. In a small synthetic Playwright fixture, the healthy form sent POST /api/draft and then refreshed with GET /api/draft . The same “Saved” message also appeared when the form bypassed the expected endpoint, saved twice, or refreshed be...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 18:08:33 -0000</pubDate>
+</item>
+<item>
+<title>Green checks are not done</title>
+<link>https://dev.to/kriegercisneros/green-checks-are-not-done-3984</link>
+<guid isPermaLink="true">https://dev.to/kriegercisneros/green-checks-are-not-done-3984</guid>
+<description>[DEV Community: testing] Green checks are not done A senior architect shared numbers from a single agent run last week. The agent wrote the feature, failed two checks and fixed them, checks went green, then a reviewer sent it back. 62% of the extra implementation cost came after the checks passed, by his own calculation. He says it is one run, not a benchmark. I think it is still the most useful number I read this week be...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 17:59:04 -0000</pubDate>
+</item>
+<item>
+<title>Los Angeles to Mars in 168 Missions: Kill Orbit Is the Beta That Refuses to Pretend It Is Finished</title>
+<link>https://dev.to/ericdust/los-angeles-to-mars-in-168-missions-kill-orbit-is-the-beta-that-refuses-to-pretend-it-is-finished-1l2i</link>
+<guid isPermaLink="true">https://dev.to/ericdust/los-angeles-to-mars-in-168-missions-kill-orbit-is-the-beta-that-refuses-to-pretend-it-is-finished-1l2i</guid>
+<description>[DEV Community: testing] KillOrbit.com https://killorbit.com is a Windows action-RPG shooter in public beta: 8-chapter campaign Los Angeles to Mars, 168 missions, online multiplayer, dedicated servers. Far beyond prototype, honestly not finished — we won't sell a fake 1.0. Real campaign, chapter progression, accounts/profiles, gated downloads, multiplayer tested with real humans; a no-damage bug traced to team assignment/...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 17:58:57 -0000</pubDate>
+</item>
+<item>
+<title>I built a tool that catches what my AI coding agent quietly breaks in my API</title>
+<link>https://dev.to/ved_patel/i-built-a-tool-that-catches-what-my-ai-coding-agent-quietly-breaks-in-my-api-nmd</link>
+<guid isPermaLink="true">https://dev.to/ved_patel/i-built-a-tool-that-catches-what-my-ai-coding-agent-quietly-breaks-in-my-api-nmd</guid>
+<description>[DEV Community: testing] Coding agents are great at fixing the thing you asked for. They're less great at noticing what else they changed on the way. A field gets renamed. A 422 becomes a 400. A price that used to be a number comes back as a string. The tests still pass, because nobody wrote a test for that exact field. You find out when the frontend breaks. So I built unbroken , a small open-source Python tool for this. ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 17:46:35 -0000</pubDate>
+</item>
+<item>
+<title>Two Valid Timestamps, One Broken Client, and Hindsight</title>
+<link>https://dev.to/mohit_pradhan/two-valid-timestamps-one-broken-client-and-hindsight-4mhf</link>
+<guid isPermaLink="true">https://dev.to/mohit_pradhan/two-valid-timestamps-one-broken-client-and-hindsight-4mhf</guid>
+<description>[DEV Community: testing] I changed a UTC timestamp from a trailing Z to +00:00. Both versions passed the API response schema, yet the legacy consumer in my test fixture could parse only one of them. That small example became the starting point for GhostSpec, an API compatibility engine I built around persistent incident memory and executable regression tests. The compatibility contract I couldn't find in the schema The tw...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 17:46:32 -0000</pubDate>
+</item>
+<item>
+<title>Catching Slow APIs and Missing Signup Emails in CI Without a Load-Testing Setup</title>
+<link>https://dev.to/alxtikhonov/catching-slow-apis-and-missing-signup-emails-in-ci-without-a-load-testing-setup-5fc2</link>
+<guid isPermaLink="true">https://dev.to/alxtikhonov/catching-slow-apis-and-missing-signup-emails-in-ci-without-a-load-testing-setup-5fc2</guid>
+<description>[DEV Community: testing] In close to twenty years of QA, the bugs that embarrassed us in production were rarely wrong responses. More often the API returned a perfectly correct 200 with the right JSON. It just took two seconds instead of four hundred milliseconds. Or a release quietly broke the signup email, nobody could enter the one-time code, and the UI tests stayed green because they never opened an inbox. Both are si...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 17:45:12 -0000</pubDate>
+</item>
+<item>
+<title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
+<link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+<guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 19 # Comments: 1</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 19 Dec 2026 17:41:33 -0000</pubDate>
+</item>
+<item>
+<title>Your AI Agent Passed the Demo. Would It Pass a Launch Gate?</title>
+<link>https://dev.to/getorbittools/your-ai-agent-passed-the-demo-would-it-pass-a-launch-gate-4j85</link>
+<guid isPermaLink="true">https://dev.to/getorbittools/your-ai-agent-passed-the-demo-would-it-pass-a-launch-gate-4j85</guid>
+<description>[DEV Community: testing] A demo proves an AI agent can succeed once, on a friendly input, with everyone watching. A launch gate proves something harder: it fails safely when the input turns hostile and nobody is watching. That gap is where most agent incidents live. The happy path works. Then production adds three things the demo never had: Retrieved content with instructions inside it. A web page, document or tool result...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 17:35:03 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei um simulador client-side em TypeScript para testar regras de drawdown de prop firms (com 500 simulações de Monte Carlo)</title>
+<link>https://www.tabnews.com.br/liora/criei-um-simulador-client-side-em-typescript-para-testar-regras-de-drawdown-de-prop-firms-com-500-simulacoes-de-monte-carlo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/liora/criei-um-simulador-client-side-em-typescript-para-testar-regras-de-drawdown-de-prop-firms-com-500-simulacoes-de-monte-carlo</guid>
+<description>[TabNews] Olá pessoal, Nos últimos meses desenvolvi um projeto web gratuito e 100% client-side (The5Pct) para resolver um problema matemático bem específico em simulações financeiras e testes de me...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 16:01:11 -0000</pubDate>
+</item>
 <item>
 <title>Não rode um LLM Coder 7B local: como 124 MB de containers MCP determinísticos cortaram de 60% a 98% de tokens</title>
 <link>https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</link>
@@ -11,102 +131,6 @@
 <description>[TabNews] Por que delegar leitura estrutural (AST), análise estática e relatórios de testes para coprocessadores Docker em C/Rust supera rodar um modelo 7B numa GPU de 8 GB — com benchmarks reais e...</description>
 <category>TabNews</category>
 <pubDate>Sat, 19 Dec 2026 15:49:42 -0000</pubDate>
-</item>
-<item>
-<title>AI golden set evaluation: Score by category</title>
-<link>https://dev.to/grahamroger/ai-golden-set-evaluation-score-by-category-10p0</link>
-<guid isPermaLink="true">https://dev.to/grahamroger/ai-golden-set-evaluation-score-by-category-10p0</guid>
-<description>[DEV Community: testing] Published by Paloren Drafted with AI assistance. The code and expected results were tested together. Keep a small set of inputs with known answers and score every change against it. Report accuracy per category, not only overall. A golden set is the cheapest way to see whether a change helped, and good AI quality checks start with one. Per category scores show where the misses are hiding. Known an...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:47:53 -0000</pubDate>
-</item>
-<item>
-<title>Before You Ship an AI-Built Editor, Send Someone the File</title>
-<link>https://dev.to/shreyam1008/before-you-ship-an-ai-built-editor-send-someone-the-file-905</link>
-<guid isPermaLink="true">https://dev.to/shreyam1008/before-you-ship-an-ai-built-editor-send-someone-the-file-905</guid>
-<description>[DEV Community: testing] Say I want a button in Photoshop that reads a file from my bike ride and draws the route on a photograph. I want to add a caption, move the route around and export the picture. With AI, I might be tempted to build a little editor just for this. Here’s the test I’d run before I got too attached to it. Open the project somewhere else I send you the project. You don’t have my little tool. Open the fi...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:38:15 -0000</pubDate>
-</item>
-<item>
-<title>Tiny FastAPI server to test 429 rate limits locally</title>
-<link>https://dev.to/routezerocreator/tiny-fastapi-server-to-test-429-rate-limits-locally-49i2</link>
-<guid isPermaLink="true">https://dev.to/routezerocreator/tiny-fastapi-server-to-test-429-rate-limits-locally-49i2</guid>
-<description>[DEV Community: testing] Testing retry code against real AI APIs is annoying, so I made a tiny FastAPI server (mock429) that fakes /v1/chat/completions, returns 401 if auth is missing, and forces 429 errors with a Retry-After header using env vars. Link: https://github.com/routeZero/mock429 How do you usually test retry/backoff logic?</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:34:59 -0000</pubDate>
-</item>
-<item>
-<title>AI eval regression gate: Block a worse prompt</title>
-<link>https://dev.to/grahamroger/ai-eval-regression-gate-block-a-worse-prompt-39g4</link>
-<guid isPermaLink="true">https://dev.to/grahamroger/ai-eval-regression-gate-block-a-worse-prompt-39g4</guid>
-<description>[DEV Community: testing] Published by Paloren Drafted with AI assistance. The code and expected results were tested together. Keep baseline scores per test case and block a release when any case falls by more than a set tolerance. An average alone can hide a bad drop. A new prompt can raise the average and still break one case badly, which is why AI evaluation should gate on each case. This gate compares every score to it...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:32:23 -0000</pubDate>
-</item>
-<item>
-<title>Is Anyone Else Getting Bored of AI Keynotes?</title>
-<link>https://dev.to/bec_ky_x/is-anyone-else-getting-bored-of-ai-keynotes-1bkn</link>
-<guid isPermaLink="true">https://dev.to/bec_ky_x/is-anyone-else-getting-bored-of-ai-keynotes-1bkn</guid>
-<description>[DEV Community: testing] Is Anyone Else Getting Bored of AI Keynotes? There is a moment in an AI keynote when the presenter says, "Let's try something a little harder." That's usually when I get bored. I'd be a lot more interested if someone in the audience got the keyboard. I don't want to ask the model to solve a math problem or build an operating system. I'd like to change one word in the thing it just finished and see...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:15:02 -0000</pubDate>
-</item>
-<item>
-<title>What We Learned Testing an Agent With Hindsight</title>
-<link>https://dev.to/meghana_gutha/what-we-learned-testing-an-agent-with-hindsight-2kij</link>
-<guid isPermaLink="true">https://dev.to/meghana_gutha/what-we-learned-testing-an-agent-with-hindsight-2kij</guid>
-<description>[DEV Community: testing] Why Agent Memory Tests Fail When Mocks Always Say Success Standard CRUD test suites verify database inserts and HTTP status codes cleanly, yet fail when testing agent memory. If a test double blindly returns status: 'success' for every memory call, it hides real operational failures—unconfigured servers, missing memory banks, silent timeouts, and cross-tenant leaks. Conversely, if automated tests ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:10:17 -0000</pubDate>
-</item>
-<item>
-<title>Pact vs API E2E: Each Caught 8 of 10 Breaking Changes</title>
-<link>https://dev.to/garyparker/pact-vs-api-e2e-each-caught-8-of-10-breaking-changes-4alk</link>
-<guid isPermaLink="true">https://dev.to/garyparker/pact-vs-api-e2e-each-caught-8-of-10-breaking-changes-4alk</guid>
-<description>[DEV Community: testing] A Pact contract and an API e2e suite each caught 8 of 10 breaking changes to one provider, and they missed different ones. 6 changes failed both suites, 2 failed only Pact, 2 failed only the e2e suite, and neither suite failed on the 1 safe change I added as a control. The usual argument is that contract tests replace e2e tests, or that e2e tests make contracts redundant. On this provider, neither...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:07:21 -0000</pubDate>
-</item>
-<item>
-<title>Retry crashes, not wrong answers, with Playwright 1.66</title>
-<link>https://dev.to/aiwithanton/retry-crashes-not-wrong-answers-with-playwright-166-393e</link>
-<guid isPermaLink="true">https://dev.to/aiwithanton/retry-crashes-not-wrong-answers-with-playwright-166-393e</guid>
-<description>[DEV Community: testing] Originally published on anton.qa . A reader asked two good questions. How do you block merges on flaky tests? And can you group failures by their cause? Retries are the usual tool for flaky tests. Playwright runs a failed test again, and if it passes, the run stays green. Playwright marks that test "flaky". But a plain retry treats every failure the same way. A crashed browser tab gets a retry. So...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:01:59 -0000</pubDate>
-</item>
-<item>
-<title>How to Evaluate an AI Agent (Before It Ships)</title>
-<link>https://dev.to/harpreetsahota/how-to-evaluate-an-ai-agent-before-it-ships-64m</link>
-<guid isPermaLink="true">https://dev.to/harpreetsahota/how-to-evaluate-an-ai-agent-before-it-ships-64m</guid>
-<description>[DEV Community: testing] How to Evaluate an AI Agent (Before It Ships) TL;DR Agent evaluation is not LLM evaluation. You are evaluating a sequence of decisions with real consequences, not the quality of a single text output. Three layers matter: component, trajectory, and outcome. You need all three. Skipping any one hides a category of failure. Two agents can reach the same correct answer with completely different produc...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:01:41 -0000</pubDate>
-</item>
-<item>
-<title>What counts as a player in a browser game?</title>
-<link>https://dev.to/mapony/what-counts-as-a-player-in-a-browser-game-10nk</link>
-<guid isPermaLink="true">https://dev.to/mapony/what-counts-as-a-player-in-a-browser-game-10nk</guid>
-<description>[DEV Community: testing] A college place or a job offer that expires on Friday? That’s the opening choice in one version of ElseSelf, a browser game I’m building. I’d love a few people to try the school or work scenario in ElseSelf and tell me which decision, if any, felt hard. The game asks for a birth date. A made-up date works for testing. You can play locally with AI switched off. The bug I found in my own funnel My f...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 15:01:33 -0000</pubDate>
-</item>
-<item>
-<title>My coding agent wrote a test for the bug and left it out of the review</title>
-<link>https://dev.to/pathmodeio/my-coding-agent-wrote-a-test-for-the-bug-and-left-it-out-of-the-review-c66</link>
-<guid isPermaLink="true">https://dev.to/pathmodeio/my-coding-agent-wrote-a-test-for-the-bug-and-left-it-out-of-the-review-c66</guid>
-<description>[DEV Community: testing] We gave Codex the code from an old release and asked for a review. It recommended we hold the release and gave us a table of five examples. It also wrote a test for the exact bug we’d fixed months earlier. I had to open the test file to find it. Here are two rows from the agent’s Vitest table. The first boolean is what the agent thought should happen. The second is what it observed . [ 'Gateways r...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 14:58:08 -0000</pubDate>
-</item>
-<item>
-<title>I Tested My Own IDS With 41 Synthetic Pcaps and Found Three Bugs</title>
-<link>https://dev.to/windexm/i-tested-my-own-ids-with-41-synthetic-pcaps-and-found-three-bugs-51o9</link>
-<guid isPermaLink="true">https://dev.to/windexm/i-tested-my-own-ids-with-41-synthetic-pcaps-and-found-three-bugs-51o9</guid>
-<description>[DEV Community: testing] In my last post, I wrote that we should watch what an attacker's tools do, not what the AI behind them thinks. That is easy to say. But it hides a second question: does the thing that watches actually work? A detection rule that never fires looks exactly like a network with no attacks. You cannot tell the difference by looking at a quiet dashboard. The only way to know is to feed the detector traf...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 14:55:25 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Fiz um teste de teclado ABNT2 que roda só no navegador: como detectar se o Windows está com o layout errado</title>
@@ -131,46 +155,6 @@
 <description>[TabNews] Uma cliente mostrou uma leitura que parou em 9.309 perfis. A conta indicava cerca de 57,5 mil. Ela já tinha uma lista parcial. Eu queria importar o arquivo exportado pelo Instagram sem pe...</description>
 <category>TabNews</category>
 <pubDate>Sat, 19 Dec 2026 10:47:04 -0000</pubDate>
-</item>
-<item>
-<title>Three bugs in Anthropic's verified Rattle parser</title>
-<link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-<guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 525 # Comments: 137</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 18 Dec 2026 23:17:24 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: fiz um jogo de criptogramas sozinho e preciso de testadores para a Play (testo o seu de volta)</title>
-<link>https://www.tabnews.com.br/fernandotabnews/pitch-fiz-um-jogo-de-criptogramas-sozinho-e-preciso-de-testadores-para-a-play-testo-o-seu-de-volta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/fernandotabnews/pitch-fiz-um-jogo-de-criptogramas-sozinho-e-preciso-de-testadores-para-a-play-testo-o-seu-de-volta</guid>
-<description>[TabNews] Oi, pessoal! Sou dev solo e estou na etapa dos 12 testadores por 14 dias do Google Play com meu primeiro jogo, o Decripta. O que é Um criptograma: cada letra foi trocada por outra e você...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 23:05:09 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] Com 5 pessoas, nosso teste de amigo secreto achou 44 sorteios válidos. Por que um atalho só alcança 24?</title>
-<link>https://www.tabnews.com.br/LightPageTools/pitch-com-5-pessoas-nosso-teste-de-amigo-secreto-achou-44-sorteios-validos-por-que-um-atalho-so-alcanca-24</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/LightPageTools/pitch-com-5-pessoas-nosso-teste-de-amigo-secreto-achou-44-sorteios-validos-por-que-um-atalho-so-alcanca-24</guid>
-<description>[TabNews] Três pessoas testam um sorteio. Ninguém tira o próprio nome, ninguém recebe dois presentes e, depois de algumas rodadas, aparecem todas as combinações possíveis. Parece um bom teste. A su...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 22:44:50 -0000</pubDate>
-</item>
-<item>
-<title>Testando os limites do meu sistema</title>
-<link>https://www.tabnews.com.br/guilhermemartinelis/testando-os-limites-do-meu-sistema</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/guilhermemartinelis/testando-os-limites-do-meu-sistema</guid>
-<description>[TabNews] Período do Estudo: Dezembro de 2026 | Repositório: github.com/martinelis25lk/LasanhaSpec Stack: Java 17/21 · Spring Boot 3 · JPA/Hibernate · PostgreSQL 15 · Flyway · React/TypeScript · k6...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 20:10:00 -0000</pubDate>
-</item>
-<item>
-<title>1Password vai abandonar computadores Linux corporativos após falsa entrevista de emprego levar a vazamento de dados em novembro</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/1password-vai-abandonar-computadores-linux-corporativos-apos-falsa-entrevista-de-emprego-levar-a-vazamento-de-dados-em-novembro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/1password-vai-abandonar-computadores-linux-corporativos-apos-falsa-entrevista-de-emprego-levar-a-vazamento-de-dados-em-novembro</guid>
-<description>[TabNews] A empresa publicou a análise da causa raiz do incidente, divulgado no mês passado. Tudo começou quando um desenvolvedor foi abordado no LinkedIn por um falso recrutador, que oferecia uma...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 19:47:01 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>

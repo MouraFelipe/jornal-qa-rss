@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 19 Dec 2026 15:49:42 -0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:29:30 -0000</lastBuildDate>
+<item>
+<title>Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code</title>
+<link>https://news.ycombinator.com/item?id=50968353</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
+<description>[Hacker News: Front Page] I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 19 Dec 2026 18:29:30 -0000</pubDate>
+</item>
+<item>
+<title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
+<link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+<guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 19 # Comments: 1</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 19 Dec 2026 17:41:33 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei um simulador client-side em TypeScript para testar regras de drawdown de prop firms (com 500 simulações de Monte Carlo)</title>
+<link>https://www.tabnews.com.br/liora/criei-um-simulador-client-side-em-typescript-para-testar-regras-de-drawdown-de-prop-firms-com-500-simulacoes-de-monte-carlo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/liora/criei-um-simulador-client-side-em-typescript-para-testar-regras-de-drawdown-de-prop-firms-com-500-simulacoes-de-monte-carlo</guid>
+<description>[TabNews] Olá pessoal, Nos últimos meses desenvolvi um projeto web gratuito e 100% client-side (The5Pct) para resolver um problema matemático bem específico em simulações financeiras e testes de me...</description>
+<category>TabNews</category>
+<pubDate>Sat, 19 Dec 2026 16:01:11 -0000</pubDate>
+</item>
 <item>
 <title>Não rode um LLM Coder 7B local: como 124 MB de containers MCP determinísticos cortaram de 60% a 98% de tokens</title>
 <link>https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</link>
@@ -35,46 +59,6 @@
 <description>[TabNews] Uma cliente mostrou uma leitura que parou em 9.309 perfis. A conta indicava cerca de 57,5 mil. Ela já tinha uma lista parcial. Eu queria importar o arquivo exportado pelo Instagram sem pe...</description>
 <category>TabNews</category>
 <pubDate>Sat, 19 Dec 2026 10:47:04 -0000</pubDate>
-</item>
-<item>
-<title>Three bugs in Anthropic's verified Rattle parser</title>
-<link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-<guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 525 # Comments: 137</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 18 Dec 2026 23:17:24 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: fiz um jogo de criptogramas sozinho e preciso de testadores para a Play (testo o seu de volta)</title>
-<link>https://www.tabnews.com.br/fernandotabnews/pitch-fiz-um-jogo-de-criptogramas-sozinho-e-preciso-de-testadores-para-a-play-testo-o-seu-de-volta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/fernandotabnews/pitch-fiz-um-jogo-de-criptogramas-sozinho-e-preciso-de-testadores-para-a-play-testo-o-seu-de-volta</guid>
-<description>[TabNews] Oi, pessoal! Sou dev solo e estou na etapa dos 12 testadores por 14 dias do Google Play com meu primeiro jogo, o Decripta. O que é Um criptograma: cada letra foi trocada por outra e você...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 23:05:09 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] Com 5 pessoas, nosso teste de amigo secreto achou 44 sorteios válidos. Por que um atalho só alcança 24?</title>
-<link>https://www.tabnews.com.br/LightPageTools/pitch-com-5-pessoas-nosso-teste-de-amigo-secreto-achou-44-sorteios-validos-por-que-um-atalho-so-alcanca-24</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/LightPageTools/pitch-com-5-pessoas-nosso-teste-de-amigo-secreto-achou-44-sorteios-validos-por-que-um-atalho-so-alcanca-24</guid>
-<description>[TabNews] Três pessoas testam um sorteio. Ninguém tira o próprio nome, ninguém recebe dois presentes e, depois de algumas rodadas, aparecem todas as combinações possíveis. Parece um bom teste. A su...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 22:44:50 -0000</pubDate>
-</item>
-<item>
-<title>Testando os limites do meu sistema</title>
-<link>https://www.tabnews.com.br/guilhermemartinelis/testando-os-limites-do-meu-sistema</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/guilhermemartinelis/testando-os-limites-do-meu-sistema</guid>
-<description>[TabNews] Período do Estudo: Dezembro de 2026 | Repositório: github.com/martinelis25lk/LasanhaSpec Stack: Java 17/21 · Spring Boot 3 · JPA/Hibernate · PostgreSQL 15 · Flyway · React/TypeScript · k6...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 20:10:00 -0000</pubDate>
-</item>
-<item>
-<title>1Password vai abandonar computadores Linux corporativos após falsa entrevista de emprego levar a vazamento de dados em novembro</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/1password-vai-abandonar-computadores-linux-corporativos-apos-falsa-entrevista-de-emprego-levar-a-vazamento-de-dados-em-novembro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/1password-vai-abandonar-computadores-linux-corporativos-apos-falsa-entrevista-de-emprego-levar-a-vazamento-de-dados-em-novembro</guid>
-<description>[TabNews] A empresa publicou a análise da causa raiz do incidente, divulgado no mês passado. Tudo começou quando um desenvolvedor foi abordado no LinkedIn por um falso recrutador, que oferecia uma...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 19:47:01 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
