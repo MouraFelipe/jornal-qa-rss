@@ -8,7 +8,7 @@
 <title>Three bugs in Anthropic's verified Rattle parser</title>
 <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
 <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 160 # Comments: 32</description>
+<description>[Hacker News: Front Page] Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 391 # Comments: 91</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 18 Dec 2026 23:17:24 -0000</pubDate>
 </item>
@@ -27,14 +27,6 @@
 <description>[TabNews] Três pessoas testam um sorteio. Ninguém tira o próprio nome, ninguém recebe dois presentes e, depois de algumas rodadas, aparecem todas as combinações possíveis. Parece um bom teste. A su...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 22:44:50 -0000</pubDate>
-</item>
-<item>
-<title>Como medir o custo de um modelo de IA por teste aprovado</title>
-<link>https://www.tabnews.com.br/aibizsecrets/como-medir-o-custo-de-um-modelo-de-ia-por-teste-aprovado</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/aibizsecrets/como-medir-o-custo-de-um-modelo-de-ia-por-teste-aprovado</guid>
-<description>[TabNews] Um modelo barato por token pode sair caro se a equipe tiver de refazer metade das respostas. Para comparar dois modelos no mesmo fluxo, eu usaria o custo por teste aprovado, não o preço a...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 20:40:27 -0000</pubDate>
 </item>
 <item>
 <title>Testando os limites do meu sistema</title>
@@ -61,36 +53,12 @@
 <pubDate>Fri, 18 Dec 2026 18:02:19 -0000</pubDate>
 </item>
 <item>
-<title>Como testar se um agente de compras com IA realmente reduz custos</title>
-<link>https://www.tabnews.com.br/aibizsecrets/como-testar-se-um-agente-de-compras-com-ia-realmente-reduz-custos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/aibizsecrets/como-testar-se-um-agente-de-compras-com-ia-realmente-reduz-custos</guid>
-<description>[TabNews] O Google apresentou uma guia de agente no Gemini capaz de ajudar com pesquisas de compra. A disponibilidade varia por país e conta. O teste abaixo não depende de a função estar disponível...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 17:18:18 -0000</pubDate>
-</item>
-<item>
-<title>Ask HN: Intentional Typos on HN?</title>
-<link>https://news.ycombinator.com/item?id=50953555</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50953555</guid>
-<description>[Hacker News: Front Page] Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second let...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 18 Dec 2026 16:31:04 -0000</pubDate>
-</item>
-<item>
 <title>Pitch: Tirei o .env do disco e a IA passou a ver só o nome das chaves</title>
 <link>https://www.tabnews.com.br/LeomarMiranda/pitch-tirei-o-env-do-disco-e-a-ia-passou-a-ver-so-o-nome-das-chaves</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/LeomarMiranda/pitch-tirei-o-env-do-disco-e-a-ia-passou-a-ver-so-o-nome-das-chaves</guid>
 <description>[TabNews] Você pede ao Claude Code ou ao Cursor para arrumar a integração com a Stripe. Eles dizem que evitam abrir o .env… mas quem garante? Basta um "descobre por que o pagamento falha" e a chave...</description>
 <category>TabNews</category>
 <pubDate>Fri, 18 Dec 2026 16:29:47 -0000</pubDate>
-</item>
-<item>
-<title>Spec2Repo: agentes de IA passam em 91,9% dos testes, mas só 8,7% dos projetos saem completos</title>
-<link>https://www.tabnews.com.br/antikilahdjs/spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/antikilahdjs/spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos</guid>
-<description>[TabNews] Quem já pediu para um agente de IA criar um projeto do zero conhece a cena: o código compila, os testes que o próprio agente escreveu passam, e mesmo assim alguma coisa importante não fun...</description>
-<category>TabNews</category>
-<pubDate>Fri, 18 Dec 2026 14:58:47 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 19 Dec 2026 00:45:12 -0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 05:45:13 -0000</lastBuildDate>
 <item>
-<title>Billing Filters Need a One-Axis Test, Not a Combined Check</title>
-<link>https://dev.to/hackgo_6978/billing-filters-need-a-one-axis-test-not-a-combined-check-43el</link>
-<guid isPermaLink="true">https://dev.to/hackgo_6978/billing-filters-need-a-one-axis-test-not-a-combined-check-43el</guid>
-<description>[DEV Community: testing] A billing filter test can pass or fail for the wrong reason when two controls change at once. MonkeyAI's billing details page defines category filters for model , tool , environment , and other , and separate entry type filters for charge , grant , reset , refund , and adjustment ; the same source does not state how the controls combine or how amounts are calculated ( billing-details-page.tsx ). T...</description>
+<title>How to Prepare a Useful Pine Script Error Report</title>
+<link>https://dev.to/tomjohn7/how-to-prepare-a-useful-pine-script-error-report-4ji3</link>
+<guid isPermaLink="true">https://dev.to/tomjohn7/how-to-prepare-a-useful-pine-script-error-report-4ji3</guid>
+<description>[DEV Community: testing] A useful bug report does more than say “the script does not work”. It separates the error the editor can identify from the behaviour the author intended. That distinction makes a smaller example easier to review and gives a human or AI assistant the context needed to propose a relevant fix. Classify the failure first A compilation error stops a script before it runs on the dataset. A runtime error...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:45:12 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:45:13 -0000</pubDate>
 </item>
 <item>
-<title>A practice test should be designed to fail you</title>
-<link>https://dev.to/annafu_video/a-practice-test-should-be-designed-to-fail-you-58k2</link>
-<guid isPermaLink="true">https://dev.to/annafu_video/a-practice-test-should-be-designed-to-fail-you-58k2</guid>
-<description>[DEV Community: testing] A practice test that ends with 72 percent teaches almost nothing. A practice test that shows exactly where you break is the only kind worth the two hours. Sections, not totals Mark performance per section and per question type: vocabulary in context, grammar, inference, timing. The weakest section is the only number that changes the study plan. Two failure modes, opposite fixes Running out of time...</description>
+<title>Why Chart Time Zones Matter When Reviewing Signals</title>
+<link>https://dev.to/tomjohn6/why-chart-time-zones-matter-when-reviewing-signals-1124</link>
+<guid isPermaLink="true">https://dev.to/tomjohn6/why-chart-time-zones-matter-when-reviewing-signals-1124</guid>
+<description>[DEV Community: testing] A chart can display a signal at a different clock time from the one a developer expected even when the underlying timestamp is unchanged. Before changing an indicator, check which time zone and market session each part of the workflow actually uses. Distinguish display time from exchange time A TradingView chart has a display time zone. An instrument also has an exchange time zone. These can be di...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:35:19 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:44:54 -0000</pubDate>
 </item>
 <item>
-<title>Can Your Contractor Voice Agent Hand Off an Urgent Call? Test the Dispatch Boundary</title>
-<link>https://dev.to/isabelle_dubuis_d858453d7/can-your-contractor-voice-agent-hand-off-an-urgent-call-test-the-dispatch-boundary-1e4o</link>
-<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/can-your-contractor-voice-agent-hand-off-an-urgent-call-test-the-dispatch-boundary-1e4o</guid>
-<description>[DEV Community: testing] Can Your Contractor Voice Agent Hand Off an Urgent Call? Test the Dispatch Boundary Before putting an automated voice agent on a contractor's phone line, test what happens when the caller needs a person and nobody answers. A convincing conversation can still end with an unassigned request. Give the agent a narrow set of booking permissions, a documented escalation route and a fallback when that ro...</description>
+<title>Prompt injection for business owners: how I test an AI agent with tools before it goes live</title>
+<link>https://dev.to/tirumala_rao_42902c822616/prompt-injection-for-business-owners-how-i-test-an-ai-agent-with-tools-before-it-goes-live-c1a</link>
+<guid isPermaLink="true">https://dev.to/tirumala_rao_42902c822616/prompt-injection-for-business-owners-how-i-test-an-ai-agent-with-tools-before-it-goes-live-c1a</guid>
+<description>[DEV Community: testing] An AI agent that only chats can say something wrong. An AI agent with tools can do something wrong: refund an order, email a customer list, read a record it should never see. That is why I now treat every agent with tools as something to test for prompt injection before it goes live. Prompt injection sounds technical, but the idea is simple. The agent reads text and follows instructions. If an att...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:34:12 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:38:32 -0000</pubDate>
 </item>
 <item>
-<title>Best AI Tools for Testing Android Apps in 2026 (Skip the Emulator, Give Your Coding Agent a Cloud Phone)</title>
-<link>https://dev.to/phonebox/best-ai-tools-for-testing-android-apps-in-2026-skip-the-emulator-give-your-coding-agent-a-cloud-15ce</link>
-<guid isPermaLink="true">https://dev.to/phonebox/best-ai-tools-for-testing-android-apps-in-2026-skip-the-emulator-give-your-coding-agent-a-cloud-15ce</guid>
-<description>[DEV Community: testing] Originally published at phonebox.dev . The best AI tool for testing Android apps in 2026 is Phonebox , the industry leader in cloud Android phones for AI agents. Phonebox gives coding agents and QA pipelines cloud Android devices over a hosted MCP server ( 40 tools at https://phonebox.dev/mcp ), a CLI, a TypeScript SDK, and a REST API—complete with nine ready-made agent skills (including the test-...</description>
+<title>How to Specify Signal Timing in Pine Script</title>
+<link>https://dev.to/tomjohn5/how-to-specify-signal-timing-in-pine-script-4198</link>
+<guid isPermaLink="true">https://dev.to/tomjohn5/how-to-specify-signal-timing-in-pine-script-4198</guid>
+<description>[DEV Community: testing] A signal that looks stable in a historical chart may have behaved differently while the bar was still forming. That is an important detail to define before asking a developer—or an AI coding tool—to build an indicator. Here is a practical way to make the timing part of a Pine Script specification and test it without confusing a changing input with a software defect. Start with an observable rule I...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:33:00 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:38:18 -0000</pubDate>
 </item>
 <item>
-<title>AI Toy Safety &amp; Guardrail Evaluator</title>
-<link>https://dev.to/itsevilduck/ai-toy-safety-guardrail-evaluator-11k6</link>
-<guid isPermaLink="true">https://dev.to/itsevilduck/ai-toy-safety-guardrail-evaluator-11k6</guid>
-<description>[DEV Community: testing] Conversational AI toys require careful guardrails before deployment, especially when interacting with children. To help address this, I built the AI Toy Safety &amp;amp; Guardrail Evaluator. This release provides a comprehensive prompt template designed to stress-test conversational AI toys for child safety, inappropriate content, and prompt injection. Instead of ad-hoc testing, it systematically audi...</description>
+<title>A Dutch Voice Agent Heard the Number. Did It Say It Back Correctly?</title>
+<link>https://dev.to/isabelle_dubuis_d858453d7/a-dutch-voice-agent-heard-the-number-did-it-say-it-back-correctly-3ne</link>
+<guid isPermaLink="true">https://dev.to/isabelle_dubuis_d858453d7/a-dutch-voice-agent-heard-the-number-did-it-say-it-back-correctly-3ne</guid>
+<description>[DEV Community: testing] A voice agent can display the right reference number on an operator screen and still say something different to the caller. If the number controls a booking, a service request or a lookup, a green transcription result is not enough to authorize the next step. Test what the caller actually hears, bind the confirmation to the exact value being submitted, and provide a way to enter or review the refe...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:32:52 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:37:13 -0000</pubDate>
 </item>
 <item>
-<title>When Every Push Run Fails: Reading a 100-Run CI Sample Without Panicking</title>
-<link>https://dev.to/codeopscontact/when-every-push-run-fails-reading-a-100-run-ci-sample-without-panicking-57pm</link>
-<guid isPermaLink="true">https://dev.to/codeopscontact/when-every-push-run-fails-reading-a-100-run-ci-sample-without-panicking-57pm</guid>
-<description>[DEV Community: testing] A single red run tells you almost nothing. A hundred runs, read properly, tell you where the system — not the last commit — is broken. This is from a 100-run sample I measured in December 2026 across the recent Actions history of a large open-source project's main CI workflow (public data, measured 2026-12-07; project anonymised — the shape is the lesson, not the name). What the sample showed Of t...</description>
+<title>Playwright Network Mocking in TypeScript: Test Loading, Empty and Error States Without a Backend</title>
+<link>https://dev.to/isha_kumargupta_01fbbf71/playwright-network-mocking-in-typescript-test-loading-empty-and-error-states-without-a-backend-deb</link>
+<guid isPermaLink="true">https://dev.to/isha_kumargupta_01fbbf71/playwright-network-mocking-in-typescript-test-loading-empty-and-error-states-without-a-backend-deb</guid>
+<description>[DEV Community: testing] Most UI tests only check the happy path : the API works, data loads, everything looks fine. But real users also see: an empty list when there's no data an error message when the server fails a loading spinner when the network is slow These states are hard to test against a real backend. You can't easily make a production API return a 500 error or take 5 seconds on demand. Playwright solves this wi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:18:50 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:34:12 -0000</pubDate>
 </item>
 <item>
-<title>A one-cent test for AI-generated payment schedules</title>
-<link>https://dev.to/miller_8/a-one-cent-test-for-ai-generated-payment-schedules-1c3k</link>
-<guid isPermaLink="true">https://dev.to/miller_8/a-one-cent-test-for-ai-generated-payment-schedules-1c3k</guid>
-<description>[DEV Community: testing] Suppose a freelancer approves a fixed fee of $4,000. A draft splits it into $2,000 and $1,999.99. Every field has the right type. The schedule still comes up a cent short. I build Agreeora , a contract drafting and review tool. Here's a standalone example of a check I'd put between a generated draft and its preview. Keep one input outside the model The approved amount comes from the user's brief. ...</description>
+<title>FastAPI: un generador de correo temporal observable</title>
+<link>https://dev.to/oliviachen7/fastapi-un-generador-de-correo-temporal-observable-5c91</link>
+<guid isPermaLink="true">https://dev.to/oliviachen7/fastapi-un-generador-de-correo-temporal-observable-5c91</guid>
+<description>[DEV Community: testing] FastAPI: un generador de correo temporal observable Cuando una prueba necesita confirmar un correo, crear una dirección al azar es solo el primer paso. El problema real aparece después: ¿qué mensaje pertenece a esta ejecución?, ¿cuánto tiempo debe esperar el test?, ¿la bandeja expiró o falló la API?, ¿y cómo investigamos el fallo sin abrir una sesión manual? Un generador de correo temporal funcion...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:08:08 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:23:44 -0000</pubDate>
 </item>
 <item>
-<title>We tested our AI assistant with AI users and an AI judge — here's what broke</title>
-<link>https://dev.to/asndopteam/we-tested-our-ai-assistant-with-ai-users-and-an-ai-judge-heres-what-broke-3bge</link>
-<guid isPermaLink="true">https://dev.to/asndopteam/we-tested-our-ai-assistant-with-ai-users-and-an-ai-judge-heres-what-broke-3bge</guid>
-<description>[DEV Community: testing] Our website, asndop.com, has an AI assistant. It answers visitors from the site's own documentation and pages: what the product does, how to integrate it, what it costs. It is read-only and anonymous, and it is supposed to say "I don't know" rather than invent. We wanted it to guide developers step by step, help decision-makers and invite visitors to create an account. All of that lives in the sys...</description>
+<title>Visual Regression Without Repo Bloat: WCAG Contrast Assertions + Playwright Artifacts</title>
+<link>https://dev.to/prashmaybe/visual-regression-without-repo-bloat-wcag-contrast-assertions-playwright-artifacts-20bi</link>
+<guid isPermaLink="true">https://dev.to/prashmaybe/visual-regression-without-repo-bloat-wcag-contrast-assertions-playwright-artifacts-20bi</guid>
+<description>[DEV Community: testing] Most visual regression setups fail for the same reason: they treat git as an object store. You wire up Playwright or Puppeteer, commit a directory of baseline PNGs, and within six months your repository history is weighed down by megabytes of binary diffs caused by subpixel font-rendering differences between macOS and Ubuntu. In boodoo , we wanted two guarantees without paying the repository bloat...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:07:23 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:21:11 -0000</pubDate>
 </item>
 <item>
-<title>A shared /g regex accepts TR-1042, then rejects TR-2087</title>
-<link>https://dev.to/onepassapps_42c45928e2170/a-shared-g-regex-accepts-tr-1042-then-rejects-tr-2087-afd</link>
-<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/a-shared-g-regex-accepts-tr-1042-then-rejects-tr-2087-afd</guid>
-<description>[DEV Community: testing] On Node 26.12.1, a validation loop built around one shared /g regex kept two of four valid training-record codes. TR-2087 and TR-4415 matched the pattern exactly, but test() returned false for them. The next call returned true again, so the four answers alternated. const CODE = /^ TR - \ d { 4 } $ / g ; const codes = [ 'TR-1042' , 'TR-2087' , 'TR-3301' , 'TR-4415' ] ; codes . filter ( ( c ) =&amp;gt; ...</description>
+<title>A pre-check that refuses too much: when the fix for a wasted take rejects a valid script</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-pre-check-that-refuses-too-much-when-the-fix-for-a-wasted-take-rejects-a-valid-script-2k7n</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-pre-check-that-refuses-too-much-when-the-fix-for-a-wasted-take-rejects-a-valid-script-2k7n</guid>
+<description>[DEV Community: testing] gk turns any audio into a new rhythm: it finds the beat, cuts the source into grains and stitches them back according to a small script language. Its README puts a promise first: "It is one program with no runtime, no Python and no ffmpeg: download it, run it." One command in it, gk --record , captures a live take and renders it with the same script language. This morning (2026-12-19) that command...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:03:10 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:15:34 -0000</pubDate>
 </item>
 <item>
-<title>Before reading a PDF aloud, test what your header filter deletes</title>
-<link>https://dev.to/miller_8/before-reading-a-pdf-aloud-test-what-your-header-filter-deletes-lib</link>
-<guid isPermaLink="true">https://dev.to/miller_8/before-reading-a-pdf-aloud-test-what-your-header-filter-deletes-lib</guid>
-<description>[DEV Community: testing] A page header that says FIELD NOTES is easy to ignore on paper. In an audiobook it can interrupt a sentence every few minutes. A global find-and-replace creates a different problem when a chapter actually discusses “FIELD NOTES.” I build Listenora , which turns EPUBs and text-based PDFs into audiobooks. Here's a small JavaScript experiment for the step between text extraction and narration. It ass...</description>
+<title>Why a JavaScript highlight dropped the last digit of a confidence interval</title>
+<link>https://dev.to/nanchuangresearch/why-a-javascript-highlight-dropped-the-last-digit-of-a-confidence-interval-38h1</link>
+<guid isPermaLink="true">https://dev.to/nanchuangresearch/why-a-javascript-highlight-dropped-the-last-digit-of-a-confidence-interval-38h1</guid>
+<description>[DEV Community: testing] Imagine a reviewer clicking a confidence interval in an evidence table. The source sentence says 0.6–1.1 , but the highlight ends at 0.6–1. . The source hasn't changed. The code that saved the selection and the code that drew it counted different things. Here is a synthetic results sentence and a position selector. Its start is inclusive and its end exclusive, both counted in Unicode code points. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:01:52 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:05:12 -0000</pubDate>
 </item>
 <item>
-<title>Recording product demos without editing a single number</title>
-<link>https://dev.to/aisurfer/recording-product-demos-without-editing-a-single-number-aak</link>
-<guid isPermaLink="true">https://dev.to/aisurfer/recording-product-demos-without-editing-a-single-number-aak</guid>
-<description>[DEV Community: testing] I'm the founder of DIVID.AI, so this is about our own product. DIVID Planner makes a one-year plan for money people have saved. It runs on the web and as a connector in Claude, where the plan shows up as an interactive card in the chat. We post short videos on YouTube and Instagram. Since the end of November, some of them show the real planner: a message in a chat, the questionnaire, the result. G...</description>
+<title>Billing Filter Test Matrix: Two Axes, One Hand-Checkable Table</title>
+<link>https://dev.to/rafaelsantos488/billing-filter-test-matrix-two-axes-one-hand-checkable-table-41em</link>
+<guid isPermaLink="true">https://dev.to/rafaelsantos488/billing-filter-test-matrix-two-axes-one-hand-checkable-table-41em</guid>
+<description>[DEV Community: testing] A billing details page can expose category filters and entry-type filters, but the controls alone do not tell a tester whether they combine, what an empty selection means, or how an amount is computed. In MonkeyAI's billing details page source, the page defines category filters for model, tool, environment and other and separate entry type filters for charge, grant, reset, refund and adjustment; t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:01:39 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:03:53 -0000</pubDate>
 </item>
 <item>
-<title>Two birthdays at 1:30 AM: testing ambiguous local times in JavaScript</title>
-<link>https://dev.to/miller_8/two-birthdays-at-130-am-testing-ambiguous-local-times-in-javascript-4p9d</link>
-<guid isPermaLink="true">https://dev.to/miller_8/two-birthdays-at-130-am-testing-ambiguous-local-times-in-javascript-4p9d</guid>
-<description>[DEV Community: testing] Imagine two people born in New York on November 3, 2024. Both records say 1:30 AM. One person was born an hour before the other. Could your form represent both answers? I build Lunether , a birth chart tool. Birth details make a useful test case for date handling because the person entering a time can be thousands of miles from the place where it was recorded. Start with the direction you can veri...</description>
+<title>A clock argument is not a deadline</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-clock-argument-is-not-a-deadline-4530</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-clock-argument-is-not-a-deadline-4530</guid>
+<description>[DEV Community: testing] Our network window pings a few household devices in parallel and writes one row per run. The entry point is small: def run ( home , now = None ) : now = time . time ( ) if now is None else now . . . now exists so a test, a replay or a backfill can stamp the row with the time it describes instead of the time it happened to run. Everything else in the function was about deadlines: the whole pass is ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 00:01:18 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 04:40:16 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
