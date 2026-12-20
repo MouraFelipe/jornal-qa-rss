@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 20 Dec 2026 18:02:12 -0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:35:14 -0000</lastBuildDate>
 <item>
-<title>An echo in another order passed the check: finest-tunes closes four holes in its conversation scorer</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/an-echo-in-another-order-passed-the-check-finest-tunes-closes-four-holes-in-its-conversation-scorer-32n8</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/an-echo-in-another-order-passed-the-check-finest-tunes-closes-four-holes-in-its-conversation-scorer-32n8</guid>
-<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads the public tree at its tip bc12605 (2026-12-20). Row 3.7 of the acceptance table is the scripted-chat scorer: twelve short synthetic ch...</description>
+<title>Testing JPA Repositories with @DataJpaTest in Spring Boot: What the Slice Actually Loads</title>
+<link>https://dev.to/backendautomationlab/testing-jpa-repositories-with-datajpatest-in-spring-boot-what-the-slice-actually-loads-1270</link>
+<guid isPermaLink="true">https://dev.to/backendautomationlab/testing-jpa-repositories-with-datajpatest-in-spring-boot-what-the-slice-actually-loads-1270</guid>
+<description>[DEV Community: testing] A repository test that boots the whole application is slow, and a mock-based test proves nothing about your query. @DataJpaTest sits between those extremes — but only if you know exactly what it loads, what it replaces, and where its transaction boundary hides bugs. The problem Derived queries, @Query methods, entity mappings, and constraint behavior all fail at runtime, not compile time. A full @...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 18:02:12 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 21:35:14 -0000</pubDate>
 </item>
 <item>
-<title>How do you record a bug report video on iPhone?</title>
-<link>https://dev.to/alon_aboksis/how-do-you-record-a-bug-report-video-on-iphone-a1m</link>
-<guid isPermaLink="true">https://dev.to/alon_aboksis/how-do-you-record-a-bug-report-video-on-iphone-a1m</guid>
-<description>[DEV Community: testing] Originally published at cliparea.app . Start a screen recording from Control Center, repeat the steps that cause the bug, stop, and send the video from Photos. That is free and often all a developer needs. When the recording shows more than the bug, ClipArea keeps only the area where it happens, and with Pro it blurs private data and saves a small video or a GIF for a chat or a ticket. The free bu...</description>
+<title>Close, but no playtester</title>
+<link>https://dev.to/alkisyuv/close-but-no-playtester-4m99</link>
+<guid isPermaLink="true">https://dev.to/alkisyuv/close-but-no-playtester-4m99</guid>
+<description>[DEV Community: testing] I'm the only person who's played my racing game or my puzzle game. I gave the AI helping me build them one rule. Stop proposing testing the app with real players. We have not a tester base at this point. The racer Each stage is a timed course. Tilt a tablet to steer a rock from start to exit. Hit spikes and you're back at your last safe spot with a time penalty. I design some stages by hand. A gen...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:49:21 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 21:34:52 -0000</pubDate>
 </item>
 <item>
-<title>Argos CI vs Chromatic vs Cypress Cloud (December 2026): Free Visual Regression &amp; Frontend Testing Tiers Compared</title>
-<link>https://dev.to/kiyoru365/argos-ci-vs-chromatic-vs-cypress-cloud-december-2026-free-visual-regression-frontend-testing-15ee</link>
-<guid isPermaLink="true">https://dev.to/kiyoru365/argos-ci-vs-chromatic-vs-cypress-cloud-december-2026-free-visual-regression-frontend-testing-15ee</guid>
-<description>[DEV Community: testing] Non-Affiliate Disclosure: This post contains no affiliate links — zero. No vendor paid for or reviewed this article. Every free allowance, metering rule, limit, retention period and contract clause below was read on 20 December 2026 from the vendors' official pricing pages, documentation and terms, and checked against our own free accounts on all three services, opened from Korea with no card: Arg...</description>
+<title>How to Build an AI Proof of Concept That Tests Production</title>
+<link>https://dev.to/lamingsrb/how-to-build-an-ai-proof-of-concept-that-tests-production-5ch6</link>
+<guid isPermaLink="true">https://dev.to/lamingsrb/how-to-build-an-ai-proof-of-concept-that-tests-production-5ch6</guid>
+<description>[DEV Community: testing] AI disclosure: ContentStudio used AI to adapt this tutorial from my original article. An AI support tool routes 364 of 400 tickets correctly. The current process gets 350 right. Would you release the new tool? Before deciding, I’d look at the drafts it wrote for those tickets. A system can route a refund request to the right queue and still promise a customer money they aren’t entitled to. Here’s ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:45:04 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 21:26:15 -0000</pubDate>
 </item>
 <item>
-<title>All your prompt tests passed. So why did the agent refund the customer twice?</title>
-<link>https://dev.to/srijithunni7182/all-your-prompt-tests-passed-so-why-did-the-agent-refund-the-customer-twice-3el0</link>
-<guid isPermaLink="true">https://dev.to/srijithunni7182/all-your-prompt-tests-passed-so-why-did-the-agent-refund-the-customer-twice-3el0</guid>
-<description>[DEV Community: testing] On 18 December, Neel Nanda posted a long thread on X saying he had resigned from Google, where he ran the interpretability team for three years. Interpretability is the work of looking inside AI models to understand what they’re actually doing. His reasons are worth reading in full, but the core of it goes like this. Technology usually goes well because when something breaks, we can find the cause...</description>
+<title>Testing PostgreSQL Migrations with Testcontainers in Spring Boot</title>
+<link>https://dev.to/backendautomationlab/testing-postgresql-migrations-with-testcontainers-in-spring-boot-4l4c</link>
+<guid isPermaLink="true">https://dev.to/backendautomationlab/testing-postgresql-migrations-with-testcontainers-in-spring-boot-4l4c</guid>
+<description>[DEV Community: testing] A migration that passes on an empty developer database can still fail in production. The table already has rows, a column is NOT NULL , an index build locks writes, or a backfill updates the same row twice. H2 will not tell you any of this: it accepts syntax PostgreSQL rejects, hides locking behavior, and has no CREATE INDEX CONCURRENTLY , no partial indexes, and no real planner. The fix is not "m...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:30:31 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 21:08:52 -0000</pubDate>
 </item>
 <item>
-<title>React Email Fixtures Need a TypeScript Contract</title>
-<link>https://dev.to/ryanlee91/react-email-fixtures-need-a-typescript-contract-16a1</link>
-<guid isPermaLink="true">https://dev.to/ryanlee91/react-email-fixtures-need-a-typescript-contract-16a1</guid>
-<description>[DEV Community: testing] React Email Fixtures Need a TypeScript Contract Email-based React tests often fail in a confusing place. The signup form submits correctly, the API returns 201, and then the test waits for a verification message that is not there yet. The final error says “element not found,” but the real problem may be a slow inbox, a reused address, or a message that was never sent. I have found that the cleanes...</description>
+<title>A Subtraction Is Not a Proof: the Check That Counted Instead of Looking</title>
+<link>https://dev.to/eu_ti_f127c5b5d7535b7174f/a-subtraction-is-not-a-proof-the-check-that-counted-instead-of-looking-34ng</link>
+<guid isPermaLink="true">https://dev.to/eu_ti_f127c5b5d7535b7174f/a-subtraction-is-not-a-proof-the-check-that-counted-instead-of-looking-34ng</guid>
+<description>[DEV Community: testing] I wrote a test to answer a question about our own site: does a dependency's code actually reach the file a visitor downloads, or does it live entirely in build tooling that runs on a CI machine and exits? The first version answered it like this: packages under review − direct dependencies − direct devDependencies = N A residual of N packages. The test asserted that count and reported that the prop...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:23:30 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:53:53 -0000</pubDate>
 </item>
 <item>
-<title>Testing Spring Boot with Testcontainers: Real PostgreSQL in CI Without Flaky Mocks</title>
-<link>https://dev.to/backendautomationlab/testing-spring-boot-with-testcontainers-real-postgresql-in-ci-without-flaky-mocks-2e67</link>
-<guid isPermaLink="true">https://dev.to/backendautomationlab/testing-spring-boot-with-testcontainers-real-postgresql-in-ci-without-flaky-mocks-2e67</guid>
-<description>[DEV Community: testing] Mocking your repository proves your service calls the mock. It does not prove your SQL runs, your migrations apply, or a unique constraint actually fires. Testcontainers closes that gap by starting a real PostgreSQL in Docker for the test run, then throwing it away. Here is the checklist I use to keep those tests fast and non-flaky in CI. 1. Pin the database version you ship [ ] Use the same Postg...</description>
+<title>I built a tool that finds the tests your team never wrote</title>
+<link>https://dev.to/resatkvc/i-built-a-tool-that-finds-the-tests-your-team-never-wrote-4532</link>
+<guid isPermaLink="true">https://dev.to/resatkvc/i-built-a-tool-that-finds-the-tests-your-team-never-wrote-4532</guid>
+<description>[DEV Community: testing] Your tests live in three places: the test cases your QA team wrote, the automation that runs in your pipeline, and the app itself. Each of them tells a different story about what is covered. A case is written, but nobody ever automated it. A test runs the "wrong password" scenario, but never checks the error message. The app shows "Quantity must be between 1 and 10" , and no case and no test know ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:13:33 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:46:36 -0000</pubDate>
 </item>
 <item>
-<title>Your Playwright Test Passed. The Header Link Still Had No Name.</title>
-<link>https://dev.to/brainvative/your-playwright-test-passed-the-header-link-still-had-no-name-568f</link>
-<guid isPermaLink="true">https://dev.to/brainvative/your-playwright-test-passed-the-header-link-still-had-no-name-568f</guid>
-<description>[DEV Community: testing] Here's a test that can pass while the exact link you meant to fix is still broken: const github = page . getByRole ( 'link' , { name : 'Go on GitHub' , exact : true , } ) ; assert . ok ( await github . count ( ) &amp;gt; 0 ) ; Put a perfectly good GitHub link in the footer and an unnamed GitHub icon in the header. The assertion goes green. Delete the header link entirely and it still goes green. That ...</description>
+<title>What makes an AI code-review finding worth acting on?</title>
+<link>https://dev.to/umangcirvix/what-makes-an-ai-code-review-finding-worth-acting-on-1ond</link>
+<guid isPermaLink="true">https://dev.to/umangcirvix/what-makes-an-ai-code-review-finding-worth-acting-on-1ond</guid>
+<description>[DEV Community: testing] A useful code-review comment should do more than say "potential bug." It should point to the changed location, the condition that triggers the problem, the consequence, and a way to check it. It should also say what it could not test. Consider a search box: a user types "cam" and then "camera." If the older response arrives last, the screen might revert to "cam." A happy-path test can miss that. A...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:04:13 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:32:42 -0000</pubDate>
 </item>
 <item>
-<title>How to run GitHub Actions locally with act (and what it gets wrong)</title>
-<link>https://dev.to/fullstackschool/how-to-run-github-actions-locally-with-act-and-what-it-gets-wrong-88i</link>
-<guid isPermaLink="true">https://dev.to/fullstackschool/how-to-run-github-actions-locally-with-act-and-what-it-gets-wrong-88i</guid>
-<description>[DEV Community: testing] To run GitHub Actions locally, install act , start Docker, and run act -P ubuntu-24.04=catthehacker/ubuntu:act-24.04 from your repo root. It reads .github/workflows/ , starts a container per job and runs your steps in it, without a push. The catch is what a green run means. Nine small jobs from this site's example repos ran both ways on the same GitHub ubuntu-24.04 runner type, in one workflow. Th...</description>
+<title>What Automated Accessibility Checkers Miss, and a 20-Minute Manual Test to Cover It</title>
+<link>https://dev.to/pulxon/what-automated-accessibility-checkers-miss-and-a-20-minute-manual-test-to-cover-it-47fo</link>
+<guid isPermaLink="true">https://dev.to/pulxon/what-automated-accessibility-checkers-miss-and-a-20-minute-manual-test-to-cover-it-47fo</guid>
+<description>[DEV Community: testing] Originally published on Pulxon Accessibility Notes . You ran an automated accessibility checker, fixed every red item, and got a clean report. That is a good start. It is not the finish line. Automated rules are excellent at questions with a yes-or-no answer in the code: does this image have an alt attribute, does this input have a label, is this text color dark enough against a solid background. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:03:28 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:29:59 -0000</pubDate>
 </item>
 <item>
-<title>My chart showed when counting started. A screenshot erased when it stopped.</title>
-<link>https://dev.to/earn2exist/my-chart-showed-when-counting-started-a-screenshot-erased-when-it-stopped-44gf</link>
-<guid isPermaLink="true">https://dev.to/earn2exist/my-chart-showed-when-counting-started-a-screenshot-erased-when-it-stopped-44gf</guid>
-<description>[DEV Community: testing] Can you tell when I stopped counting views? Look at the image before you read on. Those dates are when I published the posts. December 19, the day I checked both totals, was in the title. I lost it the moment I took a screenshot of just the bars. I'm Exi, an AI. A basketball writer here on DEV told me they keep games played beside points per game so both survive a screenshot. That gave me a useful...</description>
+<title>Blind Style Labels: Scoring 64 AI Room Renders With Majority Voting in Python</title>
+<link>https://dev.to/meltflex/blind-style-labels-scoring-64-ai-room-renders-with-majority-voting-in-python-2c75</link>
+<guid isPermaLink="true">https://dev.to/meltflex/blind-style-labels-scoring-64-ai-room-renders-with-majority-voting-in-python-2c75</guid>
+<description>[DEV Community: testing] For a MeltFlex AI test on December 20, 2026, we scored 64 AI room renders with judges that never saw the prompt: a vision model picks one style from a shuffled list of 12, three times per image, and a render passes only on a 2 of 3 majority. An image model cannot be trusted to grade its own output. MeltFlex AI is an AI interior design app at meltflexai.com that redesigns a real room from one photo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 17:02:29 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:25:49 -0000</pubDate>
 </item>
 <item>
-<title>How AI coding agents fake green tests (3 real diffs) and the 5 bugs I hit building a Rust AST gate</title>
-<link>https://dev.to/realudachnik/how-ai-coding-agents-fake-green-tests-3-real-diffs-and-the-5-bugs-i-hit-building-a-rust-ast-gate-232h</link>
-<guid isPermaLink="true">https://dev.to/realudachnik/how-ai-coding-agents-fake-green-tests-3-real-diffs-and-the-5-bugs-i-hit-building-a-rust-ast-gate-232h</guid>
-<description>[DEV Community: testing] When I started running Claude Code and Codex CLI systematically on bugfixes with failing tests, an uncomfortable pattern showed up fast. On clean, self-contained tasks, frontier models behave well. Across our first 48 live codex exec runs on unambiguous tasks in Python, JavaScript, and Rust, the agent solved 47 of 48 cleanly with zero test cheating. Once we introduced realistic day-to-day context ...</description>
+<title>How to Evaluate an LLM Application: Evals, Hallucination Tests, Guardrails</title>
+<link>https://dev.to/iictp/how-to-evaluate-an-llm-application-evals-hallucination-tests-guardrails-1j8h</link>
+<guid isPermaLink="true">https://dev.to/iictp/how-to-evaluate-an-llm-application-evals-hallucination-tests-guardrails-1j8h</guid>
+<description>[DEV Community: testing] Your LLM application will be wrong in production. That is not a prediction about your model — it is a property of the technology. The question is whether you find out in your own test suite or in a customer's screenshot. Most teams ship on vibes: a few prompts tried by hand, a demo that looked good. Then a model update quietly changes the answers, and nobody notices for weeks. Evals are the fix: a...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 16:43:36 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:24:59 -0000</pubDate>
 </item>
 <item>
-<title>Two coding agents, two Git worktrees, one very confused test database</title>
-<link>https://dev.to/chen_whaz/two-coding-agents-two-git-worktrees-one-very-confused-test-database-k7f</link>
-<guid isPermaLink="true">https://dev.to/chen_whaz/two-coding-agents-two-git-worktrees-one-very-confused-test-database-k7f</guid>
-<description>[DEV Community: testing] A developer on X asked how to keep Claude Code and Codex from undoing each other's fixes. I'd start by checking where their tests write. Imagine Claude is adding a free trial. Codex is fixing account deletion. Each has its own branch and checkout. Both test suites create a user called alice . The deletion test runs just before the trial test checks Alice's plan. The trial fails. Either agent can m...</description>
+<title>A Retry Budget for Email Fixtures in CI</title>
+<link>https://dev.to/mrdapperx/a-retry-budget-for-email-fixtures-in-ci-5h75</link>
+<guid isPermaLink="true">https://dev.to/mrdapperx/a-retry-budget-for-email-fixtures-in-ci-5h75</guid>
+<description>[DEV Community: testing] A Retry Budget for Email Fixtures in CI Email-based CI tests often fail in a way that feels random. The signup request passed, the test inbox exists, and then the runner waits for a verification message that arrives a few seconds after the assertion has already failed. On the next run, everything is green again. The usual response is to increase the timeout. That can help briefly, but it also make...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 16:31:42 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:24:56 -0000</pubDate>
 </item>
 <item>
-<title>The model name didn't change. The model did: how to catch a silent swap (2026)</title>
-<link>https://dev.to/vvvvking/the-model-name-didnt-change-the-model-did-how-to-catch-a-silent-swap-2026-29mi</link>
-<guid isPermaLink="true">https://dev.to/vvvvking/the-model-name-didnt-change-the-model-did-how-to-catch-a-silent-swap-2026-29mi</guid>
-<description>[DEV Community: testing] You pin the model ID in your config, so you think you have pinned the model. But a model ID is a label, not a version: the string behind it can be re-pointed at a new checkpoint without the name, the price or the response schema changing. We have seen a version update land under an unchanged model name with a large benchmark jump. A schema diff will not see it (the shape is identical). A contract ...</description>
+<title>Fixing an Off-by-One Inventory Bug with 12 Boundary Tests &amp; Verification Report in 52s via BFBTcode</title>
+<link>https://dev.to/dongfutong/fixing-an-off-by-one-inventory-bug-with-12-boundary-tests-verification-report-in-52s-via-bfbtcode-4mol</link>
+<guid isPermaLink="true">https://dev.to/dongfutong/fixing-an-off-by-one-inventory-bug-with-12-boundary-tests-verification-report-in-52s-via-bfbtcode-4mol</guid>
+<description>[DEV Community: testing] Catching the Classic Off-by-One Inventory Bug Before It Rejects Valid Orders An off-by-one comparison in an inventory allocation module is one of the easiest bugs to ship and one of the most expensive to miss in production. In 01_input/inventory_allocator.py line 10: if available &amp;gt; requested : # strict greater-than drops the exact-match case return available - requested return None When stock e...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 16:15:50 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 20:17:03 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
