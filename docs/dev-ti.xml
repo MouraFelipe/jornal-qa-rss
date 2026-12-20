@@ -3,25 +3,25 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 20 Dec 2026 03:31:00 -0000</lastBuildDate>
-<item>
-<title>Pitch: Resolvi o gargalo de paginação em buscas OSINT/URLs com bilhões de registros (alternativa ao IntelX.io)</title>
-<link>https://www.tabnews.com.br/Picopico2394/pitch-resolvi-o-gargalo-de-paginacao-em-buscas-osint-urls-com-bilhoes-de-registros-alternativa-ao-intelx-io</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Picopico2394/pitch-resolvi-o-gargalo-de-paginacao-em-buscas-osint-urls-com-bilhoes-de-registros-alternativa-ao-intelx-io</guid>
-<description>[TabNews] Fala pessoal, tudo bem? Para quem trabalha com segurança da informação, OSINT ou simplesmente precisa consultar grandes volumes de URLs e domínios (no estilo do IntelX.io), sabe que o mai...</description>
-<category>TabNews</category>
-<pubDate>Sun, 20 Dec 2026 03:31:00 -0000</pubDate>
-</item>
+<lastBuildDate>Sun, 20 Dec 2026 14:53:51 -0000</lastBuildDate>
 <item>
 <title>Pitch: Não sou programador, construí um SaaS com IA porque eu esquecia de cobrar meus clientes — procuro 15 freelancers pra testar grátis</title>
 <link>https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</guid>
-<description>[TabNews] Fala, pessoal! Sou validador de produto, não sou programador, e cansei de um problema besta: entregar o job, esquecer de cobrar e, 30 dias depois, mandar um “oi, tudo bem?” pra um cliente...</description>
+<description>[TabNews] Fala, pessoal! não sou programador, e cansei de um problema besta: entregar o job, esquecer de cobrar e, 30 dias depois, mandar um “oi, tudo bem?” pra um cliente que já sumiu. Então const...</description>
 <category>TabNews</category>
-<pubDate>Sun, 20 Dec 2026 02:38:04 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 14:53:51 -0000</pubDate>
 </item>
 <item>
-<title>Construí um app de treino com IA (React + Capacitor + Supabase) e preciso de testadores pro Google Play</title>
+<title>Compiler Explorer foi invadido com exploit de kernel — e o atacante provavelmente usava IA</title>
+<link>https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia</guid>
+<description>[TabNews] O Compiler Explorer, aquela ferramenta que muita gente usa para ver o assembly que o compilador gera, passou o fim de semana sendo invadido. O criador, Matt Godbolt, publicou o postmortem...</description>
+<category>TabNews</category>
+<pubDate>Sun, 20 Dec 2026 14:30:16 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Construí um app de treino com IA (React + Capacitor + Supabase) e preciso de testadores pro Google Play</title>
 <link>https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</guid>
 <description>[TabNews] Fala, pessoal! 👋 Estou nos passos finais para publicar meu SaaS de treino na Google Play — o MyWorkout — e precisando bater a meta de testadores no teste fechado (além de colher feedback...</description>
@@ -35,14 +35,6 @@
 <description>[Hacker News: Front Page] I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about...</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 18:29:30 -0000</pubDate>
-</item>
-<item>
-<title>1Password to stop using Linux devices after fake job interview led to breach</title>
-<link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
-<guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 398 # Comments: 367</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 19 Dec 2026 15:15:45 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

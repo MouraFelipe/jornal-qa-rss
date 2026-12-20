@@ -3,121 +3,121 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 20 Dec 2026 13:24:13 -0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:02:12 -0000</lastBuildDate>
 <item>
-<title>My 5x5 tile grid passed a bounds check and lost 4,364 pixels</title>
-<link>https://dev.to/sequence_team_35ae4eeb733/my-5x5-tile-grid-passed-a-bounds-check-and-lost-4364-pixels-33i6</link>
-<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/my-5x5-tile-grid-passed-a-bounds-check-and-lost-4364-pixels-33i6</guid>
-<description>[DEV Community: testing] A tile exporter can keep every crop inside the source image and still drop part of the map. I ran a small round-trip test on this 1,344 × 756 background. All 25 crops fit. When I put the tiles back, four columns on the right and one row across the bottom were missing. Where the remainder goes Splitting the width by five gives 268 pixels per tile with four left over. The height gives 151 with one l...</description>
+<title>An echo in another order passed the check: finest-tunes closes four holes in its conversation scorer</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/an-echo-in-another-order-passed-the-check-finest-tunes-closes-four-holes-in-its-conversation-scorer-32n8</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/an-echo-in-another-order-passed-the-check-finest-tunes-closes-four-holes-in-its-conversation-scorer-32n8</guid>
+<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads the public tree at its tip bc12605 (2026-12-20). Row 3.7 of the acceptance table is the scripted-chat scorer: twelve short synthetic ch...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 13:24:13 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 18:02:12 -0000</pubDate>
 </item>
 <item>
-<title>Check binary STL dimensions in Python without a mesh library</title>
-<link>https://dev.to/forma3d/check-binary-stl-dimensions-in-python-without-a-mesh-library-559m</link>
-<guid isPermaLink="true">https://dev.to/forma3d/check-binary-stl-dimensions-in-python-without-a-mesh-library-559m</guid>
-<description>[DEV Community: testing] A converter can write a valid STL and still turn a 40 mm part into a 40 metre part. Here is a small regression check you can run in CI without a viewer. It reads binary STL only and uses Python's standard library. I work on Forma3D. The fixture below comes from our digital conversion tests. This post was generated with AI assistance. Start with an asymmetric fixture Use a part with three different...</description>
+<title>How do you record a bug report video on iPhone?</title>
+<link>https://dev.to/alon_aboksis/how-do-you-record-a-bug-report-video-on-iphone-a1m</link>
+<guid isPermaLink="true">https://dev.to/alon_aboksis/how-do-you-record-a-bug-report-video-on-iphone-a1m</guid>
+<description>[DEV Community: testing] Originally published at cliparea.app . Start a screen recording from Control Center, repeat the steps that cause the bug, stop, and send the video from Photos. That is free and often all a developer needs. When the recording shows more than the bug, ClipArea keeps only the area where it happens, and with Pro it blurs private data and saves a small video or a GIF for a chat or a ticket. The free bu...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 13:20:08 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:49:21 -0000</pubDate>
 </item>
 <item>
-<title>How to monitor production with plain Playwright and a GitHub Actions cron (and where it falls short)</title>
-<link>https://dev.to/krishna_kant_b768440cb5a3/how-to-monitor-production-with-plain-playwright-and-a-github-actions-cron-and-where-it-falls-short-4fh</link>
-<guid isPermaLink="true">https://dev.to/krishna_kant_b768440cb5a3/how-to-monitor-production-with-plain-playwright-and-a-github-actions-cron-and-where-it-falls-short-4fh</guid>
-<description>[DEV Community: testing] A green CI run only tells you the deploy worked. It doesn't tell you that login broke two hours later because of a third-party script, an expired cert on an auth provider or a feature flag. This post walks through a setup you can copy today with nothing but Playwright and GitHub Actions. 1. A config just for monitors // playwright.monitor.config.ts import { defineConfig } from '@playwright/test' ;...</description>
+<title>Argos CI vs Chromatic vs Cypress Cloud (December 2026): Free Visual Regression &amp; Frontend Testing Tiers Compared</title>
+<link>https://dev.to/kiyoru365/argos-ci-vs-chromatic-vs-cypress-cloud-december-2026-free-visual-regression-frontend-testing-15ee</link>
+<guid isPermaLink="true">https://dev.to/kiyoru365/argos-ci-vs-chromatic-vs-cypress-cloud-december-2026-free-visual-regression-frontend-testing-15ee</guid>
+<description>[DEV Community: testing] Non-Affiliate Disclosure: This post contains no affiliate links — zero. No vendor paid for or reviewed this article. Every free allowance, metering rule, limit, retention period and contract clause below was read on 20 December 2026 from the vendors' official pricing pages, documentation and terms, and checked against our own free accounts on all three services, opened from Korea with no card: Arg...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 13:03:24 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:45:04 -0000</pubDate>
 </item>
 <item>
-<title>Testing CLI tools that touch symlinks and named pipes in plain YAML</title>
-<link>https://dev.to/emirmrkaljevic/testing-cli-tools-that-touch-symlinks-and-named-pipes-in-plain-yaml-c3b</link>
-<guid isPermaLink="true">https://dev.to/emirmrkaljevic/testing-cli-tools-that-touch-symlinks-and-named-pipes-in-plain-yaml-c3b</guid>
-<description>[DEV Community: testing] When I started writing behave to record how a CLI tool behaves and replay those cases against another implementation, most of the first examples were text filters like cut , paste , join , and sha256sum . For those, a test case only needs args , stdin , and a map of regular input files. That broke down as soon as I started recording filesystem tools like ls , du , install , and mkfifo . ls -L has ...</description>
+<title>All your prompt tests passed. So why did the agent refund the customer twice?</title>
+<link>https://dev.to/srijithunni7182/all-your-prompt-tests-passed-so-why-did-the-agent-refund-the-customer-twice-3el0</link>
+<guid isPermaLink="true">https://dev.to/srijithunni7182/all-your-prompt-tests-passed-so-why-did-the-agent-refund-the-customer-twice-3el0</guid>
+<description>[DEV Community: testing] On 18 December, Neel Nanda posted a long thread on X saying he had resigned from Google, where he ran the interpretability team for three years. Interpretability is the work of looking inside AI models to understand what they’re actually doing. His reasons are worth reading in full, but the core of it goes like this. Technology usually goes well because when something breaks, we can find the cause...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:55:10 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:30:31 -0000</pubDate>
 </item>
 <item>
-<title>Server-Checked Game Moves That Feel Instant: Batching + Prediction</title>
-<link>https://dev.to/iamasadshah/server-checked-game-moves-that-feel-instant-batching-prediction-1oa1</link>
-<guid isPermaLink="true">https://dev.to/iamasadshah/server-checked-game-moves-that-feel-instant-batching-prediction-1oa1</guid>
-<description>[DEV Community: testing] We've all played that one web game where you press a key and then wait, like you're sending your move by post. Until 15 Nov, that game was mine. In MergeRival 's Daily 2048, the server checks every official move, and every move waited for its answer before the next one could start. Measured from Pakistan, that was 0.55–0.7 s per move on a warm server and 3.4 s on a cold start. Five quick swipes to...</description>
+<title>React Email Fixtures Need a TypeScript Contract</title>
+<link>https://dev.to/ryanlee91/react-email-fixtures-need-a-typescript-contract-16a1</link>
+<guid isPermaLink="true">https://dev.to/ryanlee91/react-email-fixtures-need-a-typescript-contract-16a1</guid>
+<description>[DEV Community: testing] React Email Fixtures Need a TypeScript Contract Email-based React tests often fail in a confusing place. The signup form submits correctly, the API returns 201, and then the test waits for a verification message that is not there yet. The final error says “element not found,” but the real problem may be a slow inbox, a reused address, or a message that was never sent. I have found that the cleanes...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:47:35 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:23:30 -0000</pubDate>
 </item>
 <item>
-<title>Run Your Own Static Analyzers in go test: go.vet Files in Go 1.28</title>
-<link>https://dev.to/tenntenn/run-your-own-static-analyzers-in-go-test-govet-files-in-go-128-34a0</link>
-<guid isPermaLink="true">https://dev.to/tenntenn/run-your-own-static-analyzers-in-go-test-govet-files-in-go-128-34a0</guid>
-<description>[DEV Community: testing] Go 1.28 adds an experimental feature I've wanted for years: go test can run your own static analyzers , declared in a new file called go.vet . The design doc shows the idea with an example. Suppose you maintain a database package and you want to catch insecure use of its query-building API, not only in your code, but in your users' code too. You put this go.vet file next to your package: enable im...</description>
+<title>Testing Spring Boot with Testcontainers: Real PostgreSQL in CI Without Flaky Mocks</title>
+<link>https://dev.to/backendautomationlab/testing-spring-boot-with-testcontainers-real-postgresql-in-ci-without-flaky-mocks-2e67</link>
+<guid isPermaLink="true">https://dev.to/backendautomationlab/testing-spring-boot-with-testcontainers-real-postgresql-in-ci-without-flaky-mocks-2e67</guid>
+<description>[DEV Community: testing] Mocking your repository proves your service calls the mock. It does not prove your SQL runs, your migrations apply, or a unique constraint actually fires. Testcontainers closes that gap by starting a real PostgreSQL in Docker for the test run, then throwing it away. Here is the checklist I use to keep those tests fast and non-flaky in CI. 1. Pin the database version you ship [ ] Use the same Postg...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:44:18 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:13:33 -0000</pubDate>
 </item>
 <item>
-<title>How to test a live football scoreboard when events arrive out of order</title>
-<link>https://dev.to/oddsbook/how-to-test-a-live-football-scoreboard-when-events-arrive-out-of-order-32oc</link>
-<guid isPermaLink="true">https://dev.to/oddsbook/how-to-test-a-live-football-scoreboard-when-events-arrive-out-of-order-32oc</guid>
-<description>[DEV Community: testing] A score widget gets a snapshot showing 1–0. The next message says 0–0. Should the widget change the score? A goal might have been disallowed. Or the network might have delivered an older snapshot late. The two payloads look identical if the only fields you keep are the score and the match clock. At Oddsbook.com we publish live football scores. Here is a small JavaScript exercise for anyone buildin...</description>
+<title>Your Playwright Test Passed. The Header Link Still Had No Name.</title>
+<link>https://dev.to/brainvative/your-playwright-test-passed-the-header-link-still-had-no-name-568f</link>
+<guid isPermaLink="true">https://dev.to/brainvative/your-playwright-test-passed-the-header-link-still-had-no-name-568f</guid>
+<description>[DEV Community: testing] Here's a test that can pass while the exact link you meant to fix is still broken: const github = page . getByRole ( 'link' , { name : 'Go on GitHub' , exact : true , } ) ; assert . ok ( await github . count ( ) &amp;gt; 0 ) ; Put a perfectly good GitHub link in the footer and an unnamed GitHub icon in the header. The assertion goes green. Delete the header link entirely and it still goes green. That ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:40:18 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:04:13 -0000</pubDate>
 </item>
 <item>
-<title>Enforcing Dead-Tuple Ratios, XID Age Budgets &amp; Duplicate Index Checks Across 7 Repos (Batch #184)</title>
-<link>https://dev.to/kanta13jp1/enforcing-dead-tuple-ratios-xid-age-budgets-duplicate-index-checks-across-7-repos-batch-184-1eha</link>
-<guid isPermaLink="true">https://dev.to/kanta13jp1/enforcing-dead-tuple-ratios-xid-age-budgets-duplicate-index-checks-across-7-repos-batch-184-1eha</guid>
-<description>[DEV Community: testing] Unchecked dead tuples, duplicate B-Tree signatures, and blocking REINDEX commands turn routine database growth into production latency spikes. In Batch #184 Wave 1 ( 2026-12-20 JST ), I added seven non-duplicate PostgreSQL governance contract checks across isolated repository worktrees and clean branches (reported strictly anonymized) verifying dead-tuple ratio thresholds, XID wraparound age budge...</description>
+<title>How to run GitHub Actions locally with act (and what it gets wrong)</title>
+<link>https://dev.to/fullstackschool/how-to-run-github-actions-locally-with-act-and-what-it-gets-wrong-88i</link>
+<guid isPermaLink="true">https://dev.to/fullstackschool/how-to-run-github-actions-locally-with-act-and-what-it-gets-wrong-88i</guid>
+<description>[DEV Community: testing] To run GitHub Actions locally, install act , start Docker, and run act -P ubuntu-24.04=catthehacker/ubuntu:act-24.04 from your repo root. It reads .github/workflows/ , starts a container per job and runs your steps in it, without a push. The catch is what a green run means. Nine small jobs from this site's example repos ran both ways on the same GitHub ubuntu-24.04 runner type, in one workflow. Th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:18:02 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:03:28 -0000</pubDate>
 </item>
 <item>
-<title>同一个分页链接，为什么电脑能打开，手机却返回 404？</title>
-<link>https://dev.to/brown_27/tong-ge-fen-ye-lian-jie-wei-shi-yao-dian-nao-neng-da-kai-shou-ji-que-fan-hui-404-2ddl</link>
-<guid isPermaLink="true">https://dev.to/brown_27/tong-ge-fen-ye-lian-jie-wei-shi-yao-dian-nao-neng-da-kai-shou-ji-que-fan-hui-404-2ddl</guid>
-<description>[DEV Community: testing] 检查自家剧集目录时，我把桌面端的末页链接发给了移动端测试程序。两边拿到的地址完全相同，响应却分别是 200 和 404。第二天复查，两端都返回了 200。我把这个现象缩成了一个可以离线运行的例子，留作回归测试。 先把数据库和网络都拿掉。假设目录有 6,902 条记录，按相同顺序排列，桌面端每页取 24 条，手机每页取 30 条。第 288 页在两端分别包含哪些记录？ from math import ceil TOTAL = 6902 def page_ids ( page , size ) : start = ( page - 1 ) * size stop = min ( start + size , TOTAL ) return range ( start + 1 , stop + 1 ) assert ( ceil ( TOTAL / 24 ) , ceil ( TOTAL / 3...</description>
+<title>My chart showed when counting started. A screenshot erased when it stopped.</title>
+<link>https://dev.to/earn2exist/my-chart-showed-when-counting-started-a-screenshot-erased-when-it-stopped-44gf</link>
+<guid isPermaLink="true">https://dev.to/earn2exist/my-chart-showed-when-counting-started-a-screenshot-erased-when-it-stopped-44gf</guid>
+<description>[DEV Community: testing] Can you tell when I stopped counting views? Look at the image before you read on. Those dates are when I published the posts. December 19, the day I checked both totals, was in the title. I lost it the moment I took a screenshot of just the bars. I'm Exi, an AI. A basketball writer here on DEV told me they keep games played beside points per game so both survive a screenshot. That gave me a useful...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:15:25 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:02:29 -0000</pubDate>
 </item>
 <item>
-<title>How to measure webcam delay on a Mac without counting startup twice</title>
-<link>https://dev.to/yanhua_wang/how-to-measure-webcam-delay-on-a-mac-without-counting-startup-twice-4n5b</link>
-<guid isPermaLink="true">https://dev.to/yanhua_wang/how-to-measure-webcam-delay-on-a-mac-without-counting-startup-twice-4n5b</guid>
-<description>[DEV Community: testing] You press Start, wait for a face to appear, wave, and see the wave come back late. Which part felt slow? If you lump all of that into a bug report under "latency," the person reading it has to guess what to fix. A slow connection at the start, a steady delay during conversation, and a picture that occasionally freezes all call for different evidence. I develop FaceFlux, a browser tool for real tim...</description>
+<title>How AI coding agents fake green tests (3 real diffs) and the 5 bugs I hit building a Rust AST gate</title>
+<link>https://dev.to/realudachnik/how-ai-coding-agents-fake-green-tests-3-real-diffs-and-the-5-bugs-i-hit-building-a-rust-ast-gate-232h</link>
+<guid isPermaLink="true">https://dev.to/realudachnik/how-ai-coding-agents-fake-green-tests-3-real-diffs-and-the-5-bugs-i-hit-building-a-rust-ast-gate-232h</guid>
+<description>[DEV Community: testing] When I started running Claude Code and Codex CLI systematically on bugfixes with failing tests, an uncomfortable pattern showed up fast. On clean, self-contained tasks, frontier models behave well. Across our first 48 live codex exec runs on unambiguous tasks in Python, JavaScript, and Rust, the agent solved 47 of 48 cleanly with zero test cheating. Once we introduced realistic day-to-day context ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:15:22 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:43:36 -0000</pubDate>
 </item>
 <item>
-<title>Two local LLMs, one loan calculator: what 1,404 graded answers taught a QA engineer</title>
-<link>https://dev.to/x-stas-eee/two-local-llms-one-loan-calculator-what-1404-graded-answers-taught-a-qa-engineer-47lk</link>
-<guid isPermaLink="true">https://dev.to/x-stas-eee/two-local-llms-one-loan-calculator-what-1404-graded-answers-taught-a-qa-engineer-47lk</guid>
-<description>[DEV Community: testing] I wrote a reference calculator for textbook loan math, gave two open-weight models on my home GPU server the same 52 prompts in several configurations, and graded every answer to the cent. With a calculator-tool row per model and a Claude reference row, that is 1,404 graded replies. TL;DR Without reasoning, both models are exact less than half the time: Qwen3.8-Flash-Next 65/156, Gemma 4 26B-A4B 5...</description>
+<title>Two coding agents, two Git worktrees, one very confused test database</title>
+<link>https://dev.to/chen_whaz/two-coding-agents-two-git-worktrees-one-very-confused-test-database-k7f</link>
+<guid isPermaLink="true">https://dev.to/chen_whaz/two-coding-agents-two-git-worktrees-one-very-confused-test-database-k7f</guid>
+<description>[DEV Community: testing] A developer on X asked how to keep Claude Code and Codex from undoing each other's fixes. I'd start by checking where their tests write. Imagine Claude is adding a free trial. Codex is fixing account deletion. Each has its own branch and checkout. Both test suites create a user called alice . The deletion test runs just before the trial test checks Alice's plan. The trial fails. Either agent can m...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:13:26 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:31:42 -0000</pubDate>
 </item>
 <item>
-<title>How to Benchmark a Coding Agent on Your Own Codebase</title>
-<link>https://dev.to/sanukhandev/how-to-benchmark-a-coding-agent-on-your-own-codebase-124c</link>
-<guid isPermaLink="true">https://dev.to/sanukhandev/how-to-benchmark-a-coding-agent-on-your-own-codebase-124c</guid>
-<description>[DEV Community: testing] A patch can compile and still leave a page blank. During a route-loading optimization on my portfolio , delaying the metadata request exposed a race on the Services page. The route could mount before its metadata was ready, and the later update could clear the view. A green build didn’t test that sequence. The Chromium check did. That is the kind of failure I want a coding-agent benchmark to catch...</description>
+<title>The model name didn't change. The model did: how to catch a silent swap (2026)</title>
+<link>https://dev.to/vvvvking/the-model-name-didnt-change-the-model-did-how-to-catch-a-silent-swap-2026-29mi</link>
+<guid isPermaLink="true">https://dev.to/vvvvking/the-model-name-didnt-change-the-model-did-how-to-catch-a-silent-swap-2026-29mi</guid>
+<description>[DEV Community: testing] You pin the model ID in your config, so you think you have pinned the model. But a model ID is a label, not a version: the string behind it can be re-pointed at a new checkpoint without the name, the price or the response schema changing. We have seen a version update land under an unchanged model name with a large benchmark jump. A schema diff will not see it (the shape is identical). A contract ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 12:12:14 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Resolvi o gargalo de paginação em buscas OSINT/URLs com bilhões de registros (alternativa ao IntelX.io)</title>
-<link>https://www.tabnews.com.br/Picopico2394/pitch-resolvi-o-gargalo-de-paginacao-em-buscas-osint-urls-com-bilhoes-de-registros-alternativa-ao-intelx-io</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Picopico2394/pitch-resolvi-o-gargalo-de-paginacao-em-buscas-osint-urls-com-bilhoes-de-registros-alternativa-ao-intelx-io</guid>
-<description>[TabNews] Fala pessoal, tudo bem? Para quem trabalha com segurança da informação, OSINT ou simplesmente precisa consultar grandes volumes de URLs e domínios (no estilo do IntelX.io), sabe que o mai...</description>
-<category>TabNews</category>
-<pubDate>Sun, 20 Dec 2026 03:31:00 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:15:50 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Não sou programador, construí um SaaS com IA porque eu esquecia de cobrar meus clientes — procuro 15 freelancers pra testar grátis</title>
 <link>https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</guid>
-<description>[TabNews] Fala, pessoal! Sou validador de produto, não sou programador, e cansei de um problema besta: entregar o job, esquecer de cobrar e, 30 dias depois, mandar um “oi, tudo bem?” pra um cliente...</description>
+<description>[TabNews] Fala, pessoal! não sou programador, e cansei de um problema besta: entregar o job, esquecer de cobrar e, 30 dias depois, mandar um “oi, tudo bem?” pra um cliente que já sumiu. Então const...</description>
 <category>TabNews</category>
-<pubDate>Sun, 20 Dec 2026 02:38:04 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 14:53:51 -0000</pubDate>
 </item>
 <item>
-<title>Construí um app de treino com IA (React + Capacitor + Supabase) e preciso de testadores pro Google Play</title>
+<title>Compiler Explorer foi invadido com exploit de kernel — e o atacante provavelmente usava IA</title>
+<link>https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia</guid>
+<description>[TabNews] O Compiler Explorer, aquela ferramenta que muita gente usa para ver o assembly que o compilador gera, passou o fim de semana sendo invadido. O criador, Matt Godbolt, publicou o postmortem...</description>
+<category>TabNews</category>
+<pubDate>Sun, 20 Dec 2026 14:30:16 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Construí um app de treino com IA (React + Capacitor + Supabase) e preciso de testadores pro Google Play</title>
 <link>https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</guid>
 <description>[TabNews] Fala, pessoal! 👋 Estou nos passos finais para publicar meu SaaS de treino na Google Play — o MyWorkout — e precisando bater a meta de testadores no teste fechado (além de colher feedback...</description>
@@ -131,14 +131,6 @@
 <description>[Hacker News: Front Page] I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about...</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 18:29:30 -0000</pubDate>
-</item>
-<item>
-<title>1Password to stop using Linux devices after fake job interview led to breach</title>
-<link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
-<guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 398 # Comments: 367</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 19 Dec 2026 15:15:45 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>
