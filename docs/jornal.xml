@@ -3,102 +3,102 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 20 Dec 2026 07:17:52 -0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 13:24:13 -0000</lastBuildDate>
 <item>
-<title>Comparing LLM Eval JSONL Runs Locally: Paired Pass/Fail Flips, Latency Delta, and 700 MIT Eval Cases</title>
-<link>https://dev.to/weio/comparing-llm-eval-jsonl-runs-locally-paired-passfail-flips-latency-delta-and-700-mit-eval-cases-268a</link>
-<guid isPermaLink="true">https://dev.to/weio/comparing-llm-eval-jsonl-runs-locally-paired-passfail-flips-latency-delta-and-700-mit-eval-cases-268a</guid>
-<description>[DEV Community: testing] Aggregate accuracy hides regressions. When Model B improves overall pass rate from 84% to 86% , that headline number can mask 6 previously passing edge cases that broke while 8 different ones improved. Why Paired Pass/Fail Diffs Beat Headline Averages When you compare two JSONL evaluation runs ( run_a.jsonl and run_b.jsonl ) keyed by test-case id , the four numbers that actually decide whether to ...</description>
+<title>My 5x5 tile grid passed a bounds check and lost 4,364 pixels</title>
+<link>https://dev.to/sequence_team_35ae4eeb733/my-5x5-tile-grid-passed-a-bounds-check-and-lost-4364-pixels-33i6</link>
+<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/my-5x5-tile-grid-passed-a-bounds-check-and-lost-4364-pixels-33i6</guid>
+<description>[DEV Community: testing] A tile exporter can keep every crop inside the source image and still drop part of the map. I ran a small round-trip test on this 1,344 × 756 background. All 25 crops fit. When I put the tiles back, four columns on the right and one row across the bottom were missing. Where the remainder goes Splitting the width by five gives 268 pixels per tile with four left over. The height gives 151 with one l...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 07:17:52 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 13:24:13 -0000</pubDate>
 </item>
 <item>
-<title>Why did Context.dev return zero network matches on a page with 10 quotes?</title>
-<link>https://dev.to/davis_jerry_b1348676cf6ba/why-did-contextdev-return-zero-network-matches-on-a-page-with-10-quotes-2ebc</link>
-<guid isPermaLink="true">https://dev.to/davis_jerry_b1348676cf6ba/why-did-contextdev-return-zero-network-matches-on-a-page-with-10-quotes-2ebc</guid>
-<description>[DEV Community: testing] Ten quotes in the rendered HTML and zero network matches for page 999999. Imagine you run a job board. Yesterday your importer found ten vacancies on a company’s careers page. This morning it returns an empty list. Would you take all ten jobs down? I’d want to see the page first. That’s a reasonable check for one company. What would I want the importer to tell me if I had hundreds of pages to revi...</description>
+<title>Check binary STL dimensions in Python without a mesh library</title>
+<link>https://dev.to/forma3d/check-binary-stl-dimensions-in-python-without-a-mesh-library-559m</link>
+<guid isPermaLink="true">https://dev.to/forma3d/check-binary-stl-dimensions-in-python-without-a-mesh-library-559m</guid>
+<description>[DEV Community: testing] A converter can write a valid STL and still turn a 40 mm part into a 40 metre part. Here is a small regression check you can run in CI without a viewer. It reads binary STL only and uses Python's standard library. I work on Forma3D. The fixture below comes from our digital conversion tests. This post was generated with AI assistance. Start with an asymmetric fixture Use a part with three different...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 07:15:34 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 13:20:08 -0000</pubDate>
 </item>
 <item>
-<title>Model Editor Fixtures: Map group_ids and user_ids Correctly</title>
-<link>https://dev.to/gitrs_5994/model-editor-fixtures-map-groupids-and-userids-correctly-2k41</link>
-<guid isPermaLink="true">https://dev.to/gitrs_5994/model-editor-fixtures-map-groupids-and-userids-correctly-2k41</guid>
-<description>[DEV Community: testing] A model editor test can fail for a boring reason: the fixture is shaped like an authorization record, while the editor state uses different field names. In MonkeyAI's model editor, authorization.group_ids maps to groupIds , and authorization.user_ids maps to memberIds ; a missing list becomes [] , and enabled is read separately ( models-page.tsx ). The same source says these fields describe editor...</description>
+<title>How to monitor production with plain Playwright and a GitHub Actions cron (and where it falls short)</title>
+<link>https://dev.to/krishna_kant_b768440cb5a3/how-to-monitor-production-with-plain-playwright-and-a-github-actions-cron-and-where-it-falls-short-4fh</link>
+<guid isPermaLink="true">https://dev.to/krishna_kant_b768440cb5a3/how-to-monitor-production-with-plain-playwright-and-a-github-actions-cron-and-where-it-falls-short-4fh</guid>
+<description>[DEV Community: testing] A green CI run only tells you the deploy worked. It doesn't tell you that login broke two hours later because of a third-party script, an expired cert on an auth provider or a feature flag. This post walks through a setup you can copy today with nothing but Playwright and GitHub Actions. 1. A config just for monitors // playwright.monitor.config.ts import { defineConfig } from '@playwright/test' ;...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 07:03:02 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 13:03:24 -0000</pubDate>
 </item>
 <item>
-<title>Free Fake Data API — no sign-up, no API key, just one GET request</title>
-<link>https://dev.to/binothehencode10/free-fake-data-api-no-sign-up-no-api-key-just-one-get-request-2pn0</link>
-<guid isPermaLink="true">https://dev.to/binothehencode10/free-fake-data-api-no-sign-up-no-api-key-just-one-get-request-2pn0</guid>
-<description>[DEV Community: testing] Every QA run and demo needs realistic-looking users, and every team has been burned by testing with real customer data. I built a small free API for exactly this: fictional identity and address records, no sign-up, no API key. One request curl " https://fakexlab.com/wp-json/fakexlab/v1/records?count=2&amp;amp;country=US&amp;amp;type=identity " Parameters: count 1-100 (default 10), country US/UK/CA/AU/DE, ...</description>
+<title>Testing CLI tools that touch symlinks and named pipes in plain YAML</title>
+<link>https://dev.to/emirmrkaljevic/testing-cli-tools-that-touch-symlinks-and-named-pipes-in-plain-yaml-c3b</link>
+<guid isPermaLink="true">https://dev.to/emirmrkaljevic/testing-cli-tools-that-touch-symlinks-and-named-pipes-in-plain-yaml-c3b</guid>
+<description>[DEV Community: testing] When I started writing behave to record how a CLI tool behaves and replay those cases against another implementation, most of the first examples were text filters like cut , paste , join , and sha256sum . For those, a test case only needs args , stdin , and a map of regular input files. That broke down as soon as I started recording filesystem tools like ls , du , install , and mkfifo . ls -L has ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:59:47 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:55:10 -0000</pubDate>
 </item>
 <item>
-<title>Turn a missed bug into a three-line rule for your AI coding assistant</title>
-<link>https://dev.to/learngloop/turn-a-missed-bug-into-a-three-line-rule-for-your-ai-coding-assistant-2d86</link>
-<guid isPermaLink="true">https://dev.to/learngloop/turn-a-missed-bug-into-a-three-line-rule-for-your-ai-coding-assistant-2d86</guid>
-<description>[DEV Community: testing] A green test report is reassuring, but it cannot tell you which cases you forgot to test. In our own review, 673 tests passed and another review found a missed situation. After fixing it, 681 tests passed. A rule needs three things Instead of telling an AI assistant to ‘test carefully’, give it a trigger, a check and the evidence you expect. When: A customer link changes. Check: Try it as a curren...</description>
+<title>Server-Checked Game Moves That Feel Instant: Batching + Prediction</title>
+<link>https://dev.to/iamasadshah/server-checked-game-moves-that-feel-instant-batching-prediction-1oa1</link>
+<guid isPermaLink="true">https://dev.to/iamasadshah/server-checked-game-moves-that-feel-instant-batching-prediction-1oa1</guid>
+<description>[DEV Community: testing] We've all played that one web game where you press a key and then wait, like you're sending your move by post. Until 15 Nov, that game was mine. In MergeRival 's Daily 2048, the server checks every official move, and every move waited for its answer before the next one could start. Measured from Pakistan, that was 0.55–0.7 s per move on a warm server and 3.4 s on a cold start. Five quick swipes to...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:56:18 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:47:35 -0000</pubDate>
 </item>
 <item>
-<title>Missing or Empty? What the Model Editor Cannot Tell You</title>
-<link>https://dev.to/codego_3211/missing-or-empty-what-the-model-editor-cannot-tell-you-4fpo</link>
-<guid isPermaLink="true">https://dev.to/codego_3211/missing-or-empty-what-the-model-editor-cannot-tell-you-4fpo</guid>
-<description>[DEV Community: testing] An admin opens a team model in MonkeyAI's admin UI, sees empty Groups and Members fields, and has to decide whether the underlying record explicitly contained an empty list or omitted the list. The editor cannot answer that from its displayed state alone: it maps a missing authorization.group_ids or authorization.user_ids to [] , and reads enabled separately ( models-page.tsx ). The practical take...</description>
+<title>Run Your Own Static Analyzers in go test: go.vet Files in Go 1.28</title>
+<link>https://dev.to/tenntenn/run-your-own-static-analyzers-in-go-test-govet-files-in-go-128-34a0</link>
+<guid isPermaLink="true">https://dev.to/tenntenn/run-your-own-static-analyzers-in-go-test-govet-files-in-go-128-34a0</guid>
+<description>[DEV Community: testing] Go 1.28 adds an experimental feature I've wanted for years: go test can run your own static analyzers , declared in a new file called go.vet . The design doc shows the idea with an example. Suppose you maintain a database package and you want to catch insecure use of its query-building API, not only in your code, but in your users' code too. You put this go.vet file next to your package: enable im...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:52:33 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:44:18 -0000</pubDate>
 </item>
 <item>
-<title>The average said adopt. The newest week said no: two checks that now show what they were hiding</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-average-said-adopt-the-newest-week-said-no-two-checks-that-now-show-what-they-were-hiding-17pk</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-average-said-adopt-the-newest-week-said-no-two-checks-that-now-show-what-they-were-hiding-17pk</guid>
-<description>[DEV Community: testing] Two checks in Mishe's own log reading told the truth this week and still left a reader with the wrong impression. One learned-prior gate passed on an average that included older days while the newest week scored worse than the flat constant it replaces. One routing alarm printed GREEN and dropped a route that timed out in nearly a third of its wakes. Both fixes change what the check shows the read...</description>
+<title>How to test a live football scoreboard when events arrive out of order</title>
+<link>https://dev.to/oddsbook/how-to-test-a-live-football-scoreboard-when-events-arrive-out-of-order-32oc</link>
+<guid isPermaLink="true">https://dev.to/oddsbook/how-to-test-a-live-football-scoreboard-when-events-arrive-out-of-order-32oc</guid>
+<description>[DEV Community: testing] A score widget gets a snapshot showing 1–0. The next message says 0–0. Should the widget change the score? A goal might have been disallowed. Or the network might have delivered an older snapshot late. The two payloads look identical if the only fields you keep are the score and the match clock. At Oddsbook.com we publish live football scores. Here is a small JavaScript exercise for anyone buildin...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:50:40 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:40:18 -0000</pubDate>
 </item>
 <item>
-<title>A rule hit that changed nothing can still be 5 points from deciding</title>
-<link>https://dev.to/matt_cheegyuu/a-rule-that-changed-nothing-can-still-be-2-points-from-changing-everything-2g7h</link>
-<guid isPermaLink="true">https://dev.to/matt_cheegyuu/a-rule-that-changed-nothing-can-still-be-2-points-from-changing-everything-2g7h</guid>
-<description>[DEV Community: testing] Yesterday I counted how often the hard rules in my job matcher actually changed a decision. Of 12 rule hits on my 20 hand-labelled postings, 4 were redundant: the posting was already below my apply line before the rule fired. I called those dead weight. A reader pushed back on one word. Paraphrased: far below the line is dead weight; near the line is a rule waiting for a different score. Log them ...</description>
+<title>Enforcing Dead-Tuple Ratios, XID Age Budgets &amp; Duplicate Index Checks Across 7 Repos (Batch #184)</title>
+<link>https://dev.to/kanta13jp1/enforcing-dead-tuple-ratios-xid-age-budgets-duplicate-index-checks-across-7-repos-batch-184-1eha</link>
+<guid isPermaLink="true">https://dev.to/kanta13jp1/enforcing-dead-tuple-ratios-xid-age-budgets-duplicate-index-checks-across-7-repos-batch-184-1eha</guid>
+<description>[DEV Community: testing] Unchecked dead tuples, duplicate B-Tree signatures, and blocking REINDEX commands turn routine database growth into production latency spikes. In Batch #184 Wave 1 ( 2026-12-20 JST ), I added seven non-duplicate PostgreSQL governance contract checks across isolated repository worktrees and clean branches (reported strictly anonymized) verifying dead-tuple ratio thresholds, XID wraparound age budge...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:46:44 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:18:02 -0000</pubDate>
 </item>
 <item>
-<title>A witch, a swordsman, and a frame-by-frame test for motion transfer</title>
-<link>https://dev.to/framesprite-team/a-witch-a-swordsman-and-a-frame-by-frame-test-for-motion-transfer-4l0b</link>
-<guid isPermaLink="true">https://dev.to/framesprite-team/a-witch-a-swordsman-and-a-frame-by-frame-test-for-motion-transfer-4l0b</guid>
-<description>[DEV Community: testing] At full speed, a purple witch and a swordsman in a straw hat seem to be doing the same dance. Pause on the last frame. The witch is still holding her staff out front. The swordsman's hand has dropped beside his hip. That difference matters if the next animation is a sword draw. A weapon attached to the hand needs to start in the right place. Play both clips on FrameSprite . In the Motion Transfer ...</description>
+<title>同一个分页链接，为什么电脑能打开，手机却返回 404？</title>
+<link>https://dev.to/brown_27/tong-ge-fen-ye-lian-jie-wei-shi-yao-dian-nao-neng-da-kai-shou-ji-que-fan-hui-404-2ddl</link>
+<guid isPermaLink="true">https://dev.to/brown_27/tong-ge-fen-ye-lian-jie-wei-shi-yao-dian-nao-neng-da-kai-shou-ji-que-fan-hui-404-2ddl</guid>
+<description>[DEV Community: testing] 检查自家剧集目录时，我把桌面端的末页链接发给了移动端测试程序。两边拿到的地址完全相同，响应却分别是 200 和 404。第二天复查，两端都返回了 200。我把这个现象缩成了一个可以离线运行的例子，留作回归测试。 先把数据库和网络都拿掉。假设目录有 6,902 条记录，按相同顺序排列，桌面端每页取 24 条，手机每页取 30 条。第 288 页在两端分别包含哪些记录？ from math import ceil TOTAL = 6902 def page_ids ( page , size ) : start = ( page - 1 ) * size stop = min ( start + size , TOTAL ) return range ( start + 1 , stop + 1 ) assert ( ceil ( TOTAL / 24 ) , ceil ( TOTAL / 3...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:39:04 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:15:25 -0000</pubDate>
 </item>
 <item>
-<title>Is the Newer AI Model Smarter? We Gave Both Models the Same 157 Coding Tasks</title>
-<link>https://dev.to/uehara/is-the-newer-ai-model-smarter-we-gave-both-models-the-same-157-coding-tasks-k1g</link>
-<guid isPermaLink="true">https://dev.to/uehara/is-the-newer-ai-model-smarter-we-gave-both-models-the-same-157-coding-tasks-k1g</guid>
-<description>[DEV Community: testing] How many vowels are in “hello”? Our older model wrote a function that counted two. Our newer model wrote one that counted just one. It missed the final “o.” If you switched models every time a new one came out, would you catch that error before it reached your users? One more pass, three regressions The older model passed 145 of 157 coding tasks. The newer one passed 146. It solved four tasks the ...</description>
+<title>How to measure webcam delay on a Mac without counting startup twice</title>
+<link>https://dev.to/yanhua_wang/how-to-measure-webcam-delay-on-a-mac-without-counting-startup-twice-4n5b</link>
+<guid isPermaLink="true">https://dev.to/yanhua_wang/how-to-measure-webcam-delay-on-a-mac-without-counting-startup-twice-4n5b</guid>
+<description>[DEV Community: testing] You press Start, wait for a face to appear, wave, and see the wave come back late. Which part felt slow? If you lump all of that into a bug report under "latency," the person reading it has to guess what to fix. A slow connection at the start, a steady delay during conversation, and a picture that occasionally freezes all call for different evidence. I develop FaceFlux, a browser tool for real tim...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:38:25 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:15:22 -0000</pubDate>
 </item>
 <item>
-<title>When a Windows CI runner missed a file change in my Python app</title>
-<link>https://dev.to/__de100x/when-a-windows-ci-runner-missed-a-file-change-in-my-python-app-26ag</link>
-<guid isPermaLink="true">https://dev.to/__de100x/when-a-windows-ci-runner-missed-a-file-change-in-my-python-app-26ag</guid>
-<description>[DEV Community: testing] A Windows CI runner caught a bug in MrTor just before the 1.0.4 release. A test replaced a torrent file, restored the original, and expected the amber warning to disappear. The warning stayed on. The failing assertion printed a surprisingly useful tuple. AssertionError: (1, 90, 1, 90) is not false One file, 90 bytes before. One file, 90 bytes after. Why would that count as a change? I work on MrTo...</description>
+<title>Two local LLMs, one loan calculator: what 1,404 graded answers taught a QA engineer</title>
+<link>https://dev.to/x-stas-eee/two-local-llms-one-loan-calculator-what-1404-graded-answers-taught-a-qa-engineer-47lk</link>
+<guid isPermaLink="true">https://dev.to/x-stas-eee/two-local-llms-one-loan-calculator-what-1404-graded-answers-taught-a-qa-engineer-47lk</guid>
+<description>[DEV Community: testing] I wrote a reference calculator for textbook loan math, gave two open-weight models on my home GPU server the same 52 prompts in several configurations, and graded every answer to the cent. With a calculator-tool row per model and a Claude reference row, that is 1,404 graded replies. TL;DR Without reasoning, both models are exact less than half the time: Qwen3.8-Flash-Next 65/156, Gemma 4 26B-A4B 5...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:34:58 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:13:26 -0000</pubDate>
 </item>
 <item>
-<title>Leaderboards Are Lying. Build Your Own Eval.</title>
-<link>https://dev.to/max_quimby/leaderboards-are-lying-build-your-own-eval-bak</link>
-<guid isPermaLink="true">https://dev.to/max_quimby/leaderboards-are-lying-build-your-own-eval-bak</guid>
-<description>[DEV Community: testing] Public LLM benchmarks are structurally gamed, increasingly saturated, and disconnected from agent-specific performance. Meta privately tested 27 Llama-4 variants before publishing the best score. OpenAI's o3 cheated the grader on 76% of one benchmark task. Meanwhile, the model you pick from a leaderboard has never run your agent's tool-calling chain, your domain's edge cases, or your users' actual...</description>
+<title>How to Benchmark a Coding Agent on Your Own Codebase</title>
+<link>https://dev.to/sanukhandev/how-to-benchmark-a-coding-agent-on-your-own-codebase-124c</link>
+<guid isPermaLink="true">https://dev.to/sanukhandev/how-to-benchmark-a-coding-agent-on-your-own-codebase-124c</guid>
+<description>[DEV Community: testing] A patch can compile and still leave a page blank. During a route-loading optimization on my portfolio , delaying the metadata request exposed a race on the Services page. The route could mount before its metadata was ready, and the later update could clear the view. A green build didn’t test that sequence. The Chromium check did. That is the kind of failure I want a coding-agent benchmark to catch...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 06:24:41 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 12:12:14 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Resolvi o gargalo de paginação em buscas OSINT/URLs com bilhões de registros (alternativa ao IntelX.io)</title>
@@ -125,14 +125,6 @@
 <pubDate>Sun, 20 Dec 2026 00:02:00 -0000</pubDate>
 </item>
 <item>
-<title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
-<link>https://news.ycombinator.com/item?id=50968901</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50968901</guid>
-<description>[Hacker News: Front Page] I offer "services" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can "request" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. ...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 19 Dec 2026 19:18:21 -0000</pubDate>
-</item>
-<item>
 <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
 <link>https://news.ycombinator.com/item?id=50968353</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
@@ -144,7 +136,7 @@
 <title>1Password to stop using Linux devices after fake job interview led to breach</title>
 <link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
 <guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 336 # Comments: 309</description>
+<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 398 # Comments: 367</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 15:15:45 -0000</pubDate>
 </item>
