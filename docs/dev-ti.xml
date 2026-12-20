@@ -3,7 +3,15 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 19 Dec 2026 19:18:21 -0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 00:02:00 -0000</lastBuildDate>
+<item>
+<title>Construí um app de treino com IA (React + Capacitor + Supabase) e preciso de testadores pro Google Play</title>
+<link>https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</guid>
+<description>[TabNews] Fala, pessoal! 👋 Estou nos passos finais para publicar meu SaaS de treino na Google Play — o MyWorkout — e precisando bater a meta de testadores no teste fechado (além de colher feedback...</description>
+<category>TabNews</category>
+<pubDate>Sun, 20 Dec 2026 00:02:00 -0000</pubDate>
+</item>
 <item>
 <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
 <link>https://news.ycombinator.com/item?id=50968901</link>
@@ -13,7 +21,7 @@
 <pubDate>Sat, 19 Dec 2026 19:18:21 -0000</pubDate>
 </item>
 <item>
-<title>Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code</title>
+<title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
 <link>https://news.ycombinator.com/item?id=50968353</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
 <description>[Hacker News: Front Page] I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about...</description>
@@ -24,7 +32,7 @@
 <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
 <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
 <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 55 # Comments: 4</description>
+<description>[Hacker News: Front Page] Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 67 # Comments: 8</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 17:41:33 -0000</pubDate>
 </item>
@@ -32,7 +40,7 @@
 <title>Linux in the Land of LLMs [video]</title>
 <link>https://www.youtube.com/watch?v=YGoV73qx12c</link>
 <guid isPermaLink="true">https://www.youtube.com/watch?v=YGoV73qx12c</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 38 # Comments: 3</description>
+<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 59 # Comments: 6</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 16:08:32 -0000</pubDate>
 </item>
@@ -56,7 +64,7 @@
 <title>1Password to stop using Linux devices after fake job interview led to breach</title>
 <link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
 <guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 206 # Comments: 196</description>
+<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 260 # Comments: 242</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 15:15:45 -0000</pubDate>
 </item>
@@ -67,22 +75,6 @@
 <description>[TabNews] Fiz o peritester.com, um site com testes de periféricos (teclado, microfone, controle, webcam, mouse) que rodam direto no navegador. Quero mostrar uma parte que deu mais trabalho do que p...</description>
 <category>TabNews</category>
 <pubDate>Sat, 19 Dec 2026 14:35:31 -0000</pubDate>
-</item>
-<item>
-<title>O agente disse que clicou no Android. O InputDispatcher disse que não.</title>
-<link>https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</guid>
-<description>[TabNews] Durante um teste de aceitação em um Redmi K20 Pro com Android 11, meu agente operava uma tela virtual em segundo plano. O comando de clique terminava com sucesso, o helper HTTP respondia...</description>
-<category>TabNews</category>
-<pubDate>Sat, 19 Dec 2026 11:28:32 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] Como testei a reimportação de 57.500 perfis sem perder grupos e marcações</title>
-<link>https://www.tabnews.com.br/CirculoApp/pitch-como-testei-a-reimportacao-de-57-500-perfis-sem-perder-grupos-e-marcacoes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/CirculoApp/pitch-como-testei-a-reimportacao-de-57-500-perfis-sem-perder-grupos-e-marcacoes</guid>
-<description>[TabNews] Uma cliente mostrou uma leitura que parou em 9.309 perfis. A conta indicava cerca de 57,5 mil. Ela já tinha uma lista parcial. Eu queria importar o arquivo exportado pelo Instagram sem pe...</description>
-<category>TabNews</category>
-<pubDate>Sat, 19 Dec 2026 10:47:04 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

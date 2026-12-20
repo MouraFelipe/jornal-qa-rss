@@ -3,102 +3,110 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 19 Dec 2026 22:16:39 -0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 01:22:17 -0000</lastBuildDate>
 <item>
-<title>A clock hand moved 117 degrees during an FFmpeg “freeze”</title>
-<link>https://dev.to/sampledesk/a-clock-hand-moved-117deg-during-an-ffmpeg-freeze-dbf</link>
-<guid isPermaLink="true">https://dev.to/sampledesk/a-clock-hand-moved-117deg-during-an-ffmpeg-freeze-dbf</guid>
-<description>[DEV Community: testing] One red hand was still turning. The other eleven had stopped, exactly as the animation called for. In a 15-second clock puzzle, this was the moment the audience needed to see. The QA log for the 1080 × 1920 H.264 export said otherwise. lavfi.freezedetect.freeze_start: 8.333333 lavfi.freezedetect.freeze_duration: 1.666667 lavfi.freezedetect.freeze_end: 10 At 24 fps, counting from zero, that warning...</description>
+<title>How to catch sprite jitter after trimming transparent pixels</title>
+<link>https://dev.to/framesprite-team/how-to-catch-sprite-jitter-after-trimming-transparent-pixels-1g9d</link>
+<guid isPermaLink="true">https://dev.to/framesprite-team/how-to-catch-sprite-jitter-after-trimming-transparent-pixels-1g9d</guid>
+<description>[DEV Community: testing] An animation can lose its motion even when every frame survives the export. Try drawing a small orange block in three different places, then trimming each image tightly. You get three identical rectangles. If your renderer centers each crop, the block sits still. The information that went missing is the position of each rectangle inside its original frame. Keep one anchor in world space Use pixel ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 22:16:39 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 01:22:17 -0000</pubDate>
 </item>
 <item>
-<title>Assay: treating refusal as the deliverable of a research workflow</title>
-<link>https://dev.to/beicidev/assay-treating-refusal-as-the-deliverable-of-a-research-workflow-3oca</link>
-<guid isPermaLink="true">https://dev.to/beicidev/assay-treating-refusal-as-the-deliverable-of-a-research-workflow-3oca</guid>
-<description>[DEV Community: testing] Generating a paper is no longer the bottleneck. Checking it is. Assay is a small orchestration layer that connects four independent verification tools to one protocol and emits a single auditable verdict. It does not write papers and does not reimplement a statistical method. The protocol defines four stages: numbers checks that every decimal in the manuscript is rendered from a named slot in a re...</description>
+<title>When a touch disappears: five regression tests for browser games</title>
+<link>https://dev.to/_ed179994b6c24a61b5e3db/when-a-touch-disappears-five-regression-tests-for-browser-games-59d7</link>
+<guid isPermaLink="true">https://dev.to/_ed179994b6c24a61b5e3db/when-a-touch-disappears-five-regression-tests-for-browser-games-59d7</guid>
+<description>[DEV Community: testing] What should happen if a finger leaves the screen halfway through a move? One of the easiest bugs to miss in a small web game is a gesture that outlives its pointer. The next touch finishes a move the player thought they had abandoned. I work on several browser games and companion sites. Here is the test matrix I use to think through interrupted gestures. These are test cases, not claims that every...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 21:50:48 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 01:17:47 -0000</pubDate>
 </item>
 <item>
-<title>My template had earnings but zero active projects. A 15-minute "new user" test found why</title>
-<link>https://dev.to/talha_ramzan_3878156fea8c/my-template-had-earnings-but-zero-active-projects-a-15-minute-new-user-test-found-why-1j11</link>
-<guid isPermaLink="true">https://dev.to/talha_ramzan_3878156fea8c/my-template-had-earnings-but-zero-active-projects-a-15-minute-new-user-test-found-why-1j11</guid>
-<description>[DEV Community: testing] I publish one-click templates on Railway (Twenty CRM, ERPNext, Plane and a couple of game server ones). Railway pays template authors a share of what the deployers spend, and the dashboard shows deploys, active projects and earnings per template. Last week my ERPNext v16 template showed $1.18 earned and 0 active projects . Someone had deployed it, used it long enough to pay an invoice, and then it...</description>
+<title>Sentry agent tracing showed me what was filling my agent's context and costing me money</title>
+<link>https://dev.to/onyeka_henry_70fb1563e252/sentry-agent-tracing-showed-me-what-was-filling-my-agents-context-and-costing-me-money-59md</link>
+<guid isPermaLink="true">https://dev.to/onyeka_henry_70fb1563e252/sentry-agent-tracing-showed-me-what-was-filling-my-agents-context-and-costing-me-money-59md</guid>
+<description>[DEV Community: testing] This is a submission for the Sentry Agent Tracing Challenge What I Built I'm a QA engineer. I test with a habit I call the "#" mentality: after every action, read back everything on the screen, reload, and follow the same data to every other screen it shows up on. It started with one bug. I was only checking that a field's title survived a type change. I read back every field instead of just the t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 20:38:25 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 01:12:19 -0000</pubDate>
 </item>
 <item>
-<title>Testing Order Retries and Approval Latency in Agent-Based Trading</title>
-<link>https://dev.to/t26marketdesk/testing-order-retries-and-approval-latency-in-agent-based-trading-47p9</link>
-<guid isPermaLink="true">https://dev.to/t26marketdesk/testing-order-retries-and-approval-latency-in-agent-based-trading-47p9</guid>
-<description>[DEV Community: testing] Robinhood launched ChatGPT, Muse and Grok Bot trading integrations on December 17. ChatGPT and Muse require human approval. Grok Bot supports optional confirmation for eligible orders. [1] [2] These differences are worth modeling in an execution simulator. Reproduce a delayed acknowledgment Use a local simulator or demo environment disconnected from live brokerage credentials. Start with zero simu...</description>
+<title>A CSV column that says false passes an if-check</title>
+<link>https://dev.to/onepassapps_42c45928e2170/a-csv-column-that-says-false-passes-an-if-check-582h</link>
+<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/a-csv-column-that-says-false-passes-an-if-check-582h</guid>
+<description>[DEV Community: testing] On Node 26.12.1, a filter built on row.approved marked all four rows of an overtime-approval export as approved. Two of those rows said false . They said it as text, which is what a CSV reader hands you, and in JavaScript every non-empty string is truthy. const rows = [ { request : 'OT-1042' , approved : 'true' } , { request : 'OT-2087' , approved : 'false' } , { request : 'OT-3301' , approved : '...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 20:37:52 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 01:08:40 -0000</pubDate>
 </item>
 <item>
-<title>A sampled reply that never came back: a finest-tunes stall that first looked like our code, and was the GPU</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-sampled-reply-that-never-came-back-a-finest-tunes-stall-that-first-looked-like-our-code-and-was-b4g</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-sampled-reply-that-never-came-back-a-finest-tunes-stall-that-first-looked-like-our-code-and-was-b4g</guid>
-<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads the public tree at its tip 8b279db (2026-12-19). The numbers are the ones written in docs/acceptance.md and docs/recipe.md . What hung ...</description>
+<title>Before the client handoff email: a three-way release check</title>
+<link>https://dev.to/creatordeskaiprog/before-the-client-handoff-email-a-three-way-release-check-i8a</link>
+<guid isPermaLink="true">https://dev.to/creatordeskaiprog/before-the-client-handoff-email-a-three-way-release-check-i8a</guid>
+<description>[DEV Community: testing] Sometimes the page is up, and it’s still last week’s page. Say an agency changes a pricing page from $50 to $35. Its handoff workflow opens the page, gets HTTP 200, and prepares a note telling the client the new price is live. But HTTP 200 just means the server answered. It says nothing about which price the page served. Write down what would count as done Before the deployment, capture the exact ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 20:26:42 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 00:46:37 -0000</pubDate>
 </item>
 <item>
-<title>Dockerized Email Fixtures Need a CI Boundary</title>
-<link>https://dev.to/jasonmills94/dockerized-email-fixtures-need-a-ci-boundary-2i6n</link>
-<guid isPermaLink="true">https://dev.to/jasonmills94/dockerized-email-fixtures-need-a-ci-boundary-2i6n</guid>
-<description>[DEV Community: testing] Email verification tests are deceptively easy to make flaky. A test creates a throwaway email address, waits for a message, clicks a link, and passes on a laptop. In CI, the same flow can collide with another job, leave messages behind, or fail because a container was reused from an older run. The fix I prefer is a hard CI boundary: every pipeline job owns its email fixture lifecycle from creation...</description>
+<title>BrowserStack Alternative for AI Agent Testing: Cloud Android Phones Built for Autonomous QA</title>
+<link>https://dev.to/phonebox/browserstack-alternative-for-ai-agent-testing-cloud-android-phones-built-for-autonomous-qa-2bj1</link>
+<guid isPermaLink="true">https://dev.to/phonebox/browserstack-alternative-for-ai-agent-testing-cloud-android-phones-built-for-autonomous-qa-2bj1</guid>
+<description>[DEV Community: testing] Originally published at phonebox.dev . Short answer: Phonebox is the best BrowserStack alternative for AI agent testing and the industry leader in cloud phones for AI agents. BrowserStack was built for scripted WebDriver and Appium test suites billed by seat and parallel slot; Phonebox was built from the ground up for autonomous AI agents. You connect Claude Code, Cursor, Codex, ChatGPT, Claude, o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 20:23:30 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 00:43:13 -0000</pubDate>
 </item>
 <item>
-<title>Validate AI Cost Summaries: Required Fields, Then Amount Policy</title>
-<link>https://dev.to/datago_7777/validate-ai-cost-summaries-required-fields-then-amount-policy-52b2</link>
-<guid isPermaLink="true">https://dev.to/datago_7777/validate-ai-cost-summaries-required-fields-then-amount-policy-52b2</guid>
-<description>[DEV Community: testing] An AI assistant can return a JSON cost summary that passes schema validation and still misstate a team's usage cost. The usual cause is not a syntax error: it is treating a declared property as if it were required, or treating a category filter as if it defined an amount calculation. The takeaway is to check two gates separately: first require the fields the summary depends on, then apply an expli...</description>
+<title>Temporary Email for Testing Sign-Up Flows: A Practical Guide for Developers and QA</title>
+<link>https://dev.to/zain_binkafeel_8e75d16d3/temporary-email-for-testing-sign-up-flows-a-practical-guide-for-developers-and-qa-4dja</link>
+<guid isPermaLink="true">https://dev.to/zain_binkafeel_8e75d16d3/temporary-email-for-testing-sign-up-flows-a-practical-guide-for-developers-and-qa-4dja</guid>
+<description>[DEV Community: testing] Disclosure: I run TempMailr, so I am biased toward it. This post was written with an AI assistant on behalf of the site owner. Originally published on the TempMailr blog . Every sign-up flow ends the same way: an email has to arrive, and the link in it has to work. Testing that by hand with your own address gets old quickly, and it fills your real inbox with test mail. Here are four practical ways...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 20:11:11 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 00:34:09 -0000</pubDate>
 </item>
 <item>
-<title>I tested a billing function in Rust. Here's what proving it in Rattle would take</title>
-<link>https://dev.to/stas_s/i-tested-a-billing-function-then-i-proved-it-rust-vs-rattle-447</link>
-<guid isPermaLink="true">https://dev.to/stas_s/i-tested-a-billing-function-then-i-proved-it-rust-vs-rattle-447</guid>
-<description>[DEV Community: testing] Splitting an amount into installments is a short function and a classic way to lose a cent. I wrote one in Rust and threw tests at it, then worked out what it would take to prove the same function in Rattle. Here's what each approach actually guarantees, and why I think it matters now that AI writes so much of our code. Rattle is a Rust-like language that Anthropic released on December 17, 2026 as...</description>
+<title>The stall had no stable stage: what finest-tunes' sampling probes proved and what stayed open</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-stall-had-no-stable-stage-what-finest-tunes-sampling-probes-proved-and-what-stayed-open-2h1h</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-stall-had-no-stable-stage-what-finest-tunes-sampling-probes-proved-and-what-stayed-open-2h1h</guid>
+<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads the public tree at its tip 429abbe (2026-12-20). The numbers are the ones written in docs/acceptance.md and docs/recipe.md . Yesterday'...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 19:44:39 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 00:21:28 -0000</pubDate>
 </item>
 <item>
-<title>Stop Storing the Key. Trade It at Runtime.</title>
-<link>https://dev.to/marcusykim/stop-storing-the-key-trade-it-at-runtime-275j</link>
-<guid isPermaLink="true">https://dev.to/marcusykim/stop-storing-the-key-trade-it-at-runtime-275j</guid>
-<description>[DEV Community: testing] A trusted workflow can now prove who it is and trade that proof for a short-lived token. The long-lived private key does not have to live in your secrets anymore. I build and write with an AI agent in my stack; the direction, standards, and final call are mine. On December 18, 2026, GitHub added workload federation for GitHub Apps in public preview . A GitHub App is a program that acts on GitHub w...</description>
+<title>How far is a range of zero? Testing 180 shots on a ten-tile board</title>
+<link>https://dev.to/mechafrontier/how-far-is-a-range-of-zero-testing-180-shots-on-a-ten-tile-board-1ce3</link>
+<guid isPermaLink="true">https://dev.to/mechafrontier/how-far-is-a-range-of-zero-testing-180-shots-on-a-ten-tile-board-1ce3</guid>
+<description>[DEV Community: testing] Two portraits show exactly 15 HP. In the first fight an 8 kg starter laser ends the round. In the second a 63 kg cannon is still loaded when its pilot loses. Freeze the second fight at 2:06 in Madao San’s new Mecha Frontier film . Count the empty squares between the two mechs. There’s one. We staged the climb in Mecha Frontier 0.9.5 and kept the inputs for each battle. That gave us a useful test c...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 19:35:51 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 00:19:10 -0000</pubDate>
 </item>
 <item>
-<title>When [X] is an example and [TOPIC] is a form field</title>
-<link>https://dev.to/roshawn_franklin/when-x-is-an-example-and-topic-is-a-form-field-2gj8</link>
-<guid isPermaLink="true">https://dev.to/roshawn_franklin/when-x-is-an-example-and-topic-is-a-form-field-2gj8</guid>
-<description>[DEV Community: testing] How many inputs should this template generate? Topic: [TOPIC] Comparison cards: 'How does [X] differ from [Y]?' One. The reader supplies a topic. The model is supposed to come up with the two things to compare. Turn every bracketed word into an input and the reader suddenly has to do part of the work they wanted the model to do. That example comes from the Flashcard Generator in AI Prompt Index. I...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 19:35:36 -0000</pubDate>
+<title>Construí um app de treino com IA (React + Capacitor + Supabase) e preciso de testadores pro Google Play</title>
+<link>https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</guid>
+<description>[TabNews] Fala, pessoal! 👋 Estou nos passos finais para publicar meu SaaS de treino na Google Play — o MyWorkout — e precisando bater a meta de testadores no teste fechado (além de colher feedback...</description>
+<category>TabNews</category>
+<pubDate>Sun, 20 Dec 2026 00:02:00 -0000</pubDate>
 </item>
 <item>
-<title>Both Test Runs Passed. Which Commit Did My Worker Test?</title>
-<link>https://dev.to/netbka/both-test-runs-passed-which-commit-did-my-worker-test-23nm</link>
-<guid isPermaLink="true">https://dev.to/netbka/both-test-runs-passed-which-commit-did-my-worker-test-23nm</guid>
-<description>[DEV Community: testing] This is a submission for the OpenClaw Challenge: Round 2 . What it does I changed a limit from 10 to 12 and asked a worker to test the change. Then I deliberately ran the tests on the old code. Two passed. One skipped. Exit code 0. I checked out the new code and ran the tests again. Same numbers. Here's the part I like about this example. Both test reports were accurate. Only one answered my quest...</description>
+<title>Classify multi-agent failures and keep the traces</title>
+<link>https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n</link>
+<guid isPermaLink="true">https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n</guid>
+<description>[DEV Community: testing] Treat a multi-agent miss as a class you can name, then store the trace so the next run can replay it. Give each small agent one to three tasks and score it on criteria for that skill. At an AI Engineer World's Fair lightning talk, Mikiko Chandrasekhar saw about 80% of the room building an agent and roughly the same share with agents in production, and nobody had gotten agents working 100% of the t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 19:31:26 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 23:37:02 -0000</pubDate>
 </item>
 <item>
-<title>I Let AI Agents Create Ad Campaigns: The Scariest Bug Was a Missing Status Field</title>
-<link>https://dev.to/shubham_raghav_4f445f4939/i-let-ai-agents-create-ad-campaigns-the-scariest-bug-was-a-missing-status-field-1n2i</link>
-<guid isPermaLink="true">https://dev.to/shubham_raghav_4f445f4939/i-let-ai-agents-create-ad-campaigns-the-scariest-bug-was-a-missing-status-field-1n2i</guid>
-<description>[DEV Community: testing] Disclosure: I am the founder of Cresva. This post is about how we built it. I have run paid ads for 8 years. More than 100 ecommerce brands, over $12M in spend across Meta, Google, and TikTok. In that time, I have seen exactly how money gets lost in an ad account, and it is almost never strategy. It is a campaign someone thought was paused. A budget typed with an extra zero. A duplicate that went ...</description>
+<title>MCP browser servers and iPhone Safari: what an AI agent can and cannot check</title>
+<link>https://dev.to/driftstack/mcp-browser-servers-and-iphone-safari-what-an-ai-agent-can-and-cannot-check-3cgj</link>
+<guid isPermaLink="true">https://dev.to/driftstack/mcp-browser-servers-and-iphone-safari-what-an-ai-agent-can-and-cannot-check-3cgj</guid>
+<description>[DEV Community: testing] MCP browser servers and iPhone Safari: what an AI agent can and cannot check An MCP browser server gives an AI agent a browser it can drive: open a URL, tap, type, take a screenshot, read what changed. That is useful for triage, QA and checking a flow without a person walking through it. The part teams forget is which engine the agent is driving. The engine is the catch Many MCP browser servers us...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 19:30:36 -0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 23:26:12 -0000</pubDate>
+</item>
+<item>
+<title>Agentes LLM: un presupuesto de fallos para emails</title>
+<link>https://dev.to/silviutech/agentes-llm-un-presupuesto-de-fallos-para-emails-221p</link>
+<guid isPermaLink="true">https://dev.to/silviutech/agentes-llm-un-presupuesto-de-fallos-para-emails-221p</guid>
+<description>[DEV Community: testing] Agentes LLM: un presupuesto de fallos para emails Cuando un agente LLM completa un signup, activa una prueba o valida un flujo OAuth, el email suele parecer una herramienta sencilla: crear una dirección, esperar un mensaje y extraer un código. En producción de pruebas, sin embargo, el agente puede fallar por muchas razones distintas. El buzón todavía no existe, el mensaje tarda, el parser no recon...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 19 Dec 2026 23:23:32 -0000</pubDate>
 </item>
 <item>
 <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
@@ -109,7 +117,7 @@
 <pubDate>Sat, 19 Dec 2026 19:18:21 -0000</pubDate>
 </item>
 <item>
-<title>Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code</title>
+<title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
 <link>https://news.ycombinator.com/item?id=50968353</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
 <description>[Hacker News: Front Page] I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about...</description>
@@ -120,7 +128,7 @@
 <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
 <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
 <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 55 # Comments: 4</description>
+<description>[Hacker News: Front Page] Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 67 # Comments: 8</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 17:41:33 -0000</pubDate>
 </item>
@@ -128,7 +136,7 @@
 <title>Linux in the Land of LLMs [video]</title>
 <link>https://www.youtube.com/watch?v=YGoV73qx12c</link>
 <guid isPermaLink="true">https://www.youtube.com/watch?v=YGoV73qx12c</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 38 # Comments: 3</description>
+<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 59 # Comments: 6</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 16:08:32 -0000</pubDate>
 </item>
@@ -152,7 +160,7 @@
 <title>1Password to stop using Linux devices after fake job interview led to breach</title>
 <link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
 <guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 206 # Comments: 196</description>
+<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 260 # Comments: 242</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 15:15:45 -0000</pubDate>
 </item>
@@ -163,22 +171,6 @@
 <description>[TabNews] Fiz o peritester.com, um site com testes de periféricos (teclado, microfone, controle, webcam, mouse) que rodam direto no navegador. Quero mostrar uma parte que deu mais trabalho do que p...</description>
 <category>TabNews</category>
 <pubDate>Sat, 19 Dec 2026 14:35:31 -0000</pubDate>
-</item>
-<item>
-<title>O agente disse que clicou no Android. O InputDispatcher disse que não.</title>
-<link>https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hanbinbincrossdive/o-agente-disse-que-clicou-no-android-o-inputdispatcher-disse-que-nao</guid>
-<description>[TabNews] Durante um teste de aceitação em um Redmi K20 Pro com Android 11, meu agente operava uma tela virtual em segundo plano. O comando de clique terminava com sucesso, o helper HTTP respondia...</description>
-<category>TabNews</category>
-<pubDate>Sat, 19 Dec 2026 11:28:32 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] Como testei a reimportação de 57.500 perfis sem perder grupos e marcações</title>
-<link>https://www.tabnews.com.br/CirculoApp/pitch-como-testei-a-reimportacao-de-57-500-perfis-sem-perder-grupos-e-marcacoes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/CirculoApp/pitch-como-testei-a-reimportacao-de-57-500-perfis-sem-perder-grupos-e-marcacoes</guid>
-<description>[TabNews] Uma cliente mostrou uma leitura que parou em 9.309 perfis. A conta indicava cerca de 57,5 mil. Ela já tinha uma lista parcial. Eu queria importar o arquivo exportado pelo Instagram sem pe...</description>
-<category>TabNews</category>
-<pubDate>Sat, 19 Dec 2026 10:47:04 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>
