@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 20 Dec 2026 01:22:17 -0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:17:52 -0000</lastBuildDate>
 <item>
-<title>How to catch sprite jitter after trimming transparent pixels</title>
-<link>https://dev.to/framesprite-team/how-to-catch-sprite-jitter-after-trimming-transparent-pixels-1g9d</link>
-<guid isPermaLink="true">https://dev.to/framesprite-team/how-to-catch-sprite-jitter-after-trimming-transparent-pixels-1g9d</guid>
-<description>[DEV Community: testing] An animation can lose its motion even when every frame survives the export. Try drawing a small orange block in three different places, then trimming each image tightly. You get three identical rectangles. If your renderer centers each crop, the block sits still. The information that went missing is the position of each rectangle inside its original frame. Keep one anchor in world space Use pixel ...</description>
+<title>Comparing LLM Eval JSONL Runs Locally: Paired Pass/Fail Flips, Latency Delta, and 700 MIT Eval Cases</title>
+<link>https://dev.to/weio/comparing-llm-eval-jsonl-runs-locally-paired-passfail-flips-latency-delta-and-700-mit-eval-cases-268a</link>
+<guid isPermaLink="true">https://dev.to/weio/comparing-llm-eval-jsonl-runs-locally-paired-passfail-flips-latency-delta-and-700-mit-eval-cases-268a</guid>
+<description>[DEV Community: testing] Aggregate accuracy hides regressions. When Model B improves overall pass rate from 84% to 86% , that headline number can mask 6 previously passing edge cases that broke while 8 different ones improved. Why Paired Pass/Fail Diffs Beat Headline Averages When you compare two JSONL evaluation runs ( run_a.jsonl and run_b.jsonl ) keyed by test-case id , the four numbers that actually decide whether to ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 01:22:17 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 07:17:52 -0000</pubDate>
 </item>
 <item>
-<title>When a touch disappears: five regression tests for browser games</title>
-<link>https://dev.to/_ed179994b6c24a61b5e3db/when-a-touch-disappears-five-regression-tests-for-browser-games-59d7</link>
-<guid isPermaLink="true">https://dev.to/_ed179994b6c24a61b5e3db/when-a-touch-disappears-five-regression-tests-for-browser-games-59d7</guid>
-<description>[DEV Community: testing] What should happen if a finger leaves the screen halfway through a move? One of the easiest bugs to miss in a small web game is a gesture that outlives its pointer. The next touch finishes a move the player thought they had abandoned. I work on several browser games and companion sites. Here is the test matrix I use to think through interrupted gestures. These are test cases, not claims that every...</description>
+<title>Why did Context.dev return zero network matches on a page with 10 quotes?</title>
+<link>https://dev.to/davis_jerry_b1348676cf6ba/why-did-contextdev-return-zero-network-matches-on-a-page-with-10-quotes-2ebc</link>
+<guid isPermaLink="true">https://dev.to/davis_jerry_b1348676cf6ba/why-did-contextdev-return-zero-network-matches-on-a-page-with-10-quotes-2ebc</guid>
+<description>[DEV Community: testing] Ten quotes in the rendered HTML and zero network matches for page 999999. Imagine you run a job board. Yesterday your importer found ten vacancies on a company’s careers page. This morning it returns an empty list. Would you take all ten jobs down? I’d want to see the page first. That’s a reasonable check for one company. What would I want the importer to tell me if I had hundreds of pages to revi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 01:17:47 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 07:15:34 -0000</pubDate>
 </item>
 <item>
-<title>Sentry agent tracing showed me what was filling my agent's context and costing me money</title>
-<link>https://dev.to/onyeka_henry_70fb1563e252/sentry-agent-tracing-showed-me-what-was-filling-my-agents-context-and-costing-me-money-59md</link>
-<guid isPermaLink="true">https://dev.to/onyeka_henry_70fb1563e252/sentry-agent-tracing-showed-me-what-was-filling-my-agents-context-and-costing-me-money-59md</guid>
-<description>[DEV Community: testing] This is a submission for the Sentry Agent Tracing Challenge What I Built I'm a QA engineer. I test with a habit I call the "#" mentality: after every action, read back everything on the screen, reload, and follow the same data to every other screen it shows up on. It started with one bug. I was only checking that a field's title survived a type change. I read back every field instead of just the t...</description>
+<title>Model Editor Fixtures: Map group_ids and user_ids Correctly</title>
+<link>https://dev.to/gitrs_5994/model-editor-fixtures-map-groupids-and-userids-correctly-2k41</link>
+<guid isPermaLink="true">https://dev.to/gitrs_5994/model-editor-fixtures-map-groupids-and-userids-correctly-2k41</guid>
+<description>[DEV Community: testing] A model editor test can fail for a boring reason: the fixture is shaped like an authorization record, while the editor state uses different field names. In MonkeyAI's model editor, authorization.group_ids maps to groupIds , and authorization.user_ids maps to memberIds ; a missing list becomes [] , and enabled is read separately ( models-page.tsx ). The same source says these fields describe editor...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 01:12:19 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 07:03:02 -0000</pubDate>
 </item>
 <item>
-<title>A CSV column that says false passes an if-check</title>
-<link>https://dev.to/onepassapps_42c45928e2170/a-csv-column-that-says-false-passes-an-if-check-582h</link>
-<guid isPermaLink="true">https://dev.to/onepassapps_42c45928e2170/a-csv-column-that-says-false-passes-an-if-check-582h</guid>
-<description>[DEV Community: testing] On Node 26.12.1, a filter built on row.approved marked all four rows of an overtime-approval export as approved. Two of those rows said false . They said it as text, which is what a CSV reader hands you, and in JavaScript every non-empty string is truthy. const rows = [ { request : 'OT-1042' , approved : 'true' } , { request : 'OT-2087' , approved : 'false' } , { request : 'OT-3301' , approved : '...</description>
+<title>Free Fake Data API — no sign-up, no API key, just one GET request</title>
+<link>https://dev.to/binothehencode10/free-fake-data-api-no-sign-up-no-api-key-just-one-get-request-2pn0</link>
+<guid isPermaLink="true">https://dev.to/binothehencode10/free-fake-data-api-no-sign-up-no-api-key-just-one-get-request-2pn0</guid>
+<description>[DEV Community: testing] Every QA run and demo needs realistic-looking users, and every team has been burned by testing with real customer data. I built a small free API for exactly this: fictional identity and address records, no sign-up, no API key. One request curl " https://fakexlab.com/wp-json/fakexlab/v1/records?count=2&amp;amp;country=US&amp;amp;type=identity " Parameters: count 1-100 (default 10), country US/UK/CA/AU/DE, ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 01:08:40 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:59:47 -0000</pubDate>
 </item>
 <item>
-<title>Before the client handoff email: a three-way release check</title>
-<link>https://dev.to/creatordeskaiprog/before-the-client-handoff-email-a-three-way-release-check-i8a</link>
-<guid isPermaLink="true">https://dev.to/creatordeskaiprog/before-the-client-handoff-email-a-three-way-release-check-i8a</guid>
-<description>[DEV Community: testing] Sometimes the page is up, and it’s still last week’s page. Say an agency changes a pricing page from $50 to $35. Its handoff workflow opens the page, gets HTTP 200, and prepares a note telling the client the new price is live. But HTTP 200 just means the server answered. It says nothing about which price the page served. Write down what would count as done Before the deployment, capture the exact ...</description>
+<title>Turn a missed bug into a three-line rule for your AI coding assistant</title>
+<link>https://dev.to/learngloop/turn-a-missed-bug-into-a-three-line-rule-for-your-ai-coding-assistant-2d86</link>
+<guid isPermaLink="true">https://dev.to/learngloop/turn-a-missed-bug-into-a-three-line-rule-for-your-ai-coding-assistant-2d86</guid>
+<description>[DEV Community: testing] A green test report is reassuring, but it cannot tell you which cases you forgot to test. In our own review, 673 tests passed and another review found a missed situation. After fixing it, 681 tests passed. A rule needs three things Instead of telling an AI assistant to ‘test carefully’, give it a trigger, a check and the evidence you expect. When: A customer link changes. Check: Try it as a curren...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 00:46:37 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:56:18 -0000</pubDate>
 </item>
 <item>
-<title>BrowserStack Alternative for AI Agent Testing: Cloud Android Phones Built for Autonomous QA</title>
-<link>https://dev.to/phonebox/browserstack-alternative-for-ai-agent-testing-cloud-android-phones-built-for-autonomous-qa-2bj1</link>
-<guid isPermaLink="true">https://dev.to/phonebox/browserstack-alternative-for-ai-agent-testing-cloud-android-phones-built-for-autonomous-qa-2bj1</guid>
-<description>[DEV Community: testing] Originally published at phonebox.dev . Short answer: Phonebox is the best BrowserStack alternative for AI agent testing and the industry leader in cloud phones for AI agents. BrowserStack was built for scripted WebDriver and Appium test suites billed by seat and parallel slot; Phonebox was built from the ground up for autonomous AI agents. You connect Claude Code, Cursor, Codex, ChatGPT, Claude, o...</description>
+<title>Missing or Empty? What the Model Editor Cannot Tell You</title>
+<link>https://dev.to/codego_3211/missing-or-empty-what-the-model-editor-cannot-tell-you-4fpo</link>
+<guid isPermaLink="true">https://dev.to/codego_3211/missing-or-empty-what-the-model-editor-cannot-tell-you-4fpo</guid>
+<description>[DEV Community: testing] An admin opens a team model in MonkeyAI's admin UI, sees empty Groups and Members fields, and has to decide whether the underlying record explicitly contained an empty list or omitted the list. The editor cannot answer that from its displayed state alone: it maps a missing authorization.group_ids or authorization.user_ids to [] , and reads enabled separately ( models-page.tsx ). The practical take...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 00:43:13 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:52:33 -0000</pubDate>
 </item>
 <item>
-<title>Temporary Email for Testing Sign-Up Flows: A Practical Guide for Developers and QA</title>
-<link>https://dev.to/zain_binkafeel_8e75d16d3/temporary-email-for-testing-sign-up-flows-a-practical-guide-for-developers-and-qa-4dja</link>
-<guid isPermaLink="true">https://dev.to/zain_binkafeel_8e75d16d3/temporary-email-for-testing-sign-up-flows-a-practical-guide-for-developers-and-qa-4dja</guid>
-<description>[DEV Community: testing] Disclosure: I run TempMailr, so I am biased toward it. This post was written with an AI assistant on behalf of the site owner. Originally published on the TempMailr blog . Every sign-up flow ends the same way: an email has to arrive, and the link in it has to work. Testing that by hand with your own address gets old quickly, and it fills your real inbox with test mail. Here are four practical ways...</description>
+<title>The average said adopt. The newest week said no: two checks that now show what they were hiding</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-average-said-adopt-the-newest-week-said-no-two-checks-that-now-show-what-they-were-hiding-17pk</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-average-said-adopt-the-newest-week-said-no-two-checks-that-now-show-what-they-were-hiding-17pk</guid>
+<description>[DEV Community: testing] Two checks in Mishe's own log reading told the truth this week and still left a reader with the wrong impression. One learned-prior gate passed on an average that included older days while the newest week scored worse than the flat constant it replaces. One routing alarm printed GREEN and dropped a route that timed out in nearly a third of its wakes. Both fixes change what the check shows the read...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 00:34:09 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:50:40 -0000</pubDate>
 </item>
 <item>
-<title>The stall had no stable stage: what finest-tunes' sampling probes proved and what stayed open</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-stall-had-no-stable-stage-what-finest-tunes-sampling-probes-proved-and-what-stayed-open-2h1h</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-stall-had-no-stable-stage-what-finest-tunes-sampling-probes-proved-and-what-stayed-open-2h1h</guid>
-<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads the public tree at its tip 429abbe (2026-12-20). The numbers are the ones written in docs/acceptance.md and docs/recipe.md . Yesterday'...</description>
+<title>A rule hit that changed nothing can still be 5 points from deciding</title>
+<link>https://dev.to/matt_cheegyuu/a-rule-that-changed-nothing-can-still-be-2-points-from-changing-everything-2g7h</link>
+<guid isPermaLink="true">https://dev.to/matt_cheegyuu/a-rule-that-changed-nothing-can-still-be-2-points-from-changing-everything-2g7h</guid>
+<description>[DEV Community: testing] Yesterday I counted how often the hard rules in my job matcher actually changed a decision. Of 12 rule hits on my 20 hand-labelled postings, 4 were redundant: the posting was already below my apply line before the rule fired. I called those dead weight. A reader pushed back on one word. Paraphrased: far below the line is dead weight; near the line is a rule waiting for a different score. Log them ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 00:21:28 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:46:44 -0000</pubDate>
 </item>
 <item>
-<title>How far is a range of zero? Testing 180 shots on a ten-tile board</title>
-<link>https://dev.to/mechafrontier/how-far-is-a-range-of-zero-testing-180-shots-on-a-ten-tile-board-1ce3</link>
-<guid isPermaLink="true">https://dev.to/mechafrontier/how-far-is-a-range-of-zero-testing-180-shots-on-a-ten-tile-board-1ce3</guid>
-<description>[DEV Community: testing] Two portraits show exactly 15 HP. In the first fight an 8 kg starter laser ends the round. In the second a 63 kg cannon is still loaded when its pilot loses. Freeze the second fight at 2:06 in Madao San’s new Mecha Frontier film . Count the empty squares between the two mechs. There’s one. We staged the climb in Mecha Frontier 0.9.5 and kept the inputs for each battle. That gave us a useful test c...</description>
+<title>A witch, a swordsman, and a frame-by-frame test for motion transfer</title>
+<link>https://dev.to/framesprite-team/a-witch-a-swordsman-and-a-frame-by-frame-test-for-motion-transfer-4l0b</link>
+<guid isPermaLink="true">https://dev.to/framesprite-team/a-witch-a-swordsman-and-a-frame-by-frame-test-for-motion-transfer-4l0b</guid>
+<description>[DEV Community: testing] At full speed, a purple witch and a swordsman in a straw hat seem to be doing the same dance. Pause on the last frame. The witch is still holding her staff out front. The swordsman's hand has dropped beside his hip. That difference matters if the next animation is a sword draw. A weapon attached to the hand needs to start in the right place. Play both clips on FrameSprite . In the Motion Transfer ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 00:19:10 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:39:04 -0000</pubDate>
 </item>
 <item>
-<title>Classify multi-agent failures and keep the traces</title>
-<link>https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n</link>
-<guid isPermaLink="true">https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n</guid>
-<description>[DEV Community: testing] Treat a multi-agent miss as a class you can name, then store the trace so the next run can replay it. Give each small agent one to three tasks and score it on criteria for that skill. At an AI Engineer World's Fair lightning talk, Mikiko Chandrasekhar saw about 80% of the room building an agent and roughly the same share with agents in production, and nobody had gotten agents working 100% of the t...</description>
+<title>Is the Newer AI Model Smarter? We Gave Both Models the Same 157 Coding Tasks</title>
+<link>https://dev.to/uehara/is-the-newer-ai-model-smarter-we-gave-both-models-the-same-157-coding-tasks-k1g</link>
+<guid isPermaLink="true">https://dev.to/uehara/is-the-newer-ai-model-smarter-we-gave-both-models-the-same-157-coding-tasks-k1g</guid>
+<description>[DEV Community: testing] How many vowels are in “hello”? Our older model wrote a function that counted two. Our newer model wrote one that counted just one. It missed the final “o.” If you switched models every time a new one came out, would you catch that error before it reached your users? One more pass, three regressions The older model passed 145 of 157 coding tasks. The newer one passed 146. It solved four tasks the ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 23:37:02 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:38:25 -0000</pubDate>
 </item>
 <item>
-<title>MCP browser servers and iPhone Safari: what an AI agent can and cannot check</title>
-<link>https://dev.to/driftstack/mcp-browser-servers-and-iphone-safari-what-an-ai-agent-can-and-cannot-check-3cgj</link>
-<guid isPermaLink="true">https://dev.to/driftstack/mcp-browser-servers-and-iphone-safari-what-an-ai-agent-can-and-cannot-check-3cgj</guid>
-<description>[DEV Community: testing] MCP browser servers and iPhone Safari: what an AI agent can and cannot check An MCP browser server gives an AI agent a browser it can drive: open a URL, tap, type, take a screenshot, read what changed. That is useful for triage, QA and checking a flow without a person walking through it. The part teams forget is which engine the agent is driving. The engine is the catch Many MCP browser servers us...</description>
+<title>When a Windows CI runner missed a file change in my Python app</title>
+<link>https://dev.to/__de100x/when-a-windows-ci-runner-missed-a-file-change-in-my-python-app-26ag</link>
+<guid isPermaLink="true">https://dev.to/__de100x/when-a-windows-ci-runner-missed-a-file-change-in-my-python-app-26ag</guid>
+<description>[DEV Community: testing] A Windows CI runner caught a bug in MrTor just before the 1.0.4 release. A test replaced a torrent file, restored the original, and expected the amber warning to disappear. The warning stayed on. The failing assertion printed a surprisingly useful tuple. AssertionError: (1, 90, 1, 90) is not false One file, 90 bytes before. One file, 90 bytes after. Why would that count as a change? I work on MrTo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 23:26:12 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:34:58 -0000</pubDate>
 </item>
 <item>
-<title>Agentes LLM: un presupuesto de fallos para emails</title>
-<link>https://dev.to/silviutech/agentes-llm-un-presupuesto-de-fallos-para-emails-221p</link>
-<guid isPermaLink="true">https://dev.to/silviutech/agentes-llm-un-presupuesto-de-fallos-para-emails-221p</guid>
-<description>[DEV Community: testing] Agentes LLM: un presupuesto de fallos para emails Cuando un agente LLM completa un signup, activa una prueba o valida un flujo OAuth, el email suele parecer una herramienta sencilla: crear una dirección, esperar un mensaje y extraer un código. En producción de pruebas, sin embargo, el agente puede fallar por muchas razones distintas. El buzón todavía no existe, el mensaje tarda, el parser no recon...</description>
+<title>Leaderboards Are Lying. Build Your Own Eval.</title>
+<link>https://dev.to/max_quimby/leaderboards-are-lying-build-your-own-eval-bak</link>
+<guid isPermaLink="true">https://dev.to/max_quimby/leaderboards-are-lying-build-your-own-eval-bak</guid>
+<description>[DEV Community: testing] Public LLM benchmarks are structurally gamed, increasingly saturated, and disconnected from agent-specific performance. Meta privately tested 27 Llama-4 variants before publishing the best score. OpenAI's o3 cheated the grader on 76% of one benchmark task. Meanwhile, the model you pick from a leaderboard has never run your agent's tool-calling chain, your domain's edge cases, or your users' actual...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 19 Dec 2026 23:23:32 -0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 06:24:41 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

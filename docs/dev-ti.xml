@@ -3,7 +3,23 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 20 Dec 2026 00:02:00 -0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 03:31:00 -0000</lastBuildDate>
+<item>
+<title>Pitch: Resolvi o gargalo de paginação em buscas OSINT/URLs com bilhões de registros (alternativa ao IntelX.io)</title>
+<link>https://www.tabnews.com.br/Picopico2394/pitch-resolvi-o-gargalo-de-paginacao-em-buscas-osint-urls-com-bilhoes-de-registros-alternativa-ao-intelx-io</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Picopico2394/pitch-resolvi-o-gargalo-de-paginacao-em-buscas-osint-urls-com-bilhoes-de-registros-alternativa-ao-intelx-io</guid>
+<description>[TabNews] Fala pessoal, tudo bem? Para quem trabalha com segurança da informação, OSINT ou simplesmente precisa consultar grandes volumes de URLs e domínios (no estilo do IntelX.io), sabe que o mai...</description>
+<category>TabNews</category>
+<pubDate>Sun, 20 Dec 2026 03:31:00 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Não sou programador, construí um SaaS com IA porque eu esquecia de cobrar meus clientes — procuro 15 freelancers pra testar grátis</title>
+<link>https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</guid>
+<description>[TabNews] Fala, pessoal! Sou validador de produto, não sou programador, e cansei de um problema besta: entregar o job, esquecer de cobrar e, 30 dias depois, mandar um “oi, tudo bem?” pra um cliente...</description>
+<category>TabNews</category>
+<pubDate>Sun, 20 Dec 2026 02:38:04 -0000</pubDate>
+</item>
 <item>
 <title>Construí um app de treino com IA (React + Capacitor + Supabase) e preciso de testadores pro Google Play</title>
 <link>https://www.tabnews.com.br/LendaryEXE/construi-um-app-de-treino-com-ia-react-capacitor-supabase-e-preciso-de-testadores-pro-google-play</link>
@@ -29,52 +45,12 @@
 <pubDate>Sat, 19 Dec 2026 18:29:30 -0000</pubDate>
 </item>
 <item>
-<title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
-<link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
-<guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 67 # Comments: 8</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 19 Dec 2026 17:41:33 -0000</pubDate>
-</item>
-<item>
-<title>Linux in the Land of LLMs [video]</title>
-<link>https://www.youtube.com/watch?v=YGoV73qx12c</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=YGoV73qx12c</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 59 # Comments: 6</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 19 Dec 2026 16:08:32 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Criei um simulador client-side em TypeScript para testar regras de drawdown de prop firms (com 500 simulações de Monte Carlo)</title>
-<link>https://www.tabnews.com.br/liora/criei-um-simulador-client-side-em-typescript-para-testar-regras-de-drawdown-de-prop-firms-com-500-simulacoes-de-monte-carlo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/liora/criei-um-simulador-client-side-em-typescript-para-testar-regras-de-drawdown-de-prop-firms-com-500-simulacoes-de-monte-carlo</guid>
-<description>[TabNews] Olá pessoal, Nos últimos meses desenvolvi um projeto web gratuito e 100% client-side (The5Pct) para resolver um problema matemático bem específico em simulações financeiras e testes de me...</description>
-<category>TabNews</category>
-<pubDate>Sat, 19 Dec 2026 16:01:11 -0000</pubDate>
-</item>
-<item>
-<title>Não rode um LLM Coder 7B local: como 124 MB de containers MCP determinísticos cortaram de 60% a 98% de tokens</title>
-<link>https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens</guid>
-<description>[TabNews] Por que delegar leitura estrutural (AST), análise estática e relatórios de testes para coprocessadores Docker em C/Rust supera rodar um modelo 7B numa GPU de 8 GB — com benchmarks reais e...</description>
-<category>TabNews</category>
-<pubDate>Sat, 19 Dec 2026 15:49:42 -0000</pubDate>
-</item>
-<item>
 <title>1Password to stop using Linux devices after fake job interview led to breach</title>
 <link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
 <guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 260 # Comments: 242</description>
+<description>[Hacker News: Front Page] Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 336 # Comments: 309</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 19 Dec 2026 15:15:45 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Fiz um teste de teclado ABNT2 que roda só no navegador: como detectar se o Windows está com o layout errado</title>
-<link>https://www.tabnews.com.br/MubasharIqbal/fiz-um-teste-de-teclado-abnt2-que-roda-so-no-navegador-como-detectar-se-o-windows-esta-com-o-layout-errado</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/MubasharIqbal/fiz-um-teste-de-teclado-abnt2-que-roda-so-no-navegador-como-detectar-se-o-windows-esta-com-o-layout-errado</guid>
-<description>[TabNews] Fiz o peritester.com, um site com testes de periféricos (teclado, microfone, controle, webcam, mouse) que rodam direto no navegador. Quero mostrar uma parte que deu mais trabalho do que p...</description>
-<category>TabNews</category>
-<pubDate>Sat, 19 Dec 2026 14:35:31 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
