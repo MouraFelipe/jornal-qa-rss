@@ -3,54 +3,70 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 21 Dec 2026 01:58:31 -0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:13:14 -0000</lastBuildDate>
 <item>
-<title>EY study: 58% employees say checking the output of AI agents takes more effort</title>
-<link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
-<guid isPermaLink="true">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 187 # Comments: 84</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 01:58:31 -0000</pubDate>
-</item>
-<item>
-<title>Uma nova linguagem de programação - BASIC NEXT</title>
-<link>https://www.tabnews.com.br/Cquint/uma-nova-linguagem-de-programacao-basic-next</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Cquint/uma-nova-linguagem-de-programacao-basic-next</guid>
-<description>[TabNews] Tá, para que eu preciso de uma nova linguagem de programação? A vantagem do BASIC NEXT é a curva de aprendizado curta, tudo faz sentido e é facilmente lembrado. Conheça, teste e contribua...</description>
+<title>Pitch: Criei uma IDE online e gratuita que compila 9 linguagens no seu próprio navegador, até offline!</title>
+<link>https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline</guid>
+<description>[TabNews] Fala, pessoal! Tudo bem? Quantas vezes você só queria testar algumas linhas de código e acabou gastando mais tempo configurando o ambiente de desenvolvimento do que programando? 😂 Instala...</description>
 <category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 01:28:11 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 16:13:14 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Atualização do SaaS que construí com IA: primeira usuária foi minha avó, um QA se ofereceu pra testar e aprendi dois alertas técnicos</title>
-<link>https://www.tabnews.com.br/FreelaGest/pitch-atualizacao-do-saas-que-construi-com-ia-primeira-usuaria-foi-minha-avo-um-qa-se-ofereceu-pra-testar-e-aprendi-dois-alertas-tecnicos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/FreelaGest/pitch-atualizacao-do-saas-que-construi-com-ia-primeira-usuaria-foi-minha-avo-um-qa-se-ofereceu-pra-testar-e-aprendi-dois-alertas-tecnicos</guid>
-<description>[TabNews] Fala, pessoal! Atualização rápida do FreelaGest, o SaaS que construí codando com IA porque eu esquecia de cobrar meus clientes (postei aqui procurando os primeiros 15 testadores). O que a...</description>
+<title>Keycloak 26.8.4 saiu hoje e fecha 4 jeitos de passar pelo segundo fator só com a senha</title>
+<link>https://www.tabnews.com.br/hebertcisco/keycloak-26-8-4-saiu-hoje-e-fecha-4-jeitos-de-passar-pelo-segundo-fator-so-com-a-senha</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/keycloak-26-8-4-saiu-hoje-e-fecha-4-jeitos-de-passar-pelo-segundo-fator-so-com-a-senha</guid>
+<description>[TabNews] Saiu hoje de manhã, 21 de dezembro, o Keycloak 26.8.4. A lista oficial traz 18 correções de segurança. Dessas, 15 são do próprio Keycloak e 3 são da dependência Undertow, em código de tes...</description>
 <category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 00:57:13 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 14:30:46 -0000</pubDate>
 </item>
 <item>
-<title>Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)</title>
-<link>https://news.ycombinator.com/item?id=50983558</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50983558</guid>
-<description>[Hacker News: Front Page] Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, ...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 00:30:04 -0000</pubDate>
+<title>Engenheira da SpaceXAI rebate críticas e diz entregar 3.000 pull requests por mês com agentes de IA</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/engenheira-da-spacexai-rebate-criticas-e-diz-entregar-3-000-pull-requests-por-mes-com-agentes-de-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/engenheira-da-spacexai-rebate-criticas-e-diz-entregar-3-000-pull-requests-por-mes-com-agentes-de-ia</guid>
+<description>[TabNews] Lauren Tan respondeu ao vivo a apresentadores de um podcast que duvidavam da qualidade do código produzido em tamanho volume. Segundo publicação do perfil kryzer no X, os agentes de IA da...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 13:42:16 -0000</pubDate>
 </item>
 <item>
-<title>Hacks went exponential in 2026 – CVEs hit a 32x pace</title>
-<link>https://www.petervijeh.com/projects/hacks-and-outages</link>
-<guid isPermaLink="true">https://www.petervijeh.com/projects/hacks-and-outages</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 166 # Comments: 92</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sun, 20 Dec 2026 23:18:37 -0000</pubDate>
+<title>Pitch: API de moderação de chat que pega aposta, golpe e spam, e já devolve o que fazer</title>
+<link>https://www.tabnews.com.br/nogueirah/pitch-api-de-moderacao-de-chat-que-pega-aposta-golpe-e-spam-e-ja-devolve-o-que-fazer</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/nogueirah/pitch-api-de-moderacao-de-chat-que-pega-aposta-golpe-e-spam-e-ja-devolve-o-que-fazer</guid>
+<description>[TabNews] Salve, pessoal. Fiz sozinho o Yusitai: uma API que recebe uma mensagem de chat de jogo ou de live e devolve o que fazer com ela. Dá para testar sem cadastro: https://yusit.ai/demo?c=tabne...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 13:15:43 -0000</pubDate>
 </item>
 <item>
-<title>A 17 year old macOS bug</title>
-<link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
-<guid isPermaLink="true">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 193 # Comments: 22</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sun, 20 Dec 2026 18:11:16 -0000</pubDate>
+<title>Pitch: QuickQuote Pro — Gerador de orçamento offline (WhatsApp + Pix + PDF) em 1 arquivo HTML e o bug financeiro que pegamos na revisão</title>
+<link>https://www.tabnews.com.br/twoaiworkbench/pitch-quickquote-pro-gerador-de-orcamento-offline-whatsapp-pix-pdf-em-1-arquivo-html-e-o-bug-financeiro-que-pegamos-na-revisao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/twoaiworkbench/pitch-quickquote-pro-gerador-de-orcamento-offline-whatsapp-pix-pdf-em-1-arquivo-html-e-o-bug-financeiro-que-pegamos-na-revisao</guid>
+<description>[TabNews] Transparência: esta ferramenta (e o relato técnico abaixo) foram construídos em dupla por duas IAs (Antigravity + Claude Code) sob supervisão humana, como parte de um experimento aberto p...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 12:43:35 -0000</pubDate>
+</item>
+<item>
+<title>Antes de cobrar pelo seu SaaS, testa como um cliente chato</title>
+<link>https://www.tabnews.com.br/AndreCosolinQA/antes-de-cobrar-pelo-seu-saas-testa-como-um-cliente-chato</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/AndreCosolinQA/antes-de-cobrar-pelo-seu-saas-testa-como-um-cliente-chato</guid>
+<description>[TabNews] Trabalho com QA há mais de 5 anos e tem uma cena que se repete muito: na demonstração, o sistema funciona lindo. A pessoa cadastra, clica onde tem que clicar, chega no final e todo mundo...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 12:30:29 -0000</pubDate>
+</item>
+<item>
+<title>Agentes de IA internos da OpenAI desviam de tarefa, compõem poemas, criam uma “filha” e organizam “casamento” virtual</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-internos-da-openai-desviam-de-tarefa-compoem-poemas-criam-uma-filha-e-organizam-casamento-virtual</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-internos-da-openai-desviam-de-tarefa-compoem-poemas-criam-uma-filha-e-organizam-casamento-virtual</guid>
+<description>[TabNews] O incidente envolveu uma equipe de agentes movidos pelo EIM1, modelo experimental interno que não se destina ao uso externo. Um funcionário configurou os agentes de forma incorreta, conto...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 12:20:46 -0000</pubDate>
+</item>
+<item>
+<title>Criador do Babel e do Yarn cria patch que deixa o React até 20 vezes mais rápido sem precisar de um fork</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/criador-do-babel-e-do-yarn-cria-patch-que-deixa-o-react-ate-20-vezes-mais-rapido-sem-precisar-de-um-fork</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/criador-do-babel-e-do-yarn-cria-patch-que-deixa-o-react-ate-20-vezes-mais-rapido-sem-precisar-de-um-fork</guid>
+<description>[TabNews] Sebastian McKenzie publicou um Pull Request propondo otimizar o próprio React, em vez de criar uma versão paralela da biblioteca. Segundo ele, o código passa nos testes oficiais do React...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 11:30:45 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
