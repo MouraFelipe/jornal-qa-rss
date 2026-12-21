@@ -3,142 +3,150 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 21 Dec 2026 00:41:31 -0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 06:29:05 -0000</lastBuildDate>
 <item>
-<title>Your coding agent says 'done'. Which of the four verdicts do you actually have?</title>
-<link>https://dev.to/monogridlab/your-coding-agent-says-done-which-of-the-four-verdicts-do-you-actually-have-28da</link>
-<guid isPermaLink="true">https://dev.to/monogridlab/your-coding-agent-says-done-which-of-the-four-verdicts-do-you-actually-have-28da</guid>
-<description>[DEV Community: testing] When your coding agent ends a turn with "All tests pass. The task is complete," that sentence is a claim the model produced. It costs nothing to be wrong, and being wrong stays invisible until review or production. The usual fix is a Stop hook that runs your tests and remembers the result. That gets you a long way, but it has a hole that shows up the moment your agent does one more edit after the ...</description>
+<title>WSJF Prioritization – A Practical Tiebreaker for Overcrowded Backlogs</title>
+<link>https://dev.to/keyur_shah_f3f68b0d63db96/wsjf-prioritization-a-practical-tiebreaker-for-overcrowded-backlogs-1o7g</link>
+<guid isPermaLink="true">https://dev.to/keyur_shah_f3f68b0d63db96/wsjf-prioritization-a-practical-tiebreaker-for-overcrowded-backlogs-1o7g</guid>
+<description>[DEV Community: testing] When every item feels like “priority 1,” a disciplined scoring system can cut through the noise. Weighted Shortest Job First (WSJF) is a lean‑agile technique that quantifies both value and effort, helping product owners and portfolio managers rank initiatives objectively. The Formula WSJF = Cost of Delay ÷ Job Size . A higher score means the work should be done sooner. The denominator (Job Size) e...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 00:41:31 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 06:29:05 -0000</pubDate>
 </item>
 <item>
-<title>Before I Call a Website Finished, I Try to Break It</title>
-<link>https://dev.to/aujisse/before-i-call-a-website-finished-i-try-to-break-it-2meb</link>
-<guid isPermaLink="true">https://dev.to/aujisse/before-i-call-a-website-finished-i-try-to-break-it-2meb</guid>
-<description>[DEV Community: testing] I'm Mohammed, and I build websites at Aujisse for businesses that need more than a pretty homepage. They need the phone to ring, the form to land in the right inbox, and a visitor on a mid-range phone to find the next step without thinking too hard. So before I tell anyone a site is finished, I stop looking at it like its builder. I use it like an impatient stranger, and I try to break the parts t...</description>
+<title>How two Python tests can pass even when my package scanner skips the diff</title>
+<link>https://dev.to/maxhagl/how-two-python-tests-can-pass-even-when-my-package-scanner-skips-the-diff-2nei</link>
+<guid isPermaLink="true">https://dev.to/maxhagl/how-two-python-tests-can-pass-even-when-my-package-scanner-skips-the-diff-2nei</guid>
+<description>[DEV Community: testing] I could replace the body of run_diff_scan() with one line and two of my tests would still pass. return [ ] One of those tests is supposed to check what happens when a package goes from version 1.0.0 to 1.0.1. That’s the one I’d expect to complain. I built install-gate to help me review PyPI and npm packages before installing them. Its optional diff check compares two releases and looks for pattern...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 00:39:44 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 06:16:29 -0000</pubDate>
 </item>
 <item>
-<title>Track customer-visible verification before closing a support ticket</title>
-<link>https://dev.to/officialmailkr/track-customer-visible-verification-before-closing-a-support-ticket-5912</link>
-<guid isPermaLink="true">https://dev.to/officialmailkr/track-customer-visible-verification-before-closing-a-support-ticket-5912</guid>
-<description>[DEV Community: testing] An update to a database row and an update visible to a customer can happen at different times. Imagine a support ticket for a changed project description. A worker updates the record, but the UI still displays a cached value. A completion email sent at that point gives the customer a result they cannot confirm. Model the acknowledgement separately Use distinct states for the internal action and ev...</description>
+<title>Would you split this C# method? Try changing one number first.</title>
+<link>https://dev.to/codewithoutdogma/would-you-split-this-c-method-try-changing-one-number-first-59mb</link>
+<guid isPermaLink="true">https://dev.to/codewithoutdogma/would-you-split-this-c-method-try-changing-one-number-first-59mb</guid>
+<description>[DEV Community: testing] A premium order totals 90. Yesterday, the minimum for a discount was 100. Today, the business lowers it to 80. The discount rate stays the same. Open the calculation and point to the exact decision that changes. Can you tell the threshold apart from the formula that computes the discount? Try this once with the rules inline and once with a named method that decides eligibility. Read the code as a ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 00:18:33 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 06:10:28 -0000</pubDate>
 </item>
 <item>
-<title>I Reviewed My Own Deletion Guardrails. `True` Was a Valid Retention Period.</title>
-<link>https://dev.to/topunix/i-reviewed-my-own-deletion-guardrails-true-was-a-valid-retention-period-4fh2</link>
-<guid isPermaLink="true">https://dev.to/topunix/i-reviewed-my-own-deletion-guardrails-true-was-a-valid-retention-period-4fh2</guid>
-<description>[DEV Community: testing] I maintain django-db-purge , a Django package that deletes old rows on a schedule and also lets an AI agent delete rows through an MCP server. Its pitch is that the guardrails are the product. In my last post I attacked the agent-facing side with 44 adversarial cases. Near the end I listed what the harness does not cover, including this line: "Configuration is not attacked. The operator who writes...</description>
+<title>My Coding Agent Passed Every Test. The Code Was Wrong.</title>
+<link>https://dev.to/dseidewitz/my-coding-agent-passed-every-test-the-code-was-wrong-25kd</link>
+<guid isPermaLink="true">https://dev.to/dseidewitz/my-coding-agent-passed-every-test-the-code-was-wrong-25kd</guid>
+<description>[DEV Community: testing] Tests only check examples. Agents that iterate against them will sometimes learn the examples. Here’s how I catch it. def find_max ( numbers ) : if numbers == [ 1 , 5 , 3 ] : return 5 . . . Nobody writes this on purpose. But coding agents produce versions of it surprisingly often, and in my projects all the tests are green when they do. (Disclosure: this article was drafted with AI assistance, bas...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 00:02:37 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 06:09:39 -0000</pubDate>
 </item>
 <item>
-<title>Rattle and the Gap Between Correct Code and Correct Systems</title>
-<link>https://dev.to/sublang/rattle-and-the-gap-between-correct-code-and-correct-systems-2878</link>
-<guid isPermaLink="true">https://dev.to/sublang/rattle-and-the-gap-between-correct-code-and-correct-systems-2878</guid>
-<description>[DEV Community: testing] Are you still confident pressing the release button today? Review cannot keep up with agents, and tests written by AI have blind spots. Managing the risks of AI-generated software is becoming one of the industry’s biggest challenges. Anthropic recently released Rattle , a new programming language with formal verification as a first-class citizen. Each function can carry proofs of its contracts, wh...</description>
+<title>A Traceability Matrix Is Not Audit-Ready Just Because It Exists</title>
+<link>https://dev.to/rajiviyer112/a-traceability-matrix-is-not-audit-ready-just-because-it-exists-45op</link>
+<guid isPermaLink="true">https://dev.to/rajiviyer112/a-traceability-matrix-is-not-audit-ready-just-because-it-exists-45op</guid>
+<description>[DEV Community: testing] A traceability matrix is often presented as the backbone of a design history file. In practice, a polished matrix can be one of the least convincing artefacts in an audit room. In my contract-manufacturing work, I review design and development records for medical devices. I do not begin by counting rows in the matrix. I begin with one requirement and ask the team to show me: the design output that...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:33:05 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 06:00:26 -0000</pubDate>
 </item>
 <item>
-<title>Same model, three harness types: the bill moves</title>
-<link>https://dev.to/sunnydachs/same-model-three-harness-types-the-bill-moves-1akc</link>
-<guid isPermaLink="true">https://dev.to/sunnydachs/same-model-three-harness-types-the-bill-moves-1akc</guid>
-<description>[DEV Community: testing] The code and raw outputs are public: sunnydachs / harness-type-showdown Three public agent harnesses of different types, one recorded wire: the success rate doesn't move — the bill does harness-type-showdown Three public agent harnesses of different types, one recorded wire: do the load-bearing seams move? An agent is a model plus a harness. harness-showdown measured the seams inside one hand-writ...</description>
+<title>HTTP 200 Isn’t an MCP Result: A 300-Host Discovery Study</title>
+<link>https://dev.to/ojus/http-200-isnt-an-mcp-result-a-300-host-discovery-study-2lnh</link>
+<guid isPermaLink="true">https://dev.to/ojus/http-200-isnt-an-mcp-result-a-300-host-discovery-study-2lnh</guid>
+<description>[DEV Community: testing] Ojus Save · December 20, 2026 One MCP endpoint returned HTTP 200 to a server/discover request with this body: { "jsonrpc" : "2.0" , "id" : 1 , "error" : { "code" : -32601 , "message" : "Method not found: server/discover" } } The HTTP request completed. The MCP method was rejected. A scanner that records only the status code loses that distinction. In this study, 134 endpoints returned HTTP 200 to ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:28:19 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:56:15 -0000</pubDate>
 </item>
 <item>
-<title>AI Security Testing 103: Unsafe Outputs, Bias, Hallucinations, and Toxic Content</title>
-<link>https://dev.to/vanessa_sastre/ai-security-testing-103-unsafe-outputs-bias-hallucinations-and-toxic-content-4h1c</link>
-<guid isPermaLink="true">https://dev.to/vanessa_sastre/ai-security-testing-103-unsafe-outputs-bias-hallucinations-and-toxic-content-4h1c</guid>
-<description>[DEV Community: testing] This is the third post in a series on AI application security testing, following the structure of the OWASP AI Testing Guide 's AI Application Testing category (AITG-APP). The previous post covered information disclosure: whether an AI application exposes information that should remain protected. This post focuses on a different question: whether the content an application generates is itself safe...</description>
+<title>Fifty seats were open. Eighty-three people got a confirmation.</title>
+<link>https://dev.to/hackboxvicky/fifty-seats-were-open-eighty-three-people-got-a-confirmation-3pm1</link>
+<guid isPermaLink="true">https://dev.to/hackboxvicky/fifty-seats-were-open-eighty-three-people-got-a-confirmation-3pm1</guid>
+<description>[DEV Community: testing] A training team opened 50 seats for a live course and sent one registration link to its mailing list. 312 people clicked through in the first minute. 83 got a confirmation email. The room holds 50. The signup page had a live counter. During the spike it never reached zero. Every request read the remaining count from a read replica, found a seat free, and then wrote an enrollment to the primary dat...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:26:44 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:39:44 -0000</pubDate>
 </item>
 <item>
-<title>I tested my AI tutor with fake students and an AI judge. Here's what broke.</title>
-<link>https://dev.to/armin_amrollahian_bee5b38/i-tested-my-ai-tutor-with-fake-students-and-an-ai-judge-heres-what-broke-26ec</link>
-<guid isPermaLink="true">https://dev.to/armin_amrollahian_bee5b38/i-tested-my-ai-tutor-with-fake-students-and-an-ai-judge-heres-what-broke-26ec</guid>
-<description>[DEV Community: testing] How I built behavioural tests for a Claude Code teaching skill, with simulated learners, sandboxed state and an independent LLM judge, and what they caught (and missed). I built learnloop , an open-source tutor for Claude Code. It checks your level before teaching, sets a target depth for every subtopic, refuses to move on until you pass a "gate", and brings material back with spaced repetition. I...</description>
+<title>One Face, Two Actors and a 35-Frame Continuity Test in Three.js</title>
+<link>https://dev.to/pipia_critton/one-face-two-actors-and-a-35-frame-continuity-test-in-threejs-4go4</link>
+<guid isPermaLink="true">https://dev.to/pipia_critton/one-face-two-actors-and-a-35-frame-continuity-test-in-threejs-4go4</guid>
+<description>[DEV Community: testing] At frame 1,539, Ben is looking at himself across a server aisle. The Ben nearest the camera has 0% battery left and both hands up. The other Ben has 100% and waves at him. It's a good place to break a character system. Use one mutable object for Ben and the second pose overwrites the first. Build two unrelated characters and the audience has to guess whether the resemblance is intentional. I wante...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:25:54 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:36:56 -0000</pubDate>
 </item>
 <item>
-<title>A Privacy Budget for Email Test Fixtures</title>
-<link>https://dev.to/bitheirstake/a-privacy-budget-for-email-test-fixtures-543d</link>
-<guid isPermaLink="true">https://dev.to/bitheirstake/a-privacy-budget-for-email-test-fixtures-543d</guid>
-<description>[DEV Community: testing] A Privacy Budget for Email Test Fixtures Email-based browser tests need realistic messages, but realism can quietly turn into data sprawl. A test creates a burner email address , receives a verification link, stores a screenshot, and leaves a mailbox or message body behind in a CI system. The test passed, yet the sensitive parts of the flow may now live in three more places than the team intended....</description>
+<title>Devlog week 3: merging two accounts, comparing 3D frames, and a quiz that has to fit in 100 characters</title>
+<link>https://dev.to/nikodim_apps/devlog-week-3-merging-two-accounts-comparing-3d-frames-and-a-quiz-that-has-to-fit-in-100-24l8</link>
+<guid isPermaLink="true">https://dev.to/nikodim_apps/devlog-week-3-merging-two-accounts-comparing-3d-frames-and-a-quiz-that-has-to-fit-in-100-24l8</guid>
+<description>[DEV Community: testing] Three pieces of work from the devlog of Way of the Agent, a game-like course about how AI agents work. 1. One person, two accounts A learner signs up with email, gets halfway through the course, and a month later signs in with Google. That used to create a second, empty account, while the progress and the subscription stayed on the first one. The easy case is standard: Firebase can attach a second...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:23:26 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:34:56 -0000</pubDate>
 </item>
 <item>
-<title>The check that never ran still looked green</title>
-<link>https://dev.to/juniorsir/the-check-that-never-ran-still-looked-green-1hko</link>
-<guid isPermaLink="true">https://dev.to/juniorsir/the-check-that-never-ran-still-looked-green-1hko</guid>
-<description>[DEV Community: testing] I was scrolling here this morning and saw a post about a guard hook that quietly did not run hundreds of times. That one stayed in my head, because I have definitely trusted a green tick without asking whether the thing behind it even started. As a student I still make this mistake in small projects. I add a check, it passes, I feel safe and move on. Weeks later I find out the file was never picke...</description>
+<title>The benchmark said 17 notes were missing. The engine showed 14.</title>
+<link>https://dev.to/ongyeollab/the-benchmark-said-17-notes-were-missing-the-engine-showed-14-2d0h</link>
+<guid isPermaLink="true">https://dev.to/ongyeollab/the-benchmark-said-17-notes-were-missing-the-engine-showed-14-2d0h</guid>
+<description>[DEV Community: testing] Disclosure: I build the tool on this domain (PetLabel, a free Korean pet-food label checker) and this article was prepared with AI assistance (Fully Autonomous) by Ongyeol Lab (operator: Haewarim, business registration 543-79-00352). All numbers were re-run on 2026-12-21 KST from the repository's own fixtures and test suite. Our benchmark report said 17 of the top 40 unknown ingredient names had n...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:20:54 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:34:13 -0000</pubDate>
+</item>
+<item>
+<title>Testing a canvas palette knife on mobile: why a drag stopped at 22%</title>
+<link>https://dev.to/porepopclinic/testing-a-canvas-palette-knife-on-mobile-why-a-drag-stopped-at-22-1kpe</link>
+<guid isPermaLink="true">https://dev.to/porepopclinic/testing-a-canvas-palette-knife-on-mobile-why-a-drag-stopped-at-22-1kpe</guid>
+<description>[DEV Community: testing] On a 390 CSS-pixel viewport, a finger went through the middle of a patch of purple paint. The mixing meter stopped at 22%. The gesture looked right. The tip of the palette knife was missing most of the paint. This came up while testing Color Matching Game , our browser game. The user holds a virtual handle. The part that needs to touch the paint is offset from the finger so that the player can see...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 21 Dec 2026 05:33:31 -0000</pubDate>
+</item>
+<item>
+<title>Your eval said 95% and passed. The exact count says it failed</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/your-eval-said-95-and-passed-the-exact-count-says-it-failed-4m5n</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/your-eval-said-95-and-passed-the-exact-count-says-it-failed-4m5n</guid>
+<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads only the public tree at its tip fad6f7c (2026-12-21) and the commits that added the bar verdict. Row 3.7 of the acceptance table is the...</description>
+<category>DEV Community: testing</category>
+<pubDate>Mon, 21 Dec 2026 05:33:18 -0000</pubDate>
+</item>
+<item>
+<title>EY study: 58% employees say checking the output of AI agents takes more effort</title>
+<link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
+<guid isPermaLink="true">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 187 # Comments: 84</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 21 Dec 2026 01:58:31 -0000</pubDate>
+</item>
+<item>
+<title>Uma nova linguagem de programação - BASIC NEXT</title>
+<link>https://www.tabnews.com.br/Cquint/uma-nova-linguagem-de-programacao-basic-next</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Cquint/uma-nova-linguagem-de-programacao-basic-next</guid>
+<description>[TabNews] Tá, para que eu preciso de uma nova linguagem de programação? A vantagem do BASIC NEXT é a curva de aprendizado curta, tudo faz sentido e é facilmente lembrado. Conheça, teste e contribua...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 01:28:11 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Atualização do SaaS que construí com IA: primeira usuária foi minha avó, um QA se ofereceu pra testar e aprendi dois alertas técnicos</title>
+<link>https://www.tabnews.com.br/FreelaGest/pitch-atualizacao-do-saas-que-construi-com-ia-primeira-usuaria-foi-minha-avo-um-qa-se-ofereceu-pra-testar-e-aprendi-dois-alertas-tecnicos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/FreelaGest/pitch-atualizacao-do-saas-que-construi-com-ia-primeira-usuaria-foi-minha-avo-um-qa-se-ofereceu-pra-testar-e-aprendi-dois-alertas-tecnicos</guid>
+<description>[TabNews] Fala, pessoal! Atualização rápida do FreelaGest, o SaaS que construí codando com IA porque eu esquecia de cobrar meus clientes (postei aqui procurando os primeiros 15 testadores). O que a...</description>
+<category>TabNews</category>
+<pubDate>Mon, 21 Dec 2026 00:57:13 -0000</pubDate>
+</item>
+<item>
+<title>Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)</title>
+<link>https://news.ycombinator.com/item?id=50983558</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50983558</guid>
+<description>[Hacker News: Front Page] Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, ...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 21 Dec 2026 00:30:04 -0000</pubDate>
 </item>
 <item>
 <title>Hacks went exponential in 2026 – CVEs hit a 32x pace</title>
 <link>https://www.petervijeh.com/projects/hacks-and-outages</link>
 <guid isPermaLink="true">https://www.petervijeh.com/projects/hacks-and-outages</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 46 # Comments: 41</description>
+<description>[Hacker News: Front Page] Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 166 # Comments: 92</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sun, 20 Dec 2026 23:18:37 -0000</pubDate>
-</item>
-<item>
-<title>A check that only ran in tests: finest-tunes makes its prompt-head check real, fixes the tokenizer and script bugs it hid</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-check-that-only-ran-in-tests-finest-tunes-makes-its-prompt-head-check-real-fixes-the-tokenizer-3n21</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-check-that-only-ran-in-tests-finest-tunes-makes-its-prompt-head-check-real-fixes-the-tokenizer-3n21</guid>
-<description>[DEV Community: testing] finest-tunes is a CC0 recipe for fine-tuning a small language model on one person's own Telegram history and serving it as a bot. This piece reads the public repository at its tip 738b0f9 (2026-12-20). Row 3.7 of the acceptance table is the scripted-chat scorer: twelve short synthetic chats and one fifty-turn chat are played through the bot's own memory window, and every reply is checked for being...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:09:21 -0000</pubDate>
-</item>
-<item>
-<title>A weekly job broke four tests: three were brittle and one found a bug</title>
-<link>https://dev.to/jtorchia/a-weekly-job-broke-four-tests-three-were-brittle-and-one-found-a-bug-5669</link>
-<guid isPermaLink="true">https://dev.to/jtorchia/a-weekly-job-broke-four-tests-three-were-brittle-and-one-found-a-bug-5669</guid>
-<description>[DEV Community: testing] The weekly job that refreshes the marketplace snapshot for gmmhub.net , a repo of mine, went red three times in a month. Every time, tests failed against hardcoded values set by a third party. On the last run, four tests failed, and one of them wasn't noise: it flagged a public landing page that was about to show an old version. The repo isn't public, so the diffs from the two PRs that fixed it ar...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sun, 20 Dec 2026 23:00:27 -0000</pubDate>
 </item>
 <item>
 <title>A 17 year old macOS bug</title>
 <link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
 <guid isPermaLink="true">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 131 # Comments: 18</description>
+<description>[Hacker News: Front Page] Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 193 # Comments: 22</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sun, 20 Dec 2026 18:11:16 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Não sou programador, construí um SaaS com IA porque eu esquecia de cobrar meus clientes — procuro 15 freelancers pra testar grátis</title>
-<link>https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/FreelaGest/nao-sou-programador-construi-um-saas-com-ia-porque-eu-esquecia-de-cobrar-meus-clientes-procuro-15-freelancers-pra-testar-gratis</guid>
-<description>[TabNews] Fala, pessoal! não sou programador, e cansei de um problema besta: entregar o job, esquecer de cobrar e, 30 dias depois, mandar um “oi, tudo bem?” pra um cliente que já sumiu. Então const...</description>
-<category>TabNews</category>
-<pubDate>Sun, 20 Dec 2026 14:53:51 -0000</pubDate>
-</item>
-<item>
-<title>Compiler Explorer foi invadido com exploit de kernel — e o atacante provavelmente usava IA</title>
-<link>https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia</guid>
-<description>[TabNews] O Compiler Explorer, aquela ferramenta que muita gente usa para ver o assembly que o compilador gera, passou o fim de semana sendo invadido. O criador, Matt Godbolt, publicou o postmortem...</description>
-<category>TabNews</category>
-<pubDate>Sun, 20 Dec 2026 14:30:16 -0000</pubDate>
-</item>
-<item>
-<title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-<link>https://news.ycombinator.com/item?id=50968353</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
-<description>[Hacker News: Front Page] I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 19 Dec 2026 18:29:30 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>
