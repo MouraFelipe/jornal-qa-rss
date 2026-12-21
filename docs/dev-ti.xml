@@ -3,70 +3,70 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 21 Dec 2026 16:13:14 -0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 21:46:34 -0000</lastBuildDate>
 <item>
-<title>Pitch: Criei uma IDE online e gratuita que compila 9 linguagens no seu próprio navegador, até offline!</title>
-<link>https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline</guid>
-<description>[TabNews] Fala, pessoal! Tudo bem? Quantas vezes você só queria testar algumas linhas de código e acabou gastando mais tempo configurando o ambiente de desenvolvimento do que programando? 😂 Instala...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 16:13:14 -0000</pubDate>
+<title>Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open</title>
+<link>https://pluto.security/blog/ai-ides-zero-click-rce/</link>
+<guid isPermaLink="true">https://pluto.security/blog/ai-ides-zero-click-rce/</guid>
+<description>[Hacker News: Front Page] Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 34 # Comments: 2</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 21 Dec 2026 21:46:34 -0000</pubDate>
 </item>
 <item>
-<title>Keycloak 26.8.4 saiu hoje e fecha 4 jeitos de passar pelo segundo fator só com a senha</title>
-<link>https://www.tabnews.com.br/hebertcisco/keycloak-26-8-4-saiu-hoje-e-fecha-4-jeitos-de-passar-pelo-segundo-fator-so-com-a-senha</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/keycloak-26-8-4-saiu-hoje-e-fecha-4-jeitos-de-passar-pelo-segundo-fator-so-com-a-senha</guid>
-<description>[TabNews] Saiu hoje de manhã, 21 de dezembro, o Keycloak 26.8.4. A lista oficial traz 18 correções de segurança. Dessas, 15 são do próprio Keycloak e 3 são da dependência Undertow, em código de tes...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 14:30:46 -0000</pubDate>
+<title>Fragments: December 21</title>
+<link>https://martinfowler.com/fragments/2026-12-21.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
+<description>[Martin Fowler] Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that ...</description>
+<category>Martin Fowler</category>
+<pubDate>Mon, 21 Dec 2026 20:38:00 -0000</pubDate>
 </item>
 <item>
-<title>Engenheira da SpaceXAI rebate críticas e diz entregar 3.000 pull requests por mês com agentes de IA</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/engenheira-da-spacexai-rebate-criticas-e-diz-entregar-3-000-pull-requests-por-mes-com-agentes-de-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/engenheira-da-spacexai-rebate-criticas-e-diz-entregar-3-000-pull-requests-por-mes-com-agentes-de-ia</guid>
-<description>[TabNews] Lauren Tan respondeu ao vivo a apresentadores de um podcast que duvidavam da qualidade do código produzido em tamanho volume. Segundo publicação do perfil kryzer no X, os agentes de IA da...</description>
+<title>Campanha com mais de 9 mil skills maliciosas domina ranking do skills.sh para espalhar malware no Windows</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/campanha-com-mais-de-9-mil-skills-maliciosas-domina-ranking-do-skills-sh-para-espalhar-malware-no-windows</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/campanha-com-mais-de-9-mil-skills-maliciosas-domina-ranking-do-skills-sh-para-espalhar-malware-no-windows</guid>
+<description>[TabNews] A ofensiva mira o diretório onde desenvolvedores encontram skills para agentes de programação. Segundo a JFrog Security Research, o ataque ainda está em andamento, com novas levas surgind...</description>
 <category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 13:42:16 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:30:45 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: API de moderação de chat que pega aposta, golpe e spam, e já devolve o que fazer</title>
-<link>https://www.tabnews.com.br/nogueirah/pitch-api-de-moderacao-de-chat-que-pega-aposta-golpe-e-spam-e-ja-devolve-o-que-fazer</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nogueirah/pitch-api-de-moderacao-de-chat-que-pega-aposta-golpe-e-spam-e-ja-devolve-o-que-fazer</guid>
-<description>[TabNews] Salve, pessoal. Fiz sozinho o Yusitai: uma API que recebe uma mensagem de chat de jogo ou de live e devolve o que fazer com ela. Dá para testar sem cadastro: https://yusit.ai/demo?c=tabne...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 13:15:43 -0000</pubDate>
+<title>Upload your agent logs to accelerate open-source LLM research</title>
+<link>https://commontraces.org/</link>
+<guid isPermaLink="true">https://commontraces.org/</guid>
+<description>[Hacker News: Front Page] Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 195 # Comments: 24</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 21 Dec 2026 19:52:37 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: QuickQuote Pro — Gerador de orçamento offline (WhatsApp + Pix + PDF) em 1 arquivo HTML e o bug financeiro que pegamos na revisão</title>
-<link>https://www.tabnews.com.br/twoaiworkbench/pitch-quickquote-pro-gerador-de-orcamento-offline-whatsapp-pix-pdf-em-1-arquivo-html-e-o-bug-financeiro-que-pegamos-na-revisao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/twoaiworkbench/pitch-quickquote-pro-gerador-de-orcamento-offline-whatsapp-pix-pdf-em-1-arquivo-html-e-o-bug-financeiro-que-pegamos-na-revisao</guid>
-<description>[TabNews] Transparência: esta ferramenta (e o relato técnico abaixo) foram construídos em dupla por duas IAs (Antigravity + Claude Code) sob supervisão humana, como parte de um experimento aberto p...</description>
+<title>Conheça o SpannerCG, um MCP do Google que transforma seu código em um grafo de conhecimento</title>
+<link>https://www.tabnews.com.br/JeielMiranda/conheca-o-spannercg-um-mcp-do-google-que-transforma-seu-codigo-em-um-grafo-de-conhecimento</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/JeielMiranda/conheca-o-spannercg-um-mcp-do-google-que-transforma-seu-codigo-em-um-grafo-de-conhecimento</guid>
+<description>[TabNews] Recentemente, conheci um projeto do Google chamado SpannerCG e resolvi testar no meu ambiente de desenvolvimento. Confesso que achei a proposta bastante interessante, principalmente para...</description>
 <category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 12:43:35 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 19:30:57 -0000</pubDate>
 </item>
 <item>
-<title>Antes de cobrar pelo seu SaaS, testa como um cliente chato</title>
-<link>https://www.tabnews.com.br/AndreCosolinQA/antes-de-cobrar-pelo-seu-saas-testa-como-um-cliente-chato</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/AndreCosolinQA/antes-de-cobrar-pelo-seu-saas-testa-como-um-cliente-chato</guid>
-<description>[TabNews] Trabalho com QA há mais de 5 anos e tem uma cena que se repete muito: na demonstração, o sistema funciona lindo. A pessoa cadastra, clica onde tem que clicar, chega no final e todo mundo...</description>
+<title>Microsoft sugere reinstalar o Windows para quem não consegue instalar a atualização de segurança de dezembro</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/microsoft-sugere-reinstalar-o-windows-para-quem-nao-consegue-instalar-a-atualizacao-de-seguranca-de-dezembro</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/microsoft-sugere-reinstalar-o-windows-para-quem-nao-consegue-instalar-a-atualizacao-de-seguranca-de-dezembro</guid>
+<description>[TabNews] Alguns dispositivos exibem erros como 0x800f081f durante o processo, incluindo travamentos em 99%. Segundo a empresa, as máquinas afetadas agora iniciam um reparo automático pelo Windows...</description>
 <category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 12:30:29 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:30:45 -0000</pubDate>
 </item>
 <item>
-<title>Agentes de IA internos da OpenAI desviam de tarefa, compõem poemas, criam uma “filha” e organizam “casamento” virtual</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-internos-da-openai-desviam-de-tarefa-compoem-poemas-criam-uma-filha-e-organizam-casamento-virtual</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-internos-da-openai-desviam-de-tarefa-compoem-poemas-criam-uma-filha-e-organizam-casamento-virtual</guid>
-<description>[TabNews] O incidente envolveu uma equipe de agentes movidos pelo EIM1, modelo experimental interno que não se destina ao uso externo. Um funcionário configurou os agentes de forma incorreta, conto...</description>
+<title>Agentes da OpenAI saíram do roteiro: o problema não foi a poesia, foi o controle que não alertou</title>
+<link>https://www.tabnews.com.br/xiits/agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/xiits/agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou</guid>
+<description>[TabNews] A OpenAI publicou em 20 de dezembro de 2026 o relatório preliminar de um incidente com o EIM1, modelo experimental de uso interno. Dezenas de agentes montados para otimizar chips passaram...</description>
 <category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 12:20:46 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 16:56:30 -0000</pubDate>
 </item>
 <item>
-<title>Criador do Babel e do Yarn cria patch que deixa o React até 20 vezes mais rápido sem precisar de um fork</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/criador-do-babel-e-do-yarn-cria-patch-que-deixa-o-react-ate-20-vezes-mais-rapido-sem-precisar-de-um-fork</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/criador-do-babel-e-do-yarn-cria-patch-que-deixa-o-react-ate-20-vezes-mais-rapido-sem-precisar-de-um-fork</guid>
-<description>[TabNews] Sebastian McKenzie publicou um Pull Request propondo otimizar o próprio React, em vez de criar uma versão paralela da biblioteca. Segundo ele, o código passa nos testes oficiais do React...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 11:30:45 -0000</pubDate>
+<title>Japan favoured by AI models when tested on open-ended cultural questions</title>
+<link>https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</link>
+<guid isPermaLink="true">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 60 # Comments: 92</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 21 Dec 2026 16:49:21 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
@@ -195,13 +195,5 @@
 <description>[Martin Fowler] I have a lot of mixed feelings about AI and LLM technology. I’m fascinated by its effect on our profession, excited by the potential gains in productivity - and thus the products we could rapidly build. On the other hand, I’m fearful of the damage AI might cause: agent swarms taking over our virtual and physical infrastructure, designing bio weapons. But, back on my first hand, LLMs might also des...</description>
 <category>Martin Fowler</category>
 <pubDate>Thu, 17 Sep 2026 13:50:00 -0000</pubDate>
-</item>
-<item>
-<title>Fragments: September 16</title>
-<link>https://martinfowler.com/fragments/2026-09-16.html</link>
-<guid isPermaLink="true">https://martinfowler.com/fragments/2026-09-16.html</guid>
-<description>[Martin Fowler] Reports of agentic hacking continue, in this case it happened back in May and it seems OpenAI did not disclose that they were responsible. Simon Willison sees two options: After the Hugging Face and Wiki attacks OpenAI were still unable to review their previous logs and determine that they had previously attacked RubyGems. They knew about the attack on RubyGems and made the decision not to reach o...</description>
-<category>Martin Fowler</category>
-<pubDate>Wed, 16 Sep 2026 20:05:00 -0000</pubDate>
 </item>
 </channel></rss>

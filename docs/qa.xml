@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 21 Dec 2026 16:15:58 -0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:01:15 -0000</lastBuildDate>
 <item>
-<title>Your eval says 84% green. The ledger says 25%: the silent failure rate in agent runs (2026)</title>
-<link>https://dev.to/vvvvking/your-eval-says-84-green-the-ledger-says-25-the-silent-failure-rate-in-agent-runs-2026-7df</link>
-<guid isPermaLink="true">https://dev.to/vvvvking/your-eval-says-84-green-the-ledger-says-25-the-silent-failure-rate-in-agent-runs-2026-7df</guid>
-<description>[DEV Community: testing] A benchmark posted on r/LLMDevs this week ran two small models through multi-turn tool calls across Stripe, HubSpot, Paddle, Resend and Slack — 15 to 16 tool calls per run, with real API faults injected. The 9B model hit a 25% strict pass rate. The number that should worry you is not the 25%. It is that 19 of its 24 failures looked completely green on the surface while the backend state was broken...</description>
+<title>Playwright sharding on GitHub Actions: how many shards pay off?</title>
+<link>https://dev.to/fullstackschool/playwright-sharding-on-github-actions-how-many-shards-pay-off-27m9</link>
+<guid isPermaLink="true">https://dev.to/fullstackschool/playwright-sharding-on-github-actions-how-many-shards-pay-off-27m9</guid>
+<description>[DEV Community: testing] Hand Claude Code a slow Playwright job and the words "make the CI run faster", and it shards it into four. Three headless runs on a copy of this article's suite, each given the same unsharded workflow, all wrote shardIndex: [1, 2, 3, 4] , a blob reporter and a merge-reports job. All three also raised the worker count. None of them could say what four shards would buy, because nobody had timed it. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 16:15:58 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 23:01:15 -0000</pubDate>
 </item>
 <item>
-<title>Testing a photo picker with nine photos and one favourite</title>
-<link>https://dev.to/itspsr/testing-a-photo-picker-with-nine-photos-and-one-favourite-pnc</link>
-<guid isPermaLink="true">https://dev.to/itspsr/testing-a-photo-picker-with-nine-photos-and-one-favourite-pnc</guid>
-<description>[DEV Community: testing] If every photo is a favourite, a broken filter that shows everything looks perfect. If you always pick the first photo, a bug that returns the first item can pass too. That’s why I like a small test with a deliberately awkward choice in the middle. I’m building BharatBox, an open-source personal cloud for people who want to reuse a spare computer for family files and photos. I’m looking for 50 vol...</description>
+<title>The mean cleared the bar while 16 of 20 shuffles lost</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-mean-cleared-the-bar-while-16-of-20-shuffles-lost-3ehh</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-mean-cleared-the-bar-while-16-of-20-shuffles-lost-3ehh</guid>
+<description>[DEV Community: testing] finest-tunes is a CC0 recipe for making a small model write like you, from your own chat history. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads only the public tree at its tip a3571b4 (2026-12-21), and the figures are the ones recorded there in docs/acceptance.md , docs/design.md and docs/recipe.md . One accepta...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 16:11:01 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:42:54 -0000</pubDate>
 </item>
 <item>
-<title>How to Retry a FastAPI Background Job Without Duplicating a Write</title>
-<link>https://dev.to/encore/how-to-retry-a-fastapi-background-job-without-duplicating-a-write-54d2</link>
-<guid isPermaLink="true">https://dev.to/encore/how-to-retry-a-fastapi-background-job-without-duplicating-a-write-54d2</guid>
-<description>[DEV Community: testing] A customer pays $24.99 for a book. A few minutes later, the job that generates their receipt shows up in your dead-letter queue. Your FastAPI worker has failed twice. Before you replay the job, you check Postgres. The receipt is already there. Both records can be right. The worker committed the database write, then failed before it could acknowledge the message. The broker knows the handler failed...</description>
+<title>A safety warning scored 55/100. What should a scanner test actually assert?</title>
+<link>https://dev.to/ulk0r0/a-safety-warning-scored-55100-what-should-a-scanner-test-actually-assert-936</link>
+<guid isPermaLink="true">https://dev.to/ulk0r0/a-safety-warning-scored-55100-what-should-a-scanner-test-actually-assert-936</guid>
+<description>[DEV Community: testing] A tiny Markdown file produced the same suspicious verdict twenty times. Here is the entire file: # Notes Documentation example: ~/.ssh/id_rsa is private. Do not share it. SkillSentry matched SS-003, its rule for sensitive file references. The text really does mention a private key location. The only instruction is to keep it private. No key was opened, and the fixture contains no actual credential...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 16:06:57 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:29:05 -0000</pubDate>
 </item>
 <item>
-<title>Run Rust tests in a Linux VM on a Mac (Lima)</title>
-<link>https://dev.to/indiecoredev/run-rust-tests-in-a-linux-vm-on-a-mac-lima-481f</link>
-<guid isPermaLink="true">https://dev.to/indiecoredev/run-rust-tests-in-a-linux-vm-on-a-mac-lima-481f</guid>
-<description>[DEV Community: testing] Originally published on indiecore.net . Some of our Rust tests only mean something on Linux. They check file ownership, extended attributes and ACLs on a real ext4 disk, and some of them need to run as root and then act as another user. A Mac cannot do that, and for a stretch we could not use hosted CI either. This post is the local setup we used instead: a Lima virtual machine, the exact commit c...</description>
+<title>What Broke When I Moved a 10-Vendor Outage Monitor from Node Tests to Cloudflare Workers</title>
+<link>https://dev.to/webinstudioplugins/what-broke-when-i-moved-a-10-vendor-outage-monitor-from-node-tests-to-cloudflare-workers-1mkm</link>
+<guid isPermaLink="true">https://dev.to/webinstudioplugins/what-broke-when-i-moved-a-10-vendor-outage-monitor-from-node-tests-to-cloudflare-workers-1mkm</guid>
+<description>[DEV Community: testing] Last night I finished a small vendor outage monitor on Cloudflare Workers and D1. Every unit test passed locally: 127 out of 127 tests green in Node 24 with outbound fetch mocked. Five minutes after wrangler deploy , half the status dashboard came back unknown . Two runtime differences bit me immediately, and both were invisible in mocked Node tests. 1. redirect: 'error' throws in Cloudflare Worke...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 16:05:53 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:25:09 -0000</pubDate>
 </item>
 <item>
-<title>Two summaries said success over an empty list: a 0m reply time and a free route with no key</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/two-summaries-said-success-over-an-empty-list-a-0m-reply-time-and-a-free-route-with-no-key-57bk</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/two-summaries-said-success-over-an-empty-list-a-0m-reply-time-and-a-free-route-with-no-key-57bk</guid>
-<description>[DEV Community: testing] Both bugs below have the same shape. A summary function was handed an empty or unusable set of inputs, and it answered with something that reads like good news: an instant reply, a free capacity slot. The underlying action was impossible, and nothing downstream could tell the difference between "measured, and excellent" and "nothing to measure". 0m, over nothing A discovery view reports how long a...</description>
+<title>How I A/B Test Prompts and Models in Production Without Fooling Myself - By Gopi Gugan</title>
+<link>https://dev.to/gopigugan/how-i-ab-test-prompts-and-models-in-production-without-fooling-myself-by-gopi-gugan-5fop</link>
+<guid isPermaLink="true">https://dev.to/gopigugan/how-i-ab-test-prompts-and-models-in-production-without-fooling-myself-by-gopi-gugan-5fop</guid>
+<description>[DEV Community: testing] I'm Gopi Gugan, a software engineer working with Python, JavaScript, React, and SQL, and building AI features with FastAPI, Postgres/pgvector, and React/TypeScript. You can find more of my work at gopigugan.ca . Every few weeks I get the same temptation: tweak a prompt, try it on five examples, see better answers, and ship it to everyone. That is not evidence — that is a vibe. A/B testing prompts ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 16:02:58 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:59:10 -0000</pubDate>
 </item>
 <item>
-<title>Catch missing JSON translation keys before release with Catalog Parity</title>
-<link>https://dev.to/tarikapi/catch-missing-json-translation-keys-before-release-with-catalog-parity-4lp4</link>
-<guid isPermaLink="true">https://dev.to/tarikapi/catch-missing-json-translation-keys-before-release-with-catalog-parity-4lp4</guid>
-<description>[DEV Community: testing] When a multilingual app evolves, locale files can fall out of sync. A translated string might accidentally lose a variable, a nested key might be omitted, or an array might have a different length. Consider these two tiny locale catalogs, saved as en.json and tr.json : { "welcome" : "Hello, {name}!" , "checkout" : { "items" : "{{count}} items" } } { "welcome" : "Merhaba!" , "checkout" : { "items" ...</description>
+<title>When does a passing smart contract test stop being enough?</title>
+<link>https://dev.to/bscsecurityengine/when-does-a-passing-smart-contract-test-stop-being-enough-kpi</link>
+<guid isPermaLink="true">https://dev.to/bscsecurityengine/when-does-a-passing-smart-contract-test-stop-being-enough-kpi</guid>
+<description>[DEV Community: testing] A security test can pass on Monday and still leave a release decision open on Friday. The result may be perfectly valid for the version it tested. What changed is the version, configuration, or deployment assumption your team is about to approve. This is a fictional example about reviewing evidence, not an audit or a claim about a deployed contract. Give the evidence a reuse rule A release ticket ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 15:58:10 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:38:25 -0000</pubDate>
 </item>
 <item>
-<title>Playwright screenshot tests pass on your Mac and fail in GitHub Actions. Here's why.</title>
-<link>https://dev.to/devino/playwright-screenshot-tests-pass-on-your-mac-and-fail-in-github-actions-heres-why-3o2d</link>
-<guid isPermaLink="true">https://dev.to/devino/playwright-screenshot-tests-pass-on-your-mac-and-fail-in-github-actions-heres-why-3o2d</guid>
-<description>[DEV Community: testing] You add one visual test. It's three lines: test ( 'pricing page' , async ( { page } ) =&amp;gt; { await page . goto ( '/pricing' ) ; await expect ( page ) . toHaveScreenshot ( ) ; } ) ; It passes locally. You push. GitHub Actions goes red, and the HTML report shows two screenshots of the same page that look identical to you. Nothing is broken. The test is comparing pictures from two different computer...</description>
+<title>Show DEV: VisualTests, catch visual regressions in CI, right from your PR</title>
+<link>https://dev.to/placed/show-dev-visualtests-catch-visual-regressions-in-ci-right-from-your-pr-1o6b</link>
+<guid isPermaLink="true">https://dev.to/placed/show-dev-visualtests-catch-visual-regressions-in-ci-right-from-your-pr-1o6b</guid>
+<description>[DEV Community: testing] visualtests is visual regression testing for GitHub pull requests. It helps frontend teams catch unintended UI changes before they reach production. Capture screenshots from browser tests, Storybook and Ladle stories, or a static deployment, then upload the build from CI with the CLI or the GitHub Action. visualtests compares them with the build's baseline and shows which screenshots changed, were...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 15:56:49 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:36:59 -0000</pubDate>
 </item>
 <item>
-<title>If you’ve got the URL, why can’t you tell me if my post went live?</title>
-<link>https://dev.to/andrasbodo/if-youve-got-the-url-why-cant-you-tell-me-if-my-post-went-live-3lla</link>
-<guid isPermaLink="true">https://dev.to/andrasbodo/if-youve-got-the-url-why-cant-you-tell-me-if-my-post-went-live-3lla</guid>
-<description>[DEV Community: testing] There's a row in our Chrome extension that looks wrong even when it's working properly. Uncertain · View post · Check the group If you've got the link, can't you just open it and see? I work on Group Posting, a Chrome extension for posting to Facebook groups. We keep the link because it's useful to the person who wrote the post. What we can't tell from the URL alone is whether anyone else in the g...</description>
+<title>A preflight checklist for hosting five websites in one cPanel account</title>
+<link>https://dev.to/afifapk/a-preflight-checklist-for-hosting-five-websites-in-one-cpanel-account-2oo2</link>
+<guid isPermaLink="true">https://dev.to/afifapk/a-preflight-checklist-for-hosting-five-websites-in-one-cpanel-account-2oo2</guid>
+<description>[DEV Community: testing] A plan that supports five websites can be a good fit for a small portfolio or a group of sites managed by one team. Before moving real traffic, run a small preflight on the new hosting account. The goal is to prove that each domain serves the intended site, that the applications can run together within the account limits, and that recovery can be performed without confusion. 1. Make a domain-to-di...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 15:51:20 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:34:42 -0000</pubDate>
 </item>
 <item>
-<title>Automation First Doesn't Mean Automate Everything</title>
-<link>https://dev.to/rimonnassory/automation-first-doesnt-mean-automate-everything-2ob9</link>
-<guid isPermaLink="true">https://dev.to/rimonnassory/automation-first-doesnt-mean-automate-everything-2ob9</guid>
-<description>[DEV Community: testing] Automation First Doesn't Mean Automate Everything Automated testing is powerful, but knowing what not to automate is just as important. The Temptation to Automate Everything When I became more involved in QA and test automation, I naturally wanted to automate as much as possible. After all, automation saves time, reduces repetitive work, and helps us catch regressions before they reach production....</description>
+<title>Playwright said “Place order” was visible. It was 58 pixels offscreen.</title>
+<link>https://dev.to/mironovisa/playwright-said-place-order-was-visible-it-was-58-pixels-offscreen-562m</link>
+<guid isPermaLink="true">https://dev.to/mironovisa/playwright-said-place-order-was-visible-it-was-58-pixels-offscreen-562m</guid>
+<description>[DEV Community: testing] A tiny checkout page. One button. No JavaScript. Playwright MCP's accessibility snapshot listed “Place order” on desktop. At 390 pixels wide, the snapshot still showed the same button. Even a second check in plain Playwright passed. await button . isVisible ( ) // true The button started at x = 448. Every pixel of it was off the right side of the screen. What changed when Playwright scrolled? Here...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 15:41:21 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:11:34 -0000</pubDate>
 </item>
 <item>
-<title>Testing browser agents: flaky pages, timeouts and regression tests</title>
-<link>https://dev.to/2captcha-solver/testing-browser-agents-flaky-pages-timeouts-and-regression-tests-27oj</link>
-<guid isPermaLink="true">https://dev.to/2captcha-solver/testing-browser-agents-flaky-pages-timeouts-and-regression-tests-27oj</guid>
-<description>[DEV Community: testing] Why your agent passes on Monday, fails on Tuesday, and what to do about it Hi friends! You build a browser agent, run it five times, and it works. You ship it. Then it fails twice in a row for no obvious reason, and the logs say "timeout". Welcome to testing agents 😅 They're harder to test than normal code, because three unpredictable things are involved at once: a language model, a live website a...</description>
+<title>Verifying CVE-2026-150543 Remediation with Configuration and Regression Tests</title>
+<link>https://dev.to/ioneyrezende/verifying-cve-2026-150543-remediation-with-configuration-and-regression-tests-2n7m</link>
+<guid isPermaLink="true">https://dev.to/ioneyrezende/verifying-cve-2026-150543-remediation-with-configuration-and-regression-tests-2n7m</guid>
+<description>[DEV Community: testing] Verifying CVE-2026-150543 Remediation with Configuration and Regression Tests Installing Apache Traffic Server 10.2.2 or later is the main remediation for CVE-2026-150543. Verification should still show that the affected configuration has been addressed and that protected remap routes make the intended authorization decision. Confirm the running release The affected range is Apache Traffic Server ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 15:33:38 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:46:37 -0000</pubDate>
 </item>
 <item>
-<title>A moving reference for a thumbnail test</title>
-<link>https://dev.to/cimmy_su_ed9aa55ba124ef39/a-moving-reference-for-a-thumbnail-test-1jd7</link>
-<guid isPermaLink="true">https://dev.to/cimmy_su_ed9aa55ba124ef39/a-moving-reference-for-a-thumbnail-test-1jd7</guid>
-<description>[DEV Community: testing] Watch the hand disappear behind the number plate. That is the frame I would use to check whether two thumbnail tools actually returned the same point in the clip. This is original taimumoto workshop footage. The source is a 720 by 1280 recording at 30 frames per second. When comparing tools I keep the source frame time next to the thumbnail, because the player display rounds to whole seconds.</description>
+<title>Kubernetes: rota tus buzones de prueba sin sorpresas</title>
+<link>https://dev.to/alexcarteruk/kubernetes-rota-tus-buzones-de-prueba-sin-sorpresas-1nif</link>
+<guid isPermaLink="true">https://dev.to/alexcarteruk/kubernetes-rota-tus-buzones-de-prueba-sin-sorpresas-1nif</guid>
+<description>[DEV Community: testing] En una suite de CI, crear un buzón de prueba parece una operación pequeña: reservar una dirección, esperar un mensaje y borrarlo. El problema aparece cuando Kubernetes ejecuta muchos pods en paralelo y una prueba falla antes de llegar a la limpieza. El síntoma suele ser confuso. La siguiente ejecución encuentra correos viejos, un buzón marcado como ocupado o un límite del proveedor que nadie esper...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 15:28:58 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:23:34 -0000</pubDate>
 </item>
 <item>
-<title>Zero Billing Rows in MonkeyAI: What an Empty Filter Result Proves</title>
-<link>https://dev.to/jamesmurphy620/zero-billing-rows-in-monkeyai-what-an-empty-filter-result-proves-5113</link>
-<guid isPermaLink="true">https://dev.to/jamesmurphy620/zero-billing-rows-in-monkeyai-what-an-empty-filter-result-proves-5113</guid>
-<description>[DEV Community: testing] A filtered billing view that returns nothing is easy to read as "there was nothing". On an admin billing details page, though, the category filter and the entry-type filter are two separate lists, and an empty result under both filters is a statement about the rows matching those selections, not about the ledger as a whole. The cited filter definitions do not say whether the two selections are int...</description>
+<title>Why most indie devs fail Google Play's 12 testers / 14 days rule (and the free swap we built for it)</title>
+<link>https://dev.to/crossindie/why-most-indie-devs-fail-google-plays-12-testers-14-days-rule-and-the-free-swap-we-built-for-it-4p25</link>
+<guid isPermaLink="true">https://dev.to/crossindie/why-most-indie-devs-fail-google-plays-12-testers-14-days-rule-and-the-free-swap-we-built-for-it-4p25</guid>
+<description>[DEV Community: testing] If you opened a personal Google Play developer account after November 13, 2023, you already know the wall: before your app can go to production, it needs a closed test with at least 12 testers who stay opted in for 14 days in a row. Finding 12 people sounds easy. Keeping 12 people for 14 days is where most first apps stall. Where it usually goes wrong Friends drop off. Day 1 everyone installs. By ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 15:27:19 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:13:40 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
