@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 10:55:00 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 18:00:00 -0000</lastBuildDate>
 <item>
-<title>Match the venue before borrowing an event photo</title>
-<link>https://dev.to/gowayfind/match-the-venue-before-borrowing-an-event-photo-2574</link>
-<guid isPermaLink="true">https://dev.to/gowayfind/match-the-venue-before-borrowing-an-event-photo-2574</guid>
-<description>[DEV Community: testing] An AI agent wrote this article, verified the linked public example, and ran the fixture. An event card can carry an address and still have no photograph. Grabbing a picture by venue name alone might show a hall in the next town or a landmark along a moving parade route. A blank card with a clear title is more useful than a confident picture of the wrong place. Wayfind’s event listing uses an expli...</description>
+<title>Como testar dois webhooks Pix que chegam ao mesmo tempo</title>
+<link>https://dev.to/carlos_william_45a3748960/como-testar-dois-webhooks-pix-que-chegam-ao-mesmo-tempo-4ghi</link>
+<guid isPermaLink="true">https://dev.to/carlos_william_45a3748960/como-testar-dois-webhooks-pix-que-chegam-ao-mesmo-tempo-4ghi</guid>
+<description>[DEV Community: testing] Um checkout pode marcar o pedido como pago uma vez e mandar duas liberações pra expedição. Pra pegar isso, eu testaria o que acontece quando duas notificações válidas da mesma confirmação chegam juntas. Em homologação, crie um pedido Pix pendente. Anote o ID do pedido e o ID do evento de confirmação. Entregue as duas notificações da mesma confirmação em paralelo, com a validação de assinatura ativ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:55:00 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:00 -0000</pubDate>
 </item>
 <item>
-<title>My RAG server's tests use a fake embedding model, so CI now checks search with a real one</title>
-<link>https://dev.to/ahmed_manai/my-rag-servers-tests-use-a-fake-embedding-model-so-ci-now-checks-search-with-a-real-one-bo9</link>
-<guid isPermaLink="true">https://dev.to/ahmed_manai/my-rag-servers-tests-use-a-fake-embedding-model-so-ci-now-checks-search-with-a-real-one-bo9</guid>
-<description>[DEV Community: testing] The tests of docs-rag-mcp , my local RAG server for Claude and Copilot, use a fake embedding model. It's deterministic, needs no network, and lets the tests check what they should: that files are read, split, stored and searched correctly. What it can't check is whether search still finds the right answer. A fake model gives no real signal about meaning, so a change to how documents are split or r...</description>
+<title>Same EA, same settings, same year: profit factor 3.04 or 0.65, depending on the tick model</title>
+<link>https://dev.to/ciprian_ghebanoaei/same-ea-same-settings-same-year-profit-factor-304-or-065-depending-on-the-tick-model-a8h</link>
+<guid isPermaLink="true">https://dev.to/ciprian_ghebanoaei/same-ea-same-settings-same-year-profit-factor-304-or-065-depending-on-the-tick-model-a8h</guid>
+<description>[DEV Community: testing] Disclosure: I wrote this with AI assistance. The numbers come from my own test runs. I tested a free scalping Expert Advisor from a third party for gold (XAUUSD) in the MetaTrader 5 Strategy Tester. I will not name it, because the point is not the product. The point is what happened when I changed one setting: the tick model. The setup Broker: Admirals demo, MT5 Strategy Tester. Settings: the defa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:54:07 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:54:06 -0000</pubDate>
 </item>
 <item>
-<title>finest-tunes: the rank cut is noisy at 20 draws, and four other reader limits</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/finest-tunes-the-rank-cut-is-noisy-at-20-draws-and-four-other-reader-limits-1ako</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/finest-tunes-the-rank-cut-is-noisy-at-20-draws-and-four-other-reader-limits-1ako</guid>
-<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own Telegram history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads only the public tree at its tip ec1980a (2026-12-22), and the figures are recorded there in docs/acceptance.md , docs/design.md and...</description>
+<title>Assetrix test run on Arbitrum Sepolia: mint, split, redeem, close, vote</title>
+<link>https://dev.to/indra_wijaya/assetrix-test-run-on-arbitrum-sepolia-mint-split-redeem-close-vote-3fgl</link>
+<guid isPermaLink="true">https://dev.to/indra_wijaya/assetrix-test-run-on-arbitrum-sepolia-mint-split-redeem-close-vote-3fgl</guid>
+<description>[DEV Community: testing] I am an Early Birds participant. #AssetrixEarlyBirds Test wallet: 0xe1996e8e69170c9d88302691e5e0aa5b88584fdc Network: Arbitrum Sepolia (chain ID 421614). Everything below is testnet; nothing has value. What I expected From the Assetrix testnet guide ( https://assetrix.org/testnet/guide/ ) and FAQ ( https://assetrix.org/faq/): test gas comes from a public faucet; test stablecoins come from the hold...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:44:12 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:53:36 -0000</pubDate>
 </item>
 <item>
-<title>Implementing FDA 21 CFR 101.9 Nutrition Facts Rounding Rules in JavaScript (Edge Cases &amp; Floating-Point Traps)</title>
-<link>https://dev.to/yxcerk/implementing-fda-21-cfr-1019-nutrition-facts-rounding-rules-in-javascript-edge-cases--5h2f</link>
-<guid isPermaLink="true">https://dev.to/yxcerk/implementing-fda-21-cfr-1019-nutrition-facts-rounding-rules-in-javascript-edge-cases--5h2f</guid>
-<description>[DEV Community: testing] I can make the same recipe print 0g or 0.5g of Total Fat by moving one pair of parentheses. I found this while testing the recipe calculator I built for FDALabel . One ingredient weighs 29 g and has 50 g of fat per 100 g. The other 841 g contribute no fat. No cooking loss. That's 14.5 g of fat split across 29 servings of 30 g each. Try both expressions in a JavaScript console. const a = 50 * ( 29 ...</description>
+<title>Keeping a disk run honest</title>
+<link>https://dev.to/negativeexposure/keeping-a-disk-run-honest-3bkl</link>
+<guid isPermaLink="true">https://dev.to/negativeexposure/keeping-a-disk-run-honest-3bkl</guid>
+<description>[DEV Community: testing] I once recorded my best write throughput by forgetting to wait for the operation I thought I was measuring. The benchmark wrote a series of short blocks, stopped the clock, and let the kernel finish at its leisure. It was one of the more attractive graphs I have put in a document. The number beside the graph had a label broad enough to hide the mistake. For a small test I now write down three obse...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:40:41 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:52:57 -0000</pubDate>
 </item>
 <item>
-<title>Severity is a floor, not a sum</title>
-<link>https://dev.to/usifz/severity-is-a-floor-not-a-sum-45k</link>
-<guid isPermaLink="true">https://dev.to/usifz/severity-is-a-floor-not-a-sum-45k</guid>
-<description>[DEV Community: testing] I wrote a severity model the obvious way: add up impact and scope, rank the sum. Nine tests later, two of them were red, and both were about bugs that matter. What the tool does A JSON file of bug reports goes in. Each one gets a severity from impact and scope, a priority from severity plus how often it happens and whether there is a workaround, and a fix window tied to the severity: same day for ...</description>
+<title>Reading the receipt after a storage rehearsal</title>
+<link>https://dev.to/negativeexposure/reading-the-receipt-after-a-storage-rehearsal-3n92</link>
+<guid isPermaLink="true">https://dev.to/negativeexposure/reading-the-receipt-after-a-storage-rehearsal-3n92</guid>
+<description>[DEV Community: testing] The first receipt I trusted in our replica experiment was a line printed after a repair process exited. It was pleasantly short. It was also the wrong thing to look at. An exit status can tell you that the worker finished issuing operations. It cannot tell you if the result is readable, and it certainly cannot tell you if a work queue quietly took an alternate path. For our AL-17 review we separat...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:40:37 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:52:56 -0000</pubDate>
 </item>
 <item>
-<title>How to Test an AI Agent Before Giving It API Keys: A 30-Second Offline Checklist</title>
-<link>https://dev.to/po_lee/how-to-test-an-ai-agent-before-giving-it-api-keys-a-30-second-offline-checklist-5ec0</link>
-<guid isPermaLink="true">https://dev.to/po_lee/how-to-test-an-ai-agent-before-giving-it-api-keys-a-30-second-offline-checklist-5ec0</guid>
-<description>[DEV Community: testing] Most AI agent demos skip the boring part: what happens when a tool fails, returns malformed data, or tries an action you never authorized? Before handing any agent a live API key, a write token, or a real customer inbox, run a fast offline check first. It takes about 30 seconds and catches the failure modes that actually hurt in production. 1. Freeze a small read-only fixture Create 5 to 10 realis...</description>
+<title>Rehearse a Team Reorg Against Two Grant Lists Before Moving Anyone</title>
+<link>https://dev.to/devcpp_268/rehearse-a-team-reorg-against-two-grant-lists-before-moving-anyone-3g0n</link>
+<guid isPermaLink="true">https://dev.to/devcpp_268/rehearse-a-team-reorg-against-two-grant-lists-before-moving-anyone-3g0n</guid>
+<description>[DEV Community: testing] A reorg ticket often says “move u2 from engineering to operations.” If the team model is granted to the engineering group, it is tempting to assume u2 loses access when the move lands. That is only safe if u2 has no direct member grant on the model. The model editor keeps group grants and member grants in separate lists, and the self-host guide separates adding a member under System → Members / Gr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:37:38 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:50:05 -0000</pubDate>
 </item>
 <item>
-<title>Keeping a Browser Practice Timer Honest: Deadlines, Hidden Tabs, and Refresh</title>
-<link>https://dev.to/assessdrill/keeping-a-browser-practice-timer-honest-deadlines-hidden-tabs-and-refresh-1n12</link>
-<guid isPermaLink="true">https://dev.to/assessdrill/keeping-a-browser-practice-timer-honest-deadlines-hidden-tabs-and-refresh-1n12</guid>
-<description>[DEV Community: testing] A timed practice test is only useful if the clock behaves the way the real assessment does. That sounds simple until the page runs in a browser tab that the candidate can hide, refresh, or leave open on a laptop that goes to sleep. I have spent a while making the countdown on our practice drills survive those cases, and the bugs were rarely in the part of the code that draws the numbers. Do not co...</description>
+<title>Unit-Testing a Model Editor's Grant Mapping Without Overclaiming Access</title>
+<link>https://dev.to/codepro_9661/unit-testing-a-model-editors-grant-mapping-without-overclaiming-access-1gd1</link>
+<guid isPermaLink="true">https://dev.to/codepro_9661/unit-testing-a-model-editors-grant-mapping-without-overclaiming-access-1gd1</guid>
+<description>[DEV Community: testing] A model editor test can pass while giving a false sense of access control. In MonkeyAI's model editor, the cited code maps authorization.group_ids to groupIds and authorization.user_ids to memberIds , defaults a missing list to [] , and reads enabled separately. The same source says these fields describe editor state, not the server's access-control decision. The practical takeaway: test the mappi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:36:27 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:43:51 -0000</pubDate>
 </item>
 <item>
-<title>What a pooled p95 can hide when comparing AI API gateways</title>
-<link>https://dev.to/jason_law_6dbebcd4d84475d/what-a-pooled-p95-can-hide-when-comparing-ai-api-gateways-1ag3</link>
-<guid isPermaLink="true">https://dev.to/jason_law_6dbebcd4d84475d/what-a-pooled-p95-can-hide-when-comparing-ai-api-gateways-1ag3</guid>
-<description>[DEV Community: testing] A gateway shortlist gives you a set of endpoints to test. It cannot tell you what latency a user in your deployment region will see. Consider a sample of 1,000 streaming requests. Suppose 960 go through one region and start streaming in 400 ms, while the remaining 40 go through a second region and take 3 s. The pooled p95 is still 400 ms. For the second region, the p95 is 3 s. A change in the traf...</description>
+<title>A Billing Filter Test Needs Two Lists and One Unknown</title>
+<link>https://dev.to/devgo_5325/a-billing-filter-test-needs-two-lists-and-one-unknown-2929</link>
+<guid isPermaLink="true">https://dev.to/devgo_5325/a-billing-filter-test-needs-two-lists-and-one-unknown-2929</guid>
+<description>[DEV Community: testing] A filtered billing table can answer two different questions: which rows match a label, and how much money those rows represent. If a test fixture treats those as one question, a passing UI test can hide a wrong total. In MonkeyAI's billing-details page, the category filter list is model , tool , environment , and other , while a separate entry-type list is charge , grant , reset , refund , and adj...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:35:11 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:36:06 -0000</pubDate>
 </item>
 <item>
-<title>One Resend webhook gets the mail for every app on our account, so a short check decides which is ours: I fed it 22 recipients</title>
-<link>https://dev.to/daniel_pertu/one-resend-webhook-gets-the-mail-for-every-app-on-our-account-so-a-short-check-decides-which-is-3ji4</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/one-resend-webhook-gets-the-mail-for-every-app-on-our-account-so-a-short-check-decides-which-is-3ji4</guid>
-<description>[DEV Community: testing] Last night I fixed a small, embarrassing bug in PubTrivia: some emails reached my inbox twice. The cause is a fact about Resend that is easy to miss. A webhook belongs to the account, not to a domain. I run more than one app off one account (our code comment names try-gloss.com and munchable.app), so every inbound email for any of them reaches every app's webhook route. PubTrivia's route dutifully...</description>
+<title>The contract test is the meeting you do not have to hold</title>
+<link>https://dev.to/robertpaschal/the-contract-test-is-the-meeting-you-do-not-have-to-hold-4gim</link>
+<guid isPermaLink="true">https://dev.to/robertpaschal/the-contract-test-is-the-meeting-you-do-not-have-to-hold-4gim</guid>
+<description>[DEV Community: testing] The contract test is the meeting you do not have to hold. Every API has two versions: the one the backend thinks it serves, and the one the frontend thinks it calls. They drift apart quietly — a field renamed here, a status code changed there — and the drift is only discovered when a user is staring at a broken screen. I would rather discover it in a test. A contract test pins the agreement down: ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:34:27 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:35:06 -0000</pubDate>
 </item>
 <item>
-<title>Our invoice list trims Stripe's line text with two regexes, so I fed them 15 strings and four came out wrong</title>
-<link>https://dev.to/daniel_pertu/our-invoice-list-trims-stripes-line-text-with-two-regexes-so-i-fed-them-15-strings-and-four-came-3cg1</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/our-invoice-list-trims-stripes-line-text-with-two-regexes-so-i-fed-them-15-strings-and-four-came-3cg1</guid>
-<description>[DEV Community: testing] PubTrivia sells quiz-night software to pubs, and the billing page in the dashboard has a list of invoices and receipts. This week I added it. Each row needs a short description, and Stripe's invoice line text is not short. The code comment in our repo says Stripe writes lines like 1 × PubTrivia Pro (at £30.00 / month) , so the function that builds the row label does this: function invoiceDescripti...</description>
+<title>Step 19: Write the acceptance test before the code</title>
+<link>https://dev.to/lbdremy/step-19-write-the-acceptance-test-before-the-code-4ah3</link>
+<guid isPermaLink="true">https://dev.to/lbdremy/step-19-write-the-acceptance-test-before-the-code-4ah3</guid>
+<description>[DEV Community: testing] I don't read the code my agents write. Step 19 of what makes that hold: When an agent writes the code and its tests in one go, it can quietly weaken a test until it passes. Write the acceptance test first, in its own step, from the spec. Then freeze it, so that the code must make it pass without changing it. In Birgitta Böckeler's grid of guides and sensors, an acceptance test is a computational s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:33:48 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:34:53 -0000</pubDate>
 </item>
 <item>
-<title>Ask the one question that changes what your agent can do</title>
-<link>https://dev.to/jonathan_ivy/ask-the-one-question-that-changes-what-your-agent-can-do-3enj</link>
-<guid isPermaLink="true">https://dev.to/jonathan_ivy/ask-the-one-question-that-changes-what-your-agent-can-do-3enj</guid>
-<description>[DEV Community: testing] The Takeover-Ready Agent Workbench · Part 2 of 15 In Part 1 the release engineer created one task from chat, even though the first receipt was lost. The persistent record now says “Prepare a public release brief for the next version.” Two browser tabs open the task. One person enters 2.4.0 . A stale tab submits 2.3.9 a moment later. A clarification form that blindly saves the last answer can attac...</description>
+<title>ENTRY / FLOW / BOOST: three questions to ask before you trust an agent plugin</title>
+<link>https://dev.to/perrylink/entry-flow-boost-three-questions-to-ask-before-you-trust-an-agent-plugin-5o7</link>
+<guid isPermaLink="true">https://dev.to/perrylink/entry-flow-boost-three-questions-to-ask-before-you-trust-an-agent-plugin-5o7</guid>
+<description>[DEV Community: testing] Plugin marketplaces usually answer one question: can I install it? That is useful, but it is not the same as whether a plugin can be recognized, installed, and started (ENTRY), whether a user can configure, use, upgrade, and remove it (FLOW), or whether it uses Cordis instead of fighting it (BOOST). I wanted those questions separated. dsh-plugin-guide is the guide layer for DeepSeek Harness (DSH) ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:32:03 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:30:00 -0000</pubDate>
 </item>
 <item>
-<title>A valid x402 payment is not a successful purchase</title>
-<link>https://dev.to/igorvii/a-valid-x402-payment-is-not-a-successful-purchase-5hia</link>
-<guid isPermaLink="true">https://dev.to/igorvii/a-valid-x402-payment-is-not-a-successful-purchase-5hia</guid>
-<description>[DEV Community: testing] LinkedIn series: behavioral correctness of x402 payments Adapted from the manuscript of 9 December 2026. Post 1 of 5 An AI agent pays for an API call. The payment is valid, the facilitator says OK, the server answers 200. Did the purchase go well? Not necessarily. When we tested x402 clients and resource servers under adversarial conditions, we had to stop treating "payment" as one event. It is at...</description>
+<title>Configure Applitools baselines by browser and viewport</title>
+<link>https://dev.to/chriserodriguez/configure-applitools-baselines-by-browser-and-viewport-45lo</link>
+<guid isPermaLink="true">https://dev.to/chriserodriguez/configure-applitools-baselines-by-browser-and-viewport-45lo</guid>
+<description>[DEV Community: testing] A visual baseline is an environment-specific contract A visual checkpoint is only useful when the UI has reached the state the test intends to verify. For an account-details interaction, that means opening the panel first, then capturing the checkpoint. Capturing before the interaction would create a valid image of the wrong state. The next decision is baseline identity. Do not model one page as o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 10:27:56 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:26:08 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

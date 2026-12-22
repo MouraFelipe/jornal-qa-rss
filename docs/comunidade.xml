@@ -3,7 +3,15 @@
 <title>Jornal QA - Comunidade</title>
 <description>r/QualityAssurance e TestGuild</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 16 Dec 2026 22:57:52 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:01:57 -0000</lastBuildDate>
+<item>
+<title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
+<link>https://testguild.com/podcast/a617-dave/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a617-dave/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Tue, 22 Dec 2026 16:01:57 -0000</pubDate>
+</item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>
 <link>https://testguild.com/state-of-test-automation-2027/</link>
@@ -43,14 +51,6 @@
 <description>[Test Guild - Automation Testing Tools Community] About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio [&amp;hellip;]</description>
 <category>Test Guild - Automation Testing Tools Community</category>
 <pubDate>Tue, 01 Dec 2026 15:07:15 -0000</pubDate>
-</item>
-<item>
-<title>Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady</title>
-<link>https://testguild.com/podcast/a613-donovan/</link>
-<guid isPermaLink="true">https://testguild.com/podcast/a613-donovan/</guid>
-<description>[Test Guild - Automation Testing Tools Community] About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Tue, 24 Nov 2026 21:17:30 -0000</pubDate>
 </item>
 <item>
 <title>12 BEST AI Test Automation Tools for 2026 The Third Wave</title>

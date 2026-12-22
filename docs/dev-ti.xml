@@ -3,7 +3,95 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 11:01:20 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:32:22 -0000</lastBuildDate>
+<item>
+<title>Comissão Federal de Comércio processa Roblox por enganar pais sobre segurança de crianças na plataforma</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/comissao-federal-de-comercio-processa-roblox-por-enganar-pais-sobre-seguranca-de-criancas-na-plataforma</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/comissao-federal-de-comercio-processa-roblox-por-enganar-pais-sobre-seguranca-de-criancas-na-plataforma</guid>
+<description>[TabNews] A ação foi movida contra a empresa e o CEO David Baszucki. Entre as acusações estão práticas comerciais enganosas, informações falsas sobre recursos de segurança e falha em proteger dados...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 17:32:22 -0000</pubDate>
+</item>
+<item>
+<title>[PITCH] Bancada de Pontos: como testar coordenadas de bordado sem uma máquina</title>
+<link>https://www.tabnews.com.br/medobuilder/pitch-bancada-de-pontos-como-testar-coordenadas-de-bordado-sem-uma-maquina</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/medobuilder/pitch-bancada-de-pontos-como-testar-coordenadas-de-bordado-sem-uma-maquina</guid>
+<description>[TabNews] Como testar se uma mudança no algoritmo alterou o percurso da agulha? Um desenho pode parecer idêntico mesmo quando a ordem dos pontos muda. Fiz uma bancada didática com o MeDo para compa...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 16:43:20 -0000</pubDate>
+</item>
+<item>
+<title>W3C Security incident of 19–20 December 2026</title>
+<link>https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/</link>
+<guid isPermaLink="true">https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ Comments URL: https://news.ycombinator.com/item?id=51009012 Points: 34 # Comments: 6</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 16:23:26 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Native macOS Immich App</title>
+<link>https://semblense.ricobeck.de</link>
+<guid isPermaLink="true">https://semblense.ricobeck.de</guid>
+<description>[Hacker News: Front Page] I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free. Comments URL: https://news.ycombinator.com/item?id=51008514 Points: 33 # Comments: 14</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 15:53:08 -0000</pubDate>
+</item>
+<item>
+<title>Seu ERP chamou um LLM e travou os pedidos: como isolar o modelo com fila, schema e revisão humana</title>
+<link>https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana</guid>
+<description>[TabNews] O ERP chama um LLM de forma síncrona para decidir a transportadora de cada pedido. O modelo leva 31 segundos para responder. O ERP desiste aos 30. Multiplique por um dia de pico: 1.200 pe...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 15:04:49 -0000</pubDate>
+</item>
+<item>
+<title>iOS 27.3.1 fecha falha no backup do iPhone que pode ter sido explorada contra alvos específicos</title>
+<link>https://www.tabnews.com.br/hebertcisco/ios-27-3-1-fecha-falha-no-backup-do-iphone-que-pode-ter-sido-explorada-contra-alvos-especificos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/ios-27-3-1-fecha-falha-no-backup-do-iphone-que-pode-ter-sido-explorada-contra-alvos-especificos</guid>
+<description>[TabNews] A Apple lançou ontem, 21 de dezembro, o iOS 27.3.1 e o iPadOS 27.3.1. São só três correções, mas uma delas pesa bem mais que o tamanho da atualização: a CVE-2026-145459, no componente Mob...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 14:28:36 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: fiz um site pra devs Android trocarem testes (mais da metade fecha os 12 testadores em até 2 dias)</title>
+<link>https://www.tabnews.com.br/ghdfo918/pitch-fiz-um-site-pra-devs-android-trocarem-testes-mais-da-metade-fecha-os-12-testadores-em-ate-2-dias</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ghdfo918/pitch-fiz-um-site-pra-devs-android-trocarem-testes-mais-da-metade-fecha-os-12-testadores-em-ate-2-dias</guid>
+<description>[TabNews] Oi, pessoal. Sou dev na Coreia do Sul e faço apps Android por conta própria. Não falo português e uma IA me ajudou a escrever, então relevem se algo soar estranho. Toda vez que eu ia publ...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 14:27:15 -0000</pubDate>
+</item>
+<item>
+<title>OpenWrt 25.12.7 fixes critical vulnerability</title>
+<link>https://lwn.net/Articles/1115634/</link>
+<guid isPermaLink="true">https://lwn.net/Articles/1115634/</guid>
+<description>[Hacker News: Front Page] Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 94 # Comments: 35</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 13:37:05 -0000</pubDate>
+</item>
+<item>
+<title>CEO da Microsoft critica laboratórios de IA por criarem crise de cibersegurança e lucrarem com ela</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/ceo-da-microsoft-critica-laboratorios-de-ia-por-criarem-crise-de-ciberseguranca-e-lucrarem-com-ela</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/ceo-da-microsoft-critica-laboratorios-de-ia-por-criarem-crise-de-ciberseguranca-e-lucrarem-com-ela</guid>
+<description>[TabNews] A crítica surge em um momento em que os grandes modelos de linguagem se tornaram os hackers mais capazes do mundo. Essa ameaça tem desgastado diretores de segurança de empresas, que temem...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 12:07:17 -0000</pubDate>
+</item>
+<item>
+<title>Google apaga post que admite queda de cliques causada pela busca com IA</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/google-apaga-post-que-admite-queda-de-cliques-causada-pela-busca-com-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-apaga-post-que-admite-queda-de-cliques-causada-pela-busca-com-ia</guid>
+<description>[TabNews] A empresa retirou do ar uma publicação do blog do Google Cloud e afirmou que a abordagem do texto não refletia suas orientações oficiais de busca, citando “falha editorial”. O post reconh...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 11:47:34 -0000</pubDate>
+</item>
+<item>
+<title>Apple corrige falha zero-day explorada em ataques contra iPhones e iPads</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/apple-corrige-falha-zero-day-explorada-em-ataques-contra-iphones-e-ipads</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/apple-corrige-falha-zero-day-explorada-em-ataques-contra-iphones-e-ipads</guid>
+<description>[TabNews] Registrada como CVE-2026-145459, a brecha é de alta gravidade e foi usada em ataques direcionados “extremamente sofisticados” contra pessoas específicas com versões anteriores ao iOS 27.3...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 11:32:38 -0000</pubDate>
+</item>
 <item>
 <title>Fui estudar custo de LLM e o que aprendi não foi sobre a fatura</title>
 <link>https://www.tabnews.com.br/Motabcc/fui-estudar-custo-de-llm-e-o-que-aprendi-nao-foi-sobre-a-fatura</link>
@@ -21,36 +109,12 @@
 <pubDate>Tue, 22 Dec 2026 09:46:26 -0000</pubDate>
 </item>
 <item>
-<title>I'm canceling my Anthropic Max subscription</title>
-<link>https://news.ycombinator.com/item?id=51002983</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51002983</guid>
-<description>[Hacker News: Front Page] In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 390 # Comments: 86</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 22 Dec 2026 07:34:38 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: fiz um app de leitura sem spoiler (você só vê os comentários até o capítulo que leu) e busco testadores Android — testo o seu de volta</title>
-<link>https://www.tabnews.com.br/Lemosapp/pitch-fiz-um-app-de-leitura-sem-spoiler-voce-so-ve-os-comentarios-ate-o-capitulo-que-leu-e-busco-testadores-android-testo-o-seu-de-volta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Lemosapp/pitch-fiz-um-app-de-leitura-sem-spoiler-voce-so-ve-os-comentarios-ate-o-capitulo-que-leu-e-busco-testadores-android-testo-o-seu-de-volta</guid>
-<description>[TabNews] Fala, pessoal! Sou dev solo e há algumas semanas venho construindo o Lemos, um app gratuito pra quem gosta de ler. A ideia nasceu de um problema bobo: eu queria comentar um livro com outr...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 01:37:07 -0000</pubDate>
-</item>
-<item>
 <title>Fragments: December 21</title>
 <link>https://martinfowler.com/fragments/2026-12-21.html</link>
 <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
 <description>[Martin Fowler] Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that ...</description>
 <category>Martin Fowler</category>
 <pubDate>Mon, 21 Dec 2026 20:38:00 -0000</pubDate>
-</item>
-<item>
-<title>Campanha com mais de 9 mil skills maliciosas domina ranking do skills.sh para espalhar malware no Windows</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/campanha-com-mais-de-9-mil-skills-maliciosas-domina-ranking-do-skills-sh-para-espalhar-malware-no-windows</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/campanha-com-mais-de-9-mil-skills-maliciosas-domina-ranking-do-skills-sh-para-espalhar-malware-no-windows</guid>
-<description>[TabNews] A ofensiva mira o diretório onde desenvolvedores encontram skills para agentes de programação. Segundo a JFrog Security Research, o ataque ainda está em andamento, com novas levas surgind...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 20:30:45 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
