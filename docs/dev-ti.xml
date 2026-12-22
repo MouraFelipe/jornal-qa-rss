@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 01:37:07 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:01:20 -0000</lastBuildDate>
+<item>
+<title>Fui estudar custo de LLM e o que aprendi não foi sobre a fatura</title>
+<link>https://www.tabnews.com.br/Motabcc/fui-estudar-custo-de-llm-e-o-que-aprendi-nao-foi-sobre-a-fatura</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Motabcc/fui-estudar-custo-de-llm-e-o-que-aprendi-nao-foi-sobre-a-fatura</guid>
+<description>[TabNews] Comecei um projeto pessoal sobre custo de IA achando que o assunto era fatura. Estudando e conversando sobre isso, mudei de ideia em 4 pontos. 1. O fluxo pesa mais que o preço do token Eu...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 11:01:20 -0000</pubDate>
+</item>
+<item>
+<title>Astra Refuses to Write Code</title>
+<link>https://news.ycombinator.com/item?id=51004152</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51004152</guid>
+<description>[Hacker News: Front Page] This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working toget...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 09:46:26 -0000</pubDate>
+</item>
+<item>
+<title>I'm canceling my Anthropic Max subscription</title>
+<link>https://news.ycombinator.com/item?id=51002983</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51002983</guid>
+<description>[Hacker News: Front Page] In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 390 # Comments: 86</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 07:34:38 -0000</pubDate>
+</item>
 <item>
 <title>Pitch: fiz um app de leitura sem spoiler (você só vê os comentários até o capítulo que leu) e busco testadores Android — testo o seu de volta</title>
 <link>https://www.tabnews.com.br/Lemosapp/pitch-fiz-um-app-de-leitura-sem-spoiler-voce-so-ve-os-comentarios-ate-o-capitulo-que-leu-e-busco-testadores-android-testo-o-seu-de-volta</link>
@@ -27,22 +51,6 @@
 <description>[TabNews] A ofensiva mira o diretório onde desenvolvedores encontram skills para agentes de programação. Segundo a JFrog Security Research, o ataque ainda está em andamento, com novas levas surgind...</description>
 <category>TabNews</category>
 <pubDate>Mon, 21 Dec 2026 20:30:45 -0000</pubDate>
-</item>
-<item>
-<title>Upload your agent logs to accelerate open-source LLM research</title>
-<link>https://commontraces.org/</link>
-<guid isPermaLink="true">https://commontraces.org/</guid>
-<description>[Hacker News: Front Page] Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 530 # Comments: 68</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 19:52:37 -0000</pubDate>
-</item>
-<item>
-<title>Conheça o SpannerCG, um MCP do Google que transforma seu código em um grafo de conhecimento</title>
-<link>https://www.tabnews.com.br/JeielMiranda/conheca-o-spannercg-um-mcp-do-google-que-transforma-seu-codigo-em-um-grafo-de-conhecimento</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/JeielMiranda/conheca-o-spannercg-um-mcp-do-google-que-transforma-seu-codigo-em-um-grafo-de-conhecimento</guid>
-<description>[TabNews] Recentemente, conheci um projeto do Google chamado SpannerCG e resolvi testar no meu ambiente de desenvolvimento. Confesso que achei a proposta bastante interessante, principalmente para...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 19:30:57 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>

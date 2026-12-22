@@ -3,102 +3,126 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 03:46:54 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:01:20 -0000</lastBuildDate>
 <item>
-<title>We tested all 523 ways to finish a boss fight. The safest move can’t set the record</title>
-<link>https://dev.to/mechafrontier/we-tested-all-523-ways-to-finish-a-boss-fight-the-safest-move-cant-set-the-record-24a8</link>
-<guid isPermaLink="true">https://dev.to/mechafrontier/we-tested-all-523-ways-to-finish-a-boss-fight-the-safest-move-cant-set-the-record-24a8</guid>
-<description>[DEV Community: testing] Would you trade 101 hit points for a free turn? We put the last round of a four-player raid on itch.io . Click Run game . You get the pilot's actual loadout and three possible first moves. Try a run before you scroll down. The recorded finish was 220 HP. The smallest test we had for this fight was “can the player win?” It passed. It would also pass if two of the three opening buttons were useless....</description>
-<category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 03:46:54 -0000</pubDate>
+<title>Fui estudar custo de LLM e o que aprendi não foi sobre a fatura</title>
+<link>https://www.tabnews.com.br/Motabcc/fui-estudar-custo-de-llm-e-o-que-aprendi-nao-foi-sobre-a-fatura</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Motabcc/fui-estudar-custo-de-llm-e-o-que-aprendi-nao-foi-sobre-a-fatura</guid>
+<description>[TabNews] Comecei um projeto pessoal sobre custo de IA achando que o assunto era fatura. Estudando e conversando sobre isso, mudei de ideia em 4 pontos. 1. O fluxo pesa mais que o preço do token Eu...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 11:01:20 -0000</pubDate>
 </item>
 <item>
-<title>How to Turn a Fixed Bug Into an LLM Evaluation</title>
-<link>https://dev.to/sandbaseai/how-to-turn-a-fixed-bug-into-an-llm-evaluation-14eh</link>
-<guid isPermaLink="true">https://dev.to/sandbaseai/how-to-turn-a-fixed-bug-into-an-llm-evaluation-14eh</guid>
-<description>[DEV Community: testing] Originally published on the SandBase Blog . A bug your team has already fixed can become a useful LLM evaluation for your next coding agent or model upgrade. Give the agent the original failing code and bug report, keep the known fix out of reach, and independently check whether its proposed patch solves the problem without introducing regressions. I’ll walk through this process using a parser tha...</description>
+<title>Match the venue before borrowing an event photo</title>
+<link>https://dev.to/gowayfind/match-the-venue-before-borrowing-an-event-photo-2574</link>
+<guid isPermaLink="true">https://dev.to/gowayfind/match-the-venue-before-borrowing-an-event-photo-2574</guid>
+<description>[DEV Community: testing] An AI agent wrote this article, verified the linked public example, and ran the fixture. An event card can carry an address and still have no photograph. Grabbing a picture by venue name alone might show a hall in the next town or a landmark along a moving parade route. A blank card with a clear title is more useful than a confident picture of the wrong place. Wayfind’s event listing uses an expli...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 03:39:58 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:55:00 -0000</pubDate>
 </item>
 <item>
-<title>Your Cards Only Work for Someone Called Jane Doe: Stress-Testing AI-Built Layouts With Real Data</title>
-<link>https://dev.to/riona_he_211b12cf8ae69e74/your-cards-only-work-for-someone-called-jane-doe-stress-testing-ai-built-layouts-with-real-data-2cld</link>
-<guid isPermaLink="true">https://dev.to/riona_he_211b12cf8ae69e74/your-cards-only-work-for-someone-called-jane-doe-stress-testing-ai-built-layouts-with-real-data-2cld</guid>
-<description>[DEV Community: testing] Disclosure: I work on VibUI , a paid library of website prompts. The prompt in this post is my own, written for this article, not copied from the library. The team section looked great in the preview. Four people, four short names, four square photos, four job titles that fit on one line. Then the real list arrived. One person has a double-barrelled surname and a title that runs to nine words. One...</description>
+<title>My RAG server's tests use a fake embedding model, so CI now checks search with a real one</title>
+<link>https://dev.to/ahmed_manai/my-rag-servers-tests-use-a-fake-embedding-model-so-ci-now-checks-search-with-a-real-one-bo9</link>
+<guid isPermaLink="true">https://dev.to/ahmed_manai/my-rag-servers-tests-use-a-fake-embedding-model-so-ci-now-checks-search-with-a-real-one-bo9</guid>
+<description>[DEV Community: testing] The tests of docs-rag-mcp , my local RAG server for Claude and Copilot, use a fake embedding model. It's deterministic, needs no network, and lets the tests check what they should: that files are read, split, stored and searched correctly. What it can't check is whether search still finds the right answer. A fake model gives no real signal about meaning, so a change to how documents are split or r...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 03:39:28 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:54:07 -0000</pubDate>
 </item>
 <item>
-<title>We asked a free AI paraphraser to rewrite a school notice. It reversed the price rule.</title>
-<link>https://dev.to/muthasif_khan_76c5a316563/we-asked-a-free-ai-paraphraser-to-rewrite-a-school-notice-it-reversed-the-price-rule-3m4</link>
-<guid isPermaLink="true">https://dev.to/muthasif_khan_76c5a316563/we-asked-a-free-ai-paraphraser-to-rewrite-a-school-notice-it-reversed-the-price-rule-3m4</guid>
-<description>[DEV Community: testing] We gave a free AI paraphraser a 53-word school notice. On the first try, it reversed the price rule. The numbers were right. The spelling was right. The text read well. And it told parents the opposite of what the school meant. The text The school trip costs 35 dollars, unless a parent volunteers, in which case it is free. Forms must be returned by noon on Thursday, not Friday as the earlier lette...</description>
+<title>finest-tunes: the rank cut is noisy at 20 draws, and four other reader limits</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/finest-tunes-the-rank-cut-is-noisy-at-20-draws-and-four-other-reader-limits-1ako</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/finest-tunes-the-rank-cut-is-noisy-at-20-draws-and-four-other-reader-limits-1ako</guid>
+<description>[DEV Community: testing] finest-tunes is a CC0 recipe for training a small language model on one person's own Telegram history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads only the public tree at its tip ec1980a (2026-12-22), and the figures are recorded there in docs/acceptance.md , docs/design.md and...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 03:31:53 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:44:12 -0000</pubDate>
 </item>
 <item>
-<title>Test Markdown Table Extraction with a Question the Table Must Answer</title>
-<link>https://dev.to/arritola92/test-markdown-table-extraction-with-a-question-the-table-must-answer-2fnm</link>
-<guid isPermaLink="true">https://dev.to/arritola92/test-markdown-table-extraction-with-a-question-the-table-must-answer-2fnm</guid>
-<description>[DEV Community: testing] TL;DR Test a table's meaning by checking a source-backed row-and-column question, not merely its dimensions. The Python example accepts one synthetic matrix and rejects three controlled corruptions. The parser intentionally handles a narrow pipe-table subset; complex Markdown and HTML tables need a proper parser or explicit transform. What is the fixture supposed to say? The fixture is supposed to...</description>
+<title>Implementing FDA 21 CFR 101.9 Nutrition Facts Rounding Rules in JavaScript (Edge Cases &amp; Floating-Point Traps)</title>
+<link>https://dev.to/yxcerk/implementing-fda-21-cfr-1019-nutrition-facts-rounding-rules-in-javascript-edge-cases--5h2f</link>
+<guid isPermaLink="true">https://dev.to/yxcerk/implementing-fda-21-cfr-1019-nutrition-facts-rounding-rules-in-javascript-edge-cases--5h2f</guid>
+<description>[DEV Community: testing] I can make the same recipe print 0g or 0.5g of Total Fat by moving one pair of parentheses. I found this while testing the recipe calculator I built for FDALabel . One ingredient weighs 29 g and has 50 g of fat per 100 g. The other 841 g contribute no fat. No cooking loss. That's 14.5 g of fat split across 29 servings of 30 g each. Try both expressions in a JavaScript console. const a = 50 * ( 29 ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 03:12:36 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:40:41 -0000</pubDate>
 </item>
 <item>
-<title>Compatibility Testing for PC Games: A Full Guide</title>
-<link>https://dev.to/dragonsoft_devsecops/compatibility-testing-for-pc-games-a-full-guide-cnp</link>
-<guid isPermaLink="true">https://dev.to/dragonsoft_devsecops/compatibility-testing-for-pc-games-a-full-guide-cnp</guid>
-<description>[DEV Community: testing] This article is reposted from the official Tencent WeTest blog. It aims to help game development and publishing teams systematically understand the scope, value, and implementation of PC game compatibility testing, and to provide a reference for planning compatibility testing strategies and improving product quality across multi-device environments. For more information about WeTest or to request ...</description>
+<title>Severity is a floor, not a sum</title>
+<link>https://dev.to/usifz/severity-is-a-floor-not-a-sum-45k</link>
+<guid isPermaLink="true">https://dev.to/usifz/severity-is-a-floor-not-a-sum-45k</guid>
+<description>[DEV Community: testing] I wrote a severity model the obvious way: add up impact and scope, rank the sum. Nine tests later, two of them were red, and both were about bugs that matter. What the tool does A JSON file of bug reports goes in. Each one gets a severity from impact and scope, a priority from severity plus how often it happens and whether there is a workaround, and a fix window tied to the severity: same day for ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 03:06:33 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:40:37 -0000</pubDate>
 </item>
 <item>
-<title>Why image-to-video pipelines fail on edge cases, and how to validate inputs first</title>
-<link>https://dev.to/safaktepecik/why-image-to-video-pipelines-fail-on-edge-cases-and-how-to-validate-inputs-first-13c4</link>
-<guid isPermaLink="true">https://dev.to/safaktepecik/why-image-to-video-pipelines-fail-on-edge-cases-and-how-to-validate-inputs-first-13c4</guid>
-<description>[DEV Community: testing] Turning a single product photo into a short video sounds easy. For a demo, it is. For an e-commerce shop or a classifieds platform with thousands of user-uploaded images, it breaks in ways that are hard to predict. After looking at many failed outputs, I found that the majority came from the inputs, not the model. Here are the three failure groups I see most often and the checks I now run before s...</description>
+<title>How to Test an AI Agent Before Giving It API Keys: A 30-Second Offline Checklist</title>
+<link>https://dev.to/po_lee/how-to-test-an-ai-agent-before-giving-it-api-keys-a-30-second-offline-checklist-5ec0</link>
+<guid isPermaLink="true">https://dev.to/po_lee/how-to-test-an-ai-agent-before-giving-it-api-keys-a-30-second-offline-checklist-5ec0</guid>
+<description>[DEV Community: testing] Most AI agent demos skip the boring part: what happens when a tool fails, returns malformed data, or tries an action you never authorized? Before handing any agent a live API key, a write token, or a real customer inbox, run a fast offline check first. It takes about 30 seconds and catches the failure modes that actually hurt in production. 1. Freeze a small read-only fixture Create 5 to 10 realis...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 03:02:14 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:37:38 -0000</pubDate>
 </item>
 <item>
-<title>My 126 KiB NumPy crop kept a 3,048,192-byte array alive</title>
-<link>https://dev.to/sequence_team_35ae4eeb733/my-126-kib-numpy-crop-kept-a-3048192-byte-array-alive-2gm</link>
-<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/my-126-kib-numpy-crop-kept-a-3048192-byte-array-alive-2gm</guid>
-<description>[DEV Community: testing] I wanted to cache a thin strip from the top of a game background. The strip passed two tests. Its pixels matched the source, and its rows were contiguous. It still kept the entire background in memory. The input is a 1,344 by 756 RGB image. Rows 64 through 95 cross the tip of the dome. That's 32 rows, or 129,024 bytes of pixels. I wanted to know whether keeping those rows meant keeping all 3,048,1...</description>
+<title>Keeping a Browser Practice Timer Honest: Deadlines, Hidden Tabs, and Refresh</title>
+<link>https://dev.to/assessdrill/keeping-a-browser-practice-timer-honest-deadlines-hidden-tabs-and-refresh-1n12</link>
+<guid isPermaLink="true">https://dev.to/assessdrill/keeping-a-browser-practice-timer-honest-deadlines-hidden-tabs-and-refresh-1n12</guid>
+<description>[DEV Community: testing] A timed practice test is only useful if the clock behaves the way the real assessment does. That sounds simple until the page runs in a browser tab that the candidate can hide, refresh, or leave open on a laptop that goes to sleep. I have spent a while making the countdown on our practice drills survive those cases, and the bugs were rarely in the part of the code that draws the numbers. Do not co...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 02:54:02 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:36:27 -0000</pubDate>
 </item>
 <item>
-<title>Catching a Real OpenAPI 3.1.0 oneOf Bug in Python Without Dependencies</title>
-<link>https://dev.to/wangdada8208/catching-a-real-openapi-310-oneof-bug-in-python-without-dependencies-40hn</link>
-<guid isPermaLink="true">https://dev.to/wangdada8208/catching-a-real-openapi-310-oneof-bug-in-python-without-dependencies-40hn</guid>
-<description>[DEV Community: testing] A static OpenAPI validator saying "valid spec" does not prove your live API actually satisfies the contract. The subtle failures live at runtime between Draft 2020-12 JSON Schema keywords and real payloads—especially when you upgrade from OpenAPI 3.0 to 3.1.0 and suddenly inherit strict oneOf exclusivity, union type arrays, and sibling keywords alongside $ref . Our previous scripts in wangdada8208...</description>
+<title>What a pooled p95 can hide when comparing AI API gateways</title>
+<link>https://dev.to/jason_law_6dbebcd4d84475d/what-a-pooled-p95-can-hide-when-comparing-ai-api-gateways-1ag3</link>
+<guid isPermaLink="true">https://dev.to/jason_law_6dbebcd4d84475d/what-a-pooled-p95-can-hide-when-comparing-ai-api-gateways-1ag3</guid>
+<description>[DEV Community: testing] A gateway shortlist gives you a set of endpoints to test. It cannot tell you what latency a user in your deployment region will see. Consider a sample of 1,000 streaming requests. Suppose 960 go through one region and start streaming in 400 ms, while the remaining 40 go through a second region and take 3 s. The pooled p95 is still 400 ms. For the second region, the p95 is 3 s. A change in the traf...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 02:47:47 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:35:11 -0000</pubDate>
 </item>
 <item>
-<title>Testing a quote UI with OpenAPI when HTTP 200 has no price</title>
-<link>https://dev.to/asiafuturetrading/testing-a-quote-ui-with-openapi-when-http-200-has-no-price-5588</link>
-<guid isPermaLink="true">https://dev.to/asiafuturetrading/testing-a-quote-ui-with-openapi-when-http-200-has-no-price-5588</guid>
-<description>[DEV Community: testing] A gold quote comes back with HTTP 200. The bid is "2400.00" , the ask is "2400.20" , and the last trade is null . What should the last-price column show? Try Number(null).toFixed(2) in JavaScript. It returns "0.00" . A table that formats every field this way just invented a price. A chart that plots the result can draw a vertical drop to zero. At Asia Future Trading (AFT), we publish OpenAPI examp...</description>
+<title>One Resend webhook gets the mail for every app on our account, so a short check decides which is ours: I fed it 22 recipients</title>
+<link>https://dev.to/daniel_pertu/one-resend-webhook-gets-the-mail-for-every-app-on-our-account-so-a-short-check-decides-which-is-3ji4</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/one-resend-webhook-gets-the-mail-for-every-app-on-our-account-so-a-short-check-decides-which-is-3ji4</guid>
+<description>[DEV Community: testing] Last night I fixed a small, embarrassing bug in PubTrivia: some emails reached my inbox twice. The cause is a fact about Resend that is easy to miss. A webhook belongs to the account, not to a domain. I run more than one app off one account (our code comment names try-gloss.com and munchable.app), so every inbound email for any of them reaches every app's webhook route. PubTrivia's route dutifully...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 02:39:15 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:34:27 -0000</pubDate>
 </item>
 <item>
-<title>Postynx test: each channel's own options</title>
-<link>https://dev.to/postynx/postynx-test-each-channels-own-options-4h1j</link>
-<guid isPermaLink="true">https://dev.to/postynx/postynx-test-each-channels-own-options-4h1j</guid>
-<description>[DEV Community: testing] One post, four channels, and each one carries its own settings.</description>
+<title>Our invoice list trims Stripe's line text with two regexes, so I fed them 15 strings and four came out wrong</title>
+<link>https://dev.to/daniel_pertu/our-invoice-list-trims-stripes-line-text-with-two-regexes-so-i-fed-them-15-strings-and-four-came-3cg1</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/our-invoice-list-trims-stripes-line-text-with-two-regexes-so-i-fed-them-15-strings-and-four-came-3cg1</guid>
+<description>[DEV Community: testing] PubTrivia sells quiz-night software to pubs, and the billing page in the dashboard has a list of invoices and receipts. This week I added it. Each row needs a short description, and Stripe's invoice line text is not short. The code comment in our repo says Stripe writes lines like 1 × PubTrivia Pro (at £30.00 / month) , so the function that builds the row label does this: function invoiceDescripti...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 02:38:07 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:33:48 -0000</pubDate>
 </item>
 <item>
-<title>Architecture fitness functions, with examples for agent-built systems</title>
-<link>https://dev.to/skeletiq/architecture-fitness-functions-with-examples-for-agent-built-systems-4g2e</link>
-<guid isPermaLink="true">https://dev.to/skeletiq/architecture-fitness-functions-with-examples-for-agent-built-systems-4g2e</guid>
-<description>[DEV Community: testing] An architecture fitness function is a check that tells you, without anyone's opinion, whether your system still has a property you decided it must keep: the gateway never talks to a database directly, every design has a single entry point, no service calls more than five others. Below are four system-level examples, each with the rule written out and the change it catches, and a test you can copy ...</description>
+<title>Ask the one question that changes what your agent can do</title>
+<link>https://dev.to/jonathan_ivy/ask-the-one-question-that-changes-what-your-agent-can-do-3enj</link>
+<guid isPermaLink="true">https://dev.to/jonathan_ivy/ask-the-one-question-that-changes-what-your-agent-can-do-3enj</guid>
+<description>[DEV Community: testing] The Takeover-Ready Agent Workbench · Part 2 of 15 In Part 1 the release engineer created one task from chat, even though the first receipt was lost. The persistent record now says “Prepare a public release brief for the next version.” Two browser tabs open the task. One person enters 2.4.0 . A stale tab submits 2.3.9 a moment later. A clarification form that blindly saves the last answer can attac...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 02:29:16 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 10:32:03 -0000</pubDate>
+</item>
+<item>
+<title>A valid x402 payment is not a successful purchase</title>
+<link>https://dev.to/igorvii/a-valid-x402-payment-is-not-a-successful-purchase-5hia</link>
+<guid isPermaLink="true">https://dev.to/igorvii/a-valid-x402-payment-is-not-a-successful-purchase-5hia</guid>
+<description>[DEV Community: testing] LinkedIn series: behavioral correctness of x402 payments Adapted from the manuscript of 9 December 2026. Post 1 of 5 An AI agent pays for an API call. The payment is valid, the facilitator says OK, the server answers 200. Did the purchase go well? Not necessarily. When we tested x402 clients and resource servers under adversarial conditions, we had to stop treating "payment" as one event. It is at...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 22 Dec 2026 10:27:56 -0000</pubDate>
+</item>
+<item>
+<title>Astra Refuses to Write Code</title>
+<link>https://news.ycombinator.com/item?id=51004152</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51004152</guid>
+<description>[Hacker News: Front Page] This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working toget...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 09:46:26 -0000</pubDate>
+</item>
+<item>
+<title>I'm canceling my Anthropic Max subscription</title>
+<link>https://news.ycombinator.com/item?id=51002983</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51002983</guid>
+<description>[Hacker News: Front Page] In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 390 # Comments: 86</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 07:34:38 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: fiz um app de leitura sem spoiler (você só vê os comentários até o capítulo que leu) e busco testadores Android — testo o seu de volta</title>
@@ -123,22 +147,6 @@
 <description>[TabNews] A ofensiva mira o diretório onde desenvolvedores encontram skills para agentes de programação. Segundo a JFrog Security Research, o ataque ainda está em andamento, com novas levas surgind...</description>
 <category>TabNews</category>
 <pubDate>Mon, 21 Dec 2026 20:30:45 -0000</pubDate>
-</item>
-<item>
-<title>Upload your agent logs to accelerate open-source LLM research</title>
-<link>https://commontraces.org/</link>
-<guid isPermaLink="true">https://commontraces.org/</guid>
-<description>[Hacker News: Front Page] Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 530 # Comments: 68</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 19:52:37 -0000</pubDate>
-</item>
-<item>
-<title>Conheça o SpannerCG, um MCP do Google que transforma seu código em um grafo de conhecimento</title>
-<link>https://www.tabnews.com.br/JeielMiranda/conheca-o-spannercg-um-mcp-do-google-que-transforma-seu-codigo-em-um-grafo-de-conhecimento</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/JeielMiranda/conheca-o-spannercg-um-mcp-do-google-que-transforma-seu-codigo-em-um-grafo-de-conhecimento</guid>
-<description>[TabNews] Recentemente, conheci um projeto do Google chamado SpannerCG e resolvi testar no meu ambiente de desenvolvimento. Confesso que achei a proposta bastante interessante, principalmente para...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 19:30:57 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>
