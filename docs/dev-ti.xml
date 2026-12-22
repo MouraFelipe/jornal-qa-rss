@@ -3,7 +3,55 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 17:32:22 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:41:57 -0000</lastBuildDate>
+<item>
+<title>Treinei um goleiro para falhar como os da Copa</title>
+<link>https://www.tabnews.com.br/rfoel/treinei-um-goleiro-para-falhar-como-os-da-copa</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/rfoel/treinei-um-goleiro-para-falhar-como-os-da-copa</guid>
+<description>[TabNews] Treinei um goleiro para falhar como os da Copa O goleiro do Bola FC, meu jogo de futebol no navegador, nunca saía do gol. Ficava plantado na linha e defendia quase tudo, até rebote. Troqu...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 20:41:57 -0000</pubDate>
+</item>
+<item>
+<title>Associação Internacional de Pesquisa Criptológica critica restrições de governos e empresas de IA à pesquisa aberta em criptografia</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/associacao-internacional-de-pesquisa-criptologica-critica-restricoes-de-governos-e-empresas-de-ia-a-pesquisa-aberta-em-criptografia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/associacao-internacional-de-pesquisa-criptologica-critica-restricoes-de-governos-e-empresas-de-ia-a-pesquisa-aberta-em-criptografia</guid>
+<description>[TabNews] A IACR afirma que essas medidas ameaçam a independência científica e a segurança da infraestrutura digital da qual a sociedade depende. Para a entidade, a questão central é quem pode aces...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 20:00:46 -0000</pubDate>
+</item>
+<item>
+<title>Google got Gemini back to the frontier</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
+<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 154 # Comments: 50</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 19:47:35 -0000</pubDate>
+</item>
+<item>
+<title>Gemini CLI: um pull request aberto por segundos rodou código com acesso à chave do projeto</title>
+<link>https://www.tabnews.com.br/mnzailabs/gemini-cli-um-pull-request-aberto-por-segundos-rodou-codigo-com-acesso-a-chave-do-projeto</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/gemini-cli-um-pull-request-aberto-por-segundos-rodou-codigo-com-acesso-a-chave-do-projeto</guid>
+<description>[TabNews] Em 18/12, um pull request no Gemini CLI ficou aberto por poucos segundos no GitHub. Mesmo depois de ele ser fechado, a máquina de testes já tinha uma tarefa na fila e rodou o código envia...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 19:39:39 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Construímos uma API determinística em sa-east-1 para detectar e anonimizar 13 entidades brasileiras (CPF, CNPJ alfanumérico 2026, PIX, CNH, placa) em PT-BR (p50 31 ms)</title>
+<link>https://www.tabnews.com.br/privapi/construimos-uma-api-deterministica-em-sa-east-1-para-detectar-e-anonimizar-13-entidades-brasileiras-cpf-cnpj-alfanumerico-2026-pix-cnh-placa-em-pt-br</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/privapi/construimos-uma-api-deterministica-em-sa-east-1-para-detectar-e-anonimizar-13-entidades-brasileiras-cpf-cnpj-alfanumerico-2026-pix-cnh-placa-em-pt-br</guid>
+<description>[TabNews] Ao integrar LLMs (OpenAI, Gemini, Claude) e pipelines de atendimento/logs em aplicações brasileiras, um problema recorrente é evitar que documentos estruturados como CPF, CNPJ, e-mail, te...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 18:37:58 -0000</pubDate>
+</item>
+<item>
+<title>Anthropic is speedrunning the "trust" problem</title>
+<link>https://news.ycombinator.com/item?id=51010557</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51010557</guid>
+<description>[Hacker News: Front Page] Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’ve...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 22 Dec 2026 18:00:00 -0000</pubDate>
+</item>
 <item>
 <title>Comissão Federal de Comércio processa Roblox por enganar pais sobre segurança de crianças na plataforma</title>
 <link>https://www.tabnews.com.br/NewsletterOficial/comissao-federal-de-comercio-processa-roblox-por-enganar-pais-sobre-seguranca-de-criancas-na-plataforma</link>
@@ -11,30 +59,6 @@
 <description>[TabNews] A ação foi movida contra a empresa e o CEO David Baszucki. Entre as acusações estão práticas comerciais enganosas, informações falsas sobre recursos de segurança e falha em proteger dados...</description>
 <category>TabNews</category>
 <pubDate>Tue, 22 Dec 2026 17:32:22 -0000</pubDate>
-</item>
-<item>
-<title>[PITCH] Bancada de Pontos: como testar coordenadas de bordado sem uma máquina</title>
-<link>https://www.tabnews.com.br/medobuilder/pitch-bancada-de-pontos-como-testar-coordenadas-de-bordado-sem-uma-maquina</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/medobuilder/pitch-bancada-de-pontos-como-testar-coordenadas-de-bordado-sem-uma-maquina</guid>
-<description>[TabNews] Como testar se uma mudança no algoritmo alterou o percurso da agulha? Um desenho pode parecer idêntico mesmo quando a ordem dos pontos muda. Fiz uma bancada didática com o MeDo para compa...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 16:43:20 -0000</pubDate>
-</item>
-<item>
-<title>W3C Security incident of 19–20 December 2026</title>
-<link>https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/</link>
-<guid isPermaLink="true">https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ Comments URL: https://news.ycombinator.com/item?id=51009012 Points: 34 # Comments: 6</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 22 Dec 2026 16:23:26 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Native macOS Immich App</title>
-<link>https://semblense.ricobeck.de</link>
-<guid isPermaLink="true">https://semblense.ricobeck.de</guid>
-<description>[Hacker News: Front Page] I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free. Comments URL: https://news.ycombinator.com/item?id=51008514 Points: 33 # Comments: 14</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 22 Dec 2026 15:53:08 -0000</pubDate>
 </item>
 <item>
 <title>Seu ERP chamou um LLM e travou os pedidos: como isolar o modelo com fila, schema e revisão humana</title>
@@ -59,54 +83,6 @@
 <description>[TabNews] Oi, pessoal. Sou dev na Coreia do Sul e faço apps Android por conta própria. Não falo português e uma IA me ajudou a escrever, então relevem se algo soar estranho. Toda vez que eu ia publ...</description>
 <category>TabNews</category>
 <pubDate>Tue, 22 Dec 2026 14:27:15 -0000</pubDate>
-</item>
-<item>
-<title>OpenWrt 25.12.7 fixes critical vulnerability</title>
-<link>https://lwn.net/Articles/1115634/</link>
-<guid isPermaLink="true">https://lwn.net/Articles/1115634/</guid>
-<description>[Hacker News: Front Page] Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 94 # Comments: 35</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 22 Dec 2026 13:37:05 -0000</pubDate>
-</item>
-<item>
-<title>CEO da Microsoft critica laboratórios de IA por criarem crise de cibersegurança e lucrarem com ela</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/ceo-da-microsoft-critica-laboratorios-de-ia-por-criarem-crise-de-ciberseguranca-e-lucrarem-com-ela</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/ceo-da-microsoft-critica-laboratorios-de-ia-por-criarem-crise-de-ciberseguranca-e-lucrarem-com-ela</guid>
-<description>[TabNews] A crítica surge em um momento em que os grandes modelos de linguagem se tornaram os hackers mais capazes do mundo. Essa ameaça tem desgastado diretores de segurança de empresas, que temem...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 12:07:17 -0000</pubDate>
-</item>
-<item>
-<title>Google apaga post que admite queda de cliques causada pela busca com IA</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/google-apaga-post-que-admite-queda-de-cliques-causada-pela-busca-com-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-apaga-post-que-admite-queda-de-cliques-causada-pela-busca-com-ia</guid>
-<description>[TabNews] A empresa retirou do ar uma publicação do blog do Google Cloud e afirmou que a abordagem do texto não refletia suas orientações oficiais de busca, citando “falha editorial”. O post reconh...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 11:47:34 -0000</pubDate>
-</item>
-<item>
-<title>Apple corrige falha zero-day explorada em ataques contra iPhones e iPads</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/apple-corrige-falha-zero-day-explorada-em-ataques-contra-iphones-e-ipads</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/apple-corrige-falha-zero-day-explorada-em-ataques-contra-iphones-e-ipads</guid>
-<description>[TabNews] Registrada como CVE-2026-145459, a brecha é de alta gravidade e foi usada em ataques direcionados “extremamente sofisticados” contra pessoas específicas com versões anteriores ao iOS 27.3...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 11:32:38 -0000</pubDate>
-</item>
-<item>
-<title>Fui estudar custo de LLM e o que aprendi não foi sobre a fatura</title>
-<link>https://www.tabnews.com.br/Motabcc/fui-estudar-custo-de-llm-e-o-que-aprendi-nao-foi-sobre-a-fatura</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Motabcc/fui-estudar-custo-de-llm-e-o-que-aprendi-nao-foi-sobre-a-fatura</guid>
-<description>[TabNews] Comecei um projeto pessoal sobre custo de IA achando que o assunto era fatura. Estudando e conversando sobre isso, mudei de ideia em 4 pontos. 1. O fluxo pesa mais que o preço do token Eu...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 11:01:20 -0000</pubDate>
-</item>
-<item>
-<title>Astra Refuses to Write Code</title>
-<link>https://news.ycombinator.com/item?id=51004152</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51004152</guid>
-<description>[Hacker News: Front Page] This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working toget...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 22 Dec 2026 09:46:26 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

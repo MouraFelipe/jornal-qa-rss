@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 18:00:00 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:15:46 -0000</lastBuildDate>
 <item>
-<title>Como testar dois webhooks Pix que chegam ao mesmo tempo</title>
-<link>https://dev.to/carlos_william_45a3748960/como-testar-dois-webhooks-pix-que-chegam-ao-mesmo-tempo-4ghi</link>
-<guid isPermaLink="true">https://dev.to/carlos_william_45a3748960/como-testar-dois-webhooks-pix-que-chegam-ao-mesmo-tempo-4ghi</guid>
-<description>[DEV Community: testing] Um checkout pode marcar o pedido como pago uma vez e mandar duas liberações pra expedição. Pra pegar isso, eu testaria o que acontece quando duas notificações válidas da mesma confirmação chegam juntas. Em homologação, crie um pedido Pix pendente. Anote o ID do pedido e o ID do evento de confirmação. Entregue as duas notificações da mesma confirmação em paralelo, com a validação de assinatura ativ...</description>
+<title>What Rattle’s Compiler Proof Teaches About Testing Generated UI</title>
+<link>https://dev.to/hefty_69a4c2d631c9dd70724/what-rattles-compiler-proof-teaches-about-testing-generated-ui-586n</link>
+<guid isPermaLink="true">https://dev.to/hefty_69a4c2d631c9dd70724/what-rattles-compiler-proof-teaches-about-testing-generated-ui-586n</guid>
+<description>[DEV Community: testing] A generated settings form can pass schema validation and still change the wrong notification preference. Suppose the renderer gives a valid switch the label “Email notifications” and binds it to pushEnabled . Both the label and the field are allowed. The bug is in how they’re connected. Anthropic’s Rattle research preview spells out which representation its compiler proof covers. Ask the same ques...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 18:00:00 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 23:15:46 -0000</pubDate>
 </item>
 <item>
-<title>Same EA, same settings, same year: profit factor 3.04 or 0.65, depending on the tick model</title>
-<link>https://dev.to/ciprian_ghebanoaei/same-ea-same-settings-same-year-profit-factor-304-or-065-depending-on-the-tick-model-a8h</link>
-<guid isPermaLink="true">https://dev.to/ciprian_ghebanoaei/same-ea-same-settings-same-year-profit-factor-304-or-065-depending-on-the-tick-model-a8h</guid>
-<description>[DEV Community: testing] Disclosure: I wrote this with AI assistance. The numbers come from my own test runs. I tested a free scalping Expert Advisor from a third party for gold (XAUUSD) in the MetaTrader 5 Strategy Tester. I will not name it, because the point is not the product. The point is what happened when I changed one setting: the tick model. The setup Broker: Admirals demo, MT5 Strategy Tester. Settings: the defa...</description>
+<title>The Exam You Can't Cheat: A Sealed Twin School for Testing What an AI Really Learned</title>
+<link>https://dev.to/bennylabs/the-exam-you-cant-cheat-a-sealed-twin-school-for-testing-what-an-ai-really-learned-18bj</link>
+<guid isPermaLink="true">https://dev.to/bennylabs/the-exam-you-cant-cheat-a-sealed-twin-school-for-testing-what-an-ai-really-learned-18bj</guid>
+<description>[DEV Community: testing] Three checks that tell a model that learned the rule from a program that carries the answers, each one tried against a real cheat Benny Goldstein · Benny Labs Foundation, New York · b@bennylabs.org Working paper, December 2026 · Results measured December 8 to 15, 2026 · The main ideas are given in brief; the full recipe is available for license Benny Labs is a leading AI research lab and a leading...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:54:06 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 23:12:50 -0000</pubDate>
 </item>
 <item>
-<title>Assetrix test run on Arbitrum Sepolia: mint, split, redeem, close, vote</title>
-<link>https://dev.to/indra_wijaya/assetrix-test-run-on-arbitrum-sepolia-mint-split-redeem-close-vote-3fgl</link>
-<guid isPermaLink="true">https://dev.to/indra_wijaya/assetrix-test-run-on-arbitrum-sepolia-mint-split-redeem-close-vote-3fgl</guid>
-<description>[DEV Community: testing] I am an Early Birds participant. #AssetrixEarlyBirds Test wallet: 0xe1996e8e69170c9d88302691e5e0aa5b88584fdc Network: Arbitrum Sepolia (chain ID 421614). Everything below is testnet; nothing has value. What I expected From the Assetrix testnet guide ( https://assetrix.org/testnet/guide/ ) and FAQ ( https://assetrix.org/faq/): test gas comes from a public faucet; test stablecoins come from the hold...</description>
+<title>How to fix flaky tests: what rerunning an agent's suite found</title>
+<link>https://dev.to/fullstackschool/how-to-fix-flaky-tests-what-rerunning-an-agents-suite-found-466o</link>
+<guid isPermaLink="true">https://dev.to/fullstackschool/how-to-fix-flaky-tests-what-rerunning-an-agents-suite-found-466o</guid>
+<description>[DEV Community: testing] The test file passed 50 runs out of 50. Shuffled, it failed 46. Beside two new test files that an agent added, it failed every run, and with the clock moved across one day it failed 15 times, all in the same hours. To fix a flaky test, make it fail on purpose first, then fix the cause that made it fail. Rerunning a suite as it is written finds almost nothing. Change how it runs instead: shuffle th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:53:36 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 23:01:19 -0000</pubDate>
 </item>
 <item>
-<title>Keeping a disk run honest</title>
-<link>https://dev.to/negativeexposure/keeping-a-disk-run-honest-3bkl</link>
-<guid isPermaLink="true">https://dev.to/negativeexposure/keeping-a-disk-run-honest-3bkl</guid>
-<description>[DEV Community: testing] I once recorded my best write throughput by forgetting to wait for the operation I thought I was measuring. The benchmark wrote a series of short blocks, stopped the clock, and let the kernel finish at its leisure. It was one of the more attractive graphs I have put in a document. The number beside the graph had a label broad enough to hide the mistake. For a small test I now write down three obse...</description>
+<title>12 test-quality invariants that stop flaky tests before they are written</title>
+<link>https://dev.to/awais_manzoor/12-test-quality-invariants-that-stop-flaky-tests-before-they-are-written-57</link>
+<guid isPermaLink="true">https://dev.to/awais_manzoor/12-test-quality-invariants-that-stop-flaky-tests-before-they-are-written-57</guid>
+<description>[DEV Community: testing] Flakiness is authored, not discovered. These are the twelve rules I enforce at write time, covering locators, waiting, isolation and structure, and how to make breaking them inconvenient. Most teams treat flaky tests as a maintenance problem: the suite goes red, someone investigates, someone adds a retry. That loop never ends, because the flakiness was written into the test on the day it was autho...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:52:57 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 22:29:55 -0000</pubDate>
 </item>
 <item>
-<title>Reading the receipt after a storage rehearsal</title>
-<link>https://dev.to/negativeexposure/reading-the-receipt-after-a-storage-rehearsal-3n92</link>
-<guid isPermaLink="true">https://dev.to/negativeexposure/reading-the-receipt-after-a-storage-rehearsal-3n92</guid>
-<description>[DEV Community: testing] The first receipt I trusted in our replica experiment was a line printed after a repair process exited. It was pleasantly short. It was also the wrong thing to look at. An exit status can tell you that the worker finished issuing operations. It cannot tell you if the result is readable, and it certainly cannot tell you if a work queue quietly took an alternate path. For our AL-17 review we separat...</description>
+<title>oxium: Open-source, Rust-powered mobile automation framework</title>
+<link>https://dev.to/mstieblov/oxium-open-source-rust-powered-mobile-automation-framework-9gc</link>
+<guid isPermaLink="true">https://dev.to/mstieblov/oxium-open-source-rust-powered-mobile-automation-framework-9gc</guid>
+<description>[DEV Community: testing] Works on Android, Wear OS, Android TV, and iOS. Supports Native apps and React Native. Write tests in Python or TypeScript. GitHub: https://github.com/mstieblov/oxium Mobile end-to-end tests are usually slow, flaky, and annoying to set up. You run a test, wait a second for every tap, add random sleep() calls when a screen loads slightly slower than usual, and then set up a separate proxy just to m...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:52:56 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 21:59:26 -0000</pubDate>
 </item>
 <item>
-<title>Rehearse a Team Reorg Against Two Grant Lists Before Moving Anyone</title>
-<link>https://dev.to/devcpp_268/rehearse-a-team-reorg-against-two-grant-lists-before-moving-anyone-3g0n</link>
-<guid isPermaLink="true">https://dev.to/devcpp_268/rehearse-a-team-reorg-against-two-grant-lists-before-moving-anyone-3g0n</guid>
-<description>[DEV Community: testing] A reorg ticket often says “move u2 from engineering to operations.” If the team model is granted to the engineering group, it is tempting to assume u2 loses access when the move lands. That is only safe if u2 has no direct member grant on the model. The model editor keeps group grants and member grants in separate lists, and the self-host guide separates adding a member under System → Members / Gr...</description>
+<title>I Took the Database Away From Five Open Source Apps</title>
+<link>https://dev.to/yanpengqi7/i-took-the-database-away-from-five-open-source-apps-5143</link>
+<guid isPermaLink="true">https://dev.to/yanpengqi7/i-took-the-database-away-from-five-open-source-apps-5143</guid>
+<description>[DEV Community: testing] Databases restart. It happens during upgrades, failovers, or when a machine dies. Usually it takes a few seconds. Some errors during those seconds are fine. But what if your app crashes and doesn't come back? I wanted to know how common that is, so I built a small tool and tried it on some open source apps. The tool It's called outage-proof . It starts a copy of your Node.js app, breaks each servi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:50:05 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 21:56:44 -0000</pubDate>
 </item>
 <item>
-<title>Unit-Testing a Model Editor's Grant Mapping Without Overclaiming Access</title>
-<link>https://dev.to/codepro_9661/unit-testing-a-model-editors-grant-mapping-without-overclaiming-access-1gd1</link>
-<guid isPermaLink="true">https://dev.to/codepro_9661/unit-testing-a-model-editors-grant-mapping-without-overclaiming-access-1gd1</guid>
-<description>[DEV Community: testing] A model editor test can pass while giving a false sense of access control. In MonkeyAI's model editor, the cited code maps authorization.group_ids to groupIds and authorization.user_ids to memberIds , defaults a missing list to [] , and reads enabled separately. The same source says these fields describe editor state, not the server's access-control decision. The practical takeaway: test the mappi...</description>
+<title>A Zero-Row Billing Filter Check Before You Trust a View</title>
+<link>https://dev.to/airs_6907/a-zero-row-billing-filter-check-before-you-trust-a-view-2ddb</link>
+<guid isPermaLink="true">https://dev.to/airs_6907/a-zero-row-billing-filter-check-before-you-trust-a-view-2ddb</guid>
+<description>[DEV Community: testing] When a team reviews AI usage costs, a filtered billing view is often the first artifact. The risk is treating the filter selection as a calculation rule. In MonkeyAI's billing details page, the category filter lists model, tool, environment, and other; a separate entry type filter lists charge, grant, reset, refund, and adjustment. The page source also says these filter lists do not specify how am...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:43:51 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 21:42:18 -0000</pubDate>
 </item>
 <item>
-<title>A Billing Filter Test Needs Two Lists and One Unknown</title>
-<link>https://dev.to/devgo_5325/a-billing-filter-test-needs-two-lists-and-one-unknown-2929</link>
-<guid isPermaLink="true">https://dev.to/devgo_5325/a-billing-filter-test-needs-two-lists-and-one-unknown-2929</guid>
-<description>[DEV Community: testing] A filtered billing table can answer two different questions: which rows match a label, and how much money those rows represent. If a test fixture treats those as one question, a passing UI test can hide a wrong total. In MonkeyAI's billing-details page, the category filter list is model , tool , environment , and other , while a separate entry-type list is charge , grant , reset , refund , and adj...</description>
+<title>Model-Grant Checks Need a Negative-Control Member</title>
+<link>https://dev.to/lucialopez251/model-grant-checks-need-a-negative-control-member-125f</link>
+<guid isPermaLink="true">https://dev.to/lucialopez251/model-grant-checks-need-a-negative-control-member-125f</guid>
+<description>[DEV Community: testing] A self-hosted AI workspace can show a model as enabled while a member still cannot select it. The useful audit question is not only “is the model on?” but “what did the editor record, what did the member observe, and does a negative control agree?” This article uses MonkeyAI as the worked case and a hypothetical two-member test; the values are invented and were not executed. What the editor state ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:36:06 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 21:38:40 -0000</pubDate>
 </item>
 <item>
-<title>The contract test is the meeting you do not have to hold</title>
-<link>https://dev.to/robertpaschal/the-contract-test-is-the-meeting-you-do-not-have-to-hold-4gim</link>
-<guid isPermaLink="true">https://dev.to/robertpaschal/the-contract-test-is-the-meeting-you-do-not-have-to-hold-4gim</guid>
-<description>[DEV Community: testing] The contract test is the meeting you do not have to hold. Every API has two versions: the one the backend thinks it serves, and the one the frontend thinks it calls. They drift apart quietly — a field renamed here, a status code changed there — and the drift is only discovered when a user is staring at a broken screen. I would rather discover it in a test. A contract test pins the agreement down: ...</description>
+<title>We changed the total on a PDF invoice in seven ways. Here is what each edit left behind</title>
+<link>https://dev.to/trampto/we-changed-the-total-on-a-pdf-invoice-in-seven-ways-here-is-what-each-edit-left-behind-2fe5</link>
+<guid isPermaLink="true">https://dev.to/trampto/we-changed-the-total-on-a-pdf-invoice-in-seven-ways-here-is-what-each-edit-left-behind-2fe5</guid>
+<description>[DEV Community: testing] If someone changes the amount on a PDF invoice, can you tell afterwards? The usual advice is to look at the file's metadata. We wanted to know how far that gets you, so we ran a small test and published the results, including the parts where our own tool missed the edit. The setup We wrote a fictional invoice in Word for Microsoft 365 and exported it to PDF. Then we changed the total from €1,250.0...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:35:06 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 21:32:57 -0000</pubDate>
 </item>
 <item>
-<title>Step 19: Write the acceptance test before the code</title>
-<link>https://dev.to/lbdremy/step-19-write-the-acceptance-test-before-the-code-4ah3</link>
-<guid isPermaLink="true">https://dev.to/lbdremy/step-19-write-the-acceptance-test-before-the-code-4ah3</guid>
-<description>[DEV Community: testing] I don't read the code my agents write. Step 19 of what makes that hold: When an agent writes the code and its tests in one go, it can quietly weaken a test until it passes. Write the acceptance test first, in its own step, from the spec. Then freeze it, so that the code must make it pass without changing it. In Birgitta Böckeler's grid of guides and sensors, an acceptance test is a computational s...</description>
+<title>Testing MCP streaming in VS Code, without another login</title>
+<link>https://dev.to/shuraim_imran/testing-mcp-streaming-in-vs-code-without-another-login-2eda</link>
+<guid isPermaLink="true">https://dev.to/shuraim_imran/testing-mcp-streaming-in-vs-code-without-another-login-2eda</guid>
+<description>[DEV Community: testing] Quick one: I kept bouncing between an API client and random scripts just to check if an MCP server actually streams, or quietly buffers everything. So Plainwire now handles MCP streaming right in VS Code. Requests live as plain files in your repo, so they diff and sync with git — no account, no cloud workspace to babysit. It's still early, so rough edges are fair game. If you test MCP servers, I'd...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:34:53 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 21:21:28 -0000</pubDate>
 </item>
 <item>
-<title>ENTRY / FLOW / BOOST: three questions to ask before you trust an agent plugin</title>
-<link>https://dev.to/perrylink/entry-flow-boost-three-questions-to-ask-before-you-trust-an-agent-plugin-5o7</link>
-<guid isPermaLink="true">https://dev.to/perrylink/entry-flow-boost-three-questions-to-ask-before-you-trust-an-agent-plugin-5o7</guid>
-<description>[DEV Community: testing] Plugin marketplaces usually answer one question: can I install it? That is useful, but it is not the same as whether a plugin can be recognized, installed, and started (ENTRY), whether a user can configure, use, upgrade, and remove it (FLOW), or whether it uses Cordis instead of fighting it (BOOST). I wanted those questions separated. dsh-plugin-guide is the guide layer for DeepSeek Harness (DSH) ...</description>
+<title>I built a software factory. Then I audited it.</title>
+<link>https://dev.to/vousmeevoyez/i-built-a-software-factory-then-i-audited-it-535l</link>
+<guid isPermaLink="true">https://dev.to/vousmeevoyez/i-built-a-software-factory-then-i-audited-it-535l</guid>
+<description>[DEV Community: testing] AI agents write most of the code for Loker Dollar , my remote job site. They open pull requests, pass checks and merge. People call this a software factory. A bug here can cost someone a job application. So I checked whether mine works. I compared two eight-week stretches, starting August 3 and October 12. Merged pull requests rose from 2,157 to 2,901, up 34%. Of those that changed running code (1...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:30:00 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 20:53:44 -0000</pubDate>
 </item>
 <item>
-<title>Configure Applitools baselines by browser and viewport</title>
-<link>https://dev.to/chriserodriguez/configure-applitools-baselines-by-browser-and-viewport-45lo</link>
-<guid isPermaLink="true">https://dev.to/chriserodriguez/configure-applitools-baselines-by-browser-and-viewport-45lo</guid>
-<description>[DEV Community: testing] A visual baseline is an environment-specific contract A visual checkpoint is only useful when the UI has reached the state the test intends to verify. For an account-details interaction, that means opening the panel first, then capturing the checkpoint. Capturing before the interaction would create a valid image of the wrong state. The next decision is baseline identity. Do not model one page as o...</description>
+<title>My MCP tool returned HTTP 200 four times. Only one response contained tests.</title>
+<link>https://dev.to/fengfan27/my-mcp-tool-returned-http-200-four-times-only-one-response-contained-tests-2aoe</link>
+<guid isPermaLink="true">https://dev.to/fengfan27/my-mcp-tool-returned-http-200-four-times-only-one-response-contained-tests-2aoe</guid>
+<description>[DEV Community: testing] I changed one search term in a request for regression tests. All seven test inputs disappeared. The HTTP status stayed at 200, and the MCP tool still reported isError: false . If I ask a coding agent to review a CSV importer, I want to know which rows it actually tried. This is one way a review can lose coverage before the agent runs a single check. Four requests against the same server I maintain...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 17:26:08 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 20:37:33 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
