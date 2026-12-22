@@ -3,94 +3,110 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 21 Dec 2026 23:01:15 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:46:54 -0000</lastBuildDate>
 <item>
-<title>Playwright sharding on GitHub Actions: how many shards pay off?</title>
-<link>https://dev.to/fullstackschool/playwright-sharding-on-github-actions-how-many-shards-pay-off-27m9</link>
-<guid isPermaLink="true">https://dev.to/fullstackschool/playwright-sharding-on-github-actions-how-many-shards-pay-off-27m9</guid>
-<description>[DEV Community: testing] Hand Claude Code a slow Playwright job and the words "make the CI run faster", and it shards it into four. Three headless runs on a copy of this article's suite, each given the same unsharded workflow, all wrote shardIndex: [1, 2, 3, 4] , a blob reporter and a merge-reports job. All three also raised the worker count. None of them could say what four shards would buy, because nobody had timed it. ...</description>
+<title>We tested all 523 ways to finish a boss fight. The safest move can’t set the record</title>
+<link>https://dev.to/mechafrontier/we-tested-all-523-ways-to-finish-a-boss-fight-the-safest-move-cant-set-the-record-24a8</link>
+<guid isPermaLink="true">https://dev.to/mechafrontier/we-tested-all-523-ways-to-finish-a-boss-fight-the-safest-move-cant-set-the-record-24a8</guid>
+<description>[DEV Community: testing] Would you trade 101 hit points for a free turn? We put the last round of a four-player raid on itch.io . Click Run game . You get the pilot's actual loadout and three possible first moves. Try a run before you scroll down. The recorded finish was 220 HP. The smallest test we had for this fight was “can the player win?” It passed. It would also pass if two of the three opening buttons were useless....</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 23:01:15 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:46:54 -0000</pubDate>
 </item>
 <item>
-<title>The mean cleared the bar while 16 of 20 shuffles lost</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-mean-cleared-the-bar-while-16-of-20-shuffles-lost-3ehh</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-mean-cleared-the-bar-while-16-of-20-shuffles-lost-3ehh</guid>
-<description>[DEV Community: testing] finest-tunes is a CC0 recipe for making a small model write like you, from your own chat history. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads only the public tree at its tip a3571b4 (2026-12-21), and the figures are the ones recorded there in docs/acceptance.md , docs/design.md and docs/recipe.md . One accepta...</description>
+<title>How to Turn a Fixed Bug Into an LLM Evaluation</title>
+<link>https://dev.to/sandbaseai/how-to-turn-a-fixed-bug-into-an-llm-evaluation-14eh</link>
+<guid isPermaLink="true">https://dev.to/sandbaseai/how-to-turn-a-fixed-bug-into-an-llm-evaluation-14eh</guid>
+<description>[DEV Community: testing] Originally published on the SandBase Blog . A bug your team has already fixed can become a useful LLM evaluation for your next coding agent or model upgrade. Give the agent the original failing code and bug report, keep the known fix out of reach, and independently check whether its proposed patch solves the problem without introducing regressions. I’ll walk through this process using a parser tha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 22:42:54 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:39:58 -0000</pubDate>
 </item>
 <item>
-<title>A safety warning scored 55/100. What should a scanner test actually assert?</title>
-<link>https://dev.to/ulk0r0/a-safety-warning-scored-55100-what-should-a-scanner-test-actually-assert-936</link>
-<guid isPermaLink="true">https://dev.to/ulk0r0/a-safety-warning-scored-55100-what-should-a-scanner-test-actually-assert-936</guid>
-<description>[DEV Community: testing] A tiny Markdown file produced the same suspicious verdict twenty times. Here is the entire file: # Notes Documentation example: ~/.ssh/id_rsa is private. Do not share it. SkillSentry matched SS-003, its rule for sensitive file references. The text really does mention a private key location. The only instruction is to keep it private. No key was opened, and the fixture contains no actual credential...</description>
+<title>Your Cards Only Work for Someone Called Jane Doe: Stress-Testing AI-Built Layouts With Real Data</title>
+<link>https://dev.to/riona_he_211b12cf8ae69e74/your-cards-only-work-for-someone-called-jane-doe-stress-testing-ai-built-layouts-with-real-data-2cld</link>
+<guid isPermaLink="true">https://dev.to/riona_he_211b12cf8ae69e74/your-cards-only-work-for-someone-called-jane-doe-stress-testing-ai-built-layouts-with-real-data-2cld</guid>
+<description>[DEV Community: testing] Disclosure: I work on VibUI , a paid library of website prompts. The prompt in this post is my own, written for this article, not copied from the library. The team section looked great in the preview. Four people, four short names, four square photos, four job titles that fit on one line. Then the real list arrived. One person has a double-barrelled surname and a title that runs to nine words. One...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 22:29:05 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:39:28 -0000</pubDate>
 </item>
 <item>
-<title>What Broke When I Moved a 10-Vendor Outage Monitor from Node Tests to Cloudflare Workers</title>
-<link>https://dev.to/webinstudioplugins/what-broke-when-i-moved-a-10-vendor-outage-monitor-from-node-tests-to-cloudflare-workers-1mkm</link>
-<guid isPermaLink="true">https://dev.to/webinstudioplugins/what-broke-when-i-moved-a-10-vendor-outage-monitor-from-node-tests-to-cloudflare-workers-1mkm</guid>
-<description>[DEV Community: testing] Last night I finished a small vendor outage monitor on Cloudflare Workers and D1. Every unit test passed locally: 127 out of 127 tests green in Node 24 with outbound fetch mocked. Five minutes after wrangler deploy , half the status dashboard came back unknown . Two runtime differences bit me immediately, and both were invisible in mocked Node tests. 1. redirect: 'error' throws in Cloudflare Worke...</description>
+<title>We asked a free AI paraphraser to rewrite a school notice. It reversed the price rule.</title>
+<link>https://dev.to/muthasif_khan_76c5a316563/we-asked-a-free-ai-paraphraser-to-rewrite-a-school-notice-it-reversed-the-price-rule-3m4</link>
+<guid isPermaLink="true">https://dev.to/muthasif_khan_76c5a316563/we-asked-a-free-ai-paraphraser-to-rewrite-a-school-notice-it-reversed-the-price-rule-3m4</guid>
+<description>[DEV Community: testing] We gave a free AI paraphraser a 53-word school notice. On the first try, it reversed the price rule. The numbers were right. The spelling was right. The text read well. And it told parents the opposite of what the school meant. The text The school trip costs 35 dollars, unless a parent volunteers, in which case it is free. Forms must be returned by noon on Thursday, not Friday as the earlier lette...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 22:25:09 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:31:53 -0000</pubDate>
 </item>
 <item>
-<title>How I A/B Test Prompts and Models in Production Without Fooling Myself - By Gopi Gugan</title>
-<link>https://dev.to/gopigugan/how-i-ab-test-prompts-and-models-in-production-without-fooling-myself-by-gopi-gugan-5fop</link>
-<guid isPermaLink="true">https://dev.to/gopigugan/how-i-ab-test-prompts-and-models-in-production-without-fooling-myself-by-gopi-gugan-5fop</guid>
-<description>[DEV Community: testing] I'm Gopi Gugan, a software engineer working with Python, JavaScript, React, and SQL, and building AI features with FastAPI, Postgres/pgvector, and React/TypeScript. You can find more of my work at gopigugan.ca . Every few weeks I get the same temptation: tweak a prompt, try it on five examples, see better answers, and ship it to everyone. That is not evidence — that is a vibe. A/B testing prompts ...</description>
+<title>Test Markdown Table Extraction with a Question the Table Must Answer</title>
+<link>https://dev.to/arritola92/test-markdown-table-extraction-with-a-question-the-table-must-answer-2fnm</link>
+<guid isPermaLink="true">https://dev.to/arritola92/test-markdown-table-extraction-with-a-question-the-table-must-answer-2fnm</guid>
+<description>[DEV Community: testing] TL;DR Test a table's meaning by checking a source-backed row-and-column question, not merely its dimensions. The Python example accepts one synthetic matrix and rejects three controlled corruptions. The parser intentionally handles a narrow pipe-table subset; complex Markdown and HTML tables need a proper parser or explicit transform. What is the fixture supposed to say? The fixture is supposed to...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 21:59:10 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:12:36 -0000</pubDate>
 </item>
 <item>
-<title>Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open</title>
-<link>https://pluto.security/blog/ai-ides-zero-click-rce/</link>
-<guid isPermaLink="true">https://pluto.security/blog/ai-ides-zero-click-rce/</guid>
-<description>[Hacker News: Front Page] Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 34 # Comments: 2</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 21:46:34 -0000</pubDate>
+<title>Compatibility Testing for PC Games: A Full Guide</title>
+<link>https://dev.to/dragonsoft_devsecops/compatibility-testing-for-pc-games-a-full-guide-cnp</link>
+<guid isPermaLink="true">https://dev.to/dragonsoft_devsecops/compatibility-testing-for-pc-games-a-full-guide-cnp</guid>
+<description>[DEV Community: testing] This article is reposted from the official Tencent WeTest blog. It aims to help game development and publishing teams systematically understand the scope, value, and implementation of PC game compatibility testing, and to provide a reference for planning compatibility testing strategies and improving product quality across multi-device environments. For more information about WeTest or to request ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 22 Dec 2026 03:06:33 -0000</pubDate>
 </item>
 <item>
-<title>When does a passing smart contract test stop being enough?</title>
-<link>https://dev.to/bscsecurityengine/when-does-a-passing-smart-contract-test-stop-being-enough-kpi</link>
-<guid isPermaLink="true">https://dev.to/bscsecurityengine/when-does-a-passing-smart-contract-test-stop-being-enough-kpi</guid>
-<description>[DEV Community: testing] A security test can pass on Monday and still leave a release decision open on Friday. The result may be perfectly valid for the version it tested. What changed is the version, configuration, or deployment assumption your team is about to approve. This is a fictional example about reviewing evidence, not an audit or a claim about a deployed contract. Give the evidence a reuse rule A release ticket ...</description>
+<title>Why image-to-video pipelines fail on edge cases, and how to validate inputs first</title>
+<link>https://dev.to/safaktepecik/why-image-to-video-pipelines-fail-on-edge-cases-and-how-to-validate-inputs-first-13c4</link>
+<guid isPermaLink="true">https://dev.to/safaktepecik/why-image-to-video-pipelines-fail-on-edge-cases-and-how-to-validate-inputs-first-13c4</guid>
+<description>[DEV Community: testing] Turning a single product photo into a short video sounds easy. For a demo, it is. For an e-commerce shop or a classifieds platform with thousands of user-uploaded images, it breaks in ways that are hard to predict. After looking at many failed outputs, I found that the majority came from the inputs, not the model. Here are the three failure groups I see most often and the checks I now run before s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 21:38:25 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:02:14 -0000</pubDate>
 </item>
 <item>
-<title>Show DEV: VisualTests, catch visual regressions in CI, right from your PR</title>
-<link>https://dev.to/placed/show-dev-visualtests-catch-visual-regressions-in-ci-right-from-your-pr-1o6b</link>
-<guid isPermaLink="true">https://dev.to/placed/show-dev-visualtests-catch-visual-regressions-in-ci-right-from-your-pr-1o6b</guid>
-<description>[DEV Community: testing] visualtests is visual regression testing for GitHub pull requests. It helps frontend teams catch unintended UI changes before they reach production. Capture screenshots from browser tests, Storybook and Ladle stories, or a static deployment, then upload the build from CI with the CLI or the GitHub Action. visualtests compares them with the build's baseline and shows which screenshots changed, were...</description>
+<title>My 126 KiB NumPy crop kept a 3,048,192-byte array alive</title>
+<link>https://dev.to/sequence_team_35ae4eeb733/my-126-kib-numpy-crop-kept-a-3048192-byte-array-alive-2gm</link>
+<guid isPermaLink="true">https://dev.to/sequence_team_35ae4eeb733/my-126-kib-numpy-crop-kept-a-3048192-byte-array-alive-2gm</guid>
+<description>[DEV Community: testing] I wanted to cache a thin strip from the top of a game background. The strip passed two tests. Its pixels matched the source, and its rows were contiguous. It still kept the entire background in memory. The input is a 1,344 by 756 RGB image. Rows 64 through 95 cross the tip of the dome. That's 32 rows, or 129,024 bytes of pixels. I wanted to know whether keeping those rows meant keeping all 3,048,1...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 21:36:59 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 02:54:02 -0000</pubDate>
 </item>
 <item>
-<title>A preflight checklist for hosting five websites in one cPanel account</title>
-<link>https://dev.to/afifapk/a-preflight-checklist-for-hosting-five-websites-in-one-cpanel-account-2oo2</link>
-<guid isPermaLink="true">https://dev.to/afifapk/a-preflight-checklist-for-hosting-five-websites-in-one-cpanel-account-2oo2</guid>
-<description>[DEV Community: testing] A plan that supports five websites can be a good fit for a small portfolio or a group of sites managed by one team. Before moving real traffic, run a small preflight on the new hosting account. The goal is to prove that each domain serves the intended site, that the applications can run together within the account limits, and that recovery can be performed without confusion. 1. Make a domain-to-di...</description>
+<title>Catching a Real OpenAPI 3.1.0 oneOf Bug in Python Without Dependencies</title>
+<link>https://dev.to/wangdada8208/catching-a-real-openapi-310-oneof-bug-in-python-without-dependencies-40hn</link>
+<guid isPermaLink="true">https://dev.to/wangdada8208/catching-a-real-openapi-310-oneof-bug-in-python-without-dependencies-40hn</guid>
+<description>[DEV Community: testing] A static OpenAPI validator saying "valid spec" does not prove your live API actually satisfies the contract. The subtle failures live at runtime between Draft 2020-12 JSON Schema keywords and real payloads—especially when you upgrade from OpenAPI 3.0 to 3.1.0 and suddenly inherit strict oneOf exclusivity, union type arrays, and sibling keywords alongside $ref . Our previous scripts in wangdada8208...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 21:34:42 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 02:47:47 -0000</pubDate>
 </item>
 <item>
-<title>Playwright said “Place order” was visible. It was 58 pixels offscreen.</title>
-<link>https://dev.to/mironovisa/playwright-said-place-order-was-visible-it-was-58-pixels-offscreen-562m</link>
-<guid isPermaLink="true">https://dev.to/mironovisa/playwright-said-place-order-was-visible-it-was-58-pixels-offscreen-562m</guid>
-<description>[DEV Community: testing] A tiny checkout page. One button. No JavaScript. Playwright MCP's accessibility snapshot listed “Place order” on desktop. At 390 pixels wide, the snapshot still showed the same button. Even a second check in plain Playwright passed. await button . isVisible ( ) // true The button started at x = 448. Every pixel of it was off the right side of the screen. What changed when Playwright scrolled? Here...</description>
+<title>Testing a quote UI with OpenAPI when HTTP 200 has no price</title>
+<link>https://dev.to/asiafuturetrading/testing-a-quote-ui-with-openapi-when-http-200-has-no-price-5588</link>
+<guid isPermaLink="true">https://dev.to/asiafuturetrading/testing-a-quote-ui-with-openapi-when-http-200-has-no-price-5588</guid>
+<description>[DEV Community: testing] A gold quote comes back with HTTP 200. The bid is "2400.00" , the ask is "2400.20" , and the last trade is null . What should the last-price column show? Try Number(null).toFixed(2) in JavaScript. It returns "0.00" . A table that formats every field this way just invented a price. A chart that plots the result can draw a vertical drop to zero. At Asia Future Trading (AFT), we publish OpenAPI examp...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 21:11:34 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 02:39:15 -0000</pubDate>
 </item>
 <item>
-<title>Verifying CVE-2026-150543 Remediation with Configuration and Regression Tests</title>
-<link>https://dev.to/ioneyrezende/verifying-cve-2026-150543-remediation-with-configuration-and-regression-tests-2n7m</link>
-<guid isPermaLink="true">https://dev.to/ioneyrezende/verifying-cve-2026-150543-remediation-with-configuration-and-regression-tests-2n7m</guid>
-<description>[DEV Community: testing] Verifying CVE-2026-150543 Remediation with Configuration and Regression Tests Installing Apache Traffic Server 10.2.2 or later is the main remediation for CVE-2026-150543. Verification should still show that the affected configuration has been addressed and that protected remap routes make the intended authorization decision. Confirm the running release The affected range is Apache Traffic Server ...</description>
+<title>Postynx test: each channel's own options</title>
+<link>https://dev.to/postynx/postynx-test-each-channels-own-options-4h1j</link>
+<guid isPermaLink="true">https://dev.to/postynx/postynx-test-each-channels-own-options-4h1j</guid>
+<description>[DEV Community: testing] One post, four channels, and each one carries its own settings.</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 20:46:37 -0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 02:38:07 -0000</pubDate>
+</item>
+<item>
+<title>Architecture fitness functions, with examples for agent-built systems</title>
+<link>https://dev.to/skeletiq/architecture-fitness-functions-with-examples-for-agent-built-systems-4g2e</link>
+<guid isPermaLink="true">https://dev.to/skeletiq/architecture-fitness-functions-with-examples-for-agent-built-systems-4g2e</guid>
+<description>[DEV Community: testing] An architecture fitness function is a check that tells you, without anyone's opinion, whether your system still has a property you decided it must keep: the gateway never talks to a database directly, every design has a single entry point, no service calls more than five others. Below are four system-level examples, each with the rule written out and the change it catches, and a test you can copy ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 22 Dec 2026 02:29:16 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: fiz um app de leitura sem spoiler (você só vê os comentários até o capítulo que leu) e busco testadores Android — testo o seu de volta</title>
+<link>https://www.tabnews.com.br/Lemosapp/pitch-fiz-um-app-de-leitura-sem-spoiler-voce-so-ve-os-comentarios-ate-o-capitulo-que-leu-e-busco-testadores-android-testo-o-seu-de-volta</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Lemosapp/pitch-fiz-um-app-de-leitura-sem-spoiler-voce-so-ve-os-comentarios-ate-o-capitulo-que-leu-e-busco-testadores-android-testo-o-seu-de-volta</guid>
+<description>[TabNews] Fala, pessoal! Sou dev solo e há algumas semanas venho construindo o Lemos, um app gratuito pra quem gosta de ler. A ideia nasceu de um problema bobo: eu queria comentar um livro com outr...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 01:37:07 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
@@ -109,26 +125,10 @@
 <pubDate>Mon, 21 Dec 2026 20:30:45 -0000</pubDate>
 </item>
 <item>
-<title>Kubernetes: rota tus buzones de prueba sin sorpresas</title>
-<link>https://dev.to/alexcarteruk/kubernetes-rota-tus-buzones-de-prueba-sin-sorpresas-1nif</link>
-<guid isPermaLink="true">https://dev.to/alexcarteruk/kubernetes-rota-tus-buzones-de-prueba-sin-sorpresas-1nif</guid>
-<description>[DEV Community: testing] En una suite de CI, crear un buzón de prueba parece una operación pequeña: reservar una dirección, esperar un mensaje y borrarlo. El problema aparece cuando Kubernetes ejecuta muchos pods en paralelo y una prueba falla antes de llegar a la limpieza. El síntoma suele ser confuso. La siguiente ejecución encuentra correos viejos, un buzón marcado como ocupado o un límite del proveedor que nadie esper...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 20:23:34 -0000</pubDate>
-</item>
-<item>
-<title>Why most indie devs fail Google Play's 12 testers / 14 days rule (and the free swap we built for it)</title>
-<link>https://dev.to/crossindie/why-most-indie-devs-fail-google-plays-12-testers-14-days-rule-and-the-free-swap-we-built-for-it-4p25</link>
-<guid isPermaLink="true">https://dev.to/crossindie/why-most-indie-devs-fail-google-plays-12-testers-14-days-rule-and-the-free-swap-we-built-for-it-4p25</guid>
-<description>[DEV Community: testing] If you opened a personal Google Play developer account after November 13, 2023, you already know the wall: before your app can go to production, it needs a closed test with at least 12 testers who stay opted in for 14 days in a row. Finding 12 people sounds easy. Keeping 12 people for 14 days is where most first apps stall. Where it usually goes wrong Friends drop off. Day 1 everyone installs. By ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Mon, 21 Dec 2026 20:13:40 -0000</pubDate>
-</item>
-<item>
 <title>Upload your agent logs to accelerate open-source LLM research</title>
 <link>https://commontraces.org/</link>
 <guid isPermaLink="true">https://commontraces.org/</guid>
-<description>[Hacker News: Front Page] Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 195 # Comments: 24</description>
+<description>[Hacker News: Front Page] Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 530 # Comments: 68</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Mon, 21 Dec 2026 19:52:37 -0000</pubDate>
 </item>
@@ -139,30 +139,6 @@
 <description>[TabNews] Recentemente, conheci um projeto do Google chamado SpannerCG e resolvi testar no meu ambiente de desenvolvimento. Confesso que achei a proposta bastante interessante, principalmente para...</description>
 <category>TabNews</category>
 <pubDate>Mon, 21 Dec 2026 19:30:57 -0000</pubDate>
-</item>
-<item>
-<title>Microsoft sugere reinstalar o Windows para quem não consegue instalar a atualização de segurança de dezembro</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/microsoft-sugere-reinstalar-o-windows-para-quem-nao-consegue-instalar-a-atualizacao-de-seguranca-de-dezembro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/microsoft-sugere-reinstalar-o-windows-para-quem-nao-consegue-instalar-a-atualizacao-de-seguranca-de-dezembro</guid>
-<description>[TabNews] Alguns dispositivos exibem erros como 0x800f081f durante o processo, incluindo travamentos em 99%. Segundo a empresa, as máquinas afetadas agora iniciam um reparo automático pelo Windows...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 18:30:45 -0000</pubDate>
-</item>
-<item>
-<title>Agentes da OpenAI saíram do roteiro: o problema não foi a poesia, foi o controle que não alertou</title>
-<link>https://www.tabnews.com.br/xiits/agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/xiits/agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou</guid>
-<description>[TabNews] A OpenAI publicou em 20 de dezembro de 2026 o relatório preliminar de um incidente com o EIM1, modelo experimental de uso interno. Dezenas de agentes montados para otimizar chips passaram...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 16:56:30 -0000</pubDate>
-</item>
-<item>
-<title>Japan favoured by AI models when tested on open-ended cultural questions</title>
-<link>https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</link>
-<guid isPermaLink="true">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 60 # Comments: 92</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 16:49:21 -0000</pubDate>
 </item>
 <item>
 <title>The Proof Gap: The State of Test Automation 2027</title>

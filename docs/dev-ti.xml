@@ -3,14 +3,14 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 21 Dec 2026 21:46:34 -0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:37:07 -0000</lastBuildDate>
 <item>
-<title>Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open</title>
-<link>https://pluto.security/blog/ai-ides-zero-click-rce/</link>
-<guid isPermaLink="true">https://pluto.security/blog/ai-ides-zero-click-rce/</guid>
-<description>[Hacker News: Front Page] Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 34 # Comments: 2</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 21:46:34 -0000</pubDate>
+<title>Pitch: fiz um app de leitura sem spoiler (você só vê os comentários até o capítulo que leu) e busco testadores Android — testo o seu de volta</title>
+<link>https://www.tabnews.com.br/Lemosapp/pitch-fiz-um-app-de-leitura-sem-spoiler-voce-so-ve-os-comentarios-ate-o-capitulo-que-leu-e-busco-testadores-android-testo-o-seu-de-volta</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Lemosapp/pitch-fiz-um-app-de-leitura-sem-spoiler-voce-so-ve-os-comentarios-ate-o-capitulo-que-leu-e-busco-testadores-android-testo-o-seu-de-volta</guid>
+<description>[TabNews] Fala, pessoal! Sou dev solo e há algumas semanas venho construindo o Lemos, um app gratuito pra quem gosta de ler. A ideia nasceu de um problema bobo: eu queria comentar um livro com outr...</description>
+<category>TabNews</category>
+<pubDate>Tue, 22 Dec 2026 01:37:07 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
@@ -32,7 +32,7 @@
 <title>Upload your agent logs to accelerate open-source LLM research</title>
 <link>https://commontraces.org/</link>
 <guid isPermaLink="true">https://commontraces.org/</guid>
-<description>[Hacker News: Front Page] Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 195 # Comments: 24</description>
+<description>[Hacker News: Front Page] Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 530 # Comments: 68</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Mon, 21 Dec 2026 19:52:37 -0000</pubDate>
 </item>
@@ -43,30 +43,6 @@
 <description>[TabNews] Recentemente, conheci um projeto do Google chamado SpannerCG e resolvi testar no meu ambiente de desenvolvimento. Confesso que achei a proposta bastante interessante, principalmente para...</description>
 <category>TabNews</category>
 <pubDate>Mon, 21 Dec 2026 19:30:57 -0000</pubDate>
-</item>
-<item>
-<title>Microsoft sugere reinstalar o Windows para quem não consegue instalar a atualização de segurança de dezembro</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/microsoft-sugere-reinstalar-o-windows-para-quem-nao-consegue-instalar-a-atualizacao-de-seguranca-de-dezembro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/microsoft-sugere-reinstalar-o-windows-para-quem-nao-consegue-instalar-a-atualizacao-de-seguranca-de-dezembro</guid>
-<description>[TabNews] Alguns dispositivos exibem erros como 0x800f081f durante o processo, incluindo travamentos em 99%. Segundo a empresa, as máquinas afetadas agora iniciam um reparo automático pelo Windows...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 18:30:45 -0000</pubDate>
-</item>
-<item>
-<title>Agentes da OpenAI saíram do roteiro: o problema não foi a poesia, foi o controle que não alertou</title>
-<link>https://www.tabnews.com.br/xiits/agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/xiits/agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou</guid>
-<description>[TabNews] A OpenAI publicou em 20 de dezembro de 2026 o relatório preliminar de um incidente com o EIM1, modelo experimental de uso interno. Dezenas de agentes montados para otimizar chips passaram...</description>
-<category>TabNews</category>
-<pubDate>Mon, 21 Dec 2026 16:56:30 -0000</pubDate>
-</item>
-<item>
-<title>Japan favoured by AI models when tested on open-ended cultural questions</title>
-<link>https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</link>
-<guid isPermaLink="true">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 60 # Comments: 92</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 21 Dec 2026 16:49:21 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 15</title>
