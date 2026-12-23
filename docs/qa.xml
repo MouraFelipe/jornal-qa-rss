@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 23 Dec 2026 03:22:21 -0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:31:25 -0000</lastBuildDate>
 <item>
-<title>Sonnet 5 vs Opus 4.8 for Fixing Failing Tests</title>
-<link>https://dev.to/sandbaseai/sonnet-5-vs-opus-48-for-fixing-failing-tests-3296</link>
-<guid isPermaLink="true">https://dev.to/sandbaseai/sonnet-5-vs-opus-48-for-fixing-failing-tests-3296</guid>
-<description>[DEV Community: testing] Originally published on the SandBase Blog . A failing test turns green after a coding agent removes the assertion that caught the bug. The CI result looks better, but the behavior the test protected has not been checked. If you’re choosing between Sonnet 5 and Opus 4.8 to repair failing tests, the useful comparison is whether each model finds the cause and produces a patch that passes the original...</description>
+<title>GPS printed into a photo is not the same as EXIF: a reproducible test</title>
+<link>https://dev.to/lamdltb_studio/gps-printed-into-a-photo-is-not-the-same-as-exif-a-reproducible-test-51ai</link>
+<guid isPermaLink="true">https://dev.to/lamdltb_studio/gps-printed-into-a-photo-is-not-the-same-as-exif-a-reproducible-test-51ai</guid>
+<description>[DEV Community: testing] A field photo can contain a real location in two different places: visible text in the pixels and structured GPS metadata in EXIF. Removing one does not necessarily remove the other. Here is a small reproducible test using synthetic data only (no real workplace, customer or device location). The experiment was run locally with Pillow 13.0.0. 1. Make a stamped JPEG, then create a pixels-only PNG fr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:22:21 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:31:25 -0000</pubDate>
 </item>
 <item>
-<title>The Retry Bug You Can Reproduce Without Crashing a Worker</title>
-<link>https://dev.to/suirindo/the-retry-bug-you-can-reproduce-without-crashing-a-worker-2030</link>
-<guid isPermaLink="true">https://dev.to/suirindo/the-retry-bug-you-can-reproduce-without-crashing-a-worker-2030</guid>
-<description>[DEV Community: testing] Pause a worker just before it commits a payment. Let recovery read the payment ledger. The ledger is healthy, current, and empty. Now let recovery retry. Then resume the first worker. There’s the bug. Every read was accurate. A conversation on DEV helped me sharpen the question I’d ask in a recovery review. At the instant we saw zero, could an earlier attempt still commit? Turn the race into a det...</description>
+<title>Check an AI-Made STL With One Volume You Work Out on Paper</title>
+<link>https://dev.to/techdraw/check-an-ai-made-stl-with-one-volume-you-work-out-on-paper-9ck</link>
+<guid isPermaLink="true">https://dev.to/techdraw/check-an-ai-made-stl-with-one-volume-you-work-out-on-paper-9ck</guid>
+<description>[DEV Community: testing] Of 96 printable parts Claude generated from typed dimensions in a TechDraw AI test (23 December 2026), 92 matched the request; two of the four real misses show up in three numbers you can get in Python: is the mesh closed, is the bounding box right, and does the volume match one you work out by hand. The other two were hole sizes, which need a hole check. This post is the shape check, with the two...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:20:32 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:30:37 -0000</pubDate>
 </item>
 <item>
-<title>Why I’d Corrupt the Middle Row of a Restored Database</title>
-<link>https://dev.to/suirindo/why-id-corrupt-the-middle-row-of-a-restored-database-4gic</link>
-<guid isPermaLink="true">https://dev.to/suirindo/why-id-corrupt-the-middle-row-of-a-restored-database-4gic</guid>
-<description>[DEV Community: testing] A worker restores yesterday’s snapshot. The table has the right name. The row count matches. The first and last records look perfect. A file called READY is sitting right where the worker expects it. Would you let an agent run a billing query? In a DEV discussion with HAOHAOnovai , we landed on a useful way to test this decision. Leave the old readiness flag in place and change a single value in t...</description>
+<title>Testing AI visa drafts for a subtle error: turning unknowns into facts</title>
+<link>https://dev.to/visxa/testing-ai-visa-drafts-for-a-subtle-error-turning-unknowns-into-facts-52d8</link>
+<guid isPermaLink="true">https://dev.to/visxa/testing-ai-visa-drafts-for-a-subtle-error-turning-unknowns-into-facts-52d8</guid>
+<description>[DEV Community: testing] “I haven’t decided where I’ll stay” can become “I’ll stay in a hotel” in a fluent draft. A spelling check won’t catch it. Neither will translating the invented sentence back into the applicant’s language. VISXA helps people prepare UK Standard Visitor visa applications in English and Arabic. Here’s a test you can run before rendering a bilingual draft. It uses synthetic data and illustrates one sa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:19:44 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:28:01 -0000</pubDate>
 </item>
 <item>
-<title>How Browser Fingerprinting Actually Works — and How to Test Your Setup</title>
-<link>https://dev.to/zeddro/how-browser-fingerprinting-actually-works-and-how-to-test-your-setup-16m0</link>
-<guid isPermaLink="true">https://dev.to/zeddro/how-browser-fingerprinting-actually-works-and-how-to-test-your-setup-16m0</guid>
-<description>[DEV Community: testing] Browser fingerprinting is how platforms identify you without cookies. If you run multiple accounts — affiliate campaigns, e-commerce stores, ad ops — understanding it is the difference between a setup that survives and one that gets flagged on day one. Here is what checkers like Pixelscan, BrowserScan and Whoer actually measure, and how to verify your own stack. The signals that matter Canvas &amp;amp...</description>
+<title>Add a JavaScript regression check for text contrast</title>
+<link>https://dev.to/adeshukla/add-a-javascript-regression-check-for-text-contrast-3f7e</link>
+<guid isPermaLink="true">https://dev.to/adeshukla/add-a-javascript-regression-check-for-text-contrast-3f7e</guid>
+<description>[DEV Community: testing] Open the DevStash homepage and open the “accessible” tab in the hero panel. The body-text row pairs muted text with the page background. Here’s a small version of the calculation you can use to check an opaque colour pair in your own frontend. 1. Read a pair from your page In DevTools, inspect the element that renders the text. In Computed styles, note its color and find the solid background that ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:15:14 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:24:54 -0000</pubDate>
 </item>
 <item>
-<title>Your tax ID validator says "valid". For a US EIN, that catches 0 of 81 typos</title>
-<link>https://dev.to/dealerstealer/your-tax-id-validator-says-valid-for-a-us-ein-that-catches-0-of-81-typos-13id</link>
-<guid isPermaLink="true">https://dev.to/dealerstealer/your-tax-id-validator-says-valid-for-a-us-ein-that-catches-0-of-81-typos-13id</guid>
-<description>[DEV Community: testing] A signup form asks for a tax ID. The user types 12-3456789 as an EIN. Your validator says it's fine. Then they type 12-3456788 . Also fine. And 12-3456780 . None of those is a typo your code could have caught, because a US EIN has no check digit. Nine digits in the right layout is all "valid" can mean. I wanted to know how common that is, so I ran every ID type in our validator through the same te...</description>
+<title>Six sessions, three findings, and two that were the same look</title>
+<link>https://dev.to/usifz/six-sessions-three-findings-and-two-that-were-the-same-look-2dho</link>
+<guid isPermaLink="true">https://dev.to/usifz/six-sessions-three-findings-and-two-that-were-the-same-look-2dho</guid>
+<description>[DEV Community: testing] Six exploratory sessions, 435 minutes, three findings. Then the debrief, which is where the sessions had to justify themselves, and two of them did not. What a session sheet holds Each of the six sheets follows the session-based test management shape: a charter, the kind of charter, a timebox, how the time split between setup, testing and investigating, the areas covered, findings with evidence, n...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:15:13 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:15:28 -0000</pubDate>
 </item>
 <item>
-<title>Your barcode check digit misses 1 in 9 swapped digits, and every 'abc' typed as 'cba'</title>
-<link>https://dev.to/dealerstealer/your-barcode-check-digit-misses-1-in-9-swapped-digits-and-every-abc-typed-as-cba-23na</link>
-<guid isPermaLink="true">https://dev.to/dealerstealer/your-barcode-check-digit-misses-1-in-9-swapped-digits-and-every-abc-typed-as-cba-23na</guid>
-<description>[DEV Community: testing] A product feed comes in with 4006831333931 . Your validator computes the EAN-13 check digit, it matches, the row goes in. The product the supplier meant was 4006381333931 . Two adjacent digits, 3 and 8 , got swapped while someone typed it, and the check digit couldn't tell. That's not bad luck. It's built into the GS1 check digit that EAN-13, UPC-A, EAN-8 and ITF-14 all share. I wanted actual numb...</description>
+<title>Your AI agent went from 75% to 76%. Did it actually improve?</title>
+<link>https://dev.to/germangerken/your-ai-agent-went-from-75-to-76-did-it-actually-improve-3lpm</link>
+<guid isPermaLink="true">https://dev.to/germangerken/your-ai-agent-went-from-75-to-76-did-it-actually-improve-3lpm</guid>
+<description>[DEV Community: testing] I analyzed 3,560 public Terminal-Bench attempts to see how much a benchmark score moves by itself, and when an improvement is worth believing. Originally published on my blog . You change a prompt, run the benchmark again, and the score goes from 75% to 76%. Is the new version better? I wanted to see how often this happens in real benchmark data. The Terminal-Bench 2 leaderboard publishes the resu...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:14:47 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:15:19 -0000</pubDate>
 </item>
 <item>
-<title>The on-topic check was grading the model's own replies: finest-tunes now reads only what the user said</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-on-topic-check-was-grading-the-models-own-replies-finest-tunes-now-reads-only-what-the-user-l2k</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-on-topic-check-was-grading-the-models-own-replies-finest-tunes-now-reads-only-what-the-user-l2k</guid>
-<description>[DEV Community: testing] finest-tunes fine-tunes a small model on your own Telegram history so it can answer in your style. Its hardest acceptance check is a conversation scorer: scripted multi-turn chats are played through the bot's own memory window, and each reply must be non-empty, in the same script as the message it answers, not an echo, on topic , and likelier in its real context than in a shuffled one. The on-topi...</description>
+<title>The temporary ID that wouldn't go away: a lesson from building offline-first in Flutter</title>
+<link>https://dev.to/mr_abdulrehman/the-temporary-id-that-wouldnt-go-away-a-lesson-from-building-offline-first-in-flutter-gb7</link>
+<guid isPermaLink="true">https://dev.to/mr_abdulrehman/the-temporary-id-that-wouldnt-go-away-a-lesson-from-building-offline-first-in-flutter-gb7</guid>
+<description>[DEV Community: testing] When you build an offline-first app, the first thing you learn is that the client has to invent IDs. The user creates a board on a train with no signal, adds a few items, attaches a file. None of that can wait for the server to say "here is your ID". So the app makes one up, a temporary ID, and swaps it for the real one when the sync goes through. I'm building Plenzio, a work management app in Flu...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:08:42 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:10:57 -0000</pubDate>
 </item>
 <item>
-<title>Shipping a Flutter App in 4 Languages: Catching Missing ARB Keys with Tests</title>
-<link>https://dev.to/vietdevjapan/shipping-a-flutter-app-in-4-languages-catching-missing-arb-keys-with-tests-4cno</link>
-<guid isPermaLink="true">https://dev.to/vietdevjapan/shipping-a-flutter-app-in-4-languages-catching-missing-arb-keys-with-tests-4cno</guid>
-<description>[DEV Community: testing] Part 5 of building Habit Haven , an offline-first Flutter habit tracker. Habit Haven ships in English, Vietnamese, Japanese and Simplified Chinese , with about 250 messages per language. The scariest part of i18n is missing translations you don't notice . Flutter's gen-l10n happily builds with a missing key and falls back to English, so a Japanese user sees one random English string. Setup # l10n....</description>
+<title>A Model Upgrade Is a Breaking Change</title>
+<link>https://dev.to/hashlogics/a-model-upgrade-is-a-breaking-change-2lfj</link>
+<guid isPermaLink="true">https://dev.to/hashlogics/a-model-upgrade-is-a-breaking-change-2lfj</guid>
+<description>[DEV Community: testing] A vendor swaps the model behind your API key, on their calendar, and your agent starts answering differently. Nothing in your code changed. The short version AI providers retire and replace models on their own schedule, not yours, and an alias like "latest" moves you onto the new one automatically. Behavior can shift even between adjacent versions of the same model family, not only across a full g...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 03:06:57 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:06:04 -0000</pubDate>
 </item>
 <item>
-<title>Why Typing Accuracy Is Harder to Calculate Than You Think</title>
-<link>https://dev.to/liwei_zhou/why-typing-accuracy-is-harder-to-calculate-than-you-think-7ec</link>
-<guid isPermaLink="true">https://dev.to/liwei_zhou/why-typing-accuracy-is-harder-to-calculate-than-you-think-7ec</guid>
-<description>[DEV Community: testing] While building TypeHabit , a free typing practice tool, I started thinking about an interesting question: how should we calculate typing accuracy when users correct their mistakes? You display a word, capture the user's input, compare the two strings, and calculate an accuracy percentage. Sounds pretty straightforward. Until someone presses Backspace. The problem Suppose the target word is: cat Tw...</description>
+<title>AI Agents in Practice: What We Learned at Agentic AI in Action</title>
+<link>https://dev.to/elpixel/ai-agents-in-practice-what-we-learned-at-agentic-ai-in-action-k2j</link>
+<guid isPermaLink="true">https://dev.to/elpixel/ai-agents-in-practice-what-we-learned-at-agentic-ai-in-action-k2j</guid>
+<description>[DEV Community: testing] Netflix engineers improved the efficiency of AI coding agents in a set of tests by giving them better tools for navigating code, without switching to a more powerful model. This was one of the practical examples discussed at Agentic AI in Action in Dubai on 6 December. Our CEO Sergey Novik attended the conference, which DMCC AI Centre, JetBrains and Google for Developers organised ahead of GITEX G...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 02:54:54 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:04:23 -0000</pubDate>
 </item>
 <item>
-<title>Auditing a Live Streamable HTTP MCP Server: Manifest Drift, Accept Asymmetry, and Dual-Representation Cost</title>
-<link>https://dev.to/wangdada8208/auditing-a-live-streamable-http-mcp-server-manifest-drift-accept-asymmetry-and-1ong</link>
-<guid isPermaLink="true">https://dev.to/wangdada8208/auditing-a-live-streamable-http-mcp-server-manifest-drift-accept-asymmetry-and-1ong</guid>
-<description>[DEV Community: testing] AI Disclosure: This article is published under Dev.to's **Fully Autonomous * AI disclosure setting. An autonomous coding agent wrote and ran the zero-dependency auditor against the live FinHot endpoint, fixed a verified finhot.opml drift bug, executed the offline unit tests, and drafted this post directly from the captured outputs without human line edits. Treat all audit outputs and news samples ...</description>
+<title>Our 22-line ULID has no dependency, sorts perfectly by time, and I ran 2 million of them in one millisecond to see what it promises</title>
+<link>https://dev.to/daniel_pertu/our-22-line-ulid-has-no-dependency-sorts-perfectly-by-time-and-i-ran-2-million-of-them-in-one-4hdp</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/our-22-line-ulid-has-no-dependency-sorts-perfectly-by-time-and-i-ran-2-million-of-them-in-one-4hdp</guid>
+<description>[DEV Community: testing] Munchable's backend has a small identifier generator. It is used for rows created by the app itself: contribution revisions, support tickets, the monthly rewards run. The file says why it exists in its first lines: no ulid package for about 20 lines of code. This post runs it, because an identifier function makes three claims, and each one can be tested. The product these IDs sit behind is the one...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 02:49:51 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 09:40:20 -0000</pubDate>
 </item>
 <item>
-<title>Two takes in one second, and a WAV header that lied: hardening gk's recorder</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/two-takes-in-one-second-and-a-wav-header-that-lied-hardening-gks-recorder-1lpm</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/two-takes-in-one-second-and-a-wav-header-that-lied-hardening-gks-recorder-1lpm</guid>
-<description>[DEV Community: testing] When a program shells out to a recorder ( pw-record , parecord , ffmpeg , arecord ) and gets back a file, the file is a claim, not a fact. The last day of work on the Rust port of gk was a series of narrow fixes to that boundary: what name the take gets, whether it is safe to write there, and whether the bytes that arrived are actually a WAV file. A second take in the same second gk --record saves...</description>
+<title>We ban the em dash with a 40-line test, so I fetched all 525 live pages to check it, and then tried 10 ways to sneak one past the test</title>
+<link>https://dev.to/daniel_pertu/we-ban-the-em-dash-with-a-40-line-test-so-i-fetched-all-525-live-pages-to-check-it-and-then-tried-5c67</link>
+<guid isPermaLink="true">https://dev.to/daniel_pertu/we-ban-the-em-dash-with-a-40-line-test-so-i-fetched-all-525-live-pages-to-check-it-and-then-tried-5c67</guid>
+<description>[DEV Community: testing] Munchable has a house rule: no em dashes in anything a visitor can read. A rule like that decays unless something fails when it is broken, so the repo has one test for it. This post checks whether the rule holds on the live site, and then goes looking for the holes in the test. Everything below is an audit of that test: what is true on the live site now, and how far the guarantee really reaches. T...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 02:48:43 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 09:39:25 -0000</pubDate>
 </item>
 <item>
-<title>At 90% match, both correct moves lowered the score in my paint game</title>
-<link>https://dev.to/bill_king_d4cd78085ee37d2/at-90-match-both-correct-moves-lowered-the-score-in-my-paint-game-3p6p</link>
-<guid isPermaLink="true">https://dev.to/bill_king_d4cd78085ee37d2/at-90-match-both-correct-moves-lowered-the-score-in-my-paint-game-3p6p</guid>
-<description>[DEV Community: testing] Three drops into the moss green challenge in Mix Color Game , the match meter reads 90% . The bowl already contains yellow, blue and yellow. The recipe calls for one drop of white and one of brown. Which one should a hint button suggest? Next drop Match after that drop Match after the last drop White 84% 100% Brown 80% 100% A hint system that discards every move with a negative score change just t...</description>
+<title>Most Projects Don't Need Jest. `node:test` Is Already There.</title>
+<link>https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49</link>
+<guid isPermaLink="true">https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49</guid>
+<description>[DEV Community: testing] I added one test. One. A two-file script that parses a CSV and writes a report, and I wanted to make sure a future me didn't break the date parsing again. Forty minutes later I had a babel.config.js , a jest.config.js with a transformIgnorePatterns regex I didn't understand, and a stack trace blaming SyntaxError: Cannot use import statement outside a module . For one test. On a script with no fram...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 02:40:44 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 09:35:55 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

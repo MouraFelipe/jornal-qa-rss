@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 23 Dec 2026 00:28:03 -0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:35:52 -0000</lastBuildDate>
+<item>
+<title>Criei o BUGjoy: controle de PlayStation no Windows, de graça</title>
+<link>https://www.tabnews.com.br/eusourobinbug/criei-o-bugjoy-controle-de-playstation-no-windows-de-graca</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/criei-o-bugjoy-controle-de-playstation-no-windows-de-graca</guid>
+<description>[TabNews] 🎭 Cúmplice, prepare-se: criei o BUGjoy! 🎮 Controle de PlayStation (DualShock 3, DualShock 4 e DualSense) funcionando no Windows — e o meu plano maligno continua: você não pagar nada. 😂 O...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 07:35:52 -0000</pubDate>
+</item>
+<item>
+<title>Nosso site está no ar: aplicativos gratuitos do Robin Bug</title>
+<link>https://www.tabnews.com.br/eusourobinbug/nosso-site-esta-no-ar-aplicativos-gratuitos-do-robin-bug</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/nosso-site-esta-no-ar-aplicativos-gratuitos-do-robin-bug</guid>
+<description>[TabNews] 🎭 Cúmplices, nosso site está no ar! Eu, Robin Bug, apresento: agora você encontra nossos aplicativos gratuitos em um só lugar: https://eusourobinbug.github.io/ 🤖 Bugzinho explica: Entre n...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 05:34:17 -0000</pubDate>
+</item>
+<item>
+<title>Zero-Trust para Agentes de IA com Terminal: Operando Docker, Bancos e Deploys sem Expor uma Única Credencial</title>
+<link>https://www.tabnews.com.br/andradee/zero-trust-para-agentes-de-ia-com-terminal-operando-docker-bancos-e-deploys-sem-expor-uma-unica-credencial</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/andradee/zero-trust-para-agentes-de-ia-com-terminal-operando-docker-bancos-e-deploys-sem-expor-uma-unica-credencial</guid>
+<description>[TabNews] Como permitir que múltiplos agentes de IA rodem testes, gerenciem containers Docker e disparem deploys mantendo arquivos .env, API keys e chaves SSH 100% fora da janela de contexto do LLM...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 03:34:34 -0000</pubDate>
+</item>
 <item>
 <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
 <link>https://news.ycombinator.com/item?id=51016411</link>
@@ -27,38 +51,6 @@
 <description>[TabNews] A IACR afirma que essas medidas ameaçam a independência científica e a segurança da infraestrutura digital da qual a sociedade depende. Para a entidade, a questão central é quem pode aces...</description>
 <category>TabNews</category>
 <pubDate>Tue, 22 Dec 2026 20:00:46 -0000</pubDate>
-</item>
-<item>
-<title>Google got Gemini back to the frontier</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 278 # Comments: 120</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 22 Dec 2026 19:47:35 -0000</pubDate>
-</item>
-<item>
-<title>Gemini CLI: um pull request aberto por segundos rodou código com acesso à chave do projeto</title>
-<link>https://www.tabnews.com.br/mnzailabs/gemini-cli-um-pull-request-aberto-por-segundos-rodou-codigo-com-acesso-a-chave-do-projeto</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/gemini-cli-um-pull-request-aberto-por-segundos-rodou-codigo-com-acesso-a-chave-do-projeto</guid>
-<description>[TabNews] Em 18/12, um pull request no Gemini CLI ficou aberto por poucos segundos no GitHub. Mesmo depois de ele ser fechado, a máquina de testes já tinha uma tarefa na fila e rodou o código envia...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 19:39:39 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Construímos uma API determinística em sa-east-1 para detectar e anonimizar 13 entidades brasileiras (CPF, CNPJ alfanumérico 2026, PIX, CNH, placa) em PT-BR (p50 31 ms)</title>
-<link>https://www.tabnews.com.br/privapi/construimos-uma-api-deterministica-em-sa-east-1-para-detectar-e-anonimizar-13-entidades-brasileiras-cpf-cnpj-alfanumerico-2026-pix-cnh-placa-em-pt-br</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/privapi/construimos-uma-api-deterministica-em-sa-east-1-para-detectar-e-anonimizar-13-entidades-brasileiras-cpf-cnpj-alfanumerico-2026-pix-cnh-placa-em-pt-br</guid>
-<description>[TabNews] Ao integrar LLMs (OpenAI, Gemini, Claude) e pipelines de atendimento/logs em aplicações brasileiras, um problema recorrente é evitar que documentos estruturados como CPF, CNPJ, e-mail, te...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 18:37:58 -0000</pubDate>
-</item>
-<item>
-<title>Comissão Federal de Comércio processa Roblox por enganar pais sobre segurança de crianças na plataforma</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/comissao-federal-de-comercio-processa-roblox-por-enganar-pais-sobre-seguranca-de-criancas-na-plataforma</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/comissao-federal-de-comercio-processa-roblox-por-enganar-pais-sobre-seguranca-de-criancas-na-plataforma</guid>
-<description>[TabNews] A ação foi movida contra a empresa e o CEO David Baszucki. Entre as acusações estão práticas comerciais enganosas, informações falsas sobre recursos de segurança e falha em proteger dados...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 17:32:22 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
