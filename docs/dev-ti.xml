@@ -3,7 +3,15 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 20:41:57 -0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:28:03 -0000</lastBuildDate>
+<item>
+<title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+<link>https://news.ycombinator.com/item?id=51016411</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51016411</guid>
+<description>[Hacker News: Front Page] On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyon...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 23 Dec 2026 00:28:03 -0000</pubDate>
+</item>
 <item>
 <title>Treinei um goleiro para falhar como os da Copa</title>
 <link>https://www.tabnews.com.br/rfoel/treinei-um-goleiro-para-falhar-como-os-da-copa</link>
@@ -24,7 +32,7 @@
 <title>Google got Gemini back to the frontier</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 154 # Comments: 50</description>
+<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 278 # Comments: 120</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 22 Dec 2026 19:47:35 -0000</pubDate>
 </item>
@@ -45,44 +53,12 @@
 <pubDate>Tue, 22 Dec 2026 18:37:58 -0000</pubDate>
 </item>
 <item>
-<title>Anthropic is speedrunning the "trust" problem</title>
-<link>https://news.ycombinator.com/item?id=51010557</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51010557</guid>
-<description>[Hacker News: Front Page] Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’ve...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 22 Dec 2026 18:00:00 -0000</pubDate>
-</item>
-<item>
 <title>Comissão Federal de Comércio processa Roblox por enganar pais sobre segurança de crianças na plataforma</title>
 <link>https://www.tabnews.com.br/NewsletterOficial/comissao-federal-de-comercio-processa-roblox-por-enganar-pais-sobre-seguranca-de-criancas-na-plataforma</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/comissao-federal-de-comercio-processa-roblox-por-enganar-pais-sobre-seguranca-de-criancas-na-plataforma</guid>
 <description>[TabNews] A ação foi movida contra a empresa e o CEO David Baszucki. Entre as acusações estão práticas comerciais enganosas, informações falsas sobre recursos de segurança e falha em proteger dados...</description>
 <category>TabNews</category>
 <pubDate>Tue, 22 Dec 2026 17:32:22 -0000</pubDate>
-</item>
-<item>
-<title>Seu ERP chamou um LLM e travou os pedidos: como isolar o modelo com fila, schema e revisão humana</title>
-<link>https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana</guid>
-<description>[TabNews] O ERP chama um LLM de forma síncrona para decidir a transportadora de cada pedido. O modelo leva 31 segundos para responder. O ERP desiste aos 30. Multiplique por um dia de pico: 1.200 pe...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 15:04:49 -0000</pubDate>
-</item>
-<item>
-<title>iOS 27.3.1 fecha falha no backup do iPhone que pode ter sido explorada contra alvos específicos</title>
-<link>https://www.tabnews.com.br/hebertcisco/ios-27-3-1-fecha-falha-no-backup-do-iphone-que-pode-ter-sido-explorada-contra-alvos-especificos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/ios-27-3-1-fecha-falha-no-backup-do-iphone-que-pode-ter-sido-explorada-contra-alvos-especificos</guid>
-<description>[TabNews] A Apple lançou ontem, 21 de dezembro, o iOS 27.3.1 e o iPadOS 27.3.1. São só três correções, mas uma delas pesa bem mais que o tamanho da atualização: a CVE-2026-145459, no componente Mob...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 14:28:36 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: fiz um site pra devs Android trocarem testes (mais da metade fecha os 12 testadores em até 2 dias)</title>
-<link>https://www.tabnews.com.br/ghdfo918/pitch-fiz-um-site-pra-devs-android-trocarem-testes-mais-da-metade-fecha-os-12-testadores-em-ate-2-dias</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/ghdfo918/pitch-fiz-um-site-pra-devs-android-trocarem-testes-mais-da-metade-fecha-os-12-testadores-em-ate-2-dias</guid>
-<description>[TabNews] Oi, pessoal. Sou dev na Coreia do Sul e faço apps Android por conta própria. Não falo português e uma IA me ajudou a escrever, então relevem se algo soar estranho. Toda vez que eu ia publ...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 14:27:15 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

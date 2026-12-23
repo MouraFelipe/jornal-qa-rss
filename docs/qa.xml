@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 23:15:46 -0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 03:22:21 -0000</lastBuildDate>
 <item>
-<title>What Rattle’s Compiler Proof Teaches About Testing Generated UI</title>
-<link>https://dev.to/hefty_69a4c2d631c9dd70724/what-rattles-compiler-proof-teaches-about-testing-generated-ui-586n</link>
-<guid isPermaLink="true">https://dev.to/hefty_69a4c2d631c9dd70724/what-rattles-compiler-proof-teaches-about-testing-generated-ui-586n</guid>
-<description>[DEV Community: testing] A generated settings form can pass schema validation and still change the wrong notification preference. Suppose the renderer gives a valid switch the label “Email notifications” and binds it to pushEnabled . Both the label and the field are allowed. The bug is in how they’re connected. Anthropic’s Rattle research preview spells out which representation its compiler proof covers. Ask the same ques...</description>
+<title>Sonnet 5 vs Opus 4.8 for Fixing Failing Tests</title>
+<link>https://dev.to/sandbaseai/sonnet-5-vs-opus-48-for-fixing-failing-tests-3296</link>
+<guid isPermaLink="true">https://dev.to/sandbaseai/sonnet-5-vs-opus-48-for-fixing-failing-tests-3296</guid>
+<description>[DEV Community: testing] Originally published on the SandBase Blog . A failing test turns green after a coding agent removes the assertion that caught the bug. The CI result looks better, but the behavior the test protected has not been checked. If you’re choosing between Sonnet 5 and Opus 4.8 to repair failing tests, the useful comparison is whether each model finds the cause and produces a patch that passes the original...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 23:15:46 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:22:21 -0000</pubDate>
 </item>
 <item>
-<title>The Exam You Can't Cheat: A Sealed Twin School for Testing What an AI Really Learned</title>
-<link>https://dev.to/bennylabs/the-exam-you-cant-cheat-a-sealed-twin-school-for-testing-what-an-ai-really-learned-18bj</link>
-<guid isPermaLink="true">https://dev.to/bennylabs/the-exam-you-cant-cheat-a-sealed-twin-school-for-testing-what-an-ai-really-learned-18bj</guid>
-<description>[DEV Community: testing] Three checks that tell a model that learned the rule from a program that carries the answers, each one tried against a real cheat Benny Goldstein · Benny Labs Foundation, New York · b@bennylabs.org Working paper, December 2026 · Results measured December 8 to 15, 2026 · The main ideas are given in brief; the full recipe is available for license Benny Labs is a leading AI research lab and a leading...</description>
+<title>The Retry Bug You Can Reproduce Without Crashing a Worker</title>
+<link>https://dev.to/suirindo/the-retry-bug-you-can-reproduce-without-crashing-a-worker-2030</link>
+<guid isPermaLink="true">https://dev.to/suirindo/the-retry-bug-you-can-reproduce-without-crashing-a-worker-2030</guid>
+<description>[DEV Community: testing] Pause a worker just before it commits a payment. Let recovery read the payment ledger. The ledger is healthy, current, and empty. Now let recovery retry. Then resume the first worker. There’s the bug. Every read was accurate. A conversation on DEV helped me sharpen the question I’d ask in a recovery review. At the instant we saw zero, could an earlier attempt still commit? Turn the race into a det...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 23:12:50 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:20:32 -0000</pubDate>
 </item>
 <item>
-<title>How to fix flaky tests: what rerunning an agent's suite found</title>
-<link>https://dev.to/fullstackschool/how-to-fix-flaky-tests-what-rerunning-an-agents-suite-found-466o</link>
-<guid isPermaLink="true">https://dev.to/fullstackschool/how-to-fix-flaky-tests-what-rerunning-an-agents-suite-found-466o</guid>
-<description>[DEV Community: testing] The test file passed 50 runs out of 50. Shuffled, it failed 46. Beside two new test files that an agent added, it failed every run, and with the clock moved across one day it failed 15 times, all in the same hours. To fix a flaky test, make it fail on purpose first, then fix the cause that made it fail. Rerunning a suite as it is written finds almost nothing. Change how it runs instead: shuffle th...</description>
+<title>Why I’d Corrupt the Middle Row of a Restored Database</title>
+<link>https://dev.to/suirindo/why-id-corrupt-the-middle-row-of-a-restored-database-4gic</link>
+<guid isPermaLink="true">https://dev.to/suirindo/why-id-corrupt-the-middle-row-of-a-restored-database-4gic</guid>
+<description>[DEV Community: testing] A worker restores yesterday’s snapshot. The table has the right name. The row count matches. The first and last records look perfect. A file called READY is sitting right where the worker expects it. Would you let an agent run a billing query? In a DEV discussion with HAOHAOnovai , we landed on a useful way to test this decision. Leave the old readiness flag in place and change a single value in t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 23:01:19 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:19:44 -0000</pubDate>
 </item>
 <item>
-<title>12 test-quality invariants that stop flaky tests before they are written</title>
-<link>https://dev.to/awais_manzoor/12-test-quality-invariants-that-stop-flaky-tests-before-they-are-written-57</link>
-<guid isPermaLink="true">https://dev.to/awais_manzoor/12-test-quality-invariants-that-stop-flaky-tests-before-they-are-written-57</guid>
-<description>[DEV Community: testing] Flakiness is authored, not discovered. These are the twelve rules I enforce at write time, covering locators, waiting, isolation and structure, and how to make breaking them inconvenient. Most teams treat flaky tests as a maintenance problem: the suite goes red, someone investigates, someone adds a retry. That loop never ends, because the flakiness was written into the test on the day it was autho...</description>
+<title>How Browser Fingerprinting Actually Works — and How to Test Your Setup</title>
+<link>https://dev.to/zeddro/how-browser-fingerprinting-actually-works-and-how-to-test-your-setup-16m0</link>
+<guid isPermaLink="true">https://dev.to/zeddro/how-browser-fingerprinting-actually-works-and-how-to-test-your-setup-16m0</guid>
+<description>[DEV Community: testing] Browser fingerprinting is how platforms identify you without cookies. If you run multiple accounts — affiliate campaigns, e-commerce stores, ad ops — understanding it is the difference between a setup that survives and one that gets flagged on day one. Here is what checkers like Pixelscan, BrowserScan and Whoer actually measure, and how to verify your own stack. The signals that matter Canvas &amp;amp...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 22:29:55 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:15:14 -0000</pubDate>
 </item>
 <item>
-<title>oxium: Open-source, Rust-powered mobile automation framework</title>
-<link>https://dev.to/mstieblov/oxium-open-source-rust-powered-mobile-automation-framework-9gc</link>
-<guid isPermaLink="true">https://dev.to/mstieblov/oxium-open-source-rust-powered-mobile-automation-framework-9gc</guid>
-<description>[DEV Community: testing] Works on Android, Wear OS, Android TV, and iOS. Supports Native apps and React Native. Write tests in Python or TypeScript. GitHub: https://github.com/mstieblov/oxium Mobile end-to-end tests are usually slow, flaky, and annoying to set up. You run a test, wait a second for every tap, add random sleep() calls when a screen loads slightly slower than usual, and then set up a separate proxy just to m...</description>
+<title>Your tax ID validator says "valid". For a US EIN, that catches 0 of 81 typos</title>
+<link>https://dev.to/dealerstealer/your-tax-id-validator-says-valid-for-a-us-ein-that-catches-0-of-81-typos-13id</link>
+<guid isPermaLink="true">https://dev.to/dealerstealer/your-tax-id-validator-says-valid-for-a-us-ein-that-catches-0-of-81-typos-13id</guid>
+<description>[DEV Community: testing] A signup form asks for a tax ID. The user types 12-3456789 as an EIN. Your validator says it's fine. Then they type 12-3456788 . Also fine. And 12-3456780 . None of those is a typo your code could have caught, because a US EIN has no check digit. Nine digits in the right layout is all "valid" can mean. I wanted to know how common that is, so I ran every ID type in our validator through the same te...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 21:59:26 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:15:13 -0000</pubDate>
 </item>
 <item>
-<title>I Took the Database Away From Five Open Source Apps</title>
-<link>https://dev.to/yanpengqi7/i-took-the-database-away-from-five-open-source-apps-5143</link>
-<guid isPermaLink="true">https://dev.to/yanpengqi7/i-took-the-database-away-from-five-open-source-apps-5143</guid>
-<description>[DEV Community: testing] Databases restart. It happens during upgrades, failovers, or when a machine dies. Usually it takes a few seconds. Some errors during those seconds are fine. But what if your app crashes and doesn't come back? I wanted to know how common that is, so I built a small tool and tried it on some open source apps. The tool It's called outage-proof . It starts a copy of your Node.js app, breaks each servi...</description>
+<title>Your barcode check digit misses 1 in 9 swapped digits, and every 'abc' typed as 'cba'</title>
+<link>https://dev.to/dealerstealer/your-barcode-check-digit-misses-1-in-9-swapped-digits-and-every-abc-typed-as-cba-23na</link>
+<guid isPermaLink="true">https://dev.to/dealerstealer/your-barcode-check-digit-misses-1-in-9-swapped-digits-and-every-abc-typed-as-cba-23na</guid>
+<description>[DEV Community: testing] A product feed comes in with 4006831333931 . Your validator computes the EAN-13 check digit, it matches, the row goes in. The product the supplier meant was 4006381333931 . Two adjacent digits, 3 and 8 , got swapped while someone typed it, and the check digit couldn't tell. That's not bad luck. It's built into the GS1 check digit that EAN-13, UPC-A, EAN-8 and ITF-14 all share. I wanted actual numb...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 21:56:44 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:14:47 -0000</pubDate>
 </item>
 <item>
-<title>A Zero-Row Billing Filter Check Before You Trust a View</title>
-<link>https://dev.to/airs_6907/a-zero-row-billing-filter-check-before-you-trust-a-view-2ddb</link>
-<guid isPermaLink="true">https://dev.to/airs_6907/a-zero-row-billing-filter-check-before-you-trust-a-view-2ddb</guid>
-<description>[DEV Community: testing] When a team reviews AI usage costs, a filtered billing view is often the first artifact. The risk is treating the filter selection as a calculation rule. In MonkeyAI's billing details page, the category filter lists model, tool, environment, and other; a separate entry type filter lists charge, grant, reset, refund, and adjustment. The page source also says these filter lists do not specify how am...</description>
+<title>The on-topic check was grading the model's own replies: finest-tunes now reads only what the user said</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/the-on-topic-check-was-grading-the-models-own-replies-finest-tunes-now-reads-only-what-the-user-l2k</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/the-on-topic-check-was-grading-the-models-own-replies-finest-tunes-now-reads-only-what-the-user-l2k</guid>
+<description>[DEV Community: testing] finest-tunes fine-tunes a small model on your own Telegram history so it can answer in your style. Its hardest acceptance check is a conversation scorer: scripted multi-turn chats are played through the bot's own memory window, and each reply must be non-empty, in the same script as the message it answers, not an echo, on topic , and likelier in its real context than in a shuffled one. The on-topi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 21:42:18 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:08:42 -0000</pubDate>
 </item>
 <item>
-<title>Model-Grant Checks Need a Negative-Control Member</title>
-<link>https://dev.to/lucialopez251/model-grant-checks-need-a-negative-control-member-125f</link>
-<guid isPermaLink="true">https://dev.to/lucialopez251/model-grant-checks-need-a-negative-control-member-125f</guid>
-<description>[DEV Community: testing] A self-hosted AI workspace can show a model as enabled while a member still cannot select it. The useful audit question is not only “is the model on?” but “what did the editor record, what did the member observe, and does a negative control agree?” This article uses MonkeyAI as the worked case and a hypothetical two-member test; the values are invented and were not executed. What the editor state ...</description>
+<title>Shipping a Flutter App in 4 Languages: Catching Missing ARB Keys with Tests</title>
+<link>https://dev.to/vietdevjapan/shipping-a-flutter-app-in-4-languages-catching-missing-arb-keys-with-tests-4cno</link>
+<guid isPermaLink="true">https://dev.to/vietdevjapan/shipping-a-flutter-app-in-4-languages-catching-missing-arb-keys-with-tests-4cno</guid>
+<description>[DEV Community: testing] Part 5 of building Habit Haven , an offline-first Flutter habit tracker. Habit Haven ships in English, Vietnamese, Japanese and Simplified Chinese , with about 250 messages per language. The scariest part of i18n is missing translations you don't notice . Flutter's gen-l10n happily builds with a missing key and falls back to English, so a Japanese user sees one random English string. Setup # l10n....</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 21:38:40 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 03:06:57 -0000</pubDate>
 </item>
 <item>
-<title>We changed the total on a PDF invoice in seven ways. Here is what each edit left behind</title>
-<link>https://dev.to/trampto/we-changed-the-total-on-a-pdf-invoice-in-seven-ways-here-is-what-each-edit-left-behind-2fe5</link>
-<guid isPermaLink="true">https://dev.to/trampto/we-changed-the-total-on-a-pdf-invoice-in-seven-ways-here-is-what-each-edit-left-behind-2fe5</guid>
-<description>[DEV Community: testing] If someone changes the amount on a PDF invoice, can you tell afterwards? The usual advice is to look at the file's metadata. We wanted to know how far that gets you, so we ran a small test and published the results, including the parts where our own tool missed the edit. The setup We wrote a fictional invoice in Word for Microsoft 365 and exported it to PDF. Then we changed the total from €1,250.0...</description>
+<title>Why Typing Accuracy Is Harder to Calculate Than You Think</title>
+<link>https://dev.to/liwei_zhou/why-typing-accuracy-is-harder-to-calculate-than-you-think-7ec</link>
+<guid isPermaLink="true">https://dev.to/liwei_zhou/why-typing-accuracy-is-harder-to-calculate-than-you-think-7ec</guid>
+<description>[DEV Community: testing] While building TypeHabit , a free typing practice tool, I started thinking about an interesting question: how should we calculate typing accuracy when users correct their mistakes? You display a word, capture the user's input, compare the two strings, and calculate an accuracy percentage. Sounds pretty straightforward. Until someone presses Backspace. The problem Suppose the target word is: cat Tw...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 21:32:57 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 02:54:54 -0000</pubDate>
 </item>
 <item>
-<title>Testing MCP streaming in VS Code, without another login</title>
-<link>https://dev.to/shuraim_imran/testing-mcp-streaming-in-vs-code-without-another-login-2eda</link>
-<guid isPermaLink="true">https://dev.to/shuraim_imran/testing-mcp-streaming-in-vs-code-without-another-login-2eda</guid>
-<description>[DEV Community: testing] Quick one: I kept bouncing between an API client and random scripts just to check if an MCP server actually streams, or quietly buffers everything. So Plainwire now handles MCP streaming right in VS Code. Requests live as plain files in your repo, so they diff and sync with git — no account, no cloud workspace to babysit. It's still early, so rough edges are fair game. If you test MCP servers, I'd...</description>
+<title>Auditing a Live Streamable HTTP MCP Server: Manifest Drift, Accept Asymmetry, and Dual-Representation Cost</title>
+<link>https://dev.to/wangdada8208/auditing-a-live-streamable-http-mcp-server-manifest-drift-accept-asymmetry-and-1ong</link>
+<guid isPermaLink="true">https://dev.to/wangdada8208/auditing-a-live-streamable-http-mcp-server-manifest-drift-accept-asymmetry-and-1ong</guid>
+<description>[DEV Community: testing] AI Disclosure: This article is published under Dev.to's **Fully Autonomous * AI disclosure setting. An autonomous coding agent wrote and ran the zero-dependency auditor against the live FinHot endpoint, fixed a verified finhot.opml drift bug, executed the offline unit tests, and drafted this post directly from the captured outputs without human line edits. Treat all audit outputs and news samples ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 21:21:28 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 02:49:51 -0000</pubDate>
 </item>
 <item>
-<title>I built a software factory. Then I audited it.</title>
-<link>https://dev.to/vousmeevoyez/i-built-a-software-factory-then-i-audited-it-535l</link>
-<guid isPermaLink="true">https://dev.to/vousmeevoyez/i-built-a-software-factory-then-i-audited-it-535l</guid>
-<description>[DEV Community: testing] AI agents write most of the code for Loker Dollar , my remote job site. They open pull requests, pass checks and merge. People call this a software factory. A bug here can cost someone a job application. So I checked whether mine works. I compared two eight-week stretches, starting August 3 and October 12. Merged pull requests rose from 2,157 to 2,901, up 34%. Of those that changed running code (1...</description>
+<title>Two takes in one second, and a WAV header that lied: hardening gk's recorder</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/two-takes-in-one-second-and-a-wav-header-that-lied-hardening-gks-recorder-1lpm</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/two-takes-in-one-second-and-a-wav-header-that-lied-hardening-gks-recorder-1lpm</guid>
+<description>[DEV Community: testing] When a program shells out to a recorder ( pw-record , parecord , ffmpeg , arecord ) and gets back a file, the file is a claim, not a fact. The last day of work on the Rust port of gk was a series of narrow fixes to that boundary: what name the take gets, whether it is safe to write there, and whether the bytes that arrived are actually a WAV file. A second take in the same second gk --record saves...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 20:53:44 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 02:48:43 -0000</pubDate>
 </item>
 <item>
-<title>My MCP tool returned HTTP 200 four times. Only one response contained tests.</title>
-<link>https://dev.to/fengfan27/my-mcp-tool-returned-http-200-four-times-only-one-response-contained-tests-2aoe</link>
-<guid isPermaLink="true">https://dev.to/fengfan27/my-mcp-tool-returned-http-200-four-times-only-one-response-contained-tests-2aoe</guid>
-<description>[DEV Community: testing] I changed one search term in a request for regression tests. All seven test inputs disappeared. The HTTP status stayed at 200, and the MCP tool still reported isError: false . If I ask a coding agent to review a CSV importer, I want to know which rows it actually tried. This is one way a review can lose coverage before the agent runs a single check. Four requests against the same server I maintain...</description>
+<title>At 90% match, both correct moves lowered the score in my paint game</title>
+<link>https://dev.to/bill_king_d4cd78085ee37d2/at-90-match-both-correct-moves-lowered-the-score-in-my-paint-game-3p6p</link>
+<guid isPermaLink="true">https://dev.to/bill_king_d4cd78085ee37d2/at-90-match-both-correct-moves-lowered-the-score-in-my-paint-game-3p6p</guid>
+<description>[DEV Community: testing] Three drops into the moss green challenge in Mix Color Game , the match meter reads 90% . The bowl already contains yellow, blue and yellow. The recipe calls for one drop of white and one of brown. Which one should a hint button suggest? Next drop Match after that drop Match after the last drop White 84% 100% Brown 80% 100% A hint system that discards every move with a negative score change just t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 22 Dec 2026 20:37:33 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 02:40:44 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
