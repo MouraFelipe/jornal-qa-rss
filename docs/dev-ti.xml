@@ -3,7 +3,71 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 23 Dec 2026 14:35:38 -0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:45:59 -0000</lastBuildDate>
+<item>
+<title>OpenAI propõe criação de agência federal nos EUA para regular IA e limitar a inteligência dos modelos</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/openai-propoe-criacao-de-agencia-federal-nos-eua-para-regular-ia-e-limitar-a-inteligencia-dos-modelos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/openai-propoe-criacao-de-agencia-federal-nos-eua-para-regular-ia-e-limitar-a-inteligencia-dos-modelos</guid>
+<description>[TabNews] A proposta foi publicada por Sam Altman no X, que classifica o atual momento da IA como urgente e defende padrões de segurança compartilhados para orientar decisões e o gerenciamento de r...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 21:45:59 -0000</pubDate>
+</item>
+<item>
+<title>Anthropic's "shadow company" of AI agents</title>
+<link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
+<guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
+<description>[Hacker News: Front Page] Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 44 # Comments: 22</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 23 Dec 2026 20:58:30 -0000</pubDate>
+</item>
+<item>
+<title>Por que seu app Capacitor reinicia depois de tirar uma foto (e como eu resolvi)</title>
+<link>https://www.tabnews.com.br/gabrielgvr/por-que-seu-app-capacitor-reinicia-depois-de-tirar-uma-foto-e-como-eu-resolvi</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/gabrielgvr/por-que-seu-app-capacitor-reinicia-depois-de-tirar-uma-foto-e-como-eu-resolvi</guid>
+<description>[TabNews] Se você tem um app Ionic/Capacitor (ou Cordova) em produção no Android e algum usuário já reclamou que "o app reinicia quando eu tiro foto", este texto é pra você. Não é bug do seu código...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 20:00:19 -0000</pubDate>
+</item>
+<item>
+<title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
+<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+<guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+<description>[Hacker News: Front Page] Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 71 # Comments: 37</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 23 Dec 2026 19:56:25 -0000</pubDate>
+</item>
+<item>
+<title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+<link>https://news.ycombinator.com/item?id=51027707</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51027707</guid>
+<description>[Hacker News: Front Page] Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR "encryption" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryp...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 23 Dec 2026 19:26:21 -0000</pubDate>
+</item>
+<item>
+<title>Anthropic deixa de garantir saídas em JSON válidas no Claude 5.6 e cobrará pelas respostas que falharem</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/anthropic-deixa-de-garantir-saidas-em-json-validas-no-claude-5-6-e-cobrara-pelas-respostas-que-falharem</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/anthropic-deixa-de-garantir-saidas-em-json-validas-no-claude-5-6-e-cobrara-pelas-respostas-que-falharem</guid>
+<description>[TabNews] A mudança representa um recuo em uma das maiores promessas da API da empresa, deixando desenvolvedores sem a certeza de receber JSON válido ao usar o novo modelo. A documentação de Struct...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 18:00:45 -0000</pubDate>
+</item>
+<item>
+<title>10 mil skills falsas tomaram o ranking dos agentes: trate skill como código, não como texto</title>
+<link>https://www.tabnews.com.br/xiits/10-mil-skills-falsas-tomaram-o-ranking-dos-agentes-trate-skill-como-codigo-nao-como-texto</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/xiits/10-mil-skills-falsas-tomaram-o-ranking-dos-agentes-trate-skill-como-codigo-nao-como-texto</guid>
+<description>[TabNews] A tese: ninguém invadiu um agente de IA. Bastou envenenar o placar que as pessoas usam para escolher o que instalar. Em 21/12/2026, a JFrog Security Research divulgou a campanha Leaderboa...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 17:39:48 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Seu agente de IA não conhece seu repositório. Ele adivinha.</title>
+<link>https://www.tabnews.com.br/devsmartsrp/seu-agente-de-ia-nao-conhece-seu-repositorio-ele-adivinha</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/devsmartsrp/seu-agente-de-ia-nao-conhece-seu-repositorio-ele-adivinha</guid>
+<description>[TabNews] Um agente de IA entra no seu repositório, lê o código e "melhora" o formato de uma API de pagamentos. Os testes locais passam. Em produção, outro sistema quebra — porque dependia do forma...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 17:35:51 -0000</pubDate>
+</item>
 <item>
 <title>Pitch: grubtheme: uma CLI para testar temas GRUB sem reiniciar o computador</title>
 <link>https://www.tabnews.com.br/HarukaYamamoto0/grubtheme-uma-cli-para-testar-temas-grub-sem-reiniciar-o-computador</link>
@@ -19,38 +83,6 @@
 <description>[TabNews] O Banco Central comunicou ontem à noite, 22 de dezembro, um incidente de segurança com dados pessoais ligados a 471.843 chaves Pix sob responsabilidade da Neon Pagamentos. Segundo o BC, a...</description>
 <category>TabNews</category>
 <pubDate>Wed, 23 Dec 2026 14:05:28 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-<link>https://github.com/erfanzar/inferrex</link>
-<guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
-<description>[Hacker News: Front Page] Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 210 # Comments: 49</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 23 Dec 2026 13:43:24 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Coloquei 15 aplicativos gratuitos no GitHub de uma vez</title>
-<link>https://www.tabnews.com.br/eusourobinbug/coloquei-15-aplicativos-gratuitos-no-github-de-uma-vez</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/coloquei-15-aplicativos-gratuitos-no-github-de-uma-vez</guid>
-<description>[TabNews] 🎭 Cúmplices, o plano maligno acelerou: 15 aplicativos novos entraram no GitHub, de graça! 😂 BugLivros, EixoFit, BugControle, Geladeira, Controle de Sacos, BugTorrent, RobinBugOS Builder,...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 12:49:14 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Criei o BUGjoy: controle de PlayStation no Windows, de graça</title>
-<link>https://www.tabnews.com.br/eusourobinbug/criei-o-bugjoy-controle-de-playstation-no-windows-de-graca</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/criei-o-bugjoy-controle-de-playstation-no-windows-de-graca</guid>
-<description>[TabNews] 🎭 Cúmplice, prepare-se: criei o BUGjoy! 🎮 Controle de PlayStation (DualShock 3, DualShock 4 e DualSense) funcionando no Windows — e o meu plano maligno continua: você não pagar nada. 😂 O...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 07:35:52 -0000</pubDate>
-</item>
-<item>
-<title>Zero-Trust para Agentes de IA com Terminal: Operando Docker, Bancos e Deploys sem Expor uma Única Credencial</title>
-<link>https://www.tabnews.com.br/andradee/zero-trust-para-agentes-de-ia-com-terminal-operando-docker-bancos-e-deploys-sem-expor-uma-unica-credencial</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andradee/zero-trust-para-agentes-de-ia-com-terminal-operando-docker-bancos-e-deploys-sem-expor-uma-unica-credencial</guid>
-<description>[TabNews] Como permitir que múltiplos agentes de IA rodem testes, gerenciem containers Docker e disparem deploys mantendo arquivos .env, API keys e chaves SSH 100% fora da janela de contexto do LLM...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 03:34:34 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
