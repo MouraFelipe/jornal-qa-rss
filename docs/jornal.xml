@@ -3,118 +3,142 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 23 Dec 2026 10:31:25 -0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 17:24:57 -0000</lastBuildDate>
 <item>
-<title>GPS printed into a photo is not the same as EXIF: a reproducible test</title>
-<link>https://dev.to/lamdltb_studio/gps-printed-into-a-photo-is-not-the-same-as-exif-a-reproducible-test-51ai</link>
-<guid isPermaLink="true">https://dev.to/lamdltb_studio/gps-printed-into-a-photo-is-not-the-same-as-exif-a-reproducible-test-51ai</guid>
-<description>[DEV Community: testing] A field photo can contain a real location in two different places: visible text in the pixels and structured GPS metadata in EXIF. Removing one does not necessarily remove the other. Here is a small reproducible test using synthetic data only (no real workplace, customer or device location). The experiment was run locally with Pillow 13.0.0. 1. Make a stamped JPEG, then create a pixels-only PNG fr...</description>
+<title>One click, two events. How we test clinic booking links with Playwright</title>
+<link>https://dev.to/stackdlocal/one-click-two-events-how-we-test-clinic-booking-links-with-playwright-212f</link>
+<guid isPermaLink="true">https://dev.to/stackdlocal/one-click-two-events-how-we-test-clinic-booking-links-with-playwright-212f</guid>
+<description>[DEV Community: testing] Imagine a wellness clinic with two locations, North and South. Both location pages have a Book an Appointment button. When a patient clicks it, the clinic’s website sends them to a separate booking system with the right location already selected. We recreated that handoff on a fictional clinic site and introduced a bug with one extra line of JavaScript. Playwright clicked the button on the North p...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:31:25 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 17:24:57 -0000</pubDate>
 </item>
 <item>
-<title>Check an AI-Made STL With One Volume You Work Out on Paper</title>
-<link>https://dev.to/techdraw/check-an-ai-made-stl-with-one-volume-you-work-out-on-paper-9ck</link>
-<guid isPermaLink="true">https://dev.to/techdraw/check-an-ai-made-stl-with-one-volume-you-work-out-on-paper-9ck</guid>
-<description>[DEV Community: testing] Of 96 printable parts Claude generated from typed dimensions in a TechDraw AI test (23 December 2026), 92 matched the request; two of the four real misses show up in three numbers you can get in Python: is the mesh closed, is the bounding box right, and does the volume match one you work out by hand. The other two were hole sizes, which need a hole check. This post is the shape check, with the two...</description>
+<title>Playing 12 canvas games with Playwright showed us 3 wrong facts on our own site</title>
+<link>https://dev.to/easyfreegames/playing-12-canvas-games-with-playwright-showed-us-3-wrong-facts-on-our-own-site-3ffh</link>
+<guid isPermaLink="true">https://dev.to/easyfreegames/playing-12-canvas-games-with-playwright-showed-us-3-wrong-facts-on-our-own-site-3ffh</guid>
+<description>[DEV Community: testing] An AI assistant drafted this post. It also chose the moves in the tests below by looking at screenshots. The code, the results and the mistakes are real. We run Easy Free Games , a browser games site. Every game page has a short text: what the game is, how to control it, a few tips. We had written those texts from the supplier's description, which is usually three or four sentences long. Nobody ha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:30:37 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 17:24:08 -0000</pubDate>
 </item>
 <item>
-<title>Testing AI visa drafts for a subtle error: turning unknowns into facts</title>
-<link>https://dev.to/visxa/testing-ai-visa-drafts-for-a-subtle-error-turning-unknowns-into-facts-52d8</link>
-<guid isPermaLink="true">https://dev.to/visxa/testing-ai-visa-drafts-for-a-subtle-error-turning-unknowns-into-facts-52d8</guid>
-<description>[DEV Community: testing] “I haven’t decided where I’ll stay” can become “I’ll stay in a hotel” in a fluent draft. A spelling check won’t catch it. Neither will translating the invented sentence back into the applicant’s language. VISXA helps people prepare UK Standard Visitor visa applications in English and Arabic. Here’s a test you can run before rendering a bilingual draft. It uses synthetic data and illustrates one sa...</description>
+<title>AT&amp;T Static ISP vs Rotating Residential Proxies in the US: SOCKS5, Sticky Sessions, and QA Trade-Offs</title>
+<link>https://dev.to/oleg_vasilov_2d9d933e36e0/att-static-isp-vs-rotating-residential-proxies-in-the-us-socks5-sticky-sessions-and-qa-33j3</link>
+<guid isPermaLink="true">https://dev.to/oleg_vasilov_2d9d933e36e0/att-static-isp-vs-rotating-residential-proxies-in-the-us-socks5-sticky-sessions-and-qa-33j3</guid>
+<description>[DEV Community: testing] When building US-focused QA suites, localized SERP monitors, or automated data pipelines, teams usually end up choosing between two very different proxy architectures: dedicated Static ISP IPv4 addresses (for example, US residential carrier ranges such as AT&amp;amp;T) and rotating residential pools . Both solve real engineering problems — and picking the wrong one usually shows up quickly as broken s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:28:01 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 17:21:34 -0000</pubDate>
 </item>
 <item>
-<title>Add a JavaScript regression check for text contrast</title>
-<link>https://dev.to/adeshukla/add-a-javascript-regression-check-for-text-contrast-3f7e</link>
-<guid isPermaLink="true">https://dev.to/adeshukla/add-a-javascript-regression-check-for-text-contrast-3f7e</guid>
-<description>[DEV Community: testing] Open the DevStash homepage and open the “accessible” tab in the hero panel. The body-text row pairs muted text with the page background. Here’s a small version of the calculation you can use to check an opaque colour pair in your own frontend. 1. Read a pair from your page In DevTools, inspect the element that renders the text. In Computed styles, note its color and find the solid background that ...</description>
+<title>How to prove a smaller model is as good as your current one</title>
+<link>https://dev.to/tyler007/how-to-prove-a-smaller-model-is-as-good-as-your-current-one-56kk</link>
+<guid isPermaLink="true">https://dev.to/tyler007/how-to-prove-a-smaller-model-is-as-good-as-your-current-one-56kk</guid>
+<description>[DEV Community: testing] A smaller model just gave ten good answers in your playground, and it costs less and runs faster than the model in production. Ten good answers won't get it past code review, though: before you switch, score both models on the same examples from your own traffic and prove any drop stays within a limit your product can absorb. Promptfoo, Braintrust, LangSmith, DeepEval, Ragas, Langfuse, Arize Phoen...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:24:54 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 17:21:20 -0000</pubDate>
 </item>
 <item>
-<title>Six sessions, three findings, and two that were the same look</title>
-<link>https://dev.to/usifz/six-sessions-three-findings-and-two-that-were-the-same-look-2dho</link>
-<guid isPermaLink="true">https://dev.to/usifz/six-sessions-three-findings-and-two-that-were-the-same-look-2dho</guid>
-<description>[DEV Community: testing] Six exploratory sessions, 435 minutes, three findings. Then the debrief, which is where the sessions had to justify themselves, and two of them did not. What a session sheet holds Each of the six sheets follows the session-based test management shape: a charter, the kind of charter, a timebox, how the time split between setup, testing and investigating, the areas covered, findings with evidence, n...</description>
+<title>Using the Same Agent Skill in Different Coding Agents</title>
+<link>https://dev.to/nnennandukwe/using-the-same-agent-skill-in-different-coding-agents-4oj</link>
+<guid isPermaLink="true">https://dev.to/nnennandukwe/using-the-same-agent-skill-in-different-coding-agents-4oj</guid>
+<description>[DEV Community: testing] You write a useful skill for one coding agent, and a teammate wants to use it in another. Copying a Markdown file looks simple. Then the second agent can't find the helper script, asks for a tool it doesn't have, or interprets a workflow step differently. Agent Skills provides a shared packaging format. That makes reuse possible, but a shared format doesn't make every client's environment identica...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:15:28 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 17:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Your AI agent went from 75% to 76%. Did it actually improve?</title>
-<link>https://dev.to/germangerken/your-ai-agent-went-from-75-to-76-did-it-actually-improve-3lpm</link>
-<guid isPermaLink="true">https://dev.to/germangerken/your-ai-agent-went-from-75-to-76-did-it-actually-improve-3lpm</guid>
-<description>[DEV Community: testing] I analyzed 3,560 public Terminal-Bench attempts to see how much a benchmark score moves by itself, and when an improvement is worth believing. Originally published on my blog . You change a prompt, run the benchmark again, and the score goes from 75% to 76%. Is the new version better? I wanted to see how often this happens in real benchmark data. The Terminal-Bench 2 leaderboard publishes the resu...</description>
+<title>Два ответа с кодом 200. Как мы проверяем карточку фильма и ссылку с автозапуском в ONYX</title>
+<link>https://dev.to/onyxeng/dva-otvieta-s-kodom-200-kak-my-provieriaiem-kartochku-filma-i-ssylku-s-avtozapuskom-v-onyx-4bm8</link>
+<guid isPermaLink="true">https://dev.to/onyxeng/dva-otvieta-s-kodom-200-kak-my-provieriaiem-kartochku-filma-i-ssylku-s-avtozapuskom-v-onyx-4bm8</guid>
+<description>[DEV Community: testing] Для подготовки текста мы использовали ИИ. Результаты HTTP-проверок взяты из отчёта ONYX. У фильма «Начало» в нашем каталоге есть адрес /movie/inception-2010 . Если добавить к нему ?autoplay=1 , получится полезный тест для команды, которая отвечает за поиск. На оба гостевых запроса сервер ONYX вернул код 200. В карту сайта попал только первый адрес. По одному статусу ответа эту разницу не увидеть. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:15:19 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:56:35 -0000</pubDate>
 </item>
 <item>
-<title>The temporary ID that wouldn't go away: a lesson from building offline-first in Flutter</title>
-<link>https://dev.to/mr_abdulrehman/the-temporary-id-that-wouldnt-go-away-a-lesson-from-building-offline-first-in-flutter-gb7</link>
-<guid isPermaLink="true">https://dev.to/mr_abdulrehman/the-temporary-id-that-wouldnt-go-away-a-lesson-from-building-offline-first-in-flutter-gb7</guid>
-<description>[DEV Community: testing] When you build an offline-first app, the first thing you learn is that the client has to invent IDs. The user creates a board on a train with no signal, adds a few items, attaches a file. None of that can wait for the server to say "here is your ID". So the app makes one up, a temporary ID, and swaps it for the real one when the sync goes through. I'm building Plenzio, a work management app in Flu...</description>
+<title>Run the tagged test behind Octomind 0.83.0's skill suggestions</title>
+<link>https://dev.to/donk8r/run-the-tagged-test-behind-octomind-0830s-skill-suggestions-44n7</link>
+<guid isPermaLink="true">https://dev.to/donk8r/run-the-tagged-test-behind-octomind-0830s-skill-suggestions-44n7</guid>
+<description>[DEV Community: testing] I'm Don Karter, cofounder of Muvon, where we build Octomind. This walkthrough follows our 0.83.0 release post ; the commands and assertions below come from the 0.83.0 tag , not from a live-model run. Run the tagged test From a clean Octomind checkout with Rust and Cargo installed: git checkout 0.83.0 cargo test --lib skill_advice_reaches_the_inbox_provider_request_once_without_persisting Expect 1 ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:10:57 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:50:13 -0000</pubDate>
 </item>
 <item>
-<title>A Model Upgrade Is a Breaking Change</title>
-<link>https://dev.to/hashlogics/a-model-upgrade-is-a-breaking-change-2lfj</link>
-<guid isPermaLink="true">https://dev.to/hashlogics/a-model-upgrade-is-a-breaking-change-2lfj</guid>
-<description>[DEV Community: testing] A vendor swaps the model behind your API key, on their calendar, and your agent starts answering differently. Nothing in your code changed. The short version AI providers retire and replace models on their own schedule, not yours, and an alias like "latest" moves you onto the new one automatically. Behavior can shift even between adjacent versions of the same model family, not only across a full g...</description>
+<title>The green dot is not the whole story: we let an agent try the site instead</title>
+<link>https://dev.to/pathly/the-green-dot-is-not-the-whole-story-we-let-an-agent-try-the-site-instead-1f05</link>
+<guid isPermaLink="true">https://dev.to/pathly/the-green-dot-is-not-the-whole-story-we-let-an-agent-try-the-site-instead-1f05</guid>
+<description>[DEV Community: testing] A contact form can lose its button and nothing in your monitoring will move. The server answers 200. The page loads. The certificate is valid. The form is simply missing the one element that matters, because a plugin update removed it or a script stopped halfway. Nobody files a bug report for that. Visitors leave. Today we released Pathly V7. It is an AI agent that tries a website the way a custom...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:06:04 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:46:29 -0000</pubDate>
 </item>
 <item>
-<title>AI Agents in Practice: What We Learned at Agentic AI in Action</title>
-<link>https://dev.to/elpixel/ai-agents-in-practice-what-we-learned-at-agentic-ai-in-action-k2j</link>
-<guid isPermaLink="true">https://dev.to/elpixel/ai-agents-in-practice-what-we-learned-at-agentic-ai-in-action-k2j</guid>
-<description>[DEV Community: testing] Netflix engineers improved the efficiency of AI coding agents in a set of tests by giving them better tools for navigating code, without switching to a more powerful model. This was one of the practical examples discussed at Agentic AI in Action in Dubai on 6 December. Our CEO Sergey Novik attended the conference, which DMCC AI Centre, JetBrains and Google for Developers organised ahead of GITEX G...</description>
+<title>Combining fuzzing, property-based testing, SMT solvers and model checking to find bugs</title>
+<link>https://dev.to/tsenart/combining-fuzzing-property-based-testing-smt-solvers-and-model-checking-to-find-bugs-4lgk</link>
+<guid isPermaLink="true">https://dev.to/tsenart/combining-fuzzing-property-based-testing-smt-solvers-and-model-checking-to-find-bugs-4lgk</guid>
+<description>[DEV Community: testing] Perfloop finds bugs and performance problems in your repos, and security flaws where security work is on (Pro and Enterprise). To find bugs, Perfloop uses fuzzing, property-based tests, SMT solvers and model checkers. Each one tries to break a statement about what your code must do. A fix must come with proof that the original code breaks the statement and the fixed code keeps it, under the same c...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 10:04:23 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:38:37 -0000</pubDate>
 </item>
 <item>
-<title>Our 22-line ULID has no dependency, sorts perfectly by time, and I ran 2 million of them in one millisecond to see what it promises</title>
-<link>https://dev.to/daniel_pertu/our-22-line-ulid-has-no-dependency-sorts-perfectly-by-time-and-i-ran-2-million-of-them-in-one-4hdp</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/our-22-line-ulid-has-no-dependency-sorts-perfectly-by-time-and-i-ran-2-million-of-them-in-one-4hdp</guid>
-<description>[DEV Community: testing] Munchable's backend has a small identifier generator. It is used for rows created by the app itself: contribution revisions, support tickets, the monthly rewards run. The file says why it exists in its first lines: no ulid package for about 20 lines of code. This post runs it, because an identifier function makes three claims, and each one can be tested. The product these IDs sit behind is the one...</description>
+<title>Bug fixes proven by a failing test and checked by an independent verifier</title>
+<link>https://dev.to/tsenart/bug-fixes-proven-by-a-failing-test-and-checked-by-an-independent-verifier-5ano</link>
+<guid isPermaLink="true">https://dev.to/tsenart/bug-fixes-proven-by-a-failing-test-and-checked-by-an-independent-verifier-5ano</guid>
+<description>[DEV Community: testing] Perfloop fixes bugs in your repos and proves each fix before it can become a pull request. Proof for a bug fix or a security repair shows a stated assertion or test failing on the original code and passing after the fix, under the same conditions. The agent that proposes a change never grades it. One independent verifier tries to disprove the change before Perfloop can open a pull request. Proof b...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 09:40:20 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:37:58 -0000</pubDate>
 </item>
 <item>
-<title>We ban the em dash with a 40-line test, so I fetched all 525 live pages to check it, and then tried 10 ways to sneak one past the test</title>
-<link>https://dev.to/daniel_pertu/we-ban-the-em-dash-with-a-40-line-test-so-i-fetched-all-525-live-pages-to-check-it-and-then-tried-5c67</link>
-<guid isPermaLink="true">https://dev.to/daniel_pertu/we-ban-the-em-dash-with-a-40-line-test-so-i-fetched-all-525-live-pages-to-check-it-and-then-tried-5c67</guid>
-<description>[DEV Community: testing] Munchable has a house rule: no em dashes in anything a visitor can read. A rule like that decays unless something fails when it is broken, so the repo has one test for it. This post checks whether the rule holds on the live site, and then goes looking for the holes in the test. Everything below is an audit of that test: what is true on the live site now, and how far the guarantee really reaches. T...</description>
+<title>Test the pagination seam that turns an agent's FAIL into a PASS</title>
+<link>https://dev.to/donk8r/test-the-pagination-seam-that-turns-an-agents-fail-into-a-pass-ac4</link>
+<guid isPermaLink="true">https://dev.to/donk8r/test-the-pagination-seam-that-turns-an-agents-fail-into-a-pass-ac4</guid>
+<description>[DEV Community: testing] I'm Don Karter, cofounder of Muvon — we build Octomind . This is the short test from our longer walkthrough, Build a custom AI agent UI with Octorun ; go there for the full server code. The bug I want you to test: a dashboard reads one page of an agent conversation, sees the agent has finished, and reports PASS — 0 failed, 1 skipped . The rest of the turn, still unread, corrects the verdict to FAI...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 09:39:25 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:24:26 -0000</pubDate>
 </item>
 <item>
-<title>Most Projects Don't Need Jest. `node:test` Is Already There.</title>
-<link>https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49</link>
-<guid isPermaLink="true">https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49</guid>
-<description>[DEV Community: testing] I added one test. One. A two-file script that parses a CSV and writes a report, and I wanted to make sure a future me didn't break the date parsing again. Forty minutes later I had a babel.config.js , a jest.config.js with a transformIgnorePatterns regex I didn't understand, and a stack trace blaming SyntaxError: Cannot use import statement outside a module . For one test. On a script with no fram...</description>
+<title>AI Acceptance Criteria as Code: Turn Product Promises into Behavior Tests in Python</title>
+<link>https://dev.to/aispeckit/ai-acceptance-criteria-as-code-turn-product-promises-into-behavior-tests-in-python-3k4</link>
+<guid isPermaLink="true">https://dev.to/aispeckit/ai-acceptance-criteria-as-code-turn-product-promises-into-behavior-tests-in-python-3k4</guid>
+<description>[DEV Community: testing] Somewhere in most AI feature specs there's a line like "the assistant generates a helpful, accurate summary." Everyone nods at it in review. Then the implementation lands, someone has to decide whether it's done, and the line turns out to say nothing testable. Helpful to whom? Which facts have to survive? What should it do when the source material is missing or contradicts itself? A fluent demo an...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 09:35:55 -0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:23:44 -0000</pubDate>
 </item>
 <item>
-<title>Criei o BUGjoy: controle de PlayStation no Windows, de graça</title>
+<title>Pitch: grubtheme: uma CLI para testar temas GRUB sem reiniciar o computador</title>
+<link>https://www.tabnews.com.br/HarukaYamamoto0/grubtheme-uma-cli-para-testar-temas-grub-sem-reiniciar-o-computador</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/HarukaYamamoto0/grubtheme-uma-cli-para-testar-temas-grub-sem-reiniciar-o-computador</guid>
+<description>[TabNews] Oba! Vim aqui falar sobre uma CLI que venho desenvolvendo há alguns meses (calma, não sou vibe coder). Quero falar principalmente sobre seu funcionamento interno e algumas decisões que to...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 14:35:38 -0000</pubDate>
+</item>
+<item>
+<title>471.843 chaves Pix da Neon tiveram dados expostos por quase quatro meses, e o aviso oficial só chega pelo app</title>
+<link>https://www.tabnews.com.br/hebertcisco/471-843-chaves-pix-da-neon-tiveram-dados-expostos-por-quase-quatro-meses-e-o-aviso-oficial-so-chega-pelo-app</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/471-843-chaves-pix-da-neon-tiveram-dados-expostos-por-quase-quatro-meses-e-o-aviso-oficial-so-chega-pelo-app</guid>
+<description>[TabNews] O Banco Central comunicou ontem à noite, 22 de dezembro, um incidente de segurança com dados pessoais ligados a 471.843 chaves Pix sob responsabilidade da Neon Pagamentos. Segundo o BC, a...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 14:05:28 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+<link>https://github.com/erfanzar/inferrex</link>
+<guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
+<description>[Hacker News: Front Page] Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 210 # Comments: 49</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 23 Dec 2026 13:43:24 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Coloquei 15 aplicativos gratuitos no GitHub de uma vez</title>
+<link>https://www.tabnews.com.br/eusourobinbug/coloquei-15-aplicativos-gratuitos-no-github-de-uma-vez</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/coloquei-15-aplicativos-gratuitos-no-github-de-uma-vez</guid>
+<description>[TabNews] 🎭 Cúmplices, o plano maligno acelerou: 15 aplicativos novos entraram no GitHub, de graça! 😂 BugLivros, EixoFit, BugControle, Geladeira, Controle de Sacos, BugTorrent, RobinBugOS Builder,...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 12:49:14 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Criei o BUGjoy: controle de PlayStation no Windows, de graça</title>
 <link>https://www.tabnews.com.br/eusourobinbug/criei-o-bugjoy-controle-de-playstation-no-windows-de-graca</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/criei-o-bugjoy-controle-de-playstation-no-windows-de-graca</guid>
 <description>[TabNews] 🎭 Cúmplice, prepare-se: criei o BUGjoy! 🎮 Controle de PlayStation (DualShock 3, DualShock 4 e DualSense) funcionando no Windows — e o meu plano maligno continua: você não pagar nada. 😂 O...</description>
 <category>TabNews</category>
 <pubDate>Wed, 23 Dec 2026 07:35:52 -0000</pubDate>
-</item>
-<item>
-<title>Nosso site está no ar: aplicativos gratuitos do Robin Bug</title>
-<link>https://www.tabnews.com.br/eusourobinbug/nosso-site-esta-no-ar-aplicativos-gratuitos-do-robin-bug</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/nosso-site-esta-no-ar-aplicativos-gratuitos-do-robin-bug</guid>
-<description>[TabNews] 🎭 Cúmplices, nosso site está no ar! Eu, Robin Bug, apresento: agora você encontra nossos aplicativos gratuitos em um só lugar: https://eusourobinbug.github.io/ 🤖 Bugzinho explica: Entre n...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 05:34:17 -0000</pubDate>
 </item>
 <item>
 <title>Zero-Trust para Agentes de IA com Terminal: Operando Docker, Bancos e Deploys sem Expor uma Única Credencial</title>
@@ -123,30 +147,6 @@
 <description>[TabNews] Como permitir que múltiplos agentes de IA rodem testes, gerenciem containers Docker e disparem deploys mantendo arquivos .env, API keys e chaves SSH 100% fora da janela de contexto do LLM...</description>
 <category>TabNews</category>
 <pubDate>Wed, 23 Dec 2026 03:34:34 -0000</pubDate>
-</item>
-<item>
-<title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-<link>https://news.ycombinator.com/item?id=51016411</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51016411</guid>
-<description>[Hacker News: Front Page] On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyon...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 23 Dec 2026 00:28:03 -0000</pubDate>
-</item>
-<item>
-<title>Treinei um goleiro para falhar como os da Copa</title>
-<link>https://www.tabnews.com.br/rfoel/treinei-um-goleiro-para-falhar-como-os-da-copa</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/rfoel/treinei-um-goleiro-para-falhar-como-os-da-copa</guid>
-<description>[TabNews] Treinei um goleiro para falhar como os da Copa O goleiro do Bola FC, meu jogo de futebol no navegador, nunca saía do gol. Ficava plantado na linha e defendia quase tudo, até rebote. Troqu...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 20:41:57 -0000</pubDate>
-</item>
-<item>
-<title>Associação Internacional de Pesquisa Criptológica critica restrições de governos e empresas de IA à pesquisa aberta em criptografia</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/associacao-internacional-de-pesquisa-criptologica-critica-restricoes-de-governos-e-empresas-de-ia-a-pesquisa-aberta-em-criptografia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/associacao-internacional-de-pesquisa-criptologica-critica-restricoes-de-governos-e-empresas-de-ia-a-pesquisa-aberta-em-criptografia</guid>
-<description>[TabNews] A IACR afirma que essas medidas ameaçam a independência científica e a segurança da infraestrutura digital da qual a sociedade depende. Para a entidade, a questão central é quem pode aces...</description>
-<category>TabNews</category>
-<pubDate>Tue, 22 Dec 2026 20:00:46 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
