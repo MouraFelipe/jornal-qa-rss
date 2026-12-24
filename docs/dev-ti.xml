@@ -3,7 +3,23 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 24 Dec 2026 16:31:58 -0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:48:05 -0000</lastBuildDate>
+<item>
+<title>Backdoor in upstream anacron since Dec 2025</title>
+<link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 33 # Comments: 4</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 24 Dec 2026 19:48:05 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Você sabe System Design até alguém pedir para explicar em voz alta</title>
+<link>https://www.tabnews.com.br/JonathanTsen/pitch-voce-sabe-system-design-ate-alguem-pedir-para-explicar-em-voz-alta</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/JonathanTsen/pitch-voce-sabe-system-design-ate-alguem-pedir-para-explicar-em-voz-alta</guid>
+<description>[TabNews] Faz um teste rápido. Alguém clica em "Salvar" no perfil. Explique em voz alta, sem pausar, o que acontece do clique até o banco de dados. Agora responda: e se o banco cair bem no meio? Se...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 17:52:34 -0000</pubDate>
+</item>
 <item>
 <title>[Pitch] O que consegui rodar offline em um i5 com 8 GB e onde precisei parar</title>
 <link>https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</link>
@@ -53,60 +69,20 @@
 <pubDate>Thu, 24 Dec 2026 10:23:12 -0000</pubDate>
 </item>
 <item>
+<title>Show HN: Wikimile: Pokémon Go for Wikipedia</title>
+<link>https://wikimile.com/</link>
+<guid isPermaLink="true">https://wikimile.com/</guid>
+<description>[Hacker News: Front Page] Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Tai...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 24 Dec 2026 07:51:17 -0000</pubDate>
+</item>
+<item>
 <title>Pitch: BugQuant — como criei um laboratório educacional de mercado sem promessa de lucro</title>
 <link>https://www.tabnews.com.br/eusourobinbug/pitch-bugquant-como-criei-um-laboratorio-educacional-de-mercado-sem-promessa-de-lucro</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugquant-como-criei-um-laboratorio-educacional-de-mercado-sem-promessa-de-lucro</guid>
 <description>[TabNews] Capa do BugQuant Isso é um pitch: estou divulgando um projeto meu, o BugQuant, um laboratório educacional para estudar mercado e estratégias quantitativas com dados e simulação — sem prom...</description>
 <category>TabNews</category>
 <pubDate>Thu, 24 Dec 2026 05:25:21 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: BugCofre — como estou criando um cofre de fotos privadas cifradas no celular</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugcofre-como-estou-criando-um-cofre-de-fotos-privadas-cifradas-no-celular</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugcofre-como-estou-criando-um-cofre-de-fotos-privadas-cifradas-no-celular</guid>
-<description>[TabNews] Capa do BugCofre Isso é um pitch: estou divulgando um projeto meu, o BugCofre, um cofre de fotos privadas cifradas no próprio celular. A ideia é que foto sensível não precise depender de...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 05:07:39 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: BugTorrent — como criei um cliente torrent só para conteúdo autorizado</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugtorrent-como-criei-um-cliente-torrent-so-para-conteudo-autorizado</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugtorrent-como-criei-um-cliente-torrent-so-para-conteudo-autorizado</guid>
-<description>[TabNews] Capa do BugTorrent Isso é um pitch: estou divulgando um projeto meu, o BugTorrent, um cliente torrent pensado apenas para conteúdo autorizado — distribuições Linux, arquivos públicos e ma...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 04:55:39 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como montei o site e a página de links do Robin Bug no GitHub Pages</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-montei-o-site-e-a-pagina-de-links-do-robin-bug-no-github-pages</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-montei-o-site-e-a-pagina-de-links-do-robin-bug-no-github-pages</guid>
-<description>[TabNews] Capa do Site/links Este é um pitch técnico do site e da página de links do Robin Bug. Quero mostrar como foi executado, as decisões, os aprendizados e os limites honestos, antes de divulg...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 04:33:59 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como estou criando o navegador do Bug com radar de jogos grátis</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-navegador-do-bug-com-radar-de-jogos-gratis</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-navegador-do-bug-com-radar-de-jogos-gratis</guid>
-<description>[TabNews] Capa do Robin Bug Browser Este é um pitch técnico do Robin Bug Browser, projeto do Robin Bug. A proposta é mostrar os bastidores: como estou executando, as decisões, os aprendizados e os...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 04:28:28 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: BugBarba — como criei uma agenda de barbearia pelo WhatsApp e o custo real de operar</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugbarba-como-criei-uma-agenda-de-barbearia-pelo-whatsapp-e-o-custo-real-de-operar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugbarba-como-criei-uma-agenda-de-barbearia-pelo-whatsapp-e-o-custo-real-de-operar</guid>
-<description>[TabNews] Capa do BugBarba Este é um pitch técnico do BugBarba, projeto do Robin Bug. A ideia aqui não é só divulgar: é mostrar como foi executado, as decisões, os aprendizados e os limites honesto...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 04:23:06 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: BugLibras — como estou criando uma ponte de Libras para voz</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-buglibras-como-estou-criando-uma-ponte-de-libras-para-voz</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-buglibras-como-estou-criando-uma-ponte-de-libras-para-voz</guid>
-<description>[TabNews] Capa do BugLibras Este é um pitch técnico do BugLibras, projeto do Robin Bug. Não é anúncio de produto pronto: quero mostrar como foi executado até aqui, as decisões, os aprendizados e os...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 04:17:39 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
