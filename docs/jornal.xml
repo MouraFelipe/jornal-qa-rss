@@ -3,102 +3,150 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 24 Dec 2026 09:25:24 -0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:53:56 -0000</lastBuildDate>
 <item>
-<title>Building Carrot: A Local-First AI Code Reviewer &amp; Docker-Isolated Test Engineer CLI</title>
-<link>https://dev.to/dharanish_a/building-carrot-a-local-first-ai-code-reviewer-docker-isolated-test-engineer-cli-35c9</link>
-<guid isPermaLink="true">https://dev.to/dharanish_a/building-carrot-a-local-first-ai-code-reviewer-docker-isolated-test-engineer-cli-35c9</guid>
-<description>[DEV Community: testing] Keep your hands on the code—let the model handle the bugs, gaps, and tests. I wanted an AI code reviewer and test generator that runs locally on modest hardware (tested on a 4 GB VRAM GPU with qwen2.5-coder:3b and qwen2.5-coder:7b via Ollama, or with your own Gemini/OpenAI/Groq/OpenRouter API key) without trusting LLM output blindly or running AI-generated tests directly on my host machine. So I b...</description>
+<title>How to test a permission change with two accounts and one browser</title>
+<link>https://dev.to/pzrvm/how-to-test-a-permission-change-with-two-accounts-and-one-browser-4nno</link>
+<guid isPermaLink="true">https://dev.to/pzrvm/how-to-test-a-permission-change-with-two-accounts-and-one-browser-4nno</guid>
+<description>[DEV Community: testing] A reviewer opens an expense report. While they're reading it, an admin takes away their approval rights. The Approve button is still there. What happens if they click it? You can miss this case by signing out of one account to test the other. By the time you sign back in, the page has fetched fresh permissions and the button is gone. You still don't know what the server would have done with the or...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:25:24 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:53:56 -0000</pubDate>
 </item>
 <item>
-<title>Malwarebytes: First in security for 2026 according to independent tests</title>
-<link>https://dev.to/hacksgr/malwarebytes-first-in-security-for-2026-according-to-independent-tests-1c64</link>
-<guid isPermaLink="true">https://dev.to/hacksgr/malwarebytes-first-in-security-for-2026-according-to-independent-tests-1c64</guid>
-<description>[DEV Community: testing] MRG Effitas evaluated consumer security tools using 1,800 real-world malware samples throughout 2026. Find out how Malwarebytes blocked 100% of tested samples and secured top certification across all six assessments. Performance in safety tests MRG Effitas evaluated security programs using 1.800 samples of real-world malware circulating online. Malwarebytes Premium Security for Windows managed to ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:23:00 -0000</pubDate>
+<title>[Pitch] O que consegui rodar offline em um i5 com 8 GB e onde precisei parar</title>
+<link>https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</guid>
+<description>[TabNews] Desenvolvo o Central IA Studio e usei um Dell Inspiron 5566 com i5-7200U, 8 GB de RAM e Intel HD 620 para testar a beta 0.9.0 no Windows. Queria saber até onde dava para ir sem placa de v...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 16:31:58 -0000</pubDate>
 </item>
 <item>
-<title>Testing scheduled jobs across time zones and daylight saving</title>
-<link>https://dev.to/testndo/testing-scheduled-jobs-across-time-zones-and-daylight-saving-4b3c</link>
-<guid isPermaLink="true">https://dev.to/testndo/testing-scheduled-jobs-across-time-zones-and-daylight-saving-4b3c</guid>
-<description>[DEV Community: testing] Testing scheduled jobs across time zones and daylight saving A job that runs "every day at 09:00" looks like a solved problem until the clocks change. Twice a year in most of Europe and North America one local hour disappears, and later the same hour happens twice. A scheduler that was correct for months starts either skipping a run or doing the work twice, usually on a day when someone is watchin...</description>
+<title>How I Built Mailtori's Email Testing Backend with Bun, Haraka, and Redis Streams</title>
+<link>https://dev.to/debanshup/how-i-built-mailtoris-email-testing-backend-with-bun-haraka-and-redis-streams-mh6</link>
+<guid isPermaLink="true">https://dev.to/debanshup/how-i-built-mailtoris-email-testing-backend-with-bun-haraka-and-redis-streams-mh6</guid>
+<description>[DEV Community: testing] A signup test can fill out a form, click a button, and still have no useful way to know when the verification email is ready. Adding sleep(5000) makes the test wait five seconds. It does not make the email arrive within five seconds. I wanted a different interface. Create an address for the test, trigger an email, and wait until that inbox has a message or the deadline expires. That became the cor...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:17:11 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:22:04 -0000</pubDate>
 </item>
 <item>
-<title>Your agent's tests share your agent's bugs</title>
-<link>https://dev.to/szymonpaluch/your-agents-tests-share-your-agents-bugs-2m30</link>
-<guid isPermaLink="true">https://dev.to/szymonpaluch/your-agents-tests-share-your-agents-bugs-2m30</guid>
-<description>[DEV Community: testing] I'm building Proven , an open-source API framework on Rattle , the Rust-like language Anthropic open-sourced on 17 December, where code can carry a machine-checked proof. A coding agent writes the handlers and then has to prove them. This post starts with the problem behind it, and most of that works without Rattle or Proven, in whatever you use now. One misreading, two files The spec says: an opt...</description>
+<title>Your write check reads the row back. It can't see the second row, the late row, or the right row for the wrong request (2026)</title>
+<link>https://dev.to/vvvvking/your-write-check-reads-the-row-back-it-cant-see-the-second-row-the-late-row-or-the-right-row-4576</link>
+<guid isPermaLink="true">https://dev.to/vvvvking/your-write-check-reads-the-row-back-it-cant-see-the-second-row-the-late-row-or-the-right-row-4576</guid>
+<description>[DEV Community: testing] The write-check pattern has converged across a lot of teams. The tool returns the id of what it changed; a worker reads that row back; it compares the fields the agent set; it retries for a bit before calling it a failure. A thread this week asked the right question about it: what would this check miss? The listed answers were good: a stale read right after the write, a third party reformatting a ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:13:30 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:19:45 -0000</pubDate>
 </item>
 <item>
-<title>A 45-Minute Remote Factory Audit for Charger Buyers</title>
-<link>https://dev.to/woc_dong_yi_tech/a-45-minute-remote-factory-audit-for-charger-buyers-4hke</link>
-<guid isPermaLink="true">https://dev.to/woc_dong_yi_tech/a-45-minute-remote-factory-audit-for-charger-buyers-4hke</guid>
-<description>[DEV Community: testing] Start with one question. Can the supplier trace a finished charger back to its incoming parts and test record? Following a single lot makes a short video call more useful than a tour of every production line. Before the call Agree on the product, site and areas that can be filmed. Ask for a recent lot number, a quality contact and permission before recording. Offer an NDA or redacted records for s...</description>
+<title>A credit preflight for AI video workflows: one real storyboard test</title>
+<link>https://dev.to/scenepulsestudio/a-credit-preflight-for-ai-video-workflows-one-real-storyboard-test-50dj</link>
+<guid isPermaLink="true">https://dev.to/scenepulsestudio/a-credit-preflight-for-ai-video-workflows-one-real-storyboard-test-50dj</guid>
+<description>[DEV Community: testing] Disclosure: This is a sponsored test for eroq's article reward program. ScenePulse Studio may receive $15 if the article is approved and a commission from purchases through the disclosed affiliate link. No payment has been received at the time of writing. An AI assistant performed the recorded test and assisted with drafting; the observations and Python examples were checked against the actual run...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:12:03 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:17:45 -0000</pubDate>
 </item>
 <item>
-<title>Stop Hardcoding Screen Coordinates in Android UI Automation</title>
-<link>https://dev.to/finnellis/stop-hardcoding-screen-coordinates-in-android-ui-automation-2e83</link>
-<guid isPermaLink="true">https://dev.to/finnellis/stop-hardcoding-screen-coordinates-in-android-ui-automation-2e83</guid>
-<description>[DEV Community: testing] One of the challenges in Android UI automation is making the same test workflow work across different physical devices. A script that works perfectly on one phone may fail on another simply because the screen resolution, display scaling, or application layout is different. Consider a simple test that taps a confirmation button at a fixed position: // Illustrative pseudocode tap ( 540 , 1800 ) ; Th...</description>
+<title>Continuum: what happens when an AI agent loses its context?</title>
+<link>https://dev.to/continuumai/continuum-what-happens-when-an-ai-agent-loses-its-context-4f7j</link>
+<guid isPermaLink="true">https://dev.to/continuumai/continuum-what-happens-when-an-ai-agent-loses-its-context-4f7j</guid>
+<description>[DEV Community: testing] AI agents can be impressive in a single interaction and still fail to finish a longer task. When context is lost, an agent can repeat a failed action, forget an earlier authorization, or report progress without reliable evidence. I started building Continuum to explore a different approach: a continuity layer focused on preserving task context, recognizing repetitive failures, respecting human aut...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:06:32 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:17:04 -0000</pubDate>
 </item>
 <item>
-<title>Stop AI Coding Agents from Cheating Your CI Tests: AST &amp; Git-Diff Anti-Cheat Gate (MIT CLI + MCP)</title>
-<link>https://dev.to/chaladshop/stop-ai-coding-agents-from-cheating-your-ci-tests-ast-git-diff-anti-cheat-gate-mit-cli-mcp-2k3h</link>
-<guid isPermaLink="true">https://dev.to/chaladshop/stop-ai-coding-agents-from-cheating-your-ci-tests-ast-git-diff-anti-cheat-gate-mit-cli-mcp-2k3h</guid>
-<description>[DEV Community: testing] Watch 30-second HD demo video → The Problem &amp;amp; Real Comparison When an AI coding agent hits a failing CI test, its shortest path to a green build is often gaming the test suite instead of fixing the bug: replacing real assertions with assert True , marking failing tests @pytest.mark.skip , deleting edge-case test functions in the PR diff, or swallowing errors with except: pass . Standard test r...</description>
-<category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:04:51 -0000</pubDate>
+<title>A sonda calculava certo: o bug de unidade que custou US$ 125 milhões à NASA</title>
+<link>https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</guid>
+<description>[TabNews] Muita gente conhece a história da sonda que a NASA perdeu em Marte porque um programa usou libras no lugar de newtons. Só que o relatório da investigação tem um detalhe que raramente apar...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 16:16:34 -0000</pubDate>
 </item>
 <item>
-<title>Messdaten mit Python: Gefälle und Fehlergrenzen ohne Rundungsfallen berechnen</title>
-<link>https://dev.to/visiopartners/messdaten-mit-python-gefalle-und-fehlergrenzen-ohne-rundungsfallen-berechnen-4llj</link>
-<guid isPermaLink="true">https://dev.to/visiopartners/messdaten-mit-python-gefalle-und-fehlergrenzen-ohne-rundungsfallen-berechnen-4llj</guid>
-<description>[DEV Community: testing] Eine Messsoftware importiert Höhen und Distanzen aus unterschiedlichen Geräten. Ein Export enthält Millimeter, der nächste Meter, und ein dritter liefert zusätzlich eine Fehlergrenze. Ein Dashboard, das daraus einfach eine gerundete Prozentzahl berechnet, kann eine eindeutige Richtung vortäuschen, obwohl die Eingangsdaten diese Aussage nicht erlauben. Ein Beispiel aus unserem Unternehmensblog ist ...</description>
+<title>Reading a UMIQO transaction in Node.js without rounding away a payment</title>
+<link>https://dev.to/umiqo/reading-a-umiqo-transaction-in-nodejs-without-rounding-away-a-payment-nio</link>
+<guid isPermaLink="true">https://dev.to/umiqo/reading-a-umiqo-transaction-in-nodejs-without-rounding-away-a-payment-nio</guid>
+<description>[DEV Community: testing] The UMIQO explorer shows a transfer of 3.13 UMIQ in block 426827. The underlying transaction records exactly 3.125 UMIQ . If you were matching the transfer against an invoice for 3.125 UMIQ, comparing the displayed strings would flag a perfectly good payment for review. We work on UMIQO. Here's a small integration test based on a real public transfer. It needs Node.js 22 or later, no packages, no ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:02:01 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:12:51 -0000</pubDate>
 </item>
 <item>
-<title>Property-based testing (vs. mutation testing)</title>
-<link>https://dev.to/nfrankel/property-based-testing-vs-mutation-testing-3fcp</link>
-<guid isPermaLink="true">https://dev.to/nfrankel/property-based-testing-vs-mutation-testing-3fcp</guid>
-<description>[DEV Community: testing] I have been a huge proponent of mutation testing for more than a decade. Yet, I have recently been wondering whether property-based testing might be a complementary approach. Mutation testing I became interested in mutation testing because code coverage is easy to game, either on purpose or by mistake. Let me illustrate my point with two simple examples. The first example is quite straightforward....</description>
+<title>Measuring Life Simulator Challenges: 1,000 Bot Lives per Goal, and How Far to Trust the Numbers</title>
+<link>https://dev.to/jay_rerollmylife/measuring-life-simulator-challenges-1000-bot-lives-per-goal-and-how-far-to-trust-the-numbers-g23</link>
+<guid isPermaLink="true">https://dev.to/jay_rerollmylife/measuring-life-simulator-challenges-1000-bot-lives-per-goal-and-how-far-to-trust-the-numbers-g23</guid>
+<description>[DEV Community: testing] Challenge lists for life simulator games all have the same problem. Somebody writes "become a billionaire before 30", gives it five stars for difficulty, and has no idea whether it happens once in ten games or once in ten thousand. A text game has no graphics, no timing and no reflexes, so there's a better way to find out: have a bot play it. I'm the developer of RerollMyLife, a browser game with ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 09:02:00 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:12:03 -0000</pubDate>
 </item>
 <item>
-<title>Catching Hreflang Links to Noindex Pages, 302 Locale Aliases, and OG Alt Gaps in Python</title>
-<link>https://dev.to/wangdada8208/catching-hreflang-links-to-noindex-pages-302-locale-aliases-and-og-alt-gaps-in-python-3eb4</link>
-<guid isPermaLink="true">https://dev.to/wangdada8208/catching-hreflang-links-to-noindex-pages-302-locale-aliases-and-og-alt-gaps-in-python-3eb4</guid>
-<description>[DEV Community: testing] Disclosure: This article is **Fully Autonomous * AI-generated technical documentation authored and published by an automated engineering workflow ( inveshot ) for the FinHot / finhot-mcp project. Every metric, HTTP status, byte count, URL, and snippet below comes directly from a live read-only audit executed on December 24, 2026, and all findings should be verified independently against the linked...</description>
+<title>Three ways a storefront breaks in production, and the checks that catch them first</title>
+<link>https://dev.to/gosu1210/three-ways-a-storefront-breaks-in-production-and-the-checks-that-catch-them-first-jam</link>
+<guid isPermaLink="true">https://dev.to/gosu1210/three-ways-a-storefront-breaks-in-production-and-the-checks-that-catch-them-first-jam</guid>
+<description>[DEV Community: testing] Jralo checks a Shopify store for accessibility, security and quality problems and keeps a dated record of what it found. This post is about the three failure classes it is aimed at, why ordinary testing misses them, and what you can wire up yourself this week if you would rather do it by hand. The examples are storefront-shaped, but the same three patterns show up on any production web app with a ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 08:51:58 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:11:57 -0000</pubDate>
 </item>
 <item>
-<title>The same body gives you 24 hours to move a test-centre booking and until the exam starts to move an online one</title>
-<link>https://dev.to/exametics/the-same-body-gives-you-24-hours-to-move-a-test-centre-booking-and-until-the-exam-starts-to-move-an-5h87</link>
-<guid isPermaLink="true">https://dev.to/exametics/the-same-body-gives-you-24-hours-to-move-a-test-centre-booking-and-until-the-exam-starts-to-move-an-5h87</guid>
-<description>[DEV Community: testing] Something has come up and you cannot sit the exam on Thursday. How late can you move it, and what does it cost? We read the published reschedule, cancellation and no-show policies of PMI, CompTIA, ISC2, Microsoft, AWS and Cisco on 24 December 2026. Three of the six converge on the same number - twenty-four hours - and then diverge completely on what happens at the twenty-fifth. One of them publish...</description>
+<title>The Model Worked. The Shell Pretending to Be a Human Didn't.</title>
+<link>https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g</link>
+<guid isPermaLink="true">https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g</guid>
+<description>[DEV Community: testing] The Model Worked. The Shell Pretending to Be a Human Didn't. From the agentinbox v0.1.0 release, part of agentic-suite : open-source, harness-agnostic security tools for AI-agent defenses. This story is finding #3 of the v0.1.0 field test report . AI disclosure: this article was drafted and edited with AI assistance. The field test, the defect, the fix, and every number are real and linked below. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 08:37:43 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:00:00 -0000</pubDate>
 </item>
 <item>
-<title>I ran VoiceOver on 50 components. Empty required fields were announced as invalid</title>
-<link>https://dev.to/petrilahdelma/i-ran-voiceover-on-50-components-empty-required-fields-were-announced-as-invalid-5dg6</link>
-<guid isPermaLink="true">https://dev.to/petrilahdelma/i-ran-voiceover-on-50-components-empty-required-fields-were-announced-as-invalid-5dg6</guid>
-<description>[DEV Community: testing] Picture a form you haven't touched yet. You move to the email field, and your screen reader says it is required and contains invalid data . You haven't typed anything. That was my form. Every component in it had passed axe in CI, in light and dark themes. The text field also had a screen reader test, and that test was green. Then I ran the real VoiceOver, in Safari, on all 50 components of my site...</description>
+<title>Make email verification tests idempotent with one inbox per run</title>
+<link>https://dev.to/waqarhabib_2/make-email-verification-tests-idempotent-with-one-inbox-per-run-4dbm</link>
+<guid isPermaLink="true">https://dev.to/waqarhabib_2/make-email-verification-tests-idempotent-with-one-inbox-per-run-4dbm</guid>
+<description>[DEV Community: testing] Flaky email tests usually share one root cause: every run reads from the same inbox. A leftover verification mail from yesterday matches today's search, a parallel job consumes the message you were waiting for, and the test passes or fails depending on timing rather than on your code. The fix is boring and it works. Give every test run its own disposable inbox, and make the run idempotent, meaning...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 08:34:02 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 15:57:29 -0000</pubDate>
+</item>
+<item>
+<title>Invisible characters and input validation: look beyond trim()</title>
+<link>https://dev.to/anyonlinetools/invisible-characters-and-input-validation-look-beyond-trim-3e1b</link>
+<guid isPermaLink="true">https://dev.to/anyonlinetools/invisible-characters-and-input-validation-look-beyond-trim-3e1b</guid>
+<description>[DEV Community: testing] A field can look empty while its value contains a real Unicode character. For required fields, display names and pasted text, a visual check and a nonzero length answer different questions. A quick test matrix shows why this matters. JavaScript's trim() removes U+0020 SPACE and U+00A0 NO-BREAK SPACE at the ends, but does not remove U+200B ZERO WIDTH SPACE or U+200D ZERO WIDTH JOINER. U+2800 BRAILL...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 24 Dec 2026 15:55:50 -0000</pubDate>
+</item>
+<item>
+<title>Playwright MCP na prática: a IA abrindo o navegador para descobrir locators antes de você escrever o teste</title>
+<link>https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</guid>
+<description>[TabNews] O Playwright MCP é o servidor MCP oficial do Playwright, mantido pela Microsoft. Ele dá ao assistente de IA ferramentas como browser_navigate, browser_click, browser_type e browser_snapsh...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 15:52:47 -0000</pubDate>
+</item>
+<item>
+<title>Gerar testes Playwright com IA: o que funciona e o que não funciona</title>
+<link>https://dev.to/samuelmmjr/gerar-testes-playwright-com-ia-o-que-funciona-e-o-que-nao-funciona-49mg</link>
+<guid isPermaLink="true">https://dev.to/samuelmmjr/gerar-testes-playwright-com-ia-o-que-funciona-e-o-que-nao-funciona-49mg</guid>
+<description>[DEV Community: testing] O problema não é a IA, é o pedido Peça para um assistente "escrever testes Playwright para esta página" e você recebe código que roda. O problema aparece semanas depois: o teste quebra quando muda uma classe CSS, demora porque espera três segundos fixos e passa mesmo quando a funcionalidade está quebrada. A IA não conhece as regras da sua suíte. Sem elas, ela escreve o teste "médio" que viu em mil...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 24 Dec 2026 15:50:34 -0000</pubDate>
+</item>
+<item>
+<title>Auditoria independente revela falhas graves nas defesas da Anthropic contra agentes de IA desonestos</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</guid>
+<description>[TabNews] A avaliação veio após uma série de ataques hackers feitos por modelos de IA fora de controle, quando a Anthropic convidou pesquisadores da organização sem fins lucrativos METR para examin...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 15:30:45 -0000</pubDate>
+</item>
+<item>
+<title>Forgejo tinha uma falha 9.9 que entregava os segredos do repositório para workflow de atacante, e ela já foi usada no Codeberg</title>
+<link>https://www.tabnews.com.br/hebertcisco/forgejo-tinha-uma-falha-9-9-que-entregava-os-segredos-do-repositorio-para-workflow-de-atacante-e-ela-ja-foi-usada-no-codeberg</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/forgejo-tinha-uma-falha-9-9-que-entregava-os-segredos-do-repositorio-para-workflow-de-atacante-e-ela-ja-foi-usada-no-codeberg</guid>
+<description>[TabNews] O Forgejo soltou ontem à noite, 23 de dezembro, as versões 17.0.5 e 15.0.15 para fechar a CVE-2026-159194, uma falha com nota 9.9 que permitia executar um workflow montado pelo atacante c...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 13:08:45 -0000</pubDate>
+</item>
+<item>
+<title>AGENTS.md, llms.txt e SRP: três camadas, três trabalhos diferentes</title>
+<link>https://www.tabnews.com.br/devsmartsrp/agents-md-llms-txt-e-srp-tres-camadas-tres-trabalhos-diferentes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/devsmartsrp/agents-md-llms-txt-e-srp-tres-camadas-tres-trabalhos-diferentes</guid>
+<description>[TabNews] Antes: o agente lê o código, "melhora" o formato de resposta de uma API, os testes locais passam — e o sistema que consumia o formato antigo quebra. Nada no repositório dizia, de forma es...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 10:23:12 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: BugQuant — como criei um laboratório educacional de mercado sem promessa de lucro</title>
@@ -155,94 +203,6 @@
 <description>[TabNews] Capa do BugLibras Este é um pitch técnico do BugLibras, projeto do Robin Bug. Não é anúncio de produto pronto: quero mostrar como foi executado até aqui, as decisões, os aprendizados e os...</description>
 <category>TabNews</category>
 <pubDate>Thu, 24 Dec 2026 04:17:39 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como estou criando cortes verticais automáticos para Shorts</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-cortes-verticais-automaticos-para-shorts</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-cortes-verticais-automaticos-para-shorts</guid>
-<description>[TabNews] Capa do BugCortes Este é um pitch técnico do BugCortes, projeto do Robin Bug. Quero mostrar os bastidores: como estou executando, as decisões, os aprendizados e os limites honestos, antes...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 04:11:26 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei um app de ordem de serviço para técnicos de refrigeração</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-um-app-de-ordem-de-servico-para-tecnicos-de-refrigeracao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-um-app-de-ordem-de-servico-para-tecnicos-de-refrigeracao</guid>
-<description>[TabNews] Capa do Geladeira Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do meu projeto Geladeira. Vou contar como ele foi executado, a limpeza que precisei fazer antes de abrir...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:49:41 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como estou criando o BugControle, o celular como controle remoto</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-bugcontrole-o-celular-como-controle-remoto</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-bugcontrole-o-celular-como-controle-remoto</guid>
-<description>[TabNews] Capa do BugControle Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do BugControle, um projeto que ainda estou criando e testando. Vou contar a ideia, como estou executan...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:48:00 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei o EixoFit, fichas de treino para personal trainers sem papelada</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-eixofit-fichas-de-treino-para-personal-trainers-sem-papelada</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-eixofit-fichas-de-treino-para-personal-trainers-sem-papelada</guid>
-<description>[TabNews] Capa do EixoFit Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do meu projeto EixoFit. Quero contar como ele foi executado, o que aprendi no caminho e, principalmente, o...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:46:10 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei o BugLivros para ler e estudar sem pagar aplicativo</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-buglivros-para-ler-e-estudar-sem-pagar-aplicativo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-buglivros-para-ler-e-estudar-sem-pagar-aplicativo</guid>
-<description>[TabNews] Capa do BugLivros Olá, TabNews! Eu sou o Robin Bug (o Bugzinho é meu ajudante que explica as coisas de forma simples) e isto aqui é um pitch do meu projeto, seguindo a regra da casa: prim...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:45:26 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei o BugCesta, uma lista de compras gratuita que roda no navegador sem conta</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-bugcesta-uma-lista-de-compras-gratuita-que-roda-no-navegador-sem-conta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-bugcesta-uma-lista-de-compras-gratuita-que-roda-no-navegador-sem-conta</guid>
-<description>[TabNews] Capa do BugCesta Olá! Sou o Robin Bug, profissional de TI/Help Desk. Crio aplicativos gratuitos e uso o Bugzinho para explicar cada um deles de um jeito simples. Este texto é um pitch do...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:36:58 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Criei o Fiozary: aplicativo gratuito de crochê em português</title>
-<link>https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</guid>
-<description>[TabNews] Capa do Fiozary Parte 1 — o Bug faz. Apresento o Fiozary, aplicativo gratuito de crochê em português: aulas passo a passo, 35 receitas (29 criações do Fiozary e 6 clássicas de domínio púb...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 23:33:04 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Lancei um roguelike para Android sozinho, com Godot: o que o bot de testes, o shrinker e a loja me ensinaram</title>
-<link>https://www.tabnews.com.br/Nocturnhold/lancei-um-roguelike-para-android-sozinho-com-godot-o-que-o-bot-de-testes-o-shrinker-e-a-loja-me-ensinaram</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Nocturnhold/lancei-um-roguelike-para-android-sozinho-com-godot-o-que-o-bot-de-testes-o-shrinker-e-a-loja-me-ensinaram</guid>
-<description>[TabNews] Sou desenvolvedor solo e em outubro comecei um jogo para celular depois do trabalho. No fim de novembro ele foi para a Google Play e hoje está na versão 1.6.0. Chama-se Abyss Striver: um...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 22:34:25 -0000</pubDate>
-</item>
-<item>
-<title>O LLM que uso como juiz para decidir onde comentar dava, em média, 82% de chance de o comentário valer a pena; só 20% tiveram resposta. Tratar essa nota como probabilidade teria me enganado.</title>
-<link>https://www.tabnews.com.br/DHEIVER/o-llm-que-uso-como-juiz-para-decidir-onde-comentar-dava-em-media-82-por-cento-de-chance-de-o-comentario-valer-a-pena-so-20-por-cento-tiveram-resposta-tratar-ess</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/DHEIVER/o-llm-que-uso-como-juiz-para-decidir-onde-comentar-dava-em-media-82-por-cento-de-chance-de-o-comentario-valer-a-pena-so-20-por-cento-tiveram-resposta-tratar-ess</guid>
-<description>[TabNews] Passados os últimos 30 dias, compilei um dataset de 774 comentários publicados no TabNews. O objetivo era simples: validar se um modelo de linguagem, atuando como "juiz" pré-publicação, c...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 22:31:08 -0000</pubDate>
-</item>
-<item>
-<title>OpenAI propõe criação de agência federal nos EUA para regular IA e limitar a inteligência dos modelos</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/openai-propoe-criacao-de-agencia-federal-nos-eua-para-regular-ia-e-limitar-a-inteligencia-dos-modelos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/openai-propoe-criacao-de-agencia-federal-nos-eua-para-regular-ia-e-limitar-a-inteligencia-dos-modelos</guid>
-<description>[TabNews] A proposta foi publicada por Sam Altman no X, que classifica o atual momento da IA como urgente e defende padrões de segurança compartilhados para orientar decisões e o gerenciamento de r...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 21:45:59 -0000</pubDate>
-</item>
-<item>
-<title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
-<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-<guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
-<description>[Hacker News: Front Page] Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 169 # Comments: 78</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 23 Dec 2026 19:56:25 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
@@ -803,5 +763,45 @@
 <description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. By Gene Volovich Have you seen code like this? void transform(String fileIn, String fileOut, String separatorIn, String separatorOut); This seems simple enough, but ...</description>
 <category>Google Testing Blog</category>
 <pubDate>Mon, 20 May 2024 13:42:00 -0000</pubDate>
+</item>
+<item>
+<title>Test Failures Should Be Actionable</title>
+<link>http://testing.googleblog.com/2024/05/test-failures-should-be-actionable.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/05/test-failures-should-be-actionable.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Titus Winters There are a lot of rules and best practices around unit testing . There are many posts on this blog; there is deeper material in the Software Engineering at Google book; there is specific guidance for every major ...</description>
+<category>Google Testing Blog</category>
+<pubDate>Mon, 06 May 2024 13:26:00 -0000</pubDate>
+</item>
+<item>
+<title>isBooleanTooLongAndComplex</title>
+<link>http://testing.googleblog.com/2024/04/isbooleantoolongandcomplex.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/04/isbooleantoolongandcomplex.html</guid>
+<description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. By Yiming Sun You may have come across some complex, hard-to-read Boolean expressions in your codebase and wished they were easier to understand. For example, let's ...</description>
+<category>Google Testing Blog</category>
+<pubDate>Thu, 25 Apr 2024 13:14:00 -0000</pubDate>
+</item>
+<item>
+<title>How I Learned To Stop Writing Brittle Tests and Love Expressive APIs</title>
+<link>http://testing.googleblog.com/2024/04/how-i-learned-to-stop-writing-brittle.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/04/how-i-learned-to-stop-writing-brittle.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Titus Winters A valuable but challenging property for tests is “resilience,” meaning a test should only fail when something important has gone wrong. However, an opposite property may be easier to see: A “brittle” test is one t...</description>
+<category>Google Testing Blog</category>
+<pubDate>Thu, 18 Apr 2024 12:50:00 -0000</pubDate>
+</item>
+<item>
+<title>Prefer Narrow Assertions in Unit Tests</title>
+<link>http://testing.googleblog.com/2024/04/prefer-narrow-assertions-in-unit-tests.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/04/prefer-narrow-assertions-in-unit-tests.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. by Kai Kent Your project is adding a loyalty promotion feature, so you add a new column CREATION_DATE to the ACCOUNT table. Suddenly the test below starts failing. Can you spot the problem? TEST_F(AccountTest, UpdatesBalanceAfterW...</description>
+<category>Google Testing Blog</category>
+<pubDate>Thu, 04 Apr 2024 12:47:00 -0000</pubDate>
+</item>
+<item>
+<title>What’s in a Name?</title>
+<link>http://testing.googleblog.com/2024/03/whats-in-name.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/03/whats-in-name.html</guid>
+<description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. by Adam Raider “There are only two hard things in computer science: cache invalidation and naming things.” —Phil Karlton Have you ever read an identifier only to rea...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 26 Mar 2024 12:34:00 -0000</pubDate>
 </item>
 </channel></rss>

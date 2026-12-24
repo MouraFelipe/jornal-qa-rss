@@ -3,7 +3,55 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 24 Dec 2026 05:25:21 -0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:31:58 -0000</lastBuildDate>
+<item>
+<title>[Pitch] O que consegui rodar offline em um i5 com 8 GB e onde precisei parar</title>
+<link>https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</guid>
+<description>[TabNews] Desenvolvo o Central IA Studio e usei um Dell Inspiron 5566 com i5-7200U, 8 GB de RAM e Intel HD 620 para testar a beta 0.9.0 no Windows. Queria saber até onde dava para ir sem placa de v...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 16:31:58 -0000</pubDate>
+</item>
+<item>
+<title>A sonda calculava certo: o bug de unidade que custou US$ 125 milhões à NASA</title>
+<link>https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</guid>
+<description>[TabNews] Muita gente conhece a história da sonda que a NASA perdeu em Marte porque um programa usou libras no lugar de newtons. Só que o relatório da investigação tem um detalhe que raramente apar...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 16:16:34 -0000</pubDate>
+</item>
+<item>
+<title>Playwright MCP na prática: a IA abrindo o navegador para descobrir locators antes de você escrever o teste</title>
+<link>https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</guid>
+<description>[TabNews] O Playwright MCP é o servidor MCP oficial do Playwright, mantido pela Microsoft. Ele dá ao assistente de IA ferramentas como browser_navigate, browser_click, browser_type e browser_snapsh...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 15:52:47 -0000</pubDate>
+</item>
+<item>
+<title>Auditoria independente revela falhas graves nas defesas da Anthropic contra agentes de IA desonestos</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</guid>
+<description>[TabNews] A avaliação veio após uma série de ataques hackers feitos por modelos de IA fora de controle, quando a Anthropic convidou pesquisadores da organização sem fins lucrativos METR para examin...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 15:30:45 -0000</pubDate>
+</item>
+<item>
+<title>Forgejo tinha uma falha 9.9 que entregava os segredos do repositório para workflow de atacante, e ela já foi usada no Codeberg</title>
+<link>https://www.tabnews.com.br/hebertcisco/forgejo-tinha-uma-falha-9-9-que-entregava-os-segredos-do-repositorio-para-workflow-de-atacante-e-ela-ja-foi-usada-no-codeberg</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/forgejo-tinha-uma-falha-9-9-que-entregava-os-segredos-do-repositorio-para-workflow-de-atacante-e-ela-ja-foi-usada-no-codeberg</guid>
+<description>[TabNews] O Forgejo soltou ontem à noite, 23 de dezembro, as versões 17.0.5 e 15.0.15 para fechar a CVE-2026-159194, uma falha com nota 9.9 que permitia executar um workflow montado pelo atacante c...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 13:08:45 -0000</pubDate>
+</item>
+<item>
+<title>AGENTS.md, llms.txt e SRP: três camadas, três trabalhos diferentes</title>
+<link>https://www.tabnews.com.br/devsmartsrp/agents-md-llms-txt-e-srp-tres-camadas-tres-trabalhos-diferentes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/devsmartsrp/agents-md-llms-txt-e-srp-tres-camadas-tres-trabalhos-diferentes</guid>
+<description>[TabNews] Antes: o agente lê o código, "melhora" o formato de resposta de uma API, os testes locais passam — e o sistema que consumia o formato antigo quebra. Nada no repositório dizia, de forma es...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 10:23:12 -0000</pubDate>
+</item>
 <item>
 <title>Pitch: BugQuant — como criei um laboratório educacional de mercado sem promessa de lucro</title>
 <link>https://www.tabnews.com.br/eusourobinbug/pitch-bugquant-como-criei-um-laboratorio-educacional-de-mercado-sem-promessa-de-lucro</link>
@@ -59,94 +107,6 @@
 <description>[TabNews] Capa do BugLibras Este é um pitch técnico do BugLibras, projeto do Robin Bug. Não é anúncio de produto pronto: quero mostrar como foi executado até aqui, as decisões, os aprendizados e os...</description>
 <category>TabNews</category>
 <pubDate>Thu, 24 Dec 2026 04:17:39 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como estou criando cortes verticais automáticos para Shorts</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-cortes-verticais-automaticos-para-shorts</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-cortes-verticais-automaticos-para-shorts</guid>
-<description>[TabNews] Capa do BugCortes Este é um pitch técnico do BugCortes, projeto do Robin Bug. Quero mostrar os bastidores: como estou executando, as decisões, os aprendizados e os limites honestos, antes...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 04:11:26 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei um app de ordem de serviço para técnicos de refrigeração</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-um-app-de-ordem-de-servico-para-tecnicos-de-refrigeracao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-um-app-de-ordem-de-servico-para-tecnicos-de-refrigeracao</guid>
-<description>[TabNews] Capa do Geladeira Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do meu projeto Geladeira. Vou contar como ele foi executado, a limpeza que precisei fazer antes de abrir...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:49:41 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como estou criando o BugControle, o celular como controle remoto</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-bugcontrole-o-celular-como-controle-remoto</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-bugcontrole-o-celular-como-controle-remoto</guid>
-<description>[TabNews] Capa do BugControle Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do BugControle, um projeto que ainda estou criando e testando. Vou contar a ideia, como estou executan...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:48:00 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei o EixoFit, fichas de treino para personal trainers sem papelada</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-eixofit-fichas-de-treino-para-personal-trainers-sem-papelada</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-eixofit-fichas-de-treino-para-personal-trainers-sem-papelada</guid>
-<description>[TabNews] Capa do EixoFit Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do meu projeto EixoFit. Quero contar como ele foi executado, o que aprendi no caminho e, principalmente, o...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:46:10 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei o BugLivros para ler e estudar sem pagar aplicativo</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-buglivros-para-ler-e-estudar-sem-pagar-aplicativo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-buglivros-para-ler-e-estudar-sem-pagar-aplicativo</guid>
-<description>[TabNews] Capa do BugLivros Olá, TabNews! Eu sou o Robin Bug (o Bugzinho é meu ajudante que explica as coisas de forma simples) e isto aqui é um pitch do meu projeto, seguindo a regra da casa: prim...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:45:26 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como criei o BugCesta, uma lista de compras gratuita que roda no navegador sem conta</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-bugcesta-uma-lista-de-compras-gratuita-que-roda-no-navegador-sem-conta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-bugcesta-uma-lista-de-compras-gratuita-que-roda-no-navegador-sem-conta</guid>
-<description>[TabNews] Capa do BugCesta Olá! Sou o Robin Bug, profissional de TI/Help Desk. Crio aplicativos gratuitos e uso o Bugzinho para explicar cada um deles de um jeito simples. Este texto é um pitch do...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 03:36:58 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Criei o Fiozary: aplicativo gratuito de crochê em português</title>
-<link>https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</guid>
-<description>[TabNews] Capa do Fiozary Parte 1 — o Bug faz. Apresento o Fiozary, aplicativo gratuito de crochê em português: aulas passo a passo, 35 receitas (29 criações do Fiozary e 6 clássicas de domínio púb...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 23:33:04 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Lancei um roguelike para Android sozinho, com Godot: o que o bot de testes, o shrinker e a loja me ensinaram</title>
-<link>https://www.tabnews.com.br/Nocturnhold/lancei-um-roguelike-para-android-sozinho-com-godot-o-que-o-bot-de-testes-o-shrinker-e-a-loja-me-ensinaram</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Nocturnhold/lancei-um-roguelike-para-android-sozinho-com-godot-o-que-o-bot-de-testes-o-shrinker-e-a-loja-me-ensinaram</guid>
-<description>[TabNews] Sou desenvolvedor solo e em outubro comecei um jogo para celular depois do trabalho. No fim de novembro ele foi para a Google Play e hoje está na versão 1.6.0. Chama-se Abyss Striver: um...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 22:34:25 -0000</pubDate>
-</item>
-<item>
-<title>O LLM que uso como juiz para decidir onde comentar dava, em média, 82% de chance de o comentário valer a pena; só 20% tiveram resposta. Tratar essa nota como probabilidade teria me enganado.</title>
-<link>https://www.tabnews.com.br/DHEIVER/o-llm-que-uso-como-juiz-para-decidir-onde-comentar-dava-em-media-82-por-cento-de-chance-de-o-comentario-valer-a-pena-so-20-por-cento-tiveram-resposta-tratar-ess</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/DHEIVER/o-llm-que-uso-como-juiz-para-decidir-onde-comentar-dava-em-media-82-por-cento-de-chance-de-o-comentario-valer-a-pena-so-20-por-cento-tiveram-resposta-tratar-ess</guid>
-<description>[TabNews] Passados os últimos 30 dias, compilei um dataset de 774 comentários publicados no TabNews. O objetivo era simples: validar se um modelo de linguagem, atuando como "juiz" pré-publicação, c...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 22:31:08 -0000</pubDate>
-</item>
-<item>
-<title>OpenAI propõe criação de agência federal nos EUA para regular IA e limitar a inteligência dos modelos</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/openai-propoe-criacao-de-agencia-federal-nos-eua-para-regular-ia-e-limitar-a-inteligencia-dos-modelos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/openai-propoe-criacao-de-agencia-federal-nos-eua-para-regular-ia-e-limitar-a-inteligencia-dos-modelos</guid>
-<description>[TabNews] A proposta foi publicada por Sam Altman no X, que classifica o atual momento da IA como urgente e defende padrões de segurança compartilhados para orientar decisões e o gerenciamento de r...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 21:45:59 -0000</pubDate>
-</item>
-<item>
-<title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
-<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-<guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
-<description>[Hacker News: Front Page] Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 169 # Comments: 78</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 23 Dec 2026 19:56:25 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
