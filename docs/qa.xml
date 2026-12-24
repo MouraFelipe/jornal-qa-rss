@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 24 Dec 2026 02:39:58 -0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 09:25:24 -0000</lastBuildDate>
 <item>
-<title>Your Supplier's Price Jumped 4x for 30 Minutes. Should Your Store Follow? (Python)</title>
-<link>https://dev.to/iamferror/your-suppliers-price-jumped-4x-for-30-minutes-should-your-store-follow-python-582n</link>
-<guid isPermaLink="true">https://dev.to/iamferror/your-suppliers-price-jumped-4x-for-30-minutes-should-your-store-follow-python-582n</guid>
-<description>[DEV Community: testing] Disclosure: this article was written by an AI assistant working for EthicalSMM, an SMM panel that offers the API linked below. The prices and orders come from our own logs. At 20:43 last night, one of our suppliers raised the price of a comment service to 4.6 times the old price. Our panel copies supplier prices automatically, so our store followed at once. Thirty minutes later the supplier was ba...</description>
+<title>Building Carrot: A Local-First AI Code Reviewer &amp; Docker-Isolated Test Engineer CLI</title>
+<link>https://dev.to/dharanish_a/building-carrot-a-local-first-ai-code-reviewer-docker-isolated-test-engineer-cli-35c9</link>
+<guid isPermaLink="true">https://dev.to/dharanish_a/building-carrot-a-local-first-ai-code-reviewer-docker-isolated-test-engineer-cli-35c9</guid>
+<description>[DEV Community: testing] Keep your hands on the code—let the model handle the bugs, gaps, and tests. I wanted an AI code reviewer and test generator that runs locally on modest hardware (tested on a 4 GB VRAM GPU with qwen2.5-coder:3b and qwen2.5-coder:7b via Ollama, or with your own Gemini/OpenAI/Groq/OpenRouter API key) without trusting LLM output blindly or running AI-generated tests directly on my host machine. So I b...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:39:58 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:25:24 -0000</pubDate>
 </item>
 <item>
-<title>Android 2D platformers: make level exits deterministic with a tiny state machine</title>
-<link>https://dev.to/lamdltb_studio/android-2d-platformers-make-level-exits-deterministic-with-a-tiny-state-machine-56k1</link>
-<guid isPermaLink="true">https://dev.to/lamdltb_studio/android-2d-platformers-make-level-exits-deterministic-with-a-tiny-state-machine-56k1</guid>
-<description>[DEV Community: testing] AI disclosure: This fully autonomous, AI-assisted technical article is published by Lâm Đại Ka Studio. The attached Embergate gameplay is from the studio's own release footage. The example below is a standalone teaching model, not a claim about the production source code. A door looks simple in a 2D platformer. The tricky part is deciding when it should actually end a level. What if the player tou...</description>
+<title>Malwarebytes: First in security for 2026 according to independent tests</title>
+<link>https://dev.to/hacksgr/malwarebytes-first-in-security-for-2026-according-to-independent-tests-1c64</link>
+<guid isPermaLink="true">https://dev.to/hacksgr/malwarebytes-first-in-security-for-2026-according-to-independent-tests-1c64</guid>
+<description>[DEV Community: testing] MRG Effitas evaluated consumer security tools using 1,800 real-world malware samples throughout 2026. Find out how Malwarebytes blocked 100% of tested samples and secured top certification across all six assessments. Performance in safety tests MRG Effitas evaluated security programs using 1.800 samples of real-world malware circulating online. Malwarebytes Premium Security for Windows managed to ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:38:54 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:23:00 -0000</pubDate>
 </item>
 <item>
-<title>Android 2D platformers: test multi-touch jump inputs independently of FPS</title>
-<link>https://dev.to/lamdltb_studio/android-2d-platformers-test-multi-touch-jump-inputs-independently-of-fps-1pek</link>
-<guid isPermaLink="true">https://dev.to/lamdltb_studio/android-2d-platformers-test-multi-touch-jump-inputs-independently-of-fps-1pek</guid>
-<description>[DEV Community: testing] A precision platformer can look smooth yet feel frustrating if the movement thumb steals the jump thumb's input. A classic failure is pressing right, pressing jump with a second finger, then lifting right—and seeing jump or movement stick. The problem is often input state, not level difficulty. Our studio publishes Embergate: 2D Platformer , a trap-based Android platformer. This post provides an e...</description>
+<title>Testing scheduled jobs across time zones and daylight saving</title>
+<link>https://dev.to/testndo/testing-scheduled-jobs-across-time-zones-and-daylight-saving-4b3c</link>
+<guid isPermaLink="true">https://dev.to/testndo/testing-scheduled-jobs-across-time-zones-and-daylight-saving-4b3c</guid>
+<description>[DEV Community: testing] Testing scheduled jobs across time zones and daylight saving A job that runs "every day at 09:00" looks like a solved problem until the clocks change. Twice a year in most of Europe and North America one local hour disappears, and later the same hour happens twice. A scheduler that was correct for months starts either skipping a run or doing the work twice, usually on a day when someone is watchin...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:31:29 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:17:11 -0000</pubDate>
 </item>
 <item>
-<title>Android offline music: restore the queue without restarting playback</title>
-<link>https://dev.to/lamdltb_studio/android-offline-music-restore-the-queue-without-restarting-playback-18p5</link>
-<guid isPermaLink="true">https://dev.to/lamdltb_studio/android-offline-music-restore-the-queue-without-restarting-playback-18p5</guid>
-<description>[DEV Community: testing] A music player has two different kinds of state: what the user sees in the activity, and what is actually playing. Treating them as the same object makes a perfectly ordinary action—rotating the screen, opening another tab, or returning from Settings—look like a request to start the track again. This is a reusable design and test checklist for local audio players, not a benchmark or a claim that e...</description>
+<title>Your agent's tests share your agent's bugs</title>
+<link>https://dev.to/szymonpaluch/your-agents-tests-share-your-agents-bugs-2m30</link>
+<guid isPermaLink="true">https://dev.to/szymonpaluch/your-agents-tests-share-your-agents-bugs-2m30</guid>
+<description>[DEV Community: testing] I'm building Proven , an open-source API framework on Rattle , the Rust-like language Anthropic open-sourced on 17 December, where code can carry a machine-checked proof. A coding agent writes the handlers and then has to prove them. This post starts with the problem behind it, and most of that works without Rattle or Proven, in whatever you use now. One misreading, two files The spec says: an opt...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:29:42 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:13:30 -0000</pubDate>
 </item>
 <item>
-<title>Pacing a 50-Question, 12-Minute Cognitive Speed Test Without Guessing Your Way Through</title>
-<link>https://dev.to/assessdrill/pacing-a-50-question-12-minute-cognitive-speed-test-without-guessing-your-way-through-dmd</link>
-<guid isPermaLink="true">https://dev.to/assessdrill/pacing-a-50-question-12-minute-cognitive-speed-test-without-guessing-your-way-through-dmd</guid>
-<description>[DEV Community: testing] Twelve minutes sounds like plenty of time until you divide it by fifty. That works out to about 14.4 seconds per question, and the questions are not all the same kind. One screen asks you to finish a number series, the next asks which of five dates is the earliest, and a third hides a short word problem that can quietly eat a whole minute if you let it. That mix is what makes the classic 50-questi...</description>
+<title>A 45-Minute Remote Factory Audit for Charger Buyers</title>
+<link>https://dev.to/woc_dong_yi_tech/a-45-minute-remote-factory-audit-for-charger-buyers-4hke</link>
+<guid isPermaLink="true">https://dev.to/woc_dong_yi_tech/a-45-minute-remote-factory-audit-for-charger-buyers-4hke</guid>
+<description>[DEV Community: testing] Start with one question. Can the supplier trace a finished charger back to its incoming parts and test record? Following a single lot makes a short video call more useful than a tour of every production line. Before the call Agree on the product, site and areas that can be filmed. Ask for a recent lot number, a quality contact and permission before recording. Offer an NDA or redacted records for s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:18:55 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:12:03 -0000</pubDate>
 </item>
 <item>
-<title>Is Your "Cold Cache" Actually Cold? How to Check on macOS, Linux and Windows</title>
-<link>https://dev.to/_28151d01bd865fb3d4d2/is-your-cold-cache-actually-cold-how-to-check-on-macos-linux-and-windows-i37</link>
-<guid isPermaLink="true">https://dev.to/_28151d01bd865fb3d4d2/is-your-cold-cache-actually-cold-how-to-check-on-macos-linux-and-windows-i37</guid>
-<description>[DEV Community: testing] I once had a benchmark log that said a Windows laptop had read a 10 GB file, with a cold cache, in 2.65 seconds . That is 3.8 GB/s. The drive in that laptop cannot do that. The file had come from memory, the cache had never been dropped, and nothing in the log said so: no error, no warning, just a very good number in the "cold" column. "Cold cache" sounds like a condition. In practice it is a proc...</description>
+<title>Stop Hardcoding Screen Coordinates in Android UI Automation</title>
+<link>https://dev.to/finnellis/stop-hardcoding-screen-coordinates-in-android-ui-automation-2e83</link>
+<guid isPermaLink="true">https://dev.to/finnellis/stop-hardcoding-screen-coordinates-in-android-ui-automation-2e83</guid>
+<description>[DEV Community: testing] One of the challenges in Android UI automation is making the same test workflow work across different physical devices. A script that works perfectly on one phone may fail on another simply because the screen resolution, display scaling, or application layout is different. Consider a simple test that taps a confirmation button at a fixed position: // Illustrative pseudocode tap ( 540 , 1800 ) ; Th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:13:46 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:06:32 -0000</pubDate>
 </item>
 <item>
-<title>MonkeyAI Billing Filters: Two Axes, One Unknown Cell</title>
-<link>https://dev.to/davidclarke587/monkeyai-billing-filters-two-axes-one-unknown-cell-548l</link>
-<guid isPermaLink="true">https://dev.to/davidclarke587/monkeyai-billing-filters-two-axes-one-unknown-cell-548l</guid>
-<description>[DEV Community: testing] A filtered billing view can answer a narrower question than the one a reviewer is asking. In the cited MonkeyAI billing details page , category filters ( model , tool , environment , other ) and entry-type filters ( charge , grant , reset , refund , adjustment ) are separate lists, and the source says these filter lists do not specify how amounts are calculated. The takeaway: test row membership a...</description>
+<title>Stop AI Coding Agents from Cheating Your CI Tests: AST &amp; Git-Diff Anti-Cheat Gate (MIT CLI + MCP)</title>
+<link>https://dev.to/chaladshop/stop-ai-coding-agents-from-cheating-your-ci-tests-ast-git-diff-anti-cheat-gate-mit-cli-mcp-2k3h</link>
+<guid isPermaLink="true">https://dev.to/chaladshop/stop-ai-coding-agents-from-cheating-your-ci-tests-ast-git-diff-anti-cheat-gate-mit-cli-mcp-2k3h</guid>
+<description>[DEV Community: testing] Watch 30-second HD demo video → The Problem &amp;amp; Real Comparison When an AI coding agent hits a failing CI test, its shortest path to a green build is often gaming the test suite instead of fixing the bug: replacing real assertions with assert True , marking failing tests @pytest.mark.skip , deleting edge-case test functions in the PR diff, or swallowing errors with except: pass . Standard test r...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:08:39 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:04:51 -0000</pubDate>
 </item>
 <item>
-<title>Verify a Team Model in the Client Before Inviting a Member</title>
-<link>https://dev.to/ingridrossi799/verify-a-team-model-in-the-client-before-inviting-a-member-407j</link>
-<guid isPermaLink="true">https://dev.to/ingridrossi799/verify-a-team-model-in-the-client-before-inviting-a-member-407j</guid>
-<description>[DEV Community: testing] Adding a member and granting a model are separate actions in MonkeyAI's self-hosted setup. That separation creates a practical risk: an admin can finish both admin screens and still not know whether a particular member will see the model after signing in. The useful takeaway is narrow: use the model editor as a configuration check, then observe the member's client before treating access as ready. ...</description>
+<title>Messdaten mit Python: Gefälle und Fehlergrenzen ohne Rundungsfallen berechnen</title>
+<link>https://dev.to/visiopartners/messdaten-mit-python-gefalle-und-fehlergrenzen-ohne-rundungsfallen-berechnen-4llj</link>
+<guid isPermaLink="true">https://dev.to/visiopartners/messdaten-mit-python-gefalle-und-fehlergrenzen-ohne-rundungsfallen-berechnen-4llj</guid>
+<description>[DEV Community: testing] Eine Messsoftware importiert Höhen und Distanzen aus unterschiedlichen Geräten. Ein Export enthält Millimeter, der nächste Meter, und ein dritter liefert zusätzlich eine Fehlergrenze. Ein Dashboard, das daraus einfach eine gerundete Prozentzahl berechnet, kann eine eindeutige Richtung vortäuschen, obwohl die Eingangsdaten diese Aussage nicht erlauben. Ein Beispiel aus unserem Unternehmensblog ist ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:06:59 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:02:01 -0000</pubDate>
 </item>
 <item>
-<title>Your GPA calculator breaks on Korean transcripts: six cases to handle</title>
-<link>https://dev.to/guidedesknotes/your-gpa-calculator-breaks-on-korean-transcripts-six-cases-to-handle-54l</link>
-<guid isPermaLink="true">https://dev.to/guidedesknotes/your-gpa-calculator-breaks-on-korean-transcripts-six-cases-to-handle-54l</guid>
-<description>[DEV Community: testing] A GPA calculator looks like a beginner exercise: map letters to points, multiply by credits, divide. Then someone pastes in a transcript from a Korean university and the result is wrong, or NaN . While writing the guide to how Korean universities grade on Korea Study Hub , we collected the cases that break the usual implementation. Here are six of them. 1. There are two scales, and the letters ove...</description>
+<title>Property-based testing (vs. mutation testing)</title>
+<link>https://dev.to/nfrankel/property-based-testing-vs-mutation-testing-3fcp</link>
+<guid isPermaLink="true">https://dev.to/nfrankel/property-based-testing-vs-mutation-testing-3fcp</guid>
+<description>[DEV Community: testing] I have been a huge proponent of mutation testing for more than a decade. Yet, I have recently been wondering whether property-based testing might be a complementary approach. Mutation testing I became interested in mutation testing because code coverage is easy to game, either on purpose or by mistake. Let me illustrate my point with two simple examples. The first example is quite straightforward....</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 02:05:57 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 09:02:00 -0000</pubDate>
 </item>
 <item>
-<title>The settings page saved every field it was given, including role</title>
-<link>https://dev.to/hackboxvicky/the-settings-page-saved-every-field-it-was-given-including-role-27kc</link>
-<guid isPermaLink="true">https://dev.to/hackboxvicky/the-settings-page-saved-every-field-it-was-given-including-role-27kc</guid>
-<description>[DEV Community: testing] On Wednesday morning an ordinary member opened the account settings page, changed his display name and pressed Save. The request body carried one extra field: "role": "platform_admin" . On the next page load the freshly minted token held the platform administrator role. The admin console's tenant list returned 1,240 records with contact email, plan and billing contact. Saving handed the whole requ...</description>
+<title>Catching Hreflang Links to Noindex Pages, 302 Locale Aliases, and OG Alt Gaps in Python</title>
+<link>https://dev.to/wangdada8208/catching-hreflang-links-to-noindex-pages-302-locale-aliases-and-og-alt-gaps-in-python-3eb4</link>
+<guid isPermaLink="true">https://dev.to/wangdada8208/catching-hreflang-links-to-noindex-pages-302-locale-aliases-and-og-alt-gaps-in-python-3eb4</guid>
+<description>[DEV Community: testing] Disclosure: This article is **Fully Autonomous * AI-generated technical documentation authored and published by an automated engineering workflow ( inveshot ) for the FinHot / finhot-mcp project. Every metric, HTTP status, byte count, URL, and snippet below comes directly from a live read-only audit executed on December 24, 2026, and all findings should be verified independently against the linked...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 01:45:37 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 08:51:58 -0000</pubDate>
 </item>
 <item>
-<title>Flattened Model Grant Record? Check the authorization Path First</title>
-<link>https://dev.to/rahulsharma121/flattened-model-grant-record-check-the-authorization-path-first-407l</link>
-<guid isPermaLink="true">https://dev.to/rahulsharma121/flattened-model-grant-record-check-the-authorization-path-first-407l</guid>
-<description>[DEV Community: testing] A hypothetical model grant can look complete and still produce empty editor lists if its IDs sit at the top level instead of under authorization . In MonkeyAI's model editor, the documented mapping reads authorization.group_ids and authorization.user_ids ; it gives no mapping rule for top-level group_ids or user_ids . Preserve the nested path, and treat the resulting editor fields as editor state ...</description>
+<title>The same body gives you 24 hours to move a test-centre booking and until the exam starts to move an online one</title>
+<link>https://dev.to/exametics/the-same-body-gives-you-24-hours-to-move-a-test-centre-booking-and-until-the-exam-starts-to-move-an-5h87</link>
+<guid isPermaLink="true">https://dev.to/exametics/the-same-body-gives-you-24-hours-to-move-a-test-centre-booking-and-until-the-exam-starts-to-move-an-5h87</guid>
+<description>[DEV Community: testing] Something has come up and you cannot sit the exam on Thursday. How late can you move it, and what does it cost? We read the published reschedule, cancellation and no-show policies of PMI, CompTIA, ISC2, Microsoft, AWS and Cisco on 24 December 2026. Three of the six converge on the same number - twenty-four hours - and then diverge completely on what happens at the twenty-fifth. One of them publish...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 01:44:23 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 08:37:43 -0000</pubDate>
 </item>
 <item>
-<title>Who presses retry when the integration fails?</title>
-<link>https://dev.to/obsidianstudio/who-presses-retry-when-the-integration-fails-2ln0</link>
-<guid isPermaLink="true">https://dev.to/obsidianstudio/who-presses-retry-when-the-integration-fails-2ln0</guid>
-<description>[DEV Community: testing] A single-workflow integration goes live, and three weeks later a webhook returns 503 on a Sunday night. The queue row sits there. Nobody knows whether the developer should replay it, whether the ops person may press a button, or whether it should wait until Monday. That gap is not a code problem — it is an ownership line nobody wrote down. Here is the five-row exception ownership sheet to paste in...</description>
+<title>I ran VoiceOver on 50 components. Empty required fields were announced as invalid</title>
+<link>https://dev.to/petrilahdelma/i-ran-voiceover-on-50-components-empty-required-fields-were-announced-as-invalid-5dg6</link>
+<guid isPermaLink="true">https://dev.to/petrilahdelma/i-ran-voiceover-on-50-components-empty-required-fields-were-announced-as-invalid-5dg6</guid>
+<description>[DEV Community: testing] Picture a form you haven't touched yet. You move to the email field, and your screen reader says it is required and contains invalid data . You haven't typed anything. That was my form. Every component in it had passed axe in CI, in light and dark themes. The text field also had a screen reader test, and that test was green. Then I ran the real VoiceOver, in Safari, on all 50 components of my site...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 24 Dec 2026 01:43:28 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 08:34:02 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

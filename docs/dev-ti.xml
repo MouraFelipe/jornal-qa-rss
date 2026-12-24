@@ -3,12 +3,116 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 23 Dec 2026 23:33:04 -0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 05:25:21 -0000</lastBuildDate>
+<item>
+<title>Pitch: BugQuant — como criei um laboratório educacional de mercado sem promessa de lucro</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugquant-como-criei-um-laboratorio-educacional-de-mercado-sem-promessa-de-lucro</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugquant-como-criei-um-laboratorio-educacional-de-mercado-sem-promessa-de-lucro</guid>
+<description>[TabNews] Capa do BugQuant Isso é um pitch: estou divulgando um projeto meu, o BugQuant, um laboratório educacional para estudar mercado e estratégias quantitativas com dados e simulação — sem prom...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 05:25:21 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: BugCofre — como estou criando um cofre de fotos privadas cifradas no celular</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugcofre-como-estou-criando-um-cofre-de-fotos-privadas-cifradas-no-celular</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugcofre-como-estou-criando-um-cofre-de-fotos-privadas-cifradas-no-celular</guid>
+<description>[TabNews] Capa do BugCofre Isso é um pitch: estou divulgando um projeto meu, o BugCofre, um cofre de fotos privadas cifradas no próprio celular. A ideia é que foto sensível não precise depender de...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 05:07:39 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: BugTorrent — como criei um cliente torrent só para conteúdo autorizado</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugtorrent-como-criei-um-cliente-torrent-so-para-conteudo-autorizado</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugtorrent-como-criei-um-cliente-torrent-so-para-conteudo-autorizado</guid>
+<description>[TabNews] Capa do BugTorrent Isso é um pitch: estou divulgando um projeto meu, o BugTorrent, um cliente torrent pensado apenas para conteúdo autorizado — distribuições Linux, arquivos públicos e ma...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 04:55:39 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como montei o site e a página de links do Robin Bug no GitHub Pages</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-montei-o-site-e-a-pagina-de-links-do-robin-bug-no-github-pages</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-montei-o-site-e-a-pagina-de-links-do-robin-bug-no-github-pages</guid>
+<description>[TabNews] Capa do Site/links Este é um pitch técnico do site e da página de links do Robin Bug. Quero mostrar como foi executado, as decisões, os aprendizados e os limites honestos, antes de divulg...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 04:33:59 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como estou criando o navegador do Bug com radar de jogos grátis</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-navegador-do-bug-com-radar-de-jogos-gratis</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-navegador-do-bug-com-radar-de-jogos-gratis</guid>
+<description>[TabNews] Capa do Robin Bug Browser Este é um pitch técnico do Robin Bug Browser, projeto do Robin Bug. A proposta é mostrar os bastidores: como estou executando, as decisões, os aprendizados e os...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 04:28:28 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: BugBarba — como criei uma agenda de barbearia pelo WhatsApp e o custo real de operar</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugbarba-como-criei-uma-agenda-de-barbearia-pelo-whatsapp-e-o-custo-real-de-operar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugbarba-como-criei-uma-agenda-de-barbearia-pelo-whatsapp-e-o-custo-real-de-operar</guid>
+<description>[TabNews] Capa do BugBarba Este é um pitch técnico do BugBarba, projeto do Robin Bug. A ideia aqui não é só divulgar: é mostrar como foi executado, as decisões, os aprendizados e os limites honesto...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 04:23:06 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: BugLibras — como estou criando uma ponte de Libras para voz</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-buglibras-como-estou-criando-uma-ponte-de-libras-para-voz</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-buglibras-como-estou-criando-uma-ponte-de-libras-para-voz</guid>
+<description>[TabNews] Capa do BugLibras Este é um pitch técnico do BugLibras, projeto do Robin Bug. Não é anúncio de produto pronto: quero mostrar como foi executado até aqui, as decisões, os aprendizados e os...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 04:17:39 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como estou criando cortes verticais automáticos para Shorts</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-cortes-verticais-automaticos-para-shorts</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-cortes-verticais-automaticos-para-shorts</guid>
+<description>[TabNews] Capa do BugCortes Este é um pitch técnico do BugCortes, projeto do Robin Bug. Quero mostrar os bastidores: como estou executando, as decisões, os aprendizados e os limites honestos, antes...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 04:11:26 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como criei um app de ordem de serviço para técnicos de refrigeração</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-um-app-de-ordem-de-servico-para-tecnicos-de-refrigeracao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-um-app-de-ordem-de-servico-para-tecnicos-de-refrigeracao</guid>
+<description>[TabNews] Capa do Geladeira Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do meu projeto Geladeira. Vou contar como ele foi executado, a limpeza que precisei fazer antes de abrir...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 03:49:41 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como estou criando o BugControle, o celular como controle remoto</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-bugcontrole-o-celular-como-controle-remoto</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-estou-criando-o-bugcontrole-o-celular-como-controle-remoto</guid>
+<description>[TabNews] Capa do BugControle Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do BugControle, um projeto que ainda estou criando e testando. Vou contar a ideia, como estou executan...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 03:48:00 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como criei o EixoFit, fichas de treino para personal trainers sem papelada</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-eixofit-fichas-de-treino-para-personal-trainers-sem-papelada</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-eixofit-fichas-de-treino-para-personal-trainers-sem-papelada</guid>
+<description>[TabNews] Capa do EixoFit Fala, pessoal! Eu sou o Robin Bug, o Bugzinho, e este é um pitch do meu projeto EixoFit. Quero contar como ele foi executado, o que aprendi no caminho e, principalmente, o...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 03:46:10 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como criei o BugLivros para ler e estudar sem pagar aplicativo</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-buglivros-para-ler-e-estudar-sem-pagar-aplicativo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-buglivros-para-ler-e-estudar-sem-pagar-aplicativo</guid>
+<description>[TabNews] Capa do BugLivros Olá, TabNews! Eu sou o Robin Bug (o Bugzinho é meu ajudante que explica as coisas de forma simples) e isto aqui é um pitch do meu projeto, seguindo a regra da casa: prim...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 03:45:26 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como criei o BugCesta, uma lista de compras gratuita que roda no navegador sem conta</title>
+<link>https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-bugcesta-uma-lista-de-compras-gratuita-que-roda-no-navegador-sem-conta</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-como-criei-o-bugcesta-uma-lista-de-compras-gratuita-que-roda-no-navegador-sem-conta</guid>
+<description>[TabNews] Capa do BugCesta Olá! Sou o Robin Bug, profissional de TI/Help Desk. Crio aplicativos gratuitos e uso o Bugzinho para explicar cada um deles de um jeito simples. Este texto é um pitch do...</description>
+<category>TabNews</category>
+<pubDate>Thu, 24 Dec 2026 03:36:58 -0000</pubDate>
+</item>
 <item>
 <title>Pitch: Criei o Fiozary: aplicativo gratuito de crochê em português</title>
 <link>https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</guid>
-<description>[TabNews] Parte 1 — o Bug faz. Apresento o Fiozary, aplicativo gratuito de crochê em português: aulas passo a passo, 35 receitas (29 criações do Fiozary e 6 clássicas de domínio público creditadas)...</description>
+<description>[TabNews] Capa do Fiozary Parte 1 — o Bug faz. Apresento o Fiozary, aplicativo gratuito de crochê em português: aulas passo a passo, 35 receitas (29 criações do Fiozary e 6 clássicas de domínio púb...</description>
 <category>TabNews</category>
 <pubDate>Wed, 23 Dec 2026 23:33:04 -0000</pubDate>
 </item>
@@ -37,68 +141,12 @@
 <pubDate>Wed, 23 Dec 2026 21:45:59 -0000</pubDate>
 </item>
 <item>
-<title>Por que seu app Capacitor reinicia depois de tirar uma foto (e como eu resolvi)</title>
-<link>https://www.tabnews.com.br/gabrielgvr/por-que-seu-app-capacitor-reinicia-depois-de-tirar-uma-foto-e-como-eu-resolvi</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/gabrielgvr/por-que-seu-app-capacitor-reinicia-depois-de-tirar-uma-foto-e-como-eu-resolvi</guid>
-<description>[TabNews] Se você tem um app Ionic/Capacitor (ou Cordova) em produção no Android e algum usuário já reclamou que "o app reinicia quando eu tiro foto", este texto é pra você. Não é bug do seu código...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 20:00:19 -0000</pubDate>
-</item>
-<item>
 <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
 <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
 <guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
-<description>[Hacker News: Front Page] Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 120 # Comments: 62</description>
+<description>[Hacker News: Front Page] Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 169 # Comments: 78</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 23 Dec 2026 19:56:25 -0000</pubDate>
-</item>
-<item>
-<title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
-<link>https://news.ycombinator.com/item?id=51027707</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51027707</guid>
-<description>[Hacker News: Front Page] Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR "encryption" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryp...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 23 Dec 2026 19:26:21 -0000</pubDate>
-</item>
-<item>
-<title>Anthropic deixa de garantir saídas em JSON válidas no Claude 5.6 e cobrará pelas respostas que falharem</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/anthropic-deixa-de-garantir-saidas-em-json-validas-no-claude-5-6-e-cobrara-pelas-respostas-que-falharem</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/anthropic-deixa-de-garantir-saidas-em-json-validas-no-claude-5-6-e-cobrara-pelas-respostas-que-falharem</guid>
-<description>[TabNews] A mudança representa um recuo em uma das maiores promessas da API da empresa, deixando desenvolvedores sem a certeza de receber JSON válido ao usar o novo modelo. A documentação de Struct...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 18:00:45 -0000</pubDate>
-</item>
-<item>
-<title>10 mil skills falsas tomaram o ranking dos agentes: trate skill como código, não como texto</title>
-<link>https://www.tabnews.com.br/xiits/10-mil-skills-falsas-tomaram-o-ranking-dos-agentes-trate-skill-como-codigo-nao-como-texto</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/xiits/10-mil-skills-falsas-tomaram-o-ranking-dos-agentes-trate-skill-como-codigo-nao-como-texto</guid>
-<description>[TabNews] A tese: ninguém invadiu um agente de IA. Bastou envenenar o placar que as pessoas usam para escolher o que instalar. Em 21/12/2026, a JFrog Security Research divulgou a campanha Leaderboa...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 17:39:48 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Seu agente de IA não conhece seu repositório. Ele adivinha.</title>
-<link>https://www.tabnews.com.br/devsmartsrp/seu-agente-de-ia-nao-conhece-seu-repositorio-ele-adivinha</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/devsmartsrp/seu-agente-de-ia-nao-conhece-seu-repositorio-ele-adivinha</guid>
-<description>[TabNews] Um agente de IA entra no seu repositório, lê o código e "melhora" o formato de uma API de pagamentos. Os testes locais passam. Em produção, outro sistema quebra — porque dependia do forma...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 17:35:51 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: grubtheme: uma CLI para testar temas GRUB sem reiniciar o computador</title>
-<link>https://www.tabnews.com.br/HarukaYamamoto0/grubtheme-uma-cli-para-testar-temas-grub-sem-reiniciar-o-computador</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/HarukaYamamoto0/grubtheme-uma-cli-para-testar-temas-grub-sem-reiniciar-o-computador</guid>
-<description>[TabNews] Oba! Vim aqui falar sobre uma CLI que venho desenvolvendo há alguns meses (calma, não sou vibe coder). Quero falar principalmente sobre seu funcionamento interno e algumas decisões que to...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 14:35:38 -0000</pubDate>
-</item>
-<item>
-<title>471.843 chaves Pix da Neon tiveram dados expostos por quase quatro meses, e o aviso oficial só chega pelo app</title>
-<link>https://www.tabnews.com.br/hebertcisco/471-843-chaves-pix-da-neon-tiveram-dados-expostos-por-quase-quatro-meses-e-o-aviso-oficial-so-chega-pelo-app</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/471-843-chaves-pix-da-neon-tiveram-dados-expostos-por-quase-quatro-meses-e-o-aviso-oficial-so-chega-pelo-app</guid>
-<description>[TabNews] O Banco Central comunicou ontem à noite, 22 de dezembro, um incidente de segurança com dados pessoais ligados a 471.843 chaves Pix sob responsabilidade da Neon Pagamentos. Segundo o BC, a...</description>
-<category>TabNews</category>
-<pubDate>Wed, 23 Dec 2026 14:05:28 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
