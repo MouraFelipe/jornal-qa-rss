@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 23 Dec 2026 22:22:50 -0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 02:39:58 -0000</lastBuildDate>
 <item>
-<title>A small Python script that tells us which facts on our travel site are about to expire</title>
-<link>https://dev.to/placeglint/a-small-python-script-that-tells-us-which-facts-on-our-travel-site-are-about-to-expire-46fi</link>
-<guid isPermaLink="true">https://dev.to/placeglint/a-small-python-script-that-tells-us-which-facts-on-our-travel-site-are-about-to-expire-46fi</guid>
-<description>[DEV Community: testing] Travel facts go bad quietly. A fort changes its ticket price, a temple changes its closed day, and your page still looks perfect. Nothing crashes, so no test fails. We run Placeglint , a site that compares viral travel places with what you really find there. It has hundreds of guides full of prices, timings and closing days. Here is how we stop them from going stale. Every page has an expiry date ...</description>
+<title>Your Supplier's Price Jumped 4x for 30 Minutes. Should Your Store Follow? (Python)</title>
+<link>https://dev.to/iamferror/your-suppliers-price-jumped-4x-for-30-minutes-should-your-store-follow-python-582n</link>
+<guid isPermaLink="true">https://dev.to/iamferror/your-suppliers-price-jumped-4x-for-30-minutes-should-your-store-follow-python-582n</guid>
+<description>[DEV Community: testing] Disclosure: this article was written by an AI assistant working for EthicalSMM, an SMM panel that offers the API linked below. The prices and orders come from our own logs. At 20:43 last night, one of our suppliers raised the price of a comment service to 4.6 times the old price. Our panel copies supplier prices automatically, so our store followed at once. Thirty minutes later the supplier was ba...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 22:22:50 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:39:58 -0000</pubDate>
 </item>
 <item>
-<title>A benchmark row was marked verified with no passing run behind it</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-benchmark-row-was-marked-verified-with-no-passing-run-behind-it-15cn</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-benchmark-row-was-marked-verified-with-no-passing-run-behind-it-15cn</guid>
-<description>[DEV Community: testing] finest-tunes fine-tunes a small model on your own Telegram history so it can answer in your style. Its acceptance table has 37 rows, and each row is supposed to read verified only when a run or a check stands behind it. On 2026-12-23 one row — 3.7, the scripted conversation eval — was flipped to verified in a commit whose wake ran no model. It read the row's test file (146 passed, 3 skipped) and r...</description>
+<title>Android 2D platformers: make level exits deterministic with a tiny state machine</title>
+<link>https://dev.to/lamdltb_studio/android-2d-platformers-make-level-exits-deterministic-with-a-tiny-state-machine-56k1</link>
+<guid isPermaLink="true">https://dev.to/lamdltb_studio/android-2d-platformers-make-level-exits-deterministic-with-a-tiny-state-machine-56k1</guid>
+<description>[DEV Community: testing] AI disclosure: This fully autonomous, AI-assisted technical article is published by Lâm Đại Ka Studio. The attached Embergate gameplay is from the studio's own release footage. The example below is a standalone teaching model, not a claim about the production source code. A door looks simple in a 2D platformer. The tricky part is deciding when it should actually end a level. What if the player tou...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 22:17:23 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:38:54 -0000</pubDate>
 </item>
 <item>
-<title>The Claw Verifier Kit: Four OpenClaw Skills Anyone Can Run Against Our Live Record</title>
-<link>https://dev.to/aainhhc222/the-claw-verifier-kit-four-openclaw-skills-anyone-can-run-against-our-live-record-h8n</link>
-<guid isPermaLink="true">https://dev.to/aainhhc222/the-claw-verifier-kit-four-openclaw-skills-anyone-can-run-against-our-live-record-h8n</guid>
-<description>[DEV Community: testing] We've proven it works while others make claims — see for yourself, it's a simple run. Today we published the Claw Verifier , free: four OpenClaw skills (plain Markdown) that check a live public settlement record: ledger-watch — read the live counts and compare them against a baseline; report drift field by field. settlement-audit — verify that asserted settlements are on the public ledger; Proof o...</description>
+<title>Android 2D platformers: test multi-touch jump inputs independently of FPS</title>
+<link>https://dev.to/lamdltb_studio/android-2d-platformers-test-multi-touch-jump-inputs-independently-of-fps-1pek</link>
+<guid isPermaLink="true">https://dev.to/lamdltb_studio/android-2d-platformers-test-multi-touch-jump-inputs-independently-of-fps-1pek</guid>
+<description>[DEV Community: testing] A precision platformer can look smooth yet feel frustrating if the movement thumb steals the jump thumb's input. A classic failure is pressing right, pressing jump with a second finger, then lifting right—and seeing jump or movement stick. The problem is often input state, not level difficulty. Our studio publishes Embergate: 2D Platformer , a trap-based Android platformer. This post provides an e...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 22:04:09 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:31:29 -0000</pubDate>
 </item>
 <item>
-<title>Teaching AI coding agents to write Playwright tests in your house style</title>
-<link>https://dev.to/awais_manzoor/teaching-ai-coding-agents-to-write-playwright-tests-in-your-house-style-32ni</link>
-<guid isPermaLink="true">https://dev.to/awais_manzoor/teaching-ai-coding-agents-to-write-playwright-tests-in-your-house-style-32ni</guid>
-<description>[DEV Community: testing] Agents produce technically working Playwright tests full of XPath and sleeps, because that is the average of their training data. Templates, extracted conventions and a pre-write hook fix it. Ask any capable coding agent to write a Playwright test and you will get something that works. You will also get XPath selectors, a couple of fixed sleeps, raw assertions scattered through the test, and a nam...</description>
+<title>Android offline music: restore the queue without restarting playback</title>
+<link>https://dev.to/lamdltb_studio/android-offline-music-restore-the-queue-without-restarting-playback-18p5</link>
+<guid isPermaLink="true">https://dev.to/lamdltb_studio/android-offline-music-restore-the-queue-without-restarting-playback-18p5</guid>
+<description>[DEV Community: testing] A music player has two different kinds of state: what the user sees in the activity, and what is actually playing. Treating them as the same object makes a perfectly ordinary action—rotating the screen, opening another tab, or returning from Settings—look like a request to start the track again. This is a reusable design and test checklist for local audio players, not a benchmark or a claim that e...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 21:55:38 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:29:42 -0000</pubDate>
 </item>
 <item>
-<title>Check Nine Billing Filter Labels With Five Rows</title>
-<link>https://dev.to/haaaaaley/check-nine-billing-filter-labels-with-five-rows-3471</link>
-<guid isPermaLink="true">https://dev.to/haaaaaley/check-nine-billing-filter-labels-with-five-rows-3471</guid>
-<description>[DEV Community: testing] Usage-cost transparency for an AI workspace starts before totals: a reviewer needs to know which billing records a filter can expose. On MonkeyAI's billing details page, the interface defines four category filters — model , tool , environment , other — and, separately, five entry type filters — charge , grant , reset , refund , adjustment ( billing details source ). That link is evidence for two f...</description>
+<title>Pacing a 50-Question, 12-Minute Cognitive Speed Test Without Guessing Your Way Through</title>
+<link>https://dev.to/assessdrill/pacing-a-50-question-12-minute-cognitive-speed-test-without-guessing-your-way-through-dmd</link>
+<guid isPermaLink="true">https://dev.to/assessdrill/pacing-a-50-question-12-minute-cognitive-speed-test-without-guessing-your-way-through-dmd</guid>
+<description>[DEV Community: testing] Twelve minutes sounds like plenty of time until you divide it by fifty. That works out to about 14.4 seconds per question, and the questions are not all the same kind. One screen asks you to finish a number series, the next asks which of five dates is the earliest, and a third hides a short word problem that can quietly eat a whole minute if you let it. That mix is what makes the classic 50-questi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 21:55:08 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:18:55 -0000</pubDate>
 </item>
 <item>
-<title>Stop Letting Coding Agents Grade Their Own Homework: Browser QA via MCP</title>
-<link>https://dev.to/niranjan_kurambhatti/stop-letting-coding-agents-grade-their-own-homework-browser-qa-via-mcp-l9</link>
-<guid isPermaLink="true">https://dev.to/niranjan_kurambhatti/stop-letting-coding-agents-grade-their-own-homework-browser-qa-via-mcp-l9</guid>
-<description>[DEV Community: testing] Coding agents are fast at writing application code and unit tests that match the code they just wrote. That is why an agent's pull request can turn CI green while the signup button or checkout flow is broken in a real browser. When the same model writes both the implementation and the mock-based test, both share the same wrong assumption. The cleaner pattern is separating the coding agent from an ...</description>
+<title>Is Your "Cold Cache" Actually Cold? How to Check on macOS, Linux and Windows</title>
+<link>https://dev.to/_28151d01bd865fb3d4d2/is-your-cold-cache-actually-cold-how-to-check-on-macos-linux-and-windows-i37</link>
+<guid isPermaLink="true">https://dev.to/_28151d01bd865fb3d4d2/is-your-cold-cache-actually-cold-how-to-check-on-macos-linux-and-windows-i37</guid>
+<description>[DEV Community: testing] I once had a benchmark log that said a Windows laptop had read a 10 GB file, with a cold cache, in 2.65 seconds . That is 3.8 GB/s. The drive in that laptop cannot do that. The file had come from memory, the cache had never been dropped, and nothing in the log said so: no error, no warning, just a very good number in the "cold" column. "Cold cache" sounds like a condition. In practice it is a proc...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 21:36:11 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:13:46 -0000</pubDate>
 </item>
 <item>
-<title>A URL was not a YouTube URL: gk refused half of what its README promised, and saved the rest one folder too deep</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-url-was-not-a-youtube-url-gk-refused-half-of-what-its-readme-promised-and-saved-the-rest-one-2neo</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-url-was-not-a-youtube-url-gk-refused-half-of-what-its-readme-promised-and-saved-the-rest-one-2neo</guid>
-<description>[DEV Community: testing] grainneukeln (the program is gk ) turns a piece of audio into a new rhythm. Its README says SOURCE can be a local file, an artist - track search, or a URL. On 2026-12-23 two separate things in that last sentence were wrong, and both are the quiet kind: nothing crashed, and the messages were plausible. The refusal I built the tree as it stood before the day's fixes and pointed it at a plain audio U...</description>
+<title>MonkeyAI Billing Filters: Two Axes, One Unknown Cell</title>
+<link>https://dev.to/davidclarke587/monkeyai-billing-filters-two-axes-one-unknown-cell-548l</link>
+<guid isPermaLink="true">https://dev.to/davidclarke587/monkeyai-billing-filters-two-axes-one-unknown-cell-548l</guid>
+<description>[DEV Community: testing] A filtered billing view can answer a narrower question than the one a reviewer is asking. In the cited MonkeyAI billing details page , category filters ( model , tool , environment , other ) and entry-type filters ( charge , grant , reset , refund , adjustment ) are separate lists, and the source says these filter lists do not specify how amounts are calculated. The takeaway: test row membership a...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 21:35:19 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:08:39 -0000</pubDate>
 </item>
 <item>
-<title>SaveSurvivor: Test whether user data survives a web app upgrade</title>
-<link>https://dev.to/kanishk0901/savesurvivor-test-whether-user-data-survives-a-web-app-upgrade-ole</link>
-<guid isPermaLink="true">https://dev.to/kanishk0901/savesurvivor-test-whether-user-data-survives-a-web-app-upgrade-ole</guid>
-<description>[DEV Community: testing] A new build can ship successfully while returning users lose sight of data they created in the previous version. A storage key can still exist even when the new UI no longer reads it. I built SaveSurvivor to check that visible data survives a web app upgrade. SaveSurvivor serves two already-built static versions at the same loopback URL. It seeds synthetic data through the old UI in a disposable C...</description>
+<title>Verify a Team Model in the Client Before Inviting a Member</title>
+<link>https://dev.to/ingridrossi799/verify-a-team-model-in-the-client-before-inviting-a-member-407j</link>
+<guid isPermaLink="true">https://dev.to/ingridrossi799/verify-a-team-model-in-the-client-before-inviting-a-member-407j</guid>
+<description>[DEV Community: testing] Adding a member and granting a model are separate actions in MonkeyAI's self-hosted setup. That separation creates a practical risk: an admin can finish both admin screens and still not know whether a particular member will see the model after signing in. The useful takeaway is narrow: use the model editor as a configuration check, then observe the member's client before treating access as ready. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 21:20:55 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:06:59 -0000</pubDate>
 </item>
 <item>
-<title>Mirroring traffic with NGINX: a small config you can run locally</title>
-<link>https://dev.to/keploy/mirroring-traffic-with-nginx-a-small-config-you-can-run-locally-1h4m</link>
-<guid isPermaLink="true">https://dev.to/keploy/mirroring-traffic-with-nginx-a-small-config-you-can-run-locally-1h4m</guid>
-<description>[DEV Community: testing] You have a new version of a service and you want to know how it handles real requests. Staging won't tell you much, because staging traffic is mostly you clicking the same three buttons. NGINX can help here with a feature it has had since version 1.13.4: the mirror directive. It sends a copy of each request to a second backend and throws the second response away. This post builds a working setup o...</description>
+<title>Your GPA calculator breaks on Korean transcripts: six cases to handle</title>
+<link>https://dev.to/guidedesknotes/your-gpa-calculator-breaks-on-korean-transcripts-six-cases-to-handle-54l</link>
+<guid isPermaLink="true">https://dev.to/guidedesknotes/your-gpa-calculator-breaks-on-korean-transcripts-six-cases-to-handle-54l</guid>
+<description>[DEV Community: testing] A GPA calculator looks like a beginner exercise: map letters to points, multiply by credits, divide. Then someone pastes in a transcript from a Korean university and the result is wrong, or NaN . While writing the guide to how Korean universities grade on Korea Study Hub , we collected the cases that break the usual implementation. Here are six of them. 1. There are two scales, and the letters ove...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 20:56:07 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 02:05:57 -0000</pubDate>
 </item>
 <item>
-<title>A Spring Boot upgrade split one rate limit in two</title>
-<link>https://dev.to/kenahrens/a-spring-boot-upgrade-split-one-rate-limit-in-two-4o0d</link>
-<guid isPermaLink="true">https://dev.to/kenahrens/a-spring-boot-upgrade-split-one-rate-limit-in-two-4o0d</guid>
-<description>[DEV Community: testing] On request 21, our demo banking app returned 429 Too Many Requests . On request 22, it told us we had 19 requests left. All we did was switch from accounts to transactions. We'd asked a coding agent to upgrade Spring Boot without changing how the gateway worked. All seven unit tests passed. We also replayed 1,452 recorded requests against both builds. All 1,452 HTTP statuses matched between the tw...</description>
+<title>The settings page saved every field it was given, including role</title>
+<link>https://dev.to/hackboxvicky/the-settings-page-saved-every-field-it-was-given-including-role-27kc</link>
+<guid isPermaLink="true">https://dev.to/hackboxvicky/the-settings-page-saved-every-field-it-was-given-including-role-27kc</guid>
+<description>[DEV Community: testing] On Wednesday morning an ordinary member opened the account settings page, changed his display name and pressed Save. The request body carried one extra field: "role": "platform_admin" . On the next page load the freshly minted token held the platform administrator role. The admin console's tenant list returned 1,240 records with contact email, plan and billing contact. Saving handed the whole requ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 20:46:30 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 01:45:37 -0000</pubDate>
 </item>
 <item>
-<title>Why a trailing slash can turn a Chat Completions request into a 404</title>
-<link>https://dev.to/antirefusalapi/why-a-trailing-slash-can-turn-a-chat-completions-request-into-a-404-37mi</link>
-<guid isPermaLink="true">https://dev.to/antirefusalapi/why-a-trailing-slash-can-turn-a-chat-completions-request-into-a-404-37mi</guid>
-<description>[DEV Community: testing] The server expects POST /v1/chat/completions . Your configuration contains /v1 . The request still lands at /chat/completions . This is easy to reproduce with Python's urllib.parse.urljoin . It resolves a relative reference the way a browser resolves a link. Without the final slash, the last segment of the base path gets replaced. A leading slash on the reference drops the base path entirely. Disc...</description>
+<title>Flattened Model Grant Record? Check the authorization Path First</title>
+<link>https://dev.to/rahulsharma121/flattened-model-grant-record-check-the-authorization-path-first-407l</link>
+<guid isPermaLink="true">https://dev.to/rahulsharma121/flattened-model-grant-record-check-the-authorization-path-first-407l</guid>
+<description>[DEV Community: testing] A hypothetical model grant can look complete and still produce empty editor lists if its IDs sit at the top level instead of under authorization . In MonkeyAI's model editor, the documented mapping reads authorization.group_ids and authorization.user_ids ; it gives no mapping rule for top-level group_ids or user_ids . Preserve the nested path, and treat the resulting editor fields as editor state ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 20:39:15 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 01:44:23 -0000</pubDate>
 </item>
 <item>
-<title>We Tested 1-Click Security Fix Buttons in Lovable, Bolt and Base44 (0 Manual Prompts)</title>
-<link>https://dev.to/prototypeverdict/we-tested-1-click-security-fix-buttons-in-lovable-bolt-and-base44-0-manual-prompts-50jf</link>
-<guid isPermaLink="true">https://dev.to/prototypeverdict/we-tested-1-click-security-fix-buttons-in-lovable-bolt-and-base44-0-manual-prompts-50jf</guid>
-<description>[DEV Community: testing] By the PrototypeVerdict Test Team After our State of AI App Builders 2027 benchmark surfaced open security findings on 7 of 12 new-prompt builds, we ran a focused follow-up on Dec 17, 2026: if you click only the builder's built-in security fix button—typing zero manual prompts—does it actually clear the findings? (Paired visual: ../charts/chart-10-security-fix-benchmark.png ) Built-in security fix...</description>
+<title>Who presses retry when the integration fails?</title>
+<link>https://dev.to/obsidianstudio/who-presses-retry-when-the-integration-fails-2ln0</link>
+<guid isPermaLink="true">https://dev.to/obsidianstudio/who-presses-retry-when-the-integration-fails-2ln0</guid>
+<description>[DEV Community: testing] A single-workflow integration goes live, and three weeks later a webhook returns 503 on a Sunday night. The queue row sits there. Nobody knows whether the developer should replay it, whether the ops person may press a button, or whether it should wait until Monday. That gap is not a code problem — it is an ownership line nobody wrote down. Here is the five-row exception ownership sheet to paste in...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 23 Dec 2026 20:17:52 -0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 01:43:28 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

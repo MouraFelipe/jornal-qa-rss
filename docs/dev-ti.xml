@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 23 Dec 2026 21:45:59 -0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:33:04 -0000</lastBuildDate>
+<item>
+<title>Pitch: Criei o Fiozary: aplicativo gratuito de crochê em português</title>
+<link>https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/criei-o-fiozary-aplicativo-gratuito-de-croche-em-portugues</guid>
+<description>[TabNews] Parte 1 — o Bug faz. Apresento o Fiozary, aplicativo gratuito de crochê em português: aulas passo a passo, 35 receitas (29 criações do Fiozary e 6 clássicas de domínio público creditadas)...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 23:33:04 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Lancei um roguelike para Android sozinho, com Godot: o que o bot de testes, o shrinker e a loja me ensinaram</title>
+<link>https://www.tabnews.com.br/Nocturnhold/lancei-um-roguelike-para-android-sozinho-com-godot-o-que-o-bot-de-testes-o-shrinker-e-a-loja-me-ensinaram</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Nocturnhold/lancei-um-roguelike-para-android-sozinho-com-godot-o-que-o-bot-de-testes-o-shrinker-e-a-loja-me-ensinaram</guid>
+<description>[TabNews] Sou desenvolvedor solo e em outubro comecei um jogo para celular depois do trabalho. No fim de novembro ele foi para a Google Play e hoje está na versão 1.6.0. Chama-se Abyss Striver: um...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 22:34:25 -0000</pubDate>
+</item>
+<item>
+<title>O LLM que uso como juiz para decidir onde comentar dava, em média, 82% de chance de o comentário valer a pena; só 20% tiveram resposta. Tratar essa nota como probabilidade teria me enganado.</title>
+<link>https://www.tabnews.com.br/DHEIVER/o-llm-que-uso-como-juiz-para-decidir-onde-comentar-dava-em-media-82-por-cento-de-chance-de-o-comentario-valer-a-pena-so-20-por-cento-tiveram-resposta-tratar-ess</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/DHEIVER/o-llm-que-uso-como-juiz-para-decidir-onde-comentar-dava-em-media-82-por-cento-de-chance-de-o-comentario-valer-a-pena-so-20-por-cento-tiveram-resposta-tratar-ess</guid>
+<description>[TabNews] Passados os últimos 30 dias, compilei um dataset de 774 comentários publicados no TabNews. O objetivo era simples: validar se um modelo de linguagem, atuando como "juiz" pré-publicação, c...</description>
+<category>TabNews</category>
+<pubDate>Wed, 23 Dec 2026 22:31:08 -0000</pubDate>
+</item>
 <item>
 <title>OpenAI propõe criação de agência federal nos EUA para regular IA e limitar a inteligência dos modelos</title>
 <link>https://www.tabnews.com.br/NewsletterOficial/openai-propoe-criacao-de-agencia-federal-nos-eua-para-regular-ia-e-limitar-a-inteligencia-dos-modelos</link>
@@ -11,14 +35,6 @@
 <description>[TabNews] A proposta foi publicada por Sam Altman no X, que classifica o atual momento da IA como urgente e defende padrões de segurança compartilhados para orientar decisões e o gerenciamento de r...</description>
 <category>TabNews</category>
 <pubDate>Wed, 23 Dec 2026 21:45:59 -0000</pubDate>
-</item>
-<item>
-<title>Anthropic's "shadow company" of AI agents</title>
-<link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
-<guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
-<description>[Hacker News: Front Page] Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 44 # Comments: 22</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 23 Dec 2026 20:58:30 -0000</pubDate>
 </item>
 <item>
 <title>Por que seu app Capacitor reinicia depois de tirar uma foto (e como eu resolvi)</title>
@@ -32,7 +48,7 @@
 <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
 <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
 <guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
-<description>[Hacker News: Front Page] Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 71 # Comments: 37</description>
+<description>[Hacker News: Front Page] Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 120 # Comments: 62</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 23 Dec 2026 19:56:25 -0000</pubDate>
 </item>
