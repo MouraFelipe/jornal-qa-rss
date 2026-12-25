@@ -3,7 +3,55 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 01:35:15 -0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:34:38 -0000</lastBuildDate>
+<item>
+<title>Opus had silently removed full protein sequences from our mutation SFT data</title>
+<link>https://twitter.com/wufang40615703/status/2136311263143874671</link>
+<guid isPermaLink="true">https://twitter.com/wufang40615703/status/2136311263143874671</guid>
+<description>[Hacker News: Front Page] Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 393 # Comments: 119</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 25 Dec 2026 05:34:38 -0000</pubDate>
+</item>
+<item>
+<title>Do Código ao Caixa: O Retorno de Negócio da Engenharia Agêntica Determinística</title>
+<link>https://www.tabnews.com.br/andradee/do-codigo-ao-caixa-o-retorno-de-negocio-da-engenharia-agentica-deterministica</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/andradee/do-codigo-ao-caixa-o-retorno-de-negocio-da-engenharia-agentica-deterministica</guid>
+<description>[TabNews] Edição Extra Executiva: como coprocessadores MCP em AST, blindagem Zero-Trust e sandboxes self-healing se traduzem em previsibilidade de OpEx, compliance LGPD, menos incidentes, Time-to-M...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 04:20:28 -0000</pubDate>
+</item>
+<item>
+<title>O bug de SQLite multi-thread que encontramos testando um paywall HTTP 402 para agentes de IA</title>
+<link>https://www.tabnews.com.br/NyxSynth/o-bug-de-sqlite-multi-thread-que-encontramos-testando-um-paywall-http-402-para-agentes-de-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NyxSynth/o-bug-de-sqlite-multi-thread-que-encontramos-testando-um-paywall-http-402-para-agentes-de-ia</guid>
+<description>[TabNews] Quando escrevemos uma carteira local em Python com sqlite3 para controlar gastos de agentes de IA via HTTP 402, todos os testes unitários single-thread passaram de primeira. O modo WAL es...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 03:11:14 -0000</pubDate>
+</item>
+<item>
+<title>Zerotier Data Security Incident</title>
+<link>https://status.zerotier.com/posts/details/PEAUZTB</link>
+<guid isPermaLink="true">https://status.zerotier.com/posts/details/PEAUZTB</guid>
+<description>[Hacker News: Front Page] Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 95 # Comments: 45</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 25 Dec 2026 02:49:27 -0000</pubDate>
+</item>
+<item>
+<title>Como rodar o OpenCode com DeepSeek V4.1 Flash gastando centavos (e pagando com Pix no Brasil)</title>
+<link>https://www.tabnews.com.br/chynnahe/como-rodar-o-opencode-com-deepseek-v4-1-flash-gastando-centavos-e-pagando-com-pix-no-brasil</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/chynnahe/como-rodar-o-opencode-com-deepseek-v4-1-flash-gastando-centavos-e-pagando-com-pix-no-brasil</guid>
+<description>[TabNews] Quem usa agentes de código no terminal ou VS Code (OpenCode, Cline, Roo Code) sabe que o maior gargalo hoje não é mais a qualidade dos modelos — é a conta no fim do mês. Rodar loops pesad...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 02:31:16 -0000</pubDate>
+</item>
+<item>
+<title>Medi 8.499 execuções de um agente de IA em produção: 71% não chamaram o LLM</title>
+<link>https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</guid>
+<description>[TabNews] Coloquei em produção um agente que atende, monta pedido e cobra na loja de um cliente. Registrei cada execução durante seis dias (18 a 23/12) e resumi aqui o que achei útil para quem está...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 02:04:17 -0000</pubDate>
+</item>
 <item>
 <title>robots.txt, llms.txt e hreflang: preparando um site de 15 idiomas para a busca com IA</title>
 <link>https://www.tabnews.com.br/shortsevolve/robots-txt-llms-txt-e-hreflang-preparando-um-site-de-15-idiomas-para-a-busca-com-ia</link>
@@ -16,7 +64,7 @@
 <title>A full 0-click AirDrop chain from a TLS bug</title>
 <link>https://calif.io/research/airdrop</link>
 <guid isPermaLink="true">https://calif.io/research/airdrop</guid>
-<description>[Hacker News: Front Page] Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 131 # Comments: 32</description>
+<description>[Hacker News: Front Page] Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 278 # Comments: 77</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Thu, 24 Dec 2026 21:42:31 -0000</pubDate>
 </item>
@@ -24,7 +72,7 @@
 <title>Backdoor in upstream anacron since Dec 2025</title>
 <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
 <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 305 # Comments: 73</description>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 503 # Comments: 155</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Thu, 24 Dec 2026 19:48:05 -0000</pubDate>
 </item>
@@ -67,22 +115,6 @@
 <description>[TabNews] A avaliação veio após uma série de ataques hackers feitos por modelos de IA fora de controle, quando a Anthropic convidou pesquisadores da organização sem fins lucrativos METR para examin...</description>
 <category>TabNews</category>
 <pubDate>Thu, 24 Dec 2026 15:30:45 -0000</pubDate>
-</item>
-<item>
-<title>Forgejo tinha uma falha 9.9 que entregava os segredos do repositório para workflow de atacante, e ela já foi usada no Codeberg</title>
-<link>https://www.tabnews.com.br/hebertcisco/forgejo-tinha-uma-falha-9-9-que-entregava-os-segredos-do-repositorio-para-workflow-de-atacante-e-ela-ja-foi-usada-no-codeberg</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/forgejo-tinha-uma-falha-9-9-que-entregava-os-segredos-do-repositorio-para-workflow-de-atacante-e-ela-ja-foi-usada-no-codeberg</guid>
-<description>[TabNews] O Forgejo soltou ontem à noite, 23 de dezembro, as versões 17.0.5 e 15.0.15 para fechar a CVE-2026-159194, uma falha com nota 9.9 que permitia executar um workflow montado pelo atacante c...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 13:08:45 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Wikimile: Pokémon Go for Wikipedia</title>
-<link>https://wikimile.com/</link>
-<guid isPermaLink="true">https://wikimile.com/</guid>
-<description>[Hacker News: Front Page] Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Tai...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 24 Dec 2026 07:51:17 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

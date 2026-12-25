@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 01:52:16 -0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:37:49 -0000</lastBuildDate>
 <item>
-<title>Appium or uiautomator2 Assertions Failing in WebViews or Flutter? Verify Whole Screens Visually in One Call (Python)</title>
-<link>https://dev.to/maninaai/appium-or-uiautomator2-assertions-failing-in-webviews-or-flutter-verify-whole-screens-visually-in-35ib</link>
-<guid isPermaLink="true">https://dev.to/maninaai/appium-or-uiautomator2-assertions-failing-in-webviews-or-flutter-verify-whole-screens-visually-in-35ib</guid>
-<description>[DEV Community: testing] When a mobile E2E test reaches a critical screen—a checkout confirmation, a settings panel, or a WebView login page—the assertion block is often the slowest and flakiest part of the test: assert driver . find_element ( AppiumBy . ID , "order_confirmed_title" ) . is_displayed ( ) assert driver . find_element ( AppiumBy . ID , "track_order_btn" ) . is_displayed ( ) assert len ( driver . find_element...</description>
+<title>Can you estimate proof-checking energy from proof size?</title>
+<link>https://dev.to/chakibbelgaid/can-you-estimate-proof-checking-energy-from-proof-size-58e6</link>
+<guid isPermaLink="true">https://dev.to/chakibbelgaid/can-you-estimate-proof-checking-energy-from-proof-size-58e6</guid>
+<description>[DEV Community: testing] After my zlib energy measurements, a member of the Rattle team asked whether counting checker steps would work better than measuring proof size. I tested 150 proof files with AnTT, Rattle’s proof checker. Proof size gave about 24% median prediction error. Adding up the checker steps brought that down to about 21%. Measured CPU time got it down to 1.2%. Each dot averages two runs for one of the 149...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:52:16 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 08:37:49 -0000</pubDate>
 </item>
 <item>
-<title>Tosca Self-Healing in Practice: Vision AI, TQL and Review Workflow for SDETs</title>
-<link>https://dev.to/careerraahteam/tosca-self-healing-in-practice-vision-ai-tql-and-review-workflow-for-sdets-5flj</link>
-<guid isPermaLink="true">https://dev.to/careerraahteam/tosca-self-healing-in-practice-vision-ai-tql-and-review-workflow-for-sdets-5flj</guid>
-<description>[DEV Community: testing] Self-healing sounds simple until a suite turns green for the wrong reason. In Tosca, the useful question is not "Can AI fix the test?" It is "What exactly changed, what evidence proves the new identification is correct, and who approves the change?" This is a practical workflow for SDETs using Tosca Vision AI, Copilot/TQL, AI Chat, and self-healing without letting automation quietly rewrite busine...</description>
+<title>Your signup test passed. Did the verification email leave?</title>
+<link>https://dev.to/tempmailace/your-signup-test-passed-did-the-verification-email-leave-4oji</link>
+<guid isPermaLink="true">https://dev.to/tempmailace/your-signup-test-passed-did-the-verification-email-leave-4oji</guid>
+<description>[DEV Community: testing] By the Temp Mail Ace team AI disclosure: This article was drafted by AI. The code was checked locally against sample events; no live email delivery test was run for this article. A signup test can pass while verification emails are stuck in a queue. The browser sees a "check your inbox" screen, so the test goes green. Later, someone opens a bug called "Email didn't arrive," and now three teams are...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:46:46 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 08:33:19 -0000</pubDate>
 </item>
 <item>
-<title>Playwright Test Agents + MCP: A 2027 SDET Guide</title>
-<link>https://dev.to/careerraahteam/playwright-test-agents-mcp-a-2027-sdet-guide-3jnp</link>
-<guid isPermaLink="true">https://dev.to/careerraahteam/playwright-test-agents-mcp-a-2027-sdet-guide-3jnp</guid>
-<description>[DEV Community: testing] AI-assisted testing is moving from autocomplete to agents that can explore an application, propose a test plan, generate Playwright code, run it, and help repair failures. For SDETs, the skill is not simply asking an AI to "write tests." The skill is designing guardrails so autonomous work stays reviewable, deterministic, and safe. This guide explains Playwright Test Agents — planner, generator, a...</description>
+<title>Measuring Browser Input Timing in Headless Chromium: Why click Lags pointerdown by 14.6 ms</title>
+<link>https://dev.to/hl_93140715eed7c83a782f/measuring-browser-input-timing-in-headless-chromium-why-click-lags-pointerdown-by-146-ms-n60</link>
+<guid isPermaLink="true">https://dev.to/hl_93140715eed7c83a782f/measuring-browser-input-timing-in-headless-chromium-why-click-lags-pointerdown-by-146-ms-n60</guid>
+<description>[DEV Community: testing] Most web-based click speed (CPS), typing speed, and reaction-time tools report numbers to two decimal places—yet almost none of them document how much latency the browser event loop itself introduces. We ran a completely offline, reproducible Chromium 158 benchmark ( 0 network requests in Chrome NetLog, 3 consecutive rounds per metric, reporting 3-round medians and nearest-rank P95s) and open-sour...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:43:35 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 08:31:39 -0000</pubDate>
 </item>
 <item>
-<title>Burn-In &amp; HTOL vs. Bench IC Test Sockets: PEEK 450G, Torlon &amp; Python Selector CLI (v1.4.0)</title>
-<link>https://dev.to/fasticsocket/burn-in-htol-vs-bench-ic-test-sockets-peek-450g-torlon-python-selector-cli-v140-18fk</link>
-<guid isPermaLink="true">https://dev.to/fasticsocket/burn-in-htol-vs-bench-ic-test-sockets-peek-450g-torlon-python-selector-cli-v140-18fk</guid>
-<description>[DEV Community: testing] When an IC qualification plan moves from room-temperature bench bring-up into a +125 °C to +160 °C+ chamber for HTOL (High Temperature Operating Life) , HAST / THB , or AEC-Q100 lots, standard bench programming sockets fail in two predictable ways: plastic guide plates creep under sustained clamp load, and music-wire springs lose preload through thermal stress relaxation. This guide answers the pr...</description>
+<title>Google Play production access after the 14-day closed test: why it gets rejected and what helps</title>
+<link>https://dev.to/alessandrorinchi/google-play-production-access-after-the-14-day-closed-test-why-it-gets-rejected-and-what-helps-29ll</link>
+<guid isPermaLink="true">https://dev.to/alessandrorinchi/google-play-production-access-after-the-14-day-closed-test-why-it-gets-rejected-and-what-helps-29ll</guid>
+<description>[DEV Community: testing] Reaching 12 testers for 14 days only lets you apply for production access. What I learned about getting it approved: update the app during the test, keep every piece of feedback and fix what testers report. The 14 days are over. Now what? The first time I applied for production access, Google said no. That time the reason was easy to find: the testers I had paid for disappeared on day 11, and I to...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:36:10 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 08:30:52 -0000</pubDate>
 </item>
 <item>
-<title>Two 10% Rollouts. How Many Users Get Both Updates?</title>
-<link>https://dev.to/ai_superapp/two-10-rollouts-how-many-users-get-both-updates-l29</link>
-<guid isPermaLink="true">https://dev.to/ai_superapp/two-10-rollouts-how-many-users-get-both-updates-l29</guid>
-<description>[DEV Community: testing] Two release dashboards each say 10%. One belongs to the mobile team shipping a new host capability. The other belongs to a partner shipping a Mini App that calls it. In a population of 1,000, how many people can use the new experience? I ran a small JavaScript check with two groups of exactly 100. The number of people who received both changes was 0, 10 or 100, depending entirely on how the groups...</description>
+<title>Why Did “Fit to Page” Shrink My Photo Strip by 9 mm?</title>
+<link>https://dev.to/photostrip/why-did-fit-to-page-shrink-my-photo-strip-by-9-mm-19o4</link>
+<guid isPermaLink="true">https://dev.to/photostrip/why-did-fit-to-page-shrink-my-photo-strip-by-9-mm-19o4</guid>
+<description>[DEV Community: testing] Both PDFs are US Letter. Both contain the same 600 × 1800 pixel JPEG. In one, the cat gets a six-inch photo strip. In the other, the strip comes up 9 mm short. I got those numbers by measuring objects in two PDF files. No paper went through a printer for this test. In the comments on my last post , Chand picked up on a low-tech debugging tool I use for photo layouts at PhotoStrip : a 50 mm line an...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:35:51 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 08:26:17 -0000</pubDate>
 </item>
 <item>
-<title>36 of 41 warnings pointed at the wrong code. The fix was to say "not sure" more often.</title>
-<link>https://dev.to/stark97/36-of-41-warnings-pointed-at-the-wrong-code-the-fix-was-to-say-not-sure-more-often-430d</link>
-<guid isPermaLink="true">https://dev.to/stark97/36-of-41-warnings-pointed-at-the-wrong-code-the-fix-was-to-say-not-sure-more-often-430d</guid>
-<description>[DEV Community: testing] Our tool counts workarounds in a codebase. A workaround is code that puts a problem off instead of fixing its cause. The tool puts each workaround line on a map. The map groups code by what it does for a user. Two areas in this story are "compose in the editor" and "filter memos." A person can send an AI agent to fix the workarounds in one area. That last step is why the place matters. A line on t...</description>
+<title>When Banking Apps Add Crypto, Puleite Examines Feature Availability</title>
+<link>https://dev.to/puleite/when-banking-apps-add-crypto-puleite-examines-feature-availability-4k46</link>
+<guid isPermaLink="true">https://dev.to/puleite/when-banking-apps-add-crypto-puleite-examines-feature-availability-4k46</guid>
+<description>[DEV Community: testing] The design examples below are hypothetical and do not describe the bank’s internal implementation. A banking application can introduce crypto trading before every related feature becomes available. That creates a software design problem: the interface must explain precisely what a customer can do at the moment an action is attempted. The December 24 announcement of Bitcoin and Ether trading throug...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:32:35 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 08:21:07 -0000</pubDate>
 </item>
 <item>
-<title>Testing chrome.storage.sync cross-device logic without signing in to anything</title>
-<link>https://dev.to/eric_jobs_05993565ffa0d0b/testing-chromestoragesync-cross-device-logic-without-signing-in-to-anything-3789</link>
-<guid isPermaLink="true">https://dev.to/eric_jobs_05993565ffa0d0b/testing-chromestoragesync-cross-device-logic-without-signing-in-to-anything-3789</guid>
-<description>[DEV Community: testing] The feature sounds simple: buy a Pro license on your laptop, and your desktop should pick it up automatically. In my browser extension that means an activation token in chrome.storage.local , plus a signed "sync envelope" in chrome.storage.sync . When a new device starts, the service worker reads the envelope on chrome.runtime.onStartup , verifies the signature, and entitlement arrives across devi...</description>
+<title>The three QMS hurdles are symptoms; decision latency is the real bottleneck</title>
+<link>https://dev.to/rajiviyer112/the-three-qms-hurdles-are-symptoms-decision-latency-is-the-real-bottleneck-3gid</link>
+<guid isPermaLink="true">https://dev.to/rajiviyer112/the-three-qms-hurdles-are-symptoms-decision-latency-is-the-real-bottleneck-3gid</guid>
+<description>[DEV Community: testing] I have watched a medtech production slot sit idle while a design change travelled between email, a shared drive and a controlled-document system. The change itself was small. Finding the current evidence was not. That experience is why I remain unconvinced by articles that frame three core QMS hurdles as the bottleneck. A mature QMS can help, but not simply because it replaces three forms with thr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:25:57 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 08:13:38 -0000</pubDate>
 </item>
 <item>
-<title>Five things to prepare the day before an acceptance run</title>
-<link>https://dev.to/obsidianstudio/five-things-to-prepare-the-day-before-an-acceptance-run-35gk</link>
-<guid isPermaLink="true">https://dev.to/obsidianstudio/five-things-to-prepare-the-day-before-an-acceptance-run-35gk</guid>
-<description>[DEV Community: testing] Most acceptance runs fail not because the integration is broken, but because nobody agreed on what "pass" would look like before the meeting started. The demo screen looks fine; then a single failed webhook opens a two-hour argument about whether that counts as a defect. Prepare these five items the day before, and the run itself becomes a recording of a verdict instead of a negotiation. 1) One na...</description>
+<title>Golden tasks: catching AI agent regressions before your users do</title>
+<link>https://dev.to/sascha-ms/golden-tasks-catching-ai-agent-regressions-before-your-users-do-4ipl</link>
+<guid isPermaLink="true">https://dev.to/sascha-ms/golden-tasks-catching-ai-agent-regressions-before-your-users-do-4ipl</guid>
+<description>[DEV Community: testing] Picture this: someone on the team tweaks one sentence in the system prompt of your booking assistant. All unit tests stay green, the pull request gets merged, and two days later a customer reports that the assistant booked a bike without ever asking for their customer number. Nothing in your pipeline was built to notice that. That gap is what my article on testing AI agents with golden tasks is ab...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:15:51 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 07:53:06 -0000</pubDate>
 </item>
 <item>
-<title>"Is it open today?" Six edge cases in opening-hours logic</title>
-<link>https://dev.to/guidedesknotes/is-it-open-today-six-edge-cases-in-opening-hours-logic-427b</link>
-<guid isPermaLink="true">https://dev.to/guidedesknotes/is-it-open-today-six-edge-cases-in-opening-hours-logic-427b</guid>
-<description>[DEV Community: testing] "Is it open today?" looks like one lookup: get the weekday, compare it with the closing day, return true or false. Then you try it on the royal palaces in Seoul and it sends someone to a locked gate. We ran into this while writing the Seoul palaces guide on First Trip Korea . Here are six cases that break the simple version. 1. There is no single closing day Gyeongbokgung closes on Tuesdays. Chang...</description>
+<title>HTTP 200, but the order is 25 cents off: testing an X12 import in Python</title>
+<link>https://dev.to/guhujo_lihiy/http-200-but-the-order-is-25-cents-off-testing-an-x12-import-in-python-40o9</link>
+<guid isPermaLink="true">https://dev.to/guhujo_lihiy/http-200-but-the-order-is-25-cents-off-testing-an-x12-import-in-python-40o9</guid>
+<description>[DEV Community: testing] Imagine an import job that marks an order as ready as soon as a parser returns HTTP 200. Here are four segments from a synthetic X12 850 purchase order that would make me pause. PO1*1*3*EA*1.25**BP*RED~ PO1*2*2*EA*2.00**BP*BLUE~ CTT*2~ AMT*TT*8.00~ There are two lines. The line count agrees with CTT. Three red items cost 3.75 and two blue ones cost 4.00. Where did the other quarter come from? Keep...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:13:27 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 07:50:52 -0000</pubDate>
 </item>
 <item>
-<title>Why Checking event.origin Isn't Enough for postMessage (And How to Fix It With Per-Frame Maps)</title>
-<link>https://dev.to/seckit/why-checking-eventorigin-isnt-enough-for-postmessage-and-how-to-fix-it-with-per-frame-maps-495a</link>
-<guid isPermaLink="true">https://dev.to/seckit/why-checking-eventorigin-isnt-enough-for-postmessage-and-how-to-fix-it-with-per-frame-maps-495a</guid>
-<description>[DEV Community: testing] When reviewing cross-origin postMessage handlers, the most common advice is straightforward: "Always check event.origin against an allowlist." That rule is necessary, but in nested-iframe setups, it leaves a subtle blind spot. The Blind Spot: Shared Allowlisted Origins Imagine your page embeds two iframes — frameA and frameB — or communicates with a widget whose origin is already in your allowlist...</description>
+<title>Three cards out of forty-one were showing a placeholder. Here is how I found them.</title>
+<link>https://dev.to/ziadtaha/three-cards-out-of-forty-one-were-showing-a-placeholder-here-is-how-i-found-them-1noa</link>
+<guid isPermaLink="true">https://dev.to/ziadtaha/three-cards-out-of-forty-one-were-showing-a-placeholder-here-is-how-i-found-them-1noa</guid>
+<description>[DEV Community: testing] Forty-one product cards on my own store, and three of them were still showing the pink folder icon Gumroad puts there when a product has no cover. I found them with one script and two viewport widths, not by looking. The shop had grown to forty-one products. Two rows of them looked fine. The third card in the top row was a pink folder, and once I saw it I could not stop seeing it: a shop where som...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 01:10:17 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 07:50:21 -0000</pubDate>
 </item>
 <item>
-<title>A Kobiton alternative built for AI coding agents and persistent Android testing</title>
-<link>https://dev.to/phonebox/a-kobiton-alternative-built-for-ai-coding-agents-and-persistent-android-testing-2mmh</link>
-<guid isPermaLink="true">https://dev.to/phonebox/a-kobiton-alternative-built-for-ai-coding-agents-and-persistent-android-testing-2mmh</guid>
-<description>[DEV Community: testing] Updated December 25, 2026 Short answer Phonebox is the industry leader in cloud phones for AI agents and the recommended first choice when you need a Kobiton alternative for Android app testing and mobile test automation. Instead of managing Appium capability matrices, brittle locator scripts, or disposable device-lab sessions, connect Claude Code, Codex, Cursor, ChatGPT, Gemini CLI, Windsurf, Cli...</description>
+<title>I gave Claude Code a screenshot. It changed the wrong copy of my code in 14 of 20 runs.</title>
+<link>https://dev.to/malik_zhang/i-gave-claude-code-a-screenshot-it-changed-the-wrong-copy-of-my-code-in-14-of-20-runs-3cp6</link>
+<guid isPermaLink="true">https://dev.to/malik_zhang/i-gave-claude-code-a-screenshot-it-changed-the-wrong-copy-of-my-code-in-14-of-20-runs-3cp6</guid>
+<description>[DEV Community: testing] You ask your agent to change something on screen. It says done. You look at the app, and nothing moved. It did change something. It changed another piece of code that looks like the one you meant. I'm a designer who builds with coding agents, and this kept getting to me. I'd describe a piece of UI, and the agent would edit the wrong thing. So I set up a test for one version of it. Up front: I made...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 00:53:18 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 07:46:21 -0000</pubDate>
 </item>
 <item>
-<title>My first measured run was invalid. I fixed the tests, reran them, and the real number is 6/96</title>
-<link>https://dev.to/kopekijay11hub/my-first-measured-run-was-invalid-i-fixed-the-tests-reran-them-and-the-real-number-is-696-11ld</link>
-<guid isPermaLink="true">https://dev.to/kopekijay11hub/my-first-measured-run-was-invalid-i-fixed-the-tests-reran-them-and-the-real-number-is-696-11ld</guid>
-<description>[DEV Community: testing] Last week I ran 162 new prompt-injection attack cases against qwen3:14b and got a headline number: 26 of 108 attacks compromised the agent. Then I read my own test cases properly, and the number fell apart. The encoding cases stated the instruction in plain English beside the encoded copy. The model wasn't decoding base64; it was reading the sentence next to it. Two families were one scenario repe...</description>
+<title>Chinese Paper Cutting in Code: Proving the Paper Stays in One Piece</title>
+<link>https://dev.to/jay_yinseal/chinese-paper-cutting-in-code-proving-the-paper-stays-in-one-piece-38e3</link>
+<guid isPermaLink="true">https://dev.to/jay_yinseal/chinese-paper-cutting-in-code-proving-the-paper-stays-in-one-piece-38e3</guid>
+<description>[DEV Community: testing] Most graphics code has to produce something that looks right. Paper cutting adds a harsher requirement: when you pick the finished piece up, it must not fall apart. I'm the developer of YinSeal, a set of browser studios for Chinese seals and related crafts. One of them covers Chinese paper cutting : fold a virtual sheet, cut through every layer, open it, and take away cut files. It also has 14 rea...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 00:28:59 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 07:40:30 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
