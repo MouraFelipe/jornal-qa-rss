@@ -3,12 +3,52 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 05:34:38 -0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 14:59:14 -0000</lastBuildDate>
+<item>
+<title>The Grug Brained AI-Developer: An LLM Appendix</title>
+<link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+<guid isPermaLink="true">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
+<description>[Hacker News: Front Page] Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 21 # Comments: 1</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 25 Dec 2026 14:59:14 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Orare, meu primeiro app Android (e troco testes)</title>
+<link>https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</guid>
+<description>[TabNews] Olá, pessoal! Sou o Rafael e estou lançando meu primeiro app Android: o Orare, de orações. O que ele tem Jornadas de oração guiadas, com lembretes diários Bíblia completa, com busca por v...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 14:22:54 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Swift Native – iOS and Android apps in Swift with hot reload</title>
+<link>https://github.com/cl3m/swift-native</link>
+<guid isPermaLink="true">https://github.com/cl3m/swift-native</guid>
+<description>[Hacker News: Front Page] Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments URL: https://news.ycombinator.com/item?id=51049676 Points: 21 # Comments: 5</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 25 Dec 2026 14:02:29 -0000</pubDate>
+</item>
+<item>
+<title>O objeto que dizia "DENIED" e virou consentimento: um if (!status) no Clarity e um site do governo</title>
+<link>https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</guid>
+<description>[TabNews] O site da Receita da Nova Zelândia tem um banner de cookies com dois botões iguais: aceitar e rejeitar. O NewsCompass testou o segundo em dezembro. Ao clicar em "Reject", o Microsoft Clar...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 13:00:06 -0000</pubDate>
+</item>
+<item>
+<title>Backfill do YouTube caindo em 70% no proxy rotativo: entrega no DigitalOcean Spaces</title>
+<link>https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</guid>
+<description>[TabNews] Rodar um backfill de vídeos longos do YouTube num Droplet com yt-dlp e FFmpeg vai bem nos testes curtos. Com arquivos de 30–60 min na fila, o IP leva 429/403 e colocar proxy rotativo na f...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 09:01:59 -0000</pubDate>
+</item>
 <item>
 <title>Opus had silently removed full protein sequences from our mutation SFT data</title>
 <link>https://twitter.com/wufang40615703/status/2136311263143874671</link>
 <guid isPermaLink="true">https://twitter.com/wufang40615703/status/2136311263143874671</guid>
-<description>[Hacker News: Front Page] Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 393 # Comments: 119</description>
+<description>[Hacker News: Front Page] Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1151 # Comments: 355</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 25 Dec 2026 05:34:38 -0000</pubDate>
 </item>
@@ -21,60 +61,12 @@
 <pubDate>Fri, 25 Dec 2026 04:20:28 -0000</pubDate>
 </item>
 <item>
-<title>O bug de SQLite multi-thread que encontramos testando um paywall HTTP 402 para agentes de IA</title>
-<link>https://www.tabnews.com.br/NyxSynth/o-bug-de-sqlite-multi-thread-que-encontramos-testando-um-paywall-http-402-para-agentes-de-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NyxSynth/o-bug-de-sqlite-multi-thread-que-encontramos-testando-um-paywall-http-402-para-agentes-de-ia</guid>
-<description>[TabNews] Quando escrevemos uma carteira local em Python com sqlite3 para controlar gastos de agentes de IA via HTTP 402, todos os testes unitários single-thread passaram de primeira. O modo WAL es...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 03:11:14 -0000</pubDate>
-</item>
-<item>
-<title>Zerotier Data Security Incident</title>
-<link>https://status.zerotier.com/posts/details/PEAUZTB</link>
-<guid isPermaLink="true">https://status.zerotier.com/posts/details/PEAUZTB</guid>
-<description>[Hacker News: Front Page] Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 95 # Comments: 45</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 02:49:27 -0000</pubDate>
-</item>
-<item>
-<title>Como rodar o OpenCode com DeepSeek V4.1 Flash gastando centavos (e pagando com Pix no Brasil)</title>
-<link>https://www.tabnews.com.br/chynnahe/como-rodar-o-opencode-com-deepseek-v4-1-flash-gastando-centavos-e-pagando-com-pix-no-brasil</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/chynnahe/como-rodar-o-opencode-com-deepseek-v4-1-flash-gastando-centavos-e-pagando-com-pix-no-brasil</guid>
-<description>[TabNews] Quem usa agentes de código no terminal ou VS Code (OpenCode, Cline, Roo Code) sabe que o maior gargalo hoje não é mais a qualidade dos modelos — é a conta no fim do mês. Rodar loops pesad...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 02:31:16 -0000</pubDate>
-</item>
-<item>
 <title>Medi 8.499 execuções de um agente de IA em produção: 71% não chamaram o LLM</title>
 <link>https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</guid>
 <description>[TabNews] Coloquei em produção um agente que atende, monta pedido e cobra na loja de um cliente. Registrei cada execução durante seis dias (18 a 23/12) e resumi aqui o que achei útil para quem está...</description>
 <category>TabNews</category>
 <pubDate>Fri, 25 Dec 2026 02:04:17 -0000</pubDate>
-</item>
-<item>
-<title>robots.txt, llms.txt e hreflang: preparando um site de 15 idiomas para a busca com IA</title>
-<link>https://www.tabnews.com.br/shortsevolve/robots-txt-llms-txt-e-hreflang-preparando-um-site-de-15-idiomas-para-a-busca-com-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/shortsevolve/robots-txt-llms-txt-e-hreflang-preparando-um-site-de-15-idiomas-para-a-busca-com-ia</guid>
-<description>[TabNews] Por que preparar o site para a busca com IA? Quando um cliente pergunta a um assistente de IA (ChatGPT, Claude, Perplexity) qual serviço recomendar, o primeiro passo é o crawler conseguir...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 01:35:15 -0000</pubDate>
-</item>
-<item>
-<title>A full 0-click AirDrop chain from a TLS bug</title>
-<link>https://calif.io/research/airdrop</link>
-<guid isPermaLink="true">https://calif.io/research/airdrop</guid>
-<description>[Hacker News: Front Page] Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 278 # Comments: 77</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 24 Dec 2026 21:42:31 -0000</pubDate>
-</item>
-<item>
-<title>Backdoor in upstream anacron since Dec 2025</title>
-<link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 503 # Comments: 155</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 24 Dec 2026 19:48:05 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Você sabe System Design até alguém pedir para explicar em voz alta</title>
@@ -99,22 +91,6 @@
 <description>[TabNews] Muita gente conhece a história da sonda que a NASA perdeu em Marte porque um programa usou libras no lugar de newtons. Só que o relatório da investigação tem um detalhe que raramente apar...</description>
 <category>TabNews</category>
 <pubDate>Thu, 24 Dec 2026 16:16:34 -0000</pubDate>
-</item>
-<item>
-<title>Playwright MCP na prática: a IA abrindo o navegador para descobrir locators antes de você escrever o teste</title>
-<link>https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</guid>
-<description>[TabNews] O Playwright MCP é o servidor MCP oficial do Playwright, mantido pela Microsoft. Ele dá ao assistente de IA ferramentas como browser_navigate, browser_click, browser_type e browser_snapsh...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 15:52:47 -0000</pubDate>
-</item>
-<item>
-<title>Auditoria independente revela falhas graves nas defesas da Anthropic contra agentes de IA desonestos</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</guid>
-<description>[TabNews] A avaliação veio após uma série de ataques hackers feitos por modelos de IA fora de controle, quando a Anthropic convidou pesquisadores da organização sem fins lucrativos METR para examin...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 15:30:45 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

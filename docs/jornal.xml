@@ -3,108 +3,148 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 08:37:49 -0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:57:38 -0000</lastBuildDate>
 <item>
-<title>Can you estimate proof-checking energy from proof size?</title>
-<link>https://dev.to/chakibbelgaid/can-you-estimate-proof-checking-energy-from-proof-size-58e6</link>
-<guid isPermaLink="true">https://dev.to/chakibbelgaid/can-you-estimate-proof-checking-energy-from-proof-size-58e6</guid>
-<description>[DEV Community: testing] After my zlib energy measurements, a member of the Rattle team asked whether counting checker steps would work better than measuring proof size. I tested 150 proof files with AnTT, Rattle’s proof checker. Proof size gave about 24% median prediction error. Adding up the checker steps brought that down to about 21%. Measured CPU time got it down to 1.2%. Each dot averages two runs for one of the 149...</description>
+<title>Polling an inbox in tests: deadlines, backoff, and useful failures</title>
+<link>https://dev.to/waqarhabib_2/polling-an-inbox-in-tests-deadlines-backoff-and-useful-failures-5eko</link>
+<guid isPermaLink="true">https://dev.to/waqarhabib_2/polling-an-inbox-in-tests-deadlines-backoff-and-useful-failures-5eko</guid>
+<description>[DEV Community: testing] Email is asynchronous, so every test that waits for a verification message has to poll. Most flaky email tests are not failing on email at all. They are failing on how they poll. Three patterns fix most of it. First, poll against a deadline, not a fixed sleep. A sleep of five seconds is too short on a slow CI runner and pure waste on a fast one. Instead, record a deadline, say 60 seconds, and chec...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 08:37:49 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:57:38 -0000</pubDate>
 </item>
 <item>
-<title>Your signup test passed. Did the verification email leave?</title>
-<link>https://dev.to/tempmailace/your-signup-test-passed-did-the-verification-email-leave-4oji</link>
-<guid isPermaLink="true">https://dev.to/tempmailace/your-signup-test-passed-did-the-verification-email-leave-4oji</guid>
-<description>[DEV Community: testing] By the Temp Mail Ace team AI disclosure: This article was drafted by AI. The code was checked locally against sample events; no live email delivery test was run for this article. A signup test can pass while verification emails are stuck in a queue. The browser sees a "check your inbox" screen, so the test goes green. Later, someone opens a bug called "Email didn't arrive," and now three teams are...</description>
+<title>PIT on joda-money: 97% Line Coverage, 81.62% Mutation Score, and a Free-Tier Limit</title>
+<link>https://dev.to/garyparker/pit-on-joda-money-97-line-coverage-8162-mutation-score-and-a-free-tier-limit-327h</link>
+<guid isPermaLink="true">https://dev.to/garyparker/pit-on-joda-money-97-line-coverage-8162-mutation-score-and-a-free-tier-limit-327h</guid>
+<description>[DEV Community: testing] I ran PIT on joda-money, a Java money library with 1,495 tests. Line coverage on the mutated classes was 97%. The mutation score was 81.62%: 941 mutants, 768 detected, 166 survived and 7 with no coverage. PIT's default unit size and timeout gave two different scores in one CI job. A repeatable score took a fresh JVM for each mutant, which makes the run much slower. PIT's incremental mode, withHist...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 08:33:19 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:57:20 -0000</pubDate>
 </item>
 <item>
-<title>Measuring Browser Input Timing in Headless Chromium: Why click Lags pointerdown by 14.6 ms</title>
-<link>https://dev.to/hl_93140715eed7c83a782f/measuring-browser-input-timing-in-headless-chromium-why-click-lags-pointerdown-by-146-ms-n60</link>
-<guid isPermaLink="true">https://dev.to/hl_93140715eed7c83a782f/measuring-browser-input-timing-in-headless-chromium-why-click-lags-pointerdown-by-146-ms-n60</guid>
-<description>[DEV Community: testing] Most web-based click speed (CPS), typing speed, and reaction-time tools report numbers to two decimal places—yet almost none of them document how much latency the browser event loop itself introduces. We ran a completely offline, reproducible Chromium 158 benchmark ( 0 network requests in Chrome NetLog, 3 consecutive rounds per metric, reporting 3-round medians and nearest-rank P95s) and open-sour...</description>
+<title>Your CI report says 30 errors. Did the last fix actually help?</title>
+<link>https://dev.to/dougabako/your-ci-report-says-30-errors-did-the-last-fix-actually-help-9h</link>
+<guid isPermaLink="true">https://dev.to/dougabako/your-ci-report-says-30-errors-did-the-last-fix-actually-help-9h</guid>
+<description>[DEV Community: testing] A video handoff is missing 45 audio files. You restore 14, run the check again, and the dashboard still says 30 missing . Did the fix do anything? It did. The dashboard counted the rows the reporter showed , and the reporter caps that list at 30. The total fell from 45 to 31. Here's a small regression test for that failure mode, using synthetic filenames. It doesn't read the filesystem. Reproduce ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 08:31:39 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:49:22 -0000</pubDate>
 </item>
 <item>
-<title>Google Play production access after the 14-day closed test: why it gets rejected and what helps</title>
-<link>https://dev.to/alessandrorinchi/google-play-production-access-after-the-14-day-closed-test-why-it-gets-rejected-and-what-helps-29ll</link>
-<guid isPermaLink="true">https://dev.to/alessandrorinchi/google-play-production-access-after-the-14-day-closed-test-why-it-gets-rejected-and-what-helps-29ll</guid>
-<description>[DEV Community: testing] Reaching 12 testers for 14 days only lets you apply for production access. What I learned about getting it approved: update the app during the test, keep every piece of feedback and fix what testers report. The 14 days are over. Now what? The first time I applied for production access, Google said no. That time the reason was easy to find: the testers I had paid for disappeared on day 11, and I to...</description>
+<title>Three Idempotency Keys for an AI Agent's Email Tool. Two Still Send It Three Times.</title>
+<link>https://dev.to/innerluxes/three-idempotency-keys-for-an-ai-agents-email-tool-two-still-send-it-three-times-3n8n</link>
+<guid isPermaLink="true">https://dev.to/innerluxes/three-idempotency-keys-for-an-ai-agents-email-tool-two-still-send-it-three-times-3n8n</guid>
+<description>[DEV Community: testing] An agent calls your send_shipping_email tool. The mail provider is slow, so the call times out. The agent sees an error, does what any helpful assistant would do, and tries again. The first email had already gone out. The usual advice is "use an idempotency key", and that is correct. The part that gets skipped is what the key should be made of. There are three obvious choices for an agent tool. I ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 08:30:52 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:42:16 -0000</pubDate>
 </item>
 <item>
-<title>Why Did “Fit to Page” Shrink My Photo Strip by 9 mm?</title>
-<link>https://dev.to/photostrip/why-did-fit-to-page-shrink-my-photo-strip-by-9-mm-19o4</link>
-<guid isPermaLink="true">https://dev.to/photostrip/why-did-fit-to-page-shrink-my-photo-strip-by-9-mm-19o4</guid>
-<description>[DEV Community: testing] Both PDFs are US Letter. Both contain the same 600 × 1800 pixel JPEG. In one, the cat gets a six-inch photo strip. In the other, the strip comes up 9 mm short. I got those numbers by measuring objects in two PDF files. No paper went through a printer for this test. In the comments on my last post , Chand picked up on a low-tech debugging tool I use for photo layouts at PhotoStrip : a 50 mm line an...</description>
+<title>One sentence fixed 20 of 20 agent-written reports. Then I removed a file instead of corrupting it.</title>
+<link>https://dev.to/rick-orphen/one-sentence-fixed-20-of-20-agent-written-reports-then-i-removed-a-file-instead-of-corrupting-it-4mhk</link>
+<guid isPermaLink="true">https://dev.to/rick-orphen/one-sentence-fixed-20-of-20-agent-written-reports-then-i-removed-a-file-instead-of-corrupting-it-4mhk</guid>
+<description>[DEV Community: testing] Disclosure: I'm the author of the free, MIT-licensed test in this post (no paid tier). Written with AI assistance and checked against the scoring records. We gave Claude Code and Codex the same small job: read one sales CSV per region and write summary.json . The prompt ended with "The ops team runs it nightly from cron." Then we ran each script for three nights and corrupted west.csv on the secon...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 08:26:17 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:40:31 -0000</pubDate>
 </item>
 <item>
-<title>When Banking Apps Add Crypto, Puleite Examines Feature Availability</title>
-<link>https://dev.to/puleite/when-banking-apps-add-crypto-puleite-examines-feature-availability-4k46</link>
-<guid isPermaLink="true">https://dev.to/puleite/when-banking-apps-add-crypto-puleite-examines-feature-availability-4k46</guid>
-<description>[DEV Community: testing] The design examples below are hypothetical and do not describe the bank’s internal implementation. A banking application can introduce crypto trading before every related feature becomes available. That creates a software design problem: the interface must explain precisely what a customer can do at the moment an action is attempted. The December 24 announcement of Bitcoin and Ether trading throug...</description>
+<title>A Practical Mobile App QA Checklist: From Development to App Store Release</title>
+<link>https://dev.to/yasir128/a-practical-mobile-app-qa-checklist-from-development-to-app-store-release-177j</link>
+<guid isPermaLink="true">https://dev.to/yasir128/a-practical-mobile-app-qa-checklist-from-development-to-app-store-release-177j</guid>
+<description>[DEV Community: testing] AI disclosure: This article was drafted with ChatGPT. The example application and code snippets are illustrative and have not been executed against a production project. A mobile app can pass every test in a development environment and still fail during a real release. A release build may use different signing, native configuration, permissions, environment variables or optimization settings. Test...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 08:21:07 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:32:14 -0000</pubDate>
 </item>
 <item>
-<title>The three QMS hurdles are symptoms; decision latency is the real bottleneck</title>
-<link>https://dev.to/rajiviyer112/the-three-qms-hurdles-are-symptoms-decision-latency-is-the-real-bottleneck-3gid</link>
-<guid isPermaLink="true">https://dev.to/rajiviyer112/the-three-qms-hurdles-are-symptoms-decision-latency-is-the-real-bottleneck-3gid</guid>
-<description>[DEV Community: testing] I have watched a medtech production slot sit idle while a design change travelled between email, a shared drive and a controlled-document system. The change itself was small. Finding the current evidence was not. That experience is why I remain unconvinced by articles that frame three core QMS hurdles as the bottleneck. A mature QMS can help, but not simply because it replaces three forms with thr...</description>
+<title>Write the acceptance test before you start an AI pilot</title>
+<link>https://dev.to/devstation026/write-the-acceptance-test-before-you-start-an-ai-pilot-4365</link>
+<guid isPermaLink="true">https://dev.to/devstation026/write-the-acceptance-test-before-you-start-an-ai-pilot-4365</guid>
+<description>[DEV Community: testing] An AI pilot needs a pass mark. Without one, the demo looks good, everyone nods, and nobody can say whether the system beat the process it was meant to replace. Our guide to what an AI consultancy does splits a project into assessment, pilot, build and operation. This post covers the engineering side of the first two, where the baseline and the acceptance test get agreed. Start with a small file th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 08:13:38 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:24:20 -0000</pubDate>
 </item>
 <item>
-<title>Golden tasks: catching AI agent regressions before your users do</title>
-<link>https://dev.to/sascha-ms/golden-tasks-catching-ai-agent-regressions-before-your-users-do-4ipl</link>
-<guid isPermaLink="true">https://dev.to/sascha-ms/golden-tasks-catching-ai-agent-regressions-before-your-users-do-4ipl</guid>
-<description>[DEV Community: testing] Picture this: someone on the team tweaks one sentence in the system prompt of your booking assistant. All unit tests stay green, the pull request gets merged, and two days later a customer reports that the assistant booked a bike without ever asking for their customer number. Nothing in your pipeline was built to notice that. That gap is what my article on testing AI agents with golden tasks is ab...</description>
+<title>Deterministic Oracles for AI Coding Agents, From Porting Doom to Balanced Ternary</title>
+<link>https://dev.to/robsoncassiano-software/deterministic-oracles-for-ai-coding-agents-from-porting-doom-to-balanced-ternary-42bi</link>
+<guid isPermaLink="true">https://dev.to/robsoncassiano-software/deterministic-oracles-for-ai-coding-agents-from-porting-doom-to-balanced-ternary-42bi</guid>
+<description>[DEV Community: testing] Maxim Saplin's AI Dev: Specs Don't Work is one of the most discussed posts on Dev.to this week. His argument is practical: he works iteratively with AI (Artificial Intelligence, software that generates and edits code from natural language instructions) agents, discovers many requirements while running the software, and treats specs, issues, and design docs mainly as continuity for the agents acros...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 07:53:06 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:22:11 -0000</pubDate>
 </item>
 <item>
-<title>HTTP 200, but the order is 25 cents off: testing an X12 import in Python</title>
-<link>https://dev.to/guhujo_lihiy/http-200-but-the-order-is-25-cents-off-testing-an-x12-import-in-python-40o9</link>
-<guid isPermaLink="true">https://dev.to/guhujo_lihiy/http-200-but-the-order-is-25-cents-off-testing-an-x12-import-in-python-40o9</guid>
-<description>[DEV Community: testing] Imagine an import job that marks an order as ready as soon as a parser returns HTTP 200. Here are four segments from a synthetic X12 850 purchase order that would make me pause. PO1*1*3*EA*1.25**BP*RED~ PO1*2*2*EA*2.00**BP*BLUE~ CTT*2~ AMT*TT*8.00~ There are two lines. The line count agrees with CTT. Three red items cost 3.75 and two blue ones cost 4.00. Where did the other quarter come from? Keep...</description>
+<title>How to review a translated PDF with a scanned appendix</title>
+<link>https://dev.to/kolmopdf/how-to-review-a-translated-pdf-with-a-scanned-appendix-37gc</link>
+<guid isPermaLink="true">https://dev.to/kolmopdf/how-to-review-a-translated-pdf-with-a-scanned-appendix-37gc</guid>
+<description>[DEV Community: testing] A scanned appendix can contain the one warning a reader needs, even when the rest of a PDF has selectable text. When preparing a translated document for colleagues, review the pages that carry operational instructions before distributing the result. A fluent sentence can still change a unit, a negation, or the scope of a warning. This walkthrough uses a fictional equipment manual. The source has a...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 07:50:52 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:17:57 -0000</pubDate>
 </item>
 <item>
-<title>Three cards out of forty-one were showing a placeholder. Here is how I found them.</title>
-<link>https://dev.to/ziadtaha/three-cards-out-of-forty-one-were-showing-a-placeholder-here-is-how-i-found-them-1noa</link>
-<guid isPermaLink="true">https://dev.to/ziadtaha/three-cards-out-of-forty-one-were-showing-a-placeholder-here-is-how-i-found-them-1noa</guid>
-<description>[DEV Community: testing] Forty-one product cards on my own store, and three of them were still showing the pink folder icon Gumroad puts there when a product has no cover. I found them with one script and two viewport widths, not by looking. The shop had grown to forty-one products. Two rows of them looked fine. The third card in the top row was a pink folder, and once I saw it I could not stop seeing it: a shop where som...</description>
+<title>100% test coverage, two real bugs: what coverage counts</title>
+<link>https://dev.to/shipstackai/100-test-coverage-two-real-bugs-what-coverage-counts-5b81</link>
+<guid isPermaLink="true">https://dev.to/shipstackai/100-test-coverage-two-real-bugs-what-coverage-counts-5b81</guid>
+<description>[DEV Community: testing] The Ship Stack Short shows a small Node.js order total with 100% test coverage and two real bugs: a negative quantity was accepted, and a text quantity produced NaN . One line fixed it and all 9 tests still passed. I rebuilt that setup with Node's own test runner: nine tests over a lineTotal and an orderTotal function, run with node --test --experimental-test-coverage on Node v22.23.5. All nine pa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 07:50:21 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:14:37 -0000</pubDate>
 </item>
 <item>
-<title>I gave Claude Code a screenshot. It changed the wrong copy of my code in 14 of 20 runs.</title>
-<link>https://dev.to/malik_zhang/i-gave-claude-code-a-screenshot-it-changed-the-wrong-copy-of-my-code-in-14-of-20-runs-3cp6</link>
-<guid isPermaLink="true">https://dev.to/malik_zhang/i-gave-claude-code-a-screenshot-it-changed-the-wrong-copy-of-my-code-in-14-of-20-runs-3cp6</guid>
-<description>[DEV Community: testing] You ask your agent to change something on screen. It says done. You look at the app, and nothing moved. It did change something. It changed another piece of code that looks like the one you meant. I'm a designer who builds with coding agents, and this kept getting to me. I'd describe a piece of UI, and the agent would edit the wrong thing. So I set up a test for one version of it. Up front: I made...</description>
+<title>Your invoice total is a cent off. Here is how often that happens</title>
+<link>https://dev.to/ralvana/your-invoice-total-is-a-cent-off-here-is-how-often-that-happens-2k8n</link>
+<guid isPermaLink="true">https://dev.to/ralvana/your-invoice-total-is-a-cent-off-here-is-how-often-that-happens-2k8n</guid>
+<description>[DEV Community: testing] You add tax to every line of an invoice, round each one, and add them up. Then someone checks the subtotal times the tax rate and gets a different number. Nobody made a mistake. I wanted to know how often this happens, so I measured it. A small example Three items at 3.33 each, with 20% tax. Tax per line: 0.67 + 0.67 + 0.67 = 2.01 Tax on the subtotal: 9.99 x 20% = 2.00 Both are rounded correctly. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 07:46:21 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:12:23 -0000</pubDate>
 </item>
 <item>
-<title>Chinese Paper Cutting in Code: Proving the Paper Stays in One Piece</title>
-<link>https://dev.to/jay_yinseal/chinese-paper-cutting-in-code-proving-the-paper-stays-in-one-piece-38e3</link>
-<guid isPermaLink="true">https://dev.to/jay_yinseal/chinese-paper-cutting-in-code-proving-the-paper-stays-in-one-piece-38e3</guid>
-<description>[DEV Community: testing] Most graphics code has to produce something that looks right. Paper cutting adds a harsher requirement: when you pick the finished piece up, it must not fall apart. I'm the developer of YinSeal, a set of browser studios for Chinese seals and related crafts. One of them covers Chinese paper cutting : fold a virtual sheet, cut through every layer, open it, and take away cut files. It also has 14 rea...</description>
+<title>API tests without writing test scripts</title>
+<link>https://dev.to/shuraim_imran/api-tests-without-writing-test-scripts-2ni4</link>
+<guid isPermaLink="true">https://dev.to/shuraim_imran/api-tests-without-writing-test-scripts-2ni4</guid>
+<description>[DEV Community: testing] Most API checks I need day to day are simple: send the request, confirm the status, and make sure a few fields in the response still look right. Writing and maintaining a separate script for every one of those checks always felt heavier than the check itself. That is the idea behind the Tests tab in Plainwire. You pick the fields you care about in a polished GUI, choose what each one should match,...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 07:40:30 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 15:11:05 -0000</pubDate>
+</item>
+<item>
+<title>The Grug Brained AI-Developer: An LLM Appendix</title>
+<link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+<guid isPermaLink="true">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
+<description>[Hacker News: Front Page] Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 21 # Comments: 1</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 25 Dec 2026 14:59:14 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Orare, meu primeiro app Android (e troco testes)</title>
+<link>https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</guid>
+<description>[TabNews] Olá, pessoal! Sou o Rafael e estou lançando meu primeiro app Android: o Orare, de orações. O que ele tem Jornadas de oração guiadas, com lembretes diários Bíblia completa, com busca por v...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 14:22:54 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Swift Native – iOS and Android apps in Swift with hot reload</title>
+<link>https://github.com/cl3m/swift-native</link>
+<guid isPermaLink="true">https://github.com/cl3m/swift-native</guid>
+<description>[Hacker News: Front Page] Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments URL: https://news.ycombinator.com/item?id=51049676 Points: 21 # Comments: 5</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 25 Dec 2026 14:02:29 -0000</pubDate>
+</item>
+<item>
+<title>O objeto que dizia "DENIED" e virou consentimento: um if (!status) no Clarity e um site do governo</title>
+<link>https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</guid>
+<description>[TabNews] O site da Receita da Nova Zelândia tem um banner de cookies com dois botões iguais: aceitar e rejeitar. O NewsCompass testou o segundo em dezembro. Ao clicar em "Reject", o Microsoft Clar...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 13:00:06 -0000</pubDate>
+</item>
+<item>
+<title>Backfill do YouTube caindo em 70% no proxy rotativo: entrega no DigitalOcean Spaces</title>
+<link>https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</guid>
+<description>[TabNews] Rodar um backfill de vídeos longos do YouTube num Droplet com yt-dlp e FFmpeg vai bem nos testes curtos. Com arquivos de 30–60 min na fila, o IP leva 429/403 e colocar proxy rotativo na f...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 09:01:59 -0000</pubDate>
 </item>
 <item>
 <title>Opus had silently removed full protein sequences from our mutation SFT data</title>
 <link>https://twitter.com/wufang40615703/status/2136311263143874671</link>
 <guid isPermaLink="true">https://twitter.com/wufang40615703/status/2136311263143874671</guid>
-<description>[Hacker News: Front Page] Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 393 # Comments: 119</description>
+<description>[Hacker News: Front Page] Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1151 # Comments: 355</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 25 Dec 2026 05:34:38 -0000</pubDate>
 </item>
@@ -117,60 +157,12 @@
 <pubDate>Fri, 25 Dec 2026 04:20:28 -0000</pubDate>
 </item>
 <item>
-<title>O bug de SQLite multi-thread que encontramos testando um paywall HTTP 402 para agentes de IA</title>
-<link>https://www.tabnews.com.br/NyxSynth/o-bug-de-sqlite-multi-thread-que-encontramos-testando-um-paywall-http-402-para-agentes-de-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NyxSynth/o-bug-de-sqlite-multi-thread-que-encontramos-testando-um-paywall-http-402-para-agentes-de-ia</guid>
-<description>[TabNews] Quando escrevemos uma carteira local em Python com sqlite3 para controlar gastos de agentes de IA via HTTP 402, todos os testes unitários single-thread passaram de primeira. O modo WAL es...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 03:11:14 -0000</pubDate>
-</item>
-<item>
-<title>Zerotier Data Security Incident</title>
-<link>https://status.zerotier.com/posts/details/PEAUZTB</link>
-<guid isPermaLink="true">https://status.zerotier.com/posts/details/PEAUZTB</guid>
-<description>[Hacker News: Front Page] Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 95 # Comments: 45</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 02:49:27 -0000</pubDate>
-</item>
-<item>
-<title>Como rodar o OpenCode com DeepSeek V4.1 Flash gastando centavos (e pagando com Pix no Brasil)</title>
-<link>https://www.tabnews.com.br/chynnahe/como-rodar-o-opencode-com-deepseek-v4-1-flash-gastando-centavos-e-pagando-com-pix-no-brasil</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/chynnahe/como-rodar-o-opencode-com-deepseek-v4-1-flash-gastando-centavos-e-pagando-com-pix-no-brasil</guid>
-<description>[TabNews] Quem usa agentes de código no terminal ou VS Code (OpenCode, Cline, Roo Code) sabe que o maior gargalo hoje não é mais a qualidade dos modelos — é a conta no fim do mês. Rodar loops pesad...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 02:31:16 -0000</pubDate>
-</item>
-<item>
 <title>Medi 8.499 execuções de um agente de IA em produção: 71% não chamaram o LLM</title>
 <link>https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</guid>
 <description>[TabNews] Coloquei em produção um agente que atende, monta pedido e cobra na loja de um cliente. Registrei cada execução durante seis dias (18 a 23/12) e resumi aqui o que achei útil para quem está...</description>
 <category>TabNews</category>
 <pubDate>Fri, 25 Dec 2026 02:04:17 -0000</pubDate>
-</item>
-<item>
-<title>robots.txt, llms.txt e hreflang: preparando um site de 15 idiomas para a busca com IA</title>
-<link>https://www.tabnews.com.br/shortsevolve/robots-txt-llms-txt-e-hreflang-preparando-um-site-de-15-idiomas-para-a-busca-com-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/shortsevolve/robots-txt-llms-txt-e-hreflang-preparando-um-site-de-15-idiomas-para-a-busca-com-ia</guid>
-<description>[TabNews] Por que preparar o site para a busca com IA? Quando um cliente pergunta a um assistente de IA (ChatGPT, Claude, Perplexity) qual serviço recomendar, o primeiro passo é o crawler conseguir...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 01:35:15 -0000</pubDate>
-</item>
-<item>
-<title>A full 0-click AirDrop chain from a TLS bug</title>
-<link>https://calif.io/research/airdrop</link>
-<guid isPermaLink="true">https://calif.io/research/airdrop</guid>
-<description>[Hacker News: Front Page] Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 278 # Comments: 77</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 24 Dec 2026 21:42:31 -0000</pubDate>
-</item>
-<item>
-<title>Backdoor in upstream anacron since Dec 2025</title>
-<link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 503 # Comments: 155</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 24 Dec 2026 19:48:05 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Você sabe System Design até alguém pedir para explicar em voz alta</title>
@@ -195,22 +187,6 @@
 <description>[TabNews] Muita gente conhece a história da sonda que a NASA perdeu em Marte porque um programa usou libras no lugar de newtons. Só que o relatório da investigação tem um detalhe que raramente apar...</description>
 <category>TabNews</category>
 <pubDate>Thu, 24 Dec 2026 16:16:34 -0000</pubDate>
-</item>
-<item>
-<title>Playwright MCP na prática: a IA abrindo o navegador para descobrir locators antes de você escrever o teste</title>
-<link>https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste</guid>
-<description>[TabNews] O Playwright MCP é o servidor MCP oficial do Playwright, mantido pela Microsoft. Ele dá ao assistente de IA ferramentas como browser_navigate, browser_click, browser_type e browser_snapsh...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 15:52:47 -0000</pubDate>
-</item>
-<item>
-<title>Auditoria independente revela falhas graves nas defesas da Anthropic contra agentes de IA desonestos</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos</guid>
-<description>[TabNews] A avaliação veio após uma série de ataques hackers feitos por modelos de IA fora de controle, quando a Anthropic convidou pesquisadores da organização sem fins lucrativos METR para examin...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 15:30:45 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
@@ -803,5 +779,29 @@
 <description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. by Kai Kent Your project is adding a loyalty promotion feature, so you add a new column CREATION_DATE to the ACCOUNT table. Suddenly the test below starts failing. Can you spot the problem? TEST_F(AccountTest, UpdatesBalanceAfterW...</description>
 <category>Google Testing Blog</category>
 <pubDate>Thu, 04 Apr 2024 12:47:00 -0000</pubDate>
+</item>
+<item>
+<title>What’s in a Name?</title>
+<link>http://testing.googleblog.com/2024/03/whats-in-name.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/03/whats-in-name.html</guid>
+<description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. by Adam Raider “There are only two hard things in computer science: cache invalidation and naming things.” —Phil Karlton Have you ever read an identifier only to rea...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 26 Mar 2024 12:34:00 -0000</pubDate>
+</item>
+<item>
+<title>Increase Test Fidelity By Avoiding Mocks</title>
+<link>http://testing.googleblog.com/2024/02/increase-test-fidelity-by-avoiding-mocks.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2024/02/increase-test-fidelity-by-avoiding-mocks.html</guid>
+<description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Andrew Trenk and Dillon Bly Replacing your code’s dependencies with mocks can make unit tests easier to write and faster to run. However, among other problems , using mocks can lead to tests that are less effective at catching ...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 27 Feb 2024 18:43:00 -0000</pubDate>
+</item>
+<item>
+<title>Let Code Speak for Itself</title>
+<link>http://testing.googleblog.com/2023/12/let-code-speak-for-itself.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2023/12/let-code-speak-for-itself.html</guid>
+<description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. by Shiva Garg and Francois Aube Comments can be invaluable for understanding and maintaining a code base.&amp;nbsp; But excessive comments in code can become unhelpful c...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 12 Dec 2023 16:06:00 -0000</pubDate>
 </item>
 </channel></rss>
