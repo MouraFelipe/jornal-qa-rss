@@ -3,12 +3,28 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 24 Dec 2026 19:48:05 -0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:35:15 -0000</lastBuildDate>
+<item>
+<title>robots.txt, llms.txt e hreflang: preparando um site de 15 idiomas para a busca com IA</title>
+<link>https://www.tabnews.com.br/shortsevolve/robots-txt-llms-txt-e-hreflang-preparando-um-site-de-15-idiomas-para-a-busca-com-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/shortsevolve/robots-txt-llms-txt-e-hreflang-preparando-um-site-de-15-idiomas-para-a-busca-com-ia</guid>
+<description>[TabNews] Por que preparar o site para a busca com IA? Quando um cliente pergunta a um assistente de IA (ChatGPT, Claude, Perplexity) qual serviço recomendar, o primeiro passo é o crawler conseguir...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 01:35:15 -0000</pubDate>
+</item>
+<item>
+<title>A full 0-click AirDrop chain from a TLS bug</title>
+<link>https://calif.io/research/airdrop</link>
+<guid isPermaLink="true">https://calif.io/research/airdrop</guid>
+<description>[Hacker News: Front Page] Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 131 # Comments: 32</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 24 Dec 2026 21:42:31 -0000</pubDate>
+</item>
 <item>
 <title>Backdoor in upstream anacron since Dec 2025</title>
 <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
 <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 33 # Comments: 4</description>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 305 # Comments: 73</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Thu, 24 Dec 2026 19:48:05 -0000</pubDate>
 </item>
@@ -61,28 +77,12 @@
 <pubDate>Thu, 24 Dec 2026 13:08:45 -0000</pubDate>
 </item>
 <item>
-<title>AGENTS.md, llms.txt e SRP: três camadas, três trabalhos diferentes</title>
-<link>https://www.tabnews.com.br/devsmartsrp/agents-md-llms-txt-e-srp-tres-camadas-tres-trabalhos-diferentes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/devsmartsrp/agents-md-llms-txt-e-srp-tres-camadas-tres-trabalhos-diferentes</guid>
-<description>[TabNews] Antes: o agente lê o código, "melhora" o formato de resposta de uma API, os testes locais passam — e o sistema que consumia o formato antigo quebra. Nada no repositório dizia, de forma es...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 10:23:12 -0000</pubDate>
-</item>
-<item>
 <title>Show HN: Wikimile: Pokémon Go for Wikipedia</title>
 <link>https://wikimile.com/</link>
 <guid isPermaLink="true">https://wikimile.com/</guid>
 <description>[Hacker News: Front Page] Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Tai...</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Thu, 24 Dec 2026 07:51:17 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: BugQuant — como criei um laboratório educacional de mercado sem promessa de lucro</title>
-<link>https://www.tabnews.com.br/eusourobinbug/pitch-bugquant-como-criei-um-laboratorio-educacional-de-mercado-sem-promessa-de-lucro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/eusourobinbug/pitch-bugquant-como-criei-um-laboratorio-educacional-de-mercado-sem-promessa-de-lucro</guid>
-<description>[TabNews] Capa do BugQuant Isso é um pitch: estou divulgando um projeto meu, o BugQuant, um laboratório educacional para estudar mercado e estratégias quantitativas com dados e simulação — sem prom...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 05:25:21 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
