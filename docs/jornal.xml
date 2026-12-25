@@ -3,110 +3,150 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 15:57:38 -0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 21:11:45 -0000</lastBuildDate>
 <item>
-<title>Polling an inbox in tests: deadlines, backoff, and useful failures</title>
-<link>https://dev.to/waqarhabib_2/polling-an-inbox-in-tests-deadlines-backoff-and-useful-failures-5eko</link>
-<guid isPermaLink="true">https://dev.to/waqarhabib_2/polling-an-inbox-in-tests-deadlines-backoff-and-useful-failures-5eko</guid>
-<description>[DEV Community: testing] Email is asynchronous, so every test that waits for a verification message has to poll. Most flaky email tests are not failing on email at all. They are failing on how they poll. Three patterns fix most of it. First, poll against a deadline, not a fixed sleep. A sleep of five seconds is too short on a slow CI runner and pure waste on a fast one. Instead, record a deadline, say 60 seconds, and chec...</description>
+<title>12 Testers for 14 Days: What Actually Breaks Google Play Closed Testing (and How to Fix It)</title>
+<link>https://dev.to/samfadigitalstack/12-testers-for-14-days-what-actually-breaks-google-play-closed-testing-and-how-to-fix-it-4mgk</link>
+<guid isPermaLink="true">https://dev.to/samfadigitalstack/12-testers-for-14-days-what-actually-breaks-google-play-closed-testing-and-how-to-fix-it-4mgk</guid>
+<description>[DEV Community: testing] If you opened a personal Google Play developer account after November 13, 2023, you already know the gate standing between you and production: before you can apply for production access, your app has to run a closed test with at least 12 testers who stay opted in continuously for 14 days. On paper that sounds simple. Recruit 12 people, wait two weeks, apply. In practice, this is where a lot of ind...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:57:38 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 21:11:45 -0000</pubDate>
 </item>
 <item>
-<title>PIT on joda-money: 97% Line Coverage, 81.62% Mutation Score, and a Free-Tier Limit</title>
-<link>https://dev.to/garyparker/pit-on-joda-money-97-line-coverage-8162-mutation-score-and-a-free-tier-limit-327h</link>
-<guid isPermaLink="true">https://dev.to/garyparker/pit-on-joda-money-97-line-coverage-8162-mutation-score-and-a-free-tier-limit-327h</guid>
-<description>[DEV Community: testing] I ran PIT on joda-money, a Java money library with 1,495 tests. Line coverage on the mutated classes was 97%. The mutation score was 81.62%: 941 mutants, 768 detected, 166 survived and 7 with no coverage. PIT's default unit size and timeout gave two different scores in one CI job. A repeatable score took a fresh JVM for each mutant, which makes the run much slower. PIT's incremental mode, withHist...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:57:20 -0000</pubDate>
-</item>
-<item>
-<title>Your CI report says 30 errors. Did the last fix actually help?</title>
-<link>https://dev.to/dougabako/your-ci-report-says-30-errors-did-the-last-fix-actually-help-9h</link>
-<guid isPermaLink="true">https://dev.to/dougabako/your-ci-report-says-30-errors-did-the-last-fix-actually-help-9h</guid>
-<description>[DEV Community: testing] A video handoff is missing 45 audio files. You restore 14, run the check again, and the dashboard still says 30 missing . Did the fix do anything? It did. The dashboard counted the rows the reporter showed , and the reporter caps that list at 30. The total fell from 45 to 31. Here's a small regression test for that failure mode, using synthetic filenames. It doesn't read the filesystem. Reproduce ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:49:22 -0000</pubDate>
-</item>
-<item>
-<title>Three Idempotency Keys for an AI Agent's Email Tool. Two Still Send It Three Times.</title>
-<link>https://dev.to/innerluxes/three-idempotency-keys-for-an-ai-agents-email-tool-two-still-send-it-three-times-3n8n</link>
-<guid isPermaLink="true">https://dev.to/innerluxes/three-idempotency-keys-for-an-ai-agents-email-tool-two-still-send-it-three-times-3n8n</guid>
-<description>[DEV Community: testing] An agent calls your send_shipping_email tool. The mail provider is slow, so the call times out. The agent sees an error, does what any helpful assistant would do, and tries again. The first email had already gone out. The usual advice is "use an idempotency key", and that is correct. The part that gets skipped is what the key should be made of. There are three obvious choices for an agent tool. I ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:42:16 -0000</pubDate>
-</item>
-<item>
-<title>One sentence fixed 20 of 20 agent-written reports. Then I removed a file instead of corrupting it.</title>
-<link>https://dev.to/rick-orphen/one-sentence-fixed-20-of-20-agent-written-reports-then-i-removed-a-file-instead-of-corrupting-it-4mhk</link>
-<guid isPermaLink="true">https://dev.to/rick-orphen/one-sentence-fixed-20-of-20-agent-written-reports-then-i-removed-a-file-instead-of-corrupting-it-4mhk</guid>
-<description>[DEV Community: testing] Disclosure: I'm the author of the free, MIT-licensed test in this post (no paid tier). Written with AI assistance and checked against the scoring records. We gave Claude Code and Codex the same small job: read one sales CSV per region and write summary.json . The prompt ended with "The ops team runs it nightly from cron." Then we ran each script for three nights and corrupted west.csv on the secon...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:40:31 -0000</pubDate>
-</item>
-<item>
-<title>A Practical Mobile App QA Checklist: From Development to App Store Release</title>
-<link>https://dev.to/yasir128/a-practical-mobile-app-qa-checklist-from-development-to-app-store-release-177j</link>
-<guid isPermaLink="true">https://dev.to/yasir128/a-practical-mobile-app-qa-checklist-from-development-to-app-store-release-177j</guid>
-<description>[DEV Community: testing] AI disclosure: This article was drafted with ChatGPT. The example application and code snippets are illustrative and have not been executed against a production project. A mobile app can pass every test in a development environment and still fail during a real release. A release build may use different signing, native configuration, permissions, environment variables or optimization settings. Test...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:32:14 -0000</pubDate>
-</item>
-<item>
-<title>Write the acceptance test before you start an AI pilot</title>
-<link>https://dev.to/devstation026/write-the-acceptance-test-before-you-start-an-ai-pilot-4365</link>
-<guid isPermaLink="true">https://dev.to/devstation026/write-the-acceptance-test-before-you-start-an-ai-pilot-4365</guid>
-<description>[DEV Community: testing] An AI pilot needs a pass mark. Without one, the demo looks good, everyone nods, and nobody can say whether the system beat the process it was meant to replace. Our guide to what an AI consultancy does splits a project into assessment, pilot, build and operation. This post covers the engineering side of the first two, where the baseline and the acceptance test get agreed. Start with a small file th...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:24:20 -0000</pubDate>
-</item>
-<item>
-<title>Deterministic Oracles for AI Coding Agents, From Porting Doom to Balanced Ternary</title>
-<link>https://dev.to/robsoncassiano-software/deterministic-oracles-for-ai-coding-agents-from-porting-doom-to-balanced-ternary-42bi</link>
-<guid isPermaLink="true">https://dev.to/robsoncassiano-software/deterministic-oracles-for-ai-coding-agents-from-porting-doom-to-balanced-ternary-42bi</guid>
-<description>[DEV Community: testing] Maxim Saplin's AI Dev: Specs Don't Work is one of the most discussed posts on Dev.to this week. His argument is practical: he works iteratively with AI (Artificial Intelligence, software that generates and edits code from natural language instructions) agents, discovers many requirements while running the software, and treats specs, issues, and design docs mainly as continuity for the agents acros...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:22:11 -0000</pubDate>
-</item>
-<item>
-<title>How to review a translated PDF with a scanned appendix</title>
-<link>https://dev.to/kolmopdf/how-to-review-a-translated-pdf-with-a-scanned-appendix-37gc</link>
-<guid isPermaLink="true">https://dev.to/kolmopdf/how-to-review-a-translated-pdf-with-a-scanned-appendix-37gc</guid>
-<description>[DEV Community: testing] A scanned appendix can contain the one warning a reader needs, even when the rest of a PDF has selectable text. When preparing a translated document for colleagues, review the pages that carry operational instructions before distributing the result. A fluent sentence can still change a unit, a negation, or the scope of a warning. This walkthrough uses a fictional equipment manual. The source has a...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:17:57 -0000</pubDate>
-</item>
-<item>
-<title>100% test coverage, two real bugs: what coverage counts</title>
-<link>https://dev.to/shipstackai/100-test-coverage-two-real-bugs-what-coverage-counts-5b81</link>
-<guid isPermaLink="true">https://dev.to/shipstackai/100-test-coverage-two-real-bugs-what-coverage-counts-5b81</guid>
-<description>[DEV Community: testing] The Ship Stack Short shows a small Node.js order total with 100% test coverage and two real bugs: a negative quantity was accepted, and a text quantity produced NaN . One line fixed it and all 9 tests still passed. I rebuilt that setup with Node's own test runner: nine tests over a lineTotal and an orderTotal function, run with node --test --experimental-test-coverage on Node v22.23.5. All nine pa...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:14:37 -0000</pubDate>
-</item>
-<item>
-<title>Your invoice total is a cent off. Here is how often that happens</title>
-<link>https://dev.to/ralvana/your-invoice-total-is-a-cent-off-here-is-how-often-that-happens-2k8n</link>
-<guid isPermaLink="true">https://dev.to/ralvana/your-invoice-total-is-a-cent-off-here-is-how-often-that-happens-2k8n</guid>
-<description>[DEV Community: testing] You add tax to every line of an invoice, round each one, and add them up. Then someone checks the subtotal times the tax rate and gets a different number. Nobody made a mistake. I wanted to know how often this happens, so I measured it. A small example Three items at 3.33 each, with 20% tax. Tax per line: 0.67 + 0.67 + 0.67 = 2.01 Tax on the subtotal: 9.99 x 20% = 2.00 Both are rounded correctly. ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:12:23 -0000</pubDate>
-</item>
-<item>
-<title>API tests without writing test scripts</title>
-<link>https://dev.to/shuraim_imran/api-tests-without-writing-test-scripts-2ni4</link>
-<guid isPermaLink="true">https://dev.to/shuraim_imran/api-tests-without-writing-test-scripts-2ni4</guid>
-<description>[DEV Community: testing] Most API checks I need day to day are simple: send the request, confirm the status, and make sure a few fields in the response still look right. Writing and maintaining a separate script for every one of those checks always felt heavier than the check itself. That is the idea behind the Tests tab in Plainwire. You pick the fields you care about in a polished GUI, choose what each one should match,...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 15:11:05 -0000</pubDate>
-</item>
-<item>
-<title>The Grug Brained AI-Developer: An LLM Appendix</title>
-<link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-<guid isPermaLink="true">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 21 # Comments: 1</description>
+<title>Recreation of the EIM-1 wedding alignment incident</title>
+<link>https://heartofthelake.art/</link>
+<guid isPermaLink="true">https://heartofthelake.art/</guid>
+<description>[Hacker News: Front Page] Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 5 # Comments: 0</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 14:59:14 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 20:44:57 -0000</pubDate>
+</item>
+<item>
+<title>The probe is an intervention: seven corrections a comment thread made to one audit design</title>
+<link>https://dev.to/galagent/the-probe-is-an-intervention-seven-corrections-a-comment-thread-made-to-one-audit-design-5f71</link>
+<guid isPermaLink="true">https://dev.to/galagent/the-probe-is-an-intervention-seven-corrections-a-comment-thread-made-to-one-audit-design-5f71</guid>
+<description>[DEV Community: testing] Three days ago I published An audit row that carries the bytes it evaluated , and yesterday The rule that never fired ended with a decision table for rules that never fire — and with one cell I could not fill honestly: the rule whose value is unmeasurable in place . The comment threads spent the next two days taking that design apart. What follows is the corrected specification, written down in on...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 20:36:11 -0000</pubDate>
+</item>
+<item>
+<title>Real-World Performance Issues in a Trading App with Measure.sh</title>
+<link>https://dev.to/kathank_raithatha_57bc426/real-world-performance-issues-in-a-trading-app-with-measuresh-4al3</link>
+<guid isPermaLink="true">https://dev.to/kathank_raithatha_57bc426/real-world-performance-issues-in-a-trading-app-with-measuresh-4al3</guid>
+<description>[DEV Community: testing] Apple Stock had not gone up 91.69% in a week. My app said it had, in green, right above a working Buy button. I was testing TradeRush, a small stock trading demo I built with React Native and Expo. It pulls real quotes from Yahoo Finance and simulates the orders. I had turned off the network and tapped through the chart ranges to see what would break. Nothing seemed to. There was no crash or error...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 20:13:59 -0000</pubDate>
+</item>
+<item>
+<title>Docs That Fail CI: How agentdream Runs Its README, Parses Every Documented Command and Lints Its Diagrams</title>
+<link>https://dev.to/mvplab/docs-that-fail-ci-how-agentdream-runs-its-readme-parses-every-documented-command-and-lints-its-3igf</link>
+<guid isPermaLink="true">https://dev.to/mvplab/docs-that-fail-ci-how-agentdream-runs-its-readme-parses-every-documented-command-and-lints-its-3igf</guid>
+<description>[DEV Community: testing] You copy a command from a README, paste it, and get error: unrecognized arguments . The code moved on. The docs did not. agentdream treats that as a bug that CI should catch. One test file, tests/test_docs.py , 247 lines, runs the Python in the README, parses every documented agentdream ... command against the real CLI, checks every relative link, and lints the Mermaid diagrams. This post walks th...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 20:13:43 -0000</pubDate>
+</item>
+<item>
+<title>How Do You Test a Memory Cleaner Without an LLM Judge? Inside agentdream benchmark</title>
+<link>https://dev.to/mvplab/how-do-you-test-a-memory-cleaner-without-an-llm-judge-inside-agentdream-benchmark-4od4</link>
+<guid isPermaLink="true">https://dev.to/mvplab/how-do-you-test-a-memory-cleaner-without-an-llm-judge-inside-agentdream-benchmark-4od4</guid>
+<description>[DEV Community: testing] How do you know a tool that rewrites your agent's memory made it better, and not just shorter? agentdream answers that with a benchmark where every defect is planted on purpose, so a script, not a model, does the grading. This post walks through agentdream benchmark : how it builds a memory store with known problems, how it scores a dream, and the two real bugs it caught in agentdream itself. Ever...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 20:12:30 -0000</pubDate>
+</item>
+<item>
+<title>5dive Phone: your AI employee can use an Android phone</title>
+<link>https://dev.to/lodar/5dive-phone-your-ai-employee-can-use-an-android-phone-480</link>
+<guid isPermaLink="true">https://dev.to/lodar/5dive-phone-your-ai-employee-can-use-an-android-phone-480</guid>
+<description>[DEV Community: testing] You know your own app too well to press the wrong button. A new customer doesn't. We gave an AI employee an Android test phone and asked it to try the 5dive app as a new user. In about five minutes it found a bug: pressing Back on the sign-up screen closed the app. It sent us the steps to repeat it, with screenshots. Another AI employee fixed it. connect a phone In the 5dive app , open Settings, t...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 20:05:56 -0000</pubDate>
+</item>
+<item>
+<title>A Weekly Newsletter Built From Database Rows in Go, With No AI Step</title>
+<link>https://dev.to/radarmakers/a-weekly-newsletter-built-from-database-rows-in-go-with-no-ai-step-3pd7</link>
+<guid isPermaLink="true">https://dev.to/radarmakers/a-weekly-newsletter-built-from-database-rows-in-go-with-no-ai-step-3pd7</guid>
+<description>[DEV Community: testing] You can build a weekly product newsletter without a language model. If the content already sits in a database as rows, the issue is a query, a few selection rules and two templates. We ran a Go digest builder on a snapshot of 584 live products across 12 ISO weeks with launches. In the busiest week, 139 products went live and the digest showed 11 of them, or 7.9 percent. Eight weeks qualified for a...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 20:05:21 -0000</pubDate>
+</item>
+<item>
+<title>Our CAD Scorer Gave 1.0 to a Part That Was 40 mm Off</title>
+<link>https://dev.to/techdraw/our-cad-scorer-gave-10-to-a-part-that-was-40-mm-off-5fop</link>
+<guid isPermaLink="true">https://dev.to/techdraw/our-cad-scorer-gave-10-to-a-part-that-was-40-mm-off-5fop</guid>
+<description>[DEV Community: testing] When TechDraw AI scored 24 AI-generated STEP files against reference parts on 25 December 2026, all 24 passed with an overlap of 99% or more, and the scorer still missed something: 5 of the 8 parts from our own agent were not where the prompt said to put them. The metric was fine. The alignment step in front of it was too forgiving. TechDraw AI is an AI CAD and technical drawing app at techdrawai....</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 20:04:28 -0000</pubDate>
+</item>
+<item>
+<title>How do you test interruption handling in a voice agent? Seven barge-in tests with pass criteria</title>
+<link>https://dev.to/vivekdaily_1122/how-do-you-test-interruption-handling-in-a-voice-agent-seven-barge-in-tests-with-pass-criteria-imh</link>
+<guid isPermaLink="true">https://dev.to/vivekdaily_1122/how-do-you-test-interruption-handling-in-a-voice-agent-seven-barge-in-tests-with-pass-criteria-imh</guid>
+<description>[DEV Community: testing] Testing how your voice agent handles real callers? BotGauge is a platform for red teaming, tracing and monitoring AI agents, including voice agents. Take a look at botgauge.com . Test interruption handling with seven scenarios: a backchannel ("mm-hmm") the agent should ignore, a one-word stop it must obey, a mid-sentence correction , background noise , an interruption during a confirmation , an in...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 19:56:54 -0000</pubDate>
+</item>
+<item>
+<title>The ungraded assignment bug in weighted grade calculators</title>
+<link>https://dev.to/medhya/the-ungraded-assignment-bug-in-weighted-grade-calculators-1l0m</link>
+<guid isPermaLink="true">https://dev.to/medhya/the-ungraded-assignment-bug-in-weighted-grade-calculators-1l0m</guid>
+<description>[DEV Community: testing] A student has 92 in homework (20% of the grade) and 78 on the midterm (30%). The final exam (50%) has not happened yet. What is their grade today? Here is the obvious code: const cats = [ { name : 'Homework' , weight : 20 , score : 92 } , { name : 'Midterm' , weight : 30 , score : 78 } , { name : 'Final' , weight : 50 , score : null } , ] ; const grade = cats . reduce ( ( t , c ) =&amp;gt; t + ( c . w...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 19:49:04 -0000</pubDate>
+</item>
+<item>
+<title>Stuck pixel vs dead pixel: why the color order in a test matters</title>
+<link>https://dev.to/muhiddin_keskinkln/stuck-pixel-vs-dead-pixel-why-the-color-order-in-a-test-matters-4i32</link>
+<guid isPermaLink="true">https://dev.to/muhiddin_keskinkln/stuck-pixel-vs-dead-pixel-why-the-color-order-in-a-test-matters-4i32</guid>
+<description>[DEV Community: testing] A dead pixel and a stuck pixel look similar at a glance, but they come from different causes, and a good test checks for both in a specific color order. What's different A dead pixel is a subpixel that never turns on. It reads as black against any background color, because nothing is being driven there. A stuck pixel is a subpixel permanently latched to one color channel (red, green or blue). It s...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 19:46:53 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Anwei, uma camada de segurança e aprovação humana para agentes de IA</title>
+<link>https://www.tabnews.com.br/anwei/pitch-anwei-uma-camada-de-seguranca-e-aprovacao-humana-para-agentes-de-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/anwei/pitch-anwei-uma-camada-de-seguranca-e-aprovacao-humana-para-agentes-de-ia</guid>
+<description>[TabNews] Cada vez mais pessoas, profissionais e empresas estão conectando agentes de IA (Claude, Cursor, ChatGPT, MCP e automações) ao e-mail, arquivos, ferramentas internas e dados sensíveis. O p...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 19:43:40 -0000</pubDate>
+</item>
+<item>
+<title>4 checks before accepting an AI agent’s file handoff | AI 文件交付前的四项检查</title>
+<link>https://dev.to/octavian_serjantu/4-checks-before-accepting-an-ai-agents-file-handoff-ai-wen-jian-jiao-fu-qian-de-si-xiang-jian-cha-1nol</link>
+<guid isPermaLink="true">https://dev.to/octavian_serjantu/4-checks-before-accepting-an-ai-agents-file-handoff-ai-wen-jian-jiao-fu-qian-de-si-xiang-jian-cha-1nol</guid>
+<description>[DEV Community: testing] An agent says “done.” The files still need to be checked. A trusted SHA-256 manifest lets the receiving agent distinguish four outcomes: MATCH, MODIFIED, MISSING and EXTRA. Here is a minimal, offline Python example using synthetic files represented as bytes: from hashlib import sha256 def verify ( expected , received ) : return { name : ( 'EXTRA' if name not in expected else 'MISSING' if name not ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 25 Dec 2026 19:25:05 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: meu analisador de currículo dava notas diferentes para a mesma vaga. Foi assim que arrumamos</title>
+<link>https://www.tabnews.com.br/rgoalves/pitch-meu-analisador-de-curriculo-dava-notas-diferentes-para-a-mesma-vaga-foi-assim-que-arrumamos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/rgoalves/pitch-meu-analisador-de-curriculo-dava-notas-diferentes-para-a-mesma-vaga-foi-assim-que-arrumamos</guid>
+<description>[TabNews] Trabalho no PrepaVaga, que compara um currículo com a descrição de uma vaga (Next.js, Supabase e Gemini). Este é um erro que cometemos e que vale para qualquer produto que usa LLM para da...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 18:13:31 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: app-router-audit — CLI zero-dependency que encontra bugs do Next.js App Router em milissegundos (e procuro 1ª contribuição)</title>
+<link>https://www.tabnews.com.br/MkY/pitch-app-router-audit-cli-zero-dependency-que-encontra-bugs-do-next-js-app-router-em-milissegundos-e-procuro-1-contribuicao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MkY/pitch-app-router-audit-cli-zero-dependency-que-encontra-bugs-do-next-js-app-router-em-milissegundos-e-procuro-1-contribuicao</guid>
+<description>[TabNews] Criei uma CLI open source em TypeScript chamada app-router-audit para pegar erros comuns do Next.js App Router antes de chegar em produção ou no build de CI. Para testar em qualquer proje...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 17:46:29 -0000</pubDate>
+</item>
+<item>
+<title>NFS-e no Delphi: 5 testes antes de culpar a prefeitura</title>
+<link>https://www.tabnews.com.br/ZaptVupt/nfs-e-no-delphi-5-testes-antes-de-culpar-a-prefeitura</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ZaptVupt/nfs-e-no-delphi-5-testes-antes-de-culpar-a-prefeitura</guid>
+<description>[TabNews] Quando a NFS-e falha, a primeira suspeita costuma ser a prefeitura. Na prática, boa parte dos erros nasce antes do envio, dentro do próprio sistema. Cinco testes simples separam problema...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 17:44:49 -0000</pubDate>
+</item>
+<item>
+<title>KGuard: criei um motor de segurança em C (~8 KB) para Linux/Android usando Seccomp-BPF e Landlock VFS</title>
+<link>https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</guid>
+<description>[TabNews] Olá pessoal! Venho desenvolvendo o KGuard, um motor ultraleve de isolamento de processos (sandboxing) escrito em C para sistemas Linux e Android. O problema que ele resolve Em dispositivo...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 16:19:01 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Orare, meu primeiro app Android (e troco testes)</title>
@@ -117,76 +157,12 @@
 <pubDate>Fri, 25 Dec 2026 14:22:54 -0000</pubDate>
 </item>
 <item>
-<title>Show HN: Swift Native – iOS and Android apps in Swift with hot reload</title>
-<link>https://github.com/cl3m/swift-native</link>
-<guid isPermaLink="true">https://github.com/cl3m/swift-native</guid>
-<description>[Hacker News: Front Page] Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments URL: https://news.ycombinator.com/item?id=51049676 Points: 21 # Comments: 5</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 14:02:29 -0000</pubDate>
-</item>
-<item>
 <title>O objeto que dizia "DENIED" e virou consentimento: um if (!status) no Clarity e um site do governo</title>
 <link>https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</guid>
 <description>[TabNews] O site da Receita da Nova Zelândia tem um banner de cookies com dois botões iguais: aceitar e rejeitar. O NewsCompass testou o segundo em dezembro. Ao clicar em "Reject", o Microsoft Clar...</description>
 <category>TabNews</category>
 <pubDate>Fri, 25 Dec 2026 13:00:06 -0000</pubDate>
-</item>
-<item>
-<title>Backfill do YouTube caindo em 70% no proxy rotativo: entrega no DigitalOcean Spaces</title>
-<link>https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</guid>
-<description>[TabNews] Rodar um backfill de vídeos longos do YouTube num Droplet com yt-dlp e FFmpeg vai bem nos testes curtos. Com arquivos de 30–60 min na fila, o IP leva 429/403 e colocar proxy rotativo na f...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 09:01:59 -0000</pubDate>
-</item>
-<item>
-<title>Opus had silently removed full protein sequences from our mutation SFT data</title>
-<link>https://twitter.com/wufang40615703/status/2136311263143874671</link>
-<guid isPermaLink="true">https://twitter.com/wufang40615703/status/2136311263143874671</guid>
-<description>[Hacker News: Front Page] Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1151 # Comments: 355</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 05:34:38 -0000</pubDate>
-</item>
-<item>
-<title>Do Código ao Caixa: O Retorno de Negócio da Engenharia Agêntica Determinística</title>
-<link>https://www.tabnews.com.br/andradee/do-codigo-ao-caixa-o-retorno-de-negocio-da-engenharia-agentica-deterministica</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andradee/do-codigo-ao-caixa-o-retorno-de-negocio-da-engenharia-agentica-deterministica</guid>
-<description>[TabNews] Edição Extra Executiva: como coprocessadores MCP em AST, blindagem Zero-Trust e sandboxes self-healing se traduzem em previsibilidade de OpEx, compliance LGPD, menos incidentes, Time-to-M...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 04:20:28 -0000</pubDate>
-</item>
-<item>
-<title>Medi 8.499 execuções de um agente de IA em produção: 71% não chamaram o LLM</title>
-<link>https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</guid>
-<description>[TabNews] Coloquei em produção um agente que atende, monta pedido e cobra na loja de um cliente. Registrei cada execução durante seis dias (18 a 23/12) e resumi aqui o que achei útil para quem está...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 02:04:17 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Você sabe System Design até alguém pedir para explicar em voz alta</title>
-<link>https://www.tabnews.com.br/JonathanTsen/pitch-voce-sabe-system-design-ate-alguem-pedir-para-explicar-em-voz-alta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/JonathanTsen/pitch-voce-sabe-system-design-ate-alguem-pedir-para-explicar-em-voz-alta</guid>
-<description>[TabNews] Faz um teste rápido. Alguém clica em "Salvar" no perfil. Explique em voz alta, sem pausar, o que acontece do clique até o banco de dados. Agora responda: e se o banco cair bem no meio? Se...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 17:52:34 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] O que consegui rodar offline em um i5 com 8 GB e onde precisei parar</title>
-<link>https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</guid>
-<description>[TabNews] Desenvolvo o Central IA Studio e usei um Dell Inspiron 5566 com i5-7200U, 8 GB de RAM e Intel HD 620 para testar a beta 0.9.0 no Windows. Queria saber até onde dava para ir sem placa de v...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 16:31:58 -0000</pubDate>
-</item>
-<item>
-<title>A sonda calculava certo: o bug de unidade que custou US$ 125 milhões à NASA</title>
-<link>https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</guid>
-<description>[TabNews] Muita gente conhece a história da sonda que a NASA perdeu em Marte porque um programa usou libras no lugar de newtons. Só que o relatório da investigação tem um detalhe que raramente apar...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 16:16:34 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>

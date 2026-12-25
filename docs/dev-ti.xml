@@ -3,14 +3,54 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 14:59:14 -0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:44:57 -0000</lastBuildDate>
 <item>
-<title>The Grug Brained AI-Developer: An LLM Appendix</title>
-<link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-<guid isPermaLink="true">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 21 # Comments: 1</description>
+<title>Recreation of the EIM-1 wedding alignment incident</title>
+<link>https://heartofthelake.art/</link>
+<guid isPermaLink="true">https://heartofthelake.art/</guid>
+<description>[Hacker News: Front Page] Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 5 # Comments: 0</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 14:59:14 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 20:44:57 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Anwei, uma camada de segurança e aprovação humana para agentes de IA</title>
+<link>https://www.tabnews.com.br/anwei/pitch-anwei-uma-camada-de-seguranca-e-aprovacao-humana-para-agentes-de-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/anwei/pitch-anwei-uma-camada-de-seguranca-e-aprovacao-humana-para-agentes-de-ia</guid>
+<description>[TabNews] Cada vez mais pessoas, profissionais e empresas estão conectando agentes de IA (Claude, Cursor, ChatGPT, MCP e automações) ao e-mail, arquivos, ferramentas internas e dados sensíveis. O p...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 19:43:40 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: meu analisador de currículo dava notas diferentes para a mesma vaga. Foi assim que arrumamos</title>
+<link>https://www.tabnews.com.br/rgoalves/pitch-meu-analisador-de-curriculo-dava-notas-diferentes-para-a-mesma-vaga-foi-assim-que-arrumamos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/rgoalves/pitch-meu-analisador-de-curriculo-dava-notas-diferentes-para-a-mesma-vaga-foi-assim-que-arrumamos</guid>
+<description>[TabNews] Trabalho no PrepaVaga, que compara um currículo com a descrição de uma vaga (Next.js, Supabase e Gemini). Este é um erro que cometemos e que vale para qualquer produto que usa LLM para da...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 18:13:31 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: app-router-audit — CLI zero-dependency que encontra bugs do Next.js App Router em milissegundos (e procuro 1ª contribuição)</title>
+<link>https://www.tabnews.com.br/MkY/pitch-app-router-audit-cli-zero-dependency-que-encontra-bugs-do-next-js-app-router-em-milissegundos-e-procuro-1-contribuicao</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/MkY/pitch-app-router-audit-cli-zero-dependency-que-encontra-bugs-do-next-js-app-router-em-milissegundos-e-procuro-1-contribuicao</guid>
+<description>[TabNews] Criei uma CLI open source em TypeScript chamada app-router-audit para pegar erros comuns do Next.js App Router antes de chegar em produção ou no build de CI. Para testar em qualquer proje...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 17:46:29 -0000</pubDate>
+</item>
+<item>
+<title>NFS-e no Delphi: 5 testes antes de culpar a prefeitura</title>
+<link>https://www.tabnews.com.br/ZaptVupt/nfs-e-no-delphi-5-testes-antes-de-culpar-a-prefeitura</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ZaptVupt/nfs-e-no-delphi-5-testes-antes-de-culpar-a-prefeitura</guid>
+<description>[TabNews] Quando a NFS-e falha, a primeira suspeita costuma ser a prefeitura. Na prática, boa parte dos erros nasce antes do envio, dentro do próprio sistema. Cinco testes simples separam problema...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 17:44:49 -0000</pubDate>
+</item>
+<item>
+<title>KGuard: criei um motor de segurança em C (~8 KB) para Linux/Android usando Seccomp-BPF e Landlock VFS</title>
+<link>https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</guid>
+<description>[TabNews] Olá pessoal! Venho desenvolvendo o KGuard, um motor ultraleve de isolamento de processos (sandboxing) escrito em C para sistemas Linux e Android. O problema que ele resolve Em dispositivo...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 16:19:01 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Orare, meu primeiro app Android (e troco testes)</title>
@@ -21,76 +61,12 @@
 <pubDate>Fri, 25 Dec 2026 14:22:54 -0000</pubDate>
 </item>
 <item>
-<title>Show HN: Swift Native – iOS and Android apps in Swift with hot reload</title>
-<link>https://github.com/cl3m/swift-native</link>
-<guid isPermaLink="true">https://github.com/cl3m/swift-native</guid>
-<description>[Hacker News: Front Page] Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments URL: https://news.ycombinator.com/item?id=51049676 Points: 21 # Comments: 5</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 14:02:29 -0000</pubDate>
-</item>
-<item>
 <title>O objeto que dizia "DENIED" e virou consentimento: um if (!status) no Clarity e um site do governo</title>
 <link>https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</guid>
 <description>[TabNews] O site da Receita da Nova Zelândia tem um banner de cookies com dois botões iguais: aceitar e rejeitar. O NewsCompass testou o segundo em dezembro. Ao clicar em "Reject", o Microsoft Clar...</description>
 <category>TabNews</category>
 <pubDate>Fri, 25 Dec 2026 13:00:06 -0000</pubDate>
-</item>
-<item>
-<title>Backfill do YouTube caindo em 70% no proxy rotativo: entrega no DigitalOcean Spaces</title>
-<link>https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/camiladuarte/backfill-do-youtube-caindo-em-70-por-cento-no-proxy-rotativo-entrega-no-digitalocean-spaces</guid>
-<description>[TabNews] Rodar um backfill de vídeos longos do YouTube num Droplet com yt-dlp e FFmpeg vai bem nos testes curtos. Com arquivos de 30–60 min na fila, o IP leva 429/403 e colocar proxy rotativo na f...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 09:01:59 -0000</pubDate>
-</item>
-<item>
-<title>Opus had silently removed full protein sequences from our mutation SFT data</title>
-<link>https://twitter.com/wufang40615703/status/2136311263143874671</link>
-<guid isPermaLink="true">https://twitter.com/wufang40615703/status/2136311263143874671</guid>
-<description>[Hacker News: Front Page] Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1151 # Comments: 355</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 05:34:38 -0000</pubDate>
-</item>
-<item>
-<title>Do Código ao Caixa: O Retorno de Negócio da Engenharia Agêntica Determinística</title>
-<link>https://www.tabnews.com.br/andradee/do-codigo-ao-caixa-o-retorno-de-negocio-da-engenharia-agentica-deterministica</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andradee/do-codigo-ao-caixa-o-retorno-de-negocio-da-engenharia-agentica-deterministica</guid>
-<description>[TabNews] Edição Extra Executiva: como coprocessadores MCP em AST, blindagem Zero-Trust e sandboxes self-healing se traduzem em previsibilidade de OpEx, compliance LGPD, menos incidentes, Time-to-M...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 04:20:28 -0000</pubDate>
-</item>
-<item>
-<title>Medi 8.499 execuções de um agente de IA em produção: 71% não chamaram o LLM</title>
-<link>https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/nobregadev/medi-8-499-execucoes-de-um-agente-de-ia-em-producao-71-por-cento-nao-chamaram-o-llm</guid>
-<description>[TabNews] Coloquei em produção um agente que atende, monta pedido e cobra na loja de um cliente. Registrei cada execução durante seis dias (18 a 23/12) e resumi aqui o que achei útil para quem está...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 02:04:17 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Você sabe System Design até alguém pedir para explicar em voz alta</title>
-<link>https://www.tabnews.com.br/JonathanTsen/pitch-voce-sabe-system-design-ate-alguem-pedir-para-explicar-em-voz-alta</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/JonathanTsen/pitch-voce-sabe-system-design-ate-alguem-pedir-para-explicar-em-voz-alta</guid>
-<description>[TabNews] Faz um teste rápido. Alguém clica em "Salvar" no perfil. Explique em voz alta, sem pausar, o que acontece do clique até o banco de dados. Agora responda: e se o banco cair bem no meio? Se...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 17:52:34 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] O que consegui rodar offline em um i5 com 8 GB e onde precisei parar</title>
-<link>https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/MisaelSilva/pitch-o-que-consegui-rodar-offline-em-um-i5-com-8-gb-e-onde-precisei-parar</guid>
-<description>[TabNews] Desenvolvo o Central IA Studio e usei um Dell Inspiron 5566 com i5-7200U, 8 GB de RAM e Intel HD 620 para testar a beta 0.9.0 no Windows. Queria saber até onde dava para ir sem placa de v...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 16:31:58 -0000</pubDate>
-</item>
-<item>
-<title>A sonda calculava certo: o bug de unidade que custou US$ 125 milhões à NASA</title>
-<link>https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/errohumano/a-sonda-calculava-certo-o-bug-de-unidade-que-custou-us-125-milhoes-a-nasa</guid>
-<description>[TabNews] Muita gente conhece a história da sonda que a NASA perdeu em Marte porque um programa usou libras no lugar de newtons. Só que o relatório da investigação tem um detalhe que raramente apar...</description>
-<category>TabNews</category>
-<pubDate>Thu, 24 Dec 2026 16:16:34 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
