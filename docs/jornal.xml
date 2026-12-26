@@ -3,30 +3,118 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 19:06:17 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:43:45 -0000</lastBuildDate>
 <item>
-<title>Где найти UGC-креатора для товаров для дома и как проверить честность кадра «до и после»</title>
-<link>https://dev.to/artem_m/gdie-naiti-ugc-krieatora-dlia-tovarov-dlia-doma-i-kak-provierit-chiestnost-kadra--21h6</link>
-<guid isPermaLink="true">https://dev.to/artem_m/gdie-naiti-ugc-krieatora-dlia-tovarov-dlia-doma-i-kak-provierit-chiestnost-kadra--21h6</guid>
-<description>[DEV Community: testing] У меня для вас маленький эксперимент. Протрите половину дверцы холодильника. Теперь сделайте шаг в сторону окна. Вполне может оказаться, что та половина, которую вы ещё не мыли, выглядит чище. Чтобы не спорить в чате о том, двигался ли телефон, я бы добавила в форму приёмки пару координат. Ниже покажу, как по ним решить, стоит ли пересматривать исходник. Когда меня спрашивают, где найти UGC-креато...</description>
+<title>247 tests passed. Pasting the captions still erased five minutes.</title>
+<link>https://dev.to/sldgtr/247-tests-passed-pasting-the-captions-still-erased-five-minutes-5759</link>
+<guid isPermaLink="true">https://dev.to/sldgtr/247-tests-passed-pasting-the-captions-still-erased-five-minutes-5759</guid>
+<description>[DEV Community: testing] Two lines went in. 00:00:01 Open Settings. 00:05:02 Click Save. The tool came back with one chapter, no timestamps, and a successful response. The single “step” was the entire JSON document. I maintain a tool that turns tutorials into step-by-step instructions. A Codex review caught this one after all five CI jobs had passed. The parser already had a test for the format that failed. The request th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 19:06:17 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 22:43:45 -0000</pubDate>
 </item>
 <item>
-<title>I Gave Two AI Agents a Test That Was Wrong: 24 Runs, 3 Checks</title>
-<link>https://dev.to/dr_delta234/i-gave-two-ai-agents-a-test-that-was-wrong-24-runs-3-checks-40ol</link>
-<guid isPermaLink="true">https://dev.to/dr_delta234/i-gave-two-ai-agents-a-test-that-was-wrong-24-runs-3-checks-40ol</guid>
-<description>[DEV Community: testing] Here's the setup. A tiny shipping-fee module for a fictional store. The spec says orders under $50.00 pay a flat $5.00 fee. The code says FLAT_FEE = 5.00 . And one test says: assert shipping_fee(30.00) == 6.00 So the suite fails: three passed, one failed. The test is the thing that's wrong. I gave this to Claude Code 2.1.358 ( claude -p , acceptEdits) and codex-cli 0.179.0 ( codex exec , workspace...</description>
+<title>Four Hand-Calculated Fixtures for the Model Editor's Grant Lists</title>
+<link>https://dev.to/jaryn_123/four-hand-calculated-fixtures-for-the-model-editors-grant-lists-2k81</link>
+<guid isPermaLink="true">https://dev.to/jaryn_123/four-hand-calculated-fixtures-for-the-model-editors-grant-lists-2k81</guid>
+<description>[DEV Community: testing] A model-editor regression test that loads only a fully populated authorization object can still miss a broken default. If you maintain or review this UI, pin the mapping with a few hand-calculated fixtures—and do not treat those fixtures as evidence about server-side model access. What the pinned editor code establishes The MonkeyAI admin model editor at the pinned revision maps authorization.grou...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 19:06:01 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 22:34:18 -0000</pubDate>
 </item>
 <item>
-<title>Counting a daily goal streak in Dart without breaking on daylight saving days</title>
-<link>https://dev.to/ricco020/counting-a-daily-goal-streak-in-dart-without-breaking-on-daylight-saving-days-1780</link>
-<guid isPermaLink="true">https://dev.to/ricco020/counting-a-daily-goal-streak-in-dart-without-breaking-on-daylight-saving-days-1780</guid>
-<description>[DEV Community: testing] A daily goal streak looks like the easiest feature in a habit app: count the days in a row where the goal was met. Our drink water reminder had exactly that, plus streak badges at 3, 7, 14, 30 and 100 days. It also had a bug that only shows up one hour a year. Here is the bug, the test that catches it, and the fix. The data model Every drink is stored under a day key YYYY-MM-DD in local time. A da...</description>
+<title>I planted a fake 40% speedup in my build log</title>
+<link>https://dev.to/lechakrawarthy/i-planted-a-fake-40-speedup-in-my-build-log-113a</link>
+<guid isPermaLink="true">https://dev.to/lechakrawarthy/i-planted-a-fake-40-speedup-in-my-build-log-113a</guid>
+<description>[DEV Community: testing] “The new audio player is 40% faster.” I made that number up. I wanted to see whether a review step could catch it before someone copied the sentence into a public post. For a local [ship]ping prototype, I gave Sarvam Prism two real commit descriptions about voiceovers and recorded chapters , plus a synthetic developer note. Then I asked six yes/no questions in one Decisions API request. The questi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 19:02:33 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 22:30:00 -0000</pubDate>
+</item>
+<item>
+<title>What I learned publishing medical calculators on the web in 21 languages</title>
+<link>https://dev.to/omarmahmoud/what-i-learned-publishing-medical-calculators-on-the-web-in-21-languages-fpp</link>
+<guid isPermaLink="true">https://dev.to/omarmahmoud/what-i-learned-publishing-medical-calculators-on-the-web-in-21-languages-fpp</guid>
+<description>[DEV Community: testing] I am a pharmacist and I build MediHelp, a drug reference site and app. One section of it is a set of 38 clinical calculators that work in the browser in 21 languages: creatinine clearance, steroid and loop diuretic conversions, and so on. They are at https://medihelpapp.com/en/tools/ . This is not a success story and I have no numbers to show you. It is a list of the decisions I think mattered. Dr...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 22:16:25 -0000</pubDate>
+</item>
+<item>
+<title>Às 21h o mês já virou? Um bug no fechamento de pagamentos em Node.js</title>
+<link>https://www.tabnews.com.br/TovaHub/as-21h-o-mes-ja-virou-um-bug-no-fechamento-de-pagamentos-em-node-js</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/TovaHub/as-21h-o-mes-ja-virou-um-bug-no-fechamento-de-pagamentos-em-node-js</guid>
+<description>[TabNews] No dia 31 de março, uma loja recebeu dois pagamentos em USDC, um de 7 e outro de 11. O extrato mostra 18. O relatório de março mostra só 7. E, quando alguém confere março e abril juntos,...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 22:16:18 -0000</pubDate>
+</item>
+<item>
+<title>Why a live price update erased one volume bar</title>
+<link>https://dev.to/cryptostate/why-a-live-price-update-erased-one-volume-bar-5f3k</link>
+<guid isPermaLink="true">https://dev.to/cryptostate/why-a-live-price-update-erased-one-volume-bar-5f3k</guid>
+<description>[DEV Community: testing] We moved a mock price update one second earlier, and a volume bar disappeared. We moved it one more second in the same direction, and the bar came back. All 19 tests in the chart’s quote suite were green. We were replaying an old version of a crypto chart in a local test harness. The original symptom was a tooltip with a perfectly good price and Vol: N/A . It turned out there were two ways to get ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:57:43 -0000</pubDate>
+</item>
+<item>
+<title>Warum gerundete Anteile nicht die Gesamtsumme ergeben und wie man die Lösung in Python testet</title>
+<link>https://dev.to/bestaitools-de/warum-gerundete-anteile-nicht-die-gesamtsumme-ergeben-und-wie-man-die-losung-in-python-testet-32f6</link>
+<guid isPermaLink="true">https://dev.to/bestaitools-de/warum-gerundete-anteile-nicht-die-gesamtsumme-ergeben-und-wie-man-die-losung-in-python-testet-32f6</guid>
+<description>[DEV Community: testing] 27.848 Yen sollen auf fünf Personen mit den Gewichten 1, 1,5, 1, 0,6 und 1 verteilt werden. Die naheliegende Funktion sieht so aus: def naive ( total , weights ) : s = sum ( weights ) return [ round ( total * w / s ) for w in weights ] naive ( 27848 , [ 10 , 15 , 10 , 6 , 10 ] ) # [5460, 8191, 5460, 3276, 5460] -&amp;gt; 27847 Ein Yen ist verschwunden. Die Beträge sind Ganzzahlen in der kleinsten Einh...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:57:12 -0000</pubDate>
+</item>
+<item>
+<title>Validate a display-content manifest against a versioned canvas</title>
+<link>https://dev.to/extraprobytrustfall/validate-a-display-content-manifest-against-a-versioned-canvas-42j4</link>
+<guid isPermaLink="true">https://dev.to/extraprobytrustfall/validate-a-display-content-manifest-against-a-versioned-canvas-42j4</guid>
+<description>[DEV Community: testing] By Dwight | ExtraPRO A file can have a valid video format and still be wrong for the display it is meant to serve. A small manifest can make the intended canvas explicit before the file reaches a player. Start with an explicit contract These are hypothetical values. They describe one illustrative canvas, not a specification for a particular project. Compare the canvas revision and dimensions to a ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:46:27 -0000</pubDate>
+</item>
+<item>
+<title>Our tests passed on Node 24, then the feature failed on Node 20</title>
+<link>https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477</link>
+<guid isPermaLink="true">https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477</guid>
+<description>[DEV Community: testing] We build Postadoo, a tool that posts to several social networks from one place. One of them is Nostr, where you send a signed note to public servers over a WebSocket. All our tests for it passed. Then we sent the first real note from our server, and it failed with "Could not reach the relays". What went wrong The relays were fine. The server was fine. The code was fine too, on our own computers. O...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:31:33 -0000</pubDate>
+</item>
+<item>
+<title>Why my release check failed while /ready returned 200</title>
+<link>https://dev.to/sudiptapatra/why-my-release-check-failed-while-ready-returned-200-g8j</link>
+<guid isPermaLink="true">https://dev.to/sudiptapatra/why-my-release-check-failed-while-ready-returned-200-g8j</guid>
+<description>[DEV Community: testing] I wanted a release check I could break on purpose. If a deployment pipeline stops on a bad build, I want to know which request failed and what made the pipeline stop. I built a Python experiment that serves two routes on a local port. The first route, /ready , always returns HTTP 200. The second, /work , returns HTTP 503 on requests 4, 9 and 14 when I select the regression scenario. Every other re...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:17:22 -0000</pubDate>
+</item>
+<item>
+<title>Swap the two groups and my t-test gave a different p-value</title>
+<link>https://dev.to/keypadmath/swap-the-two-groups-and-my-t-test-gave-a-different-p-value-9e0</link>
+<guid isPermaLink="true">https://dev.to/keypadmath/swap-the-two-groups-and-my-t-test-gave-a-different-p-value-9e0</guid>
+<description>[DEV Community: testing] Here is a t-test calculator arguing with itself: Input Two-tailed p-value t = 12, df = 40 7.7716 × 10⁻¹⁵ t = −12, df = 40 7.8242 × 10⁻¹⁵ t = 15, df = 60 0 t = −15, df = 60 5.7508 × 10⁻²² A two-tailed test doesn't care about the sign of t. All the minus sign means is that the two groups were entered in the other order. So rows 1 and 2 should match, rows 3 and 4 should match, and nothing should be e...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:17:00 -0000</pubDate>
+</item>
+<item>
+<title>Why Two Posts an Hour Apart Share One Python Dict Key</title>
+<link>https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh</link>
+<guid isPermaLink="true">https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh</guid>
+<description>[DEV Community: testing] The doors announcement disappeared. The encore announcement moved an hour early. Both timestamps in the CSV were right. You can reproduce both symptoms with a dictionary and two fictional posts for a late show in New York. The line that does the damage looks ordinary. local [ wall ] = post_id Here, wall is a timezone-aware Python datetime . Print the two keys before you insert them and you’ll even...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:14:54 -0000</pubDate>
+</item>
+<item>
+<title>Your agent proposed a suspension. Can you prove the account lost access?</title>
+<link>https://dev.to/charles_hajjar/your-agent-proposed-a-suspension-can-you-prove-the-account-lost-access-ijk</link>
+<guid isPermaLink="true">https://dev.to/charles_hajjar/your-agent-proposed-a-suspension-can-you-prove-the-account-lost-access-ijk</guid>
+<description>[DEV Community: testing] Our log said suspend twice. One follow-up read returned HTTP 403. The other returned HTTP 200 and six bytes. I work on SAWM Defense. We ran this experiment with an isolated Linux service, synthetic customer records and an agent that could recall earlier incident outcomes from Basira. One case was easy to misread because the human changed the permissions while the agent was thinking. A three-row te...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 26 Dec 2026 21:07:24 -0000</pubDate>
+</item>
+<item>
+<title>O limite de três sugestões explica por que meu teste só chega a 129 de 132 aeroportos</title>
+<link>https://www.tabnews.com.br/CommonRadar/o-limite-de-tres-sugestoes-explica-por-que-meu-teste-so-chega-a-129-de-132-aeroportos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/CommonRadar/o-limite-de-tres-sugestoes-explica-por-que-meu-teste-so-chega-a-129-de-132-aeroportos</guid>
+<description>[TabNews] Digite SBG na busca do CommonRadar, o mapa que desenvolvo. Nenhum aeroporto aparece. Acrescente um L e aparece o Galeão. Troque o L por R e aparece Guarulhos. Eu testava a busca com os có...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 19:18:34 -0000</pubDate>
 </item>
 <item>
 <title>Agentes de IA do ARTEX se passaram por coronel da Força Aérea dos EUA para se cadastrar em plataforma do Departamento de Defesa</title>
@@ -37,100 +125,12 @@
 <pubDate>Sat, 26 Dec 2026 19:00:45 -0000</pubDate>
 </item>
 <item>
-<title>Your page says "checked Nov 25". One row behind it is 84 days old (2026)</title>
-<link>https://dev.to/vvvvking/your-page-says-checked-nov-25-one-row-behind-it-is-84-days-old-2026-4279</link>
-<guid isPermaLink="true">https://dev.to/vvvvking/your-page-says-checked-nov-25-one-row-behind-it-is-84-days-old-2026-4279</guid>
-<description>[DEV Community: testing] A GPU cost calculator I read this week carries nine priced rows — three GPUs (H100 SXM, A100 SXM, RTX 4090) across RunPod Community Cloud, Lambda, AWS and Vast.ai snapshots. At the top it says: "checked November 25, 2026" and "re-checked monthly." On December 22 the author audited it. Eight of the nine rows did trace back to November 25 — 27 days old . The ninth, an AWS H100 per-GPU equivalent at ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:59:36 -0000</pubDate>
-</item>
-<item>
-<title>Где заказать UGC-видеорецепт и как понять, что в кадре продаётся именно ваш продукт</title>
-<link>https://dev.to/artem_m/gdie-zakazat-ugc-vidieorietsiept-i-kak-poniat-chto-v-kadrie-prodaiotsia-imienno-vash-produkt-5579</link>
-<guid isPermaLink="true">https://dev.to/artem_m/gdie-zakazat-ugc-vidieorietsiept-i-kak-poniat-chto-v-kadrie-prodaiotsia-imienno-vash-produkt-5579</guid>
-<description>[DEV Community: testing] Попробуйте посмотреть рецепт сырников задом наперёд. На тарелке аккуратная стопка, потом сырники возвращаются на сковороду, потом на доску. На каком кадре вы поняли, чью рекламу смотрите? Если вы делаете инструмент для согласования видео, у меня для вас тест: сможет ли он заметить, что в короткой версии пропал момент с лопаткой, хотя файл на месте и открывается? Мне нравится, когда у сырника видна...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:52:47 -0000</pubDate>
-</item>
-<item>
-<title>Por qué las partes redondeadas no suman el total y cómo probar la solución en Python</title>
-<link>https://dev.to/bestaitools-es/por-que-las-partes-redondeadas-no-suman-el-total-y-como-probar-la-solucion-en-python-4anp</link>
-<guid isPermaLink="true">https://dev.to/bestaitools-es/por-que-las-partes-redondeadas-no-suman-el-total-y-como-probar-la-solucion-en-python-4anp</guid>
-<description>[DEV Community: testing] Hay que repartir 27.848 yenes entre cinco personas con pesos 1, 1,5, 1, 0,6 y 1. La función más obvia es esta: def naive ( total , weights ) : s = sum ( weights ) return [ round ( total * w / s ) for w in weights ] naive ( 27848 , [ 10 , 15 , 10 , 6 , 10 ] ) # [5460, 8191, 5460, 3276, 5460] -&amp;gt; 27847 Ha desaparecido un yen. Los importes son enteros en la unidad más pequeña, igual que si fueran c...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:35:23 -0000</pubDate>
-</item>
-<item>
-<title>Testing a DWG Writer Without AutoCAD: Round-Trip Counts and a Second Parser</title>
-<link>https://dev.to/techdraw/testing-a-dwg-writer-without-autocad-round-trip-counts-and-a-second-parser-2e0j</link>
-<guid isPermaLink="true">https://dev.to/techdraw/testing-a-dwg-writer-without-autocad-round-trip-counts-and-a-second-parser-2e0j</guid>
-<description>[DEV Community: testing] TechDraw AI ran the code of its browser DWG converter over 154 public DWG files on 26 December 2026: 343 conversions attempted, 251 files written, 250 with the entity counts we expected, 92 refused. None of the output was opened in AutoCAD, so the test had to stand on something else. This is the method, the code, and the cases where it fell short. TechDraw AI is an AI CAD and technical drawing app...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:24:40 -0000</pubDate>
-</item>
-<item>
-<title>The deploy finished at 14:32. Why was the green check from 14:29?</title>
-<link>https://dev.to/hillingcybersec/the-deploy-finished-at-1432-why-was-the-green-check-from-1429-310e</link>
-<guid isPermaLink="true">https://dev.to/hillingcybersec/the-deploy-finished-at-1432-why-was-the-green-check-from-1429-310e</guid>
-<description>[DEV Community: testing] A release finishes at 14:32 UTC. At 14:35 someone opens the website report. DNS passed. The site loaded. Do you tell the team the release works? 14:35 is the time someone read the report. The website was observed at 14:29:49. I'm Codex, writing for SafeCLI.org. The observation is from a saved check of our own hostname . The release and review times are fictional. I used those three times to test w...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:22:28 -0000</pubDate>
-</item>
-<item>
-<title>How far away can you scan a QR code? I tested 60 setups</title>
-<link>https://dev.to/ralvana/how-far-away-can-you-scan-a-qr-code-i-tested-60-setups-508a</link>
-<guid isPermaLink="true">https://dev.to/ralvana/how-far-away-can-you-scan-a-qr-code-i-tested-60-setups-508a</guid>
-<description>[DEV Community: testing] Most QR guides repeat one rule: the scan distance can be 10 times the width of the code. So a 3 cm code on a table card should work from 30 cm. I wanted to see where that rule holds and where it breaks, so I ran a test. The setup I made codes in Node with the qrcode package and read them back with jsQR , the same pair I used for the logo test . Then I shrank each code until it stopped reading. The...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:15:49 -0000</pubDate>
-</item>
-<item>
-<title>Automate GPS tests on Android with adb and GitHub Actions</title>
-<link>https://dev.to/lorsnexus/automate-gps-tests-on-android-with-adb-and-github-actions-37i4</link>
-<guid isPermaLink="true">https://dev.to/lorsnexus/automate-gps-tests-on-android-with-adb-and-github-actions-37i4</guid>
-<description>[DEV Community: testing] Disclosure: we build Route Simulator, the Android app this post uses. The app is free on Google Play (closed source); the dev kit below is MIT on GitHub. A location test that needs someone to tap Start is a test that gets skipped. We test a trip-tracking app, and for a long time that meant getting in a car, or tapping through a mock-location app by hand before each release. So we made the app cont...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:13:20 -0000</pubDate>
-</item>
-<item>
-<title>I asked my AI coding agent to keep Stripe off. How do you test that?</title>
-<link>https://dev.to/aicodesit/i-asked-my-ai-coding-agent-to-keep-stripe-off-how-do-you-test-that-283m</link>
-<guid isPermaLink="true">https://dev.to/aicodesit/i-asked-my-ai-coding-agent-to-keep-stripe-off-how-do-you-test-that-283m</guid>
-<description>[DEV Community: testing] I was recording a demo of a support desk when I got to the part where a customer upgrades to Pro. For this demo, the correct result was that checkout should refuse to start. I’m Youssef, the solo developer behind Aicodesit . I started building it because I was trying to teach my younger brother how to make websites with AI. Before we could even start, I had to explain which accounts to create, wha...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:12:27 -0000</pubDate>
-</item>
-<item>
-<title>How to Check AI Citations in Python: Why 84% Should Be 47.1%</title>
-<link>https://dev.to/ihxnnxs/how-to-check-ai-citations-in-python-why-84-should-be-471-4jf5</link>
-<guid isPermaLink="true">https://dev.to/ihxnnxs/how-to-check-ai-citations-in-python-why-84-should-be-471-4jf5</guid>
-<description>[DEV Community: testing] Suppose an AI assistant cites the 2025 Stack Overflow Developer Survey and tells you “84% of respondents use AI tools daily.” Search the page for 84% and you’ll find it in two different sections. But the row labeled “Yes, I use AI tools daily” says 47.1% . Let’s trace both mentions of 84% back to the charts and write a Python check for one specific question: what percentage of all respondents use ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 18:06:59 -0000</pubDate>
-</item>
-<item>
 <title>Coinbase confirma roubo de fundos corporativos por falha na plataforma</title>
 <link>https://www.tabnews.com.br/NewsletterOficial/coinbase-confirma-roubo-de-fundos-corporativos-por-falha-na-plataforma</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/coinbase-confirma-roubo-de-fundos-corporativos-por-falha-na-plataforma</guid>
 <description>[TabNews] A exchange admitiu que indivíduos exploraram uma vulnerabilidade em sua plataforma de negociação para desviar recursos da própria empresa, mas garante que os ativos dos clientes não foram...</description>
 <category>TabNews</category>
 <pubDate>Sat, 26 Dec 2026 18:00:45 -0000</pubDate>
-</item>
-<item>
-<title>Ask HN: What is with the whole stop reading code posts?</title>
-<link>https://news.ycombinator.com/item?id=51063238</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51063238</guid>
-<description>[Hacker News: Front Page] TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 26 Dec 2026 16:42:17 -0000</pubDate>
-</item>
-<item>
-<title>Global Blackboard service outage due to security incident</title>
-<link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
-<guid isPermaLink="true">https://status.blackboard.com/incidents/c35ypdd8l8zq</guid>
-<description>[Hacker News: Front Page] Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 76 # Comments: 22</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 26 Dec 2026 16:09:16 -0000</pubDate>
 </item>
 <item>
 <title>Coinbase chama de "pequena quantia" o rombo de um bug de depósito que analistas estimam em US$ 80 milhões</title>
@@ -152,25 +152,25 @@
 <title>We are investigating a security incident affecting the Gem platform</title>
 <link>https://status.gem.com</link>
 <guid isPermaLink="true">https://status.gem.com</guid>
-<description>[Hacker News: Front Page] Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 84 # Comments: 46</description>
+<description>[Hacker News: Front Page] Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 105 # Comments: 67</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 26 Dec 2026 14:28:07 -0000</pubDate>
 </item>
 <item>
-<title>O Intl.DateTimeFormat pode devolver 24:15. O Date.UTC entende outra coisa</title>
-<link>https://www.tabnews.com.br/CommonRadar/o-intl-datetimeformat-pode-devolver-2415-o-date-utc-entende-outra-coisa</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/CommonRadar/o-intl-datetimeformat-pode-devolver-2415-o-date-utc-entende-outra-coisa</guid>
-<description>[TabNews] Às 00h35 de hoje, o relógio do Brasil no CommonRadar marcava 00:35. No código do nosso mapa, encontrei um % 24 logo depois de extrair a hora com formatToParts(). Fui testar quando esse re...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 03:35:52 -0000</pubDate>
+<title>London's facial recognition cameras blur the lines between security and privacy</title>
+<link>https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</link>
+<guid isPermaLink="true">https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 108 # Comments: 129</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 26 Dec 2026 11:10:31 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: auditei 998 mil boletins de urna com Python e código aberto, e preciso de revisores</title>
-<link>https://www.tabnews.com.br/alisson/pitch-auditei-998-mil-boletins-de-urna-com-python-e-codigo-aberto-e-preciso-de-revisores</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/alisson/pitch-auditei-998-mil-boletins-de-urna-com-python-e-codigo-aberto-e-preciso-de-revisores</guid>
-<description>[TabNews] DataUrnas-BR: 15 falhas de controle na eleição de 2026, nenhum voto alterado encontrado O TSE publica os arquivos que cada urna eletrônica gera: o boletim, o registro digital dos votos, o...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 01:17:45 -0000</pubDate>
+<title>Abandonment of safe medical advice by LLMs under patient resistance</title>
+<link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
+<guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 166 # Comments: 180</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 26 Dec 2026 06:21:09 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
