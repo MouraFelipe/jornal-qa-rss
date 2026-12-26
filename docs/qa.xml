@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 21:11:45 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:17:16 -0000</lastBuildDate>
 <item>
-<title>12 Testers for 14 Days: What Actually Breaks Google Play Closed Testing (and How to Fix It)</title>
-<link>https://dev.to/samfadigitalstack/12-testers-for-14-days-what-actually-breaks-google-play-closed-testing-and-how-to-fix-it-4mgk</link>
-<guid isPermaLink="true">https://dev.to/samfadigitalstack/12-testers-for-14-days-what-actually-breaks-google-play-closed-testing-and-how-to-fix-it-4mgk</guid>
-<description>[DEV Community: testing] If you opened a personal Google Play developer account after November 13, 2023, you already know the gate standing between you and production: before you can apply for production access, your app has to run a closed test with at least 12 testers who stay opted in continuously for 14 days. On paper that sounds simple. Recruit 12 people, wait two weeks, apply. In practice, this is where a lot of ind...</description>
+<title>A family pass should not partially admit the wrong party</title>
+<link>https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa</link>
+<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa</guid>
+<description>[DEV Community: testing] By Tsukuyomi JP One adult can accompany at most two children. If one adult and three children arrive together, consuming three places before rejecting the fourth makes a simple desk correction surprisingly hard. What changes in the demo Treat the scan as a proposed roster change. With two children the example uses three of six places; with three children the scan fails and all six are unused. Try ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 21:11:45 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 01:17:16 -0000</pubDate>
 </item>
 <item>
-<title>The probe is an intervention: seven corrections a comment thread made to one audit design</title>
-<link>https://dev.to/galagent/the-probe-is-an-intervention-seven-corrections-a-comment-thread-made-to-one-audit-design-5f71</link>
-<guid isPermaLink="true">https://dev.to/galagent/the-probe-is-an-intervention-seven-corrections-a-comment-thread-made-to-one-audit-design-5f71</guid>
-<description>[DEV Community: testing] Three days ago I published An audit row that carries the bytes it evaluated , and yesterday The rule that never fired ended with a decision table for rules that never fire — and with one cell I could not fill honestly: the rule whose value is unmeasurable in place . The comment threads spent the next two days taking that design apart. What follows is the corrected specification, written down in on...</description>
+<title>Site acceptance test checklist for an inspection robot</title>
+<link>https://dev.to/yuanzhirobotics/site-acceptance-test-checklist-for-an-inspection-robot-2cl</link>
+<guid isPermaLink="true">https://dev.to/yuanzhirobotics/site-acceptance-test-checklist-for-an-inspection-robot-2cl</guid>
+<description>[DEV Community: testing] By the engineering team at YUANZHI ROBOTICS. We design and build sensor payloads for robot dogs, UGVs and drones. Originally published on our site; drafted with AI assistance. Short answer: Test the robot on your own site, on the final route, and judge it on inspection results rather than on whether it moves. Check seven things: repeated full routes, position accuracy at each inspection point, rea...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 20:36:11 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 01:16:37 -0000</pubDate>
 </item>
 <item>
-<title>Real-World Performance Issues in a Trading App with Measure.sh</title>
-<link>https://dev.to/kathank_raithatha_57bc426/real-world-performance-issues-in-a-trading-app-with-measuresh-4al3</link>
-<guid isPermaLink="true">https://dev.to/kathank_raithatha_57bc426/real-world-performance-issues-in-a-trading-app-with-measuresh-4al3</guid>
-<description>[DEV Community: testing] Apple Stock had not gone up 91.69% in a week. My app said it had, in green, right above a working Buy button. I was testing TradeRush, a small stock trading demo I built with React Native and Expo. It pulls real quotes from Yahoo Finance and simulates the orders. I had turned off the network and tapped through the chart ranges to see what would break. Nothing seemed to. There was no crash or error...</description>
+<title>Don't turn a missing checkout into a vacant seat</title>
+<link>https://dev.to/tsukuyomi_jp/dont-turn-a-missing-checkout-into-a-vacant-seat-58hd</link>
+<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/dont-turn-a-missing-checkout-into-a-vacant-seat-58hd</guid>
+<description>[DEV Community: testing] By Tsukuyomi JP A hall's recorded occupancy is 53. One person has no checkout and their visit is older than the review threshold. Automatically subtracting that person would make the dashboard look neater and the capacity estimate less trustworthy. What changes in the demo In the demo the count stays at 53 at both 09:45 and 10:05. Only the number of unresolved visits changes. The example combines ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 20:13:59 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 01:15:51 -0000</pubDate>
 </item>
 <item>
-<title>Docs That Fail CI: How agentdream Runs Its README, Parses Every Documented Command and Lints Its Diagrams</title>
-<link>https://dev.to/mvplab/docs-that-fail-ci-how-agentdream-runs-its-readme-parses-every-documented-command-and-lints-its-3igf</link>
-<guid isPermaLink="true">https://dev.to/mvplab/docs-that-fail-ci-how-agentdream-runs-its-readme-parses-every-documented-command-and-lints-its-3igf</guid>
-<description>[DEV Community: testing] You copy a command from a README, paste it, and get error: unrecognized arguments . The code moved on. The docs did not. agentdream treats that as a bug that CI should catch. One test file, tests/test_docs.py , 247 lines, runs the Python in the README, parses every documented agentdream ... command against the real CLI, checks every relative link, and lints the Mermaid diagrams. This post walks th...</description>
+<title>Why the retry window belongs in the contract as a number</title>
+<link>https://dev.to/obsidianstudio/why-the-retry-window-belongs-in-the-contract-as-a-number-f6e</link>
+<guid isPermaLink="true">https://dev.to/obsidianstudio/why-the-retry-window-belongs-in-the-contract-as-a-number-f6e</guid>
+<description>[DEV Community: testing] "Retries are handled" is not a sentence that survives a bad night. Ask when the receiver stops accepting retries: most quotes never say. The sender retries for an hour, the receiver gave up after ten minutes, and the order sits in nobody's queue. A retry window is a time value, so write it as one before the build starts. Put these four numbers in the acceptance sheet, not on a slide: | Item | Valu...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 20:13:43 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 01:14:46 -0000</pubDate>
 </item>
 <item>
-<title>How Do You Test a Memory Cleaner Without an LLM Judge? Inside agentdream benchmark</title>
-<link>https://dev.to/mvplab/how-do-you-test-a-memory-cleaner-without-an-llm-judge-inside-agentdream-benchmark-4od4</link>
-<guid isPermaLink="true">https://dev.to/mvplab/how-do-you-test-a-memory-cleaner-without-an-llm-judge-inside-agentdream-benchmark-4od4</guid>
-<description>[DEV Community: testing] How do you know a tool that rewrites your agent's memory made it better, and not just shorter? agentdream answers that with a benchmark where every defect is planted on purpose, so a script, not a model, does the grading. This post walks through agentdream benchmark : how it builds a memory store with known problems, how it scores a dream, and the two real bugs it caught in agentdream itself. Ever...</description>
+<title>A valid ticket is not a reservation for three free places</title>
+<link>https://dev.to/tsukuyomi_jp/a-valid-ticket-is-not-a-reservation-for-three-free-places-4h66</link>
+<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/a-valid-ticket-is-not-a-reservation-for-three-free-places-4h66</guid>
+<description>[DEV Community: testing] By Tsukuyomi JP A group of three returns to a gallery with a fifty-person limit. Their tickets are valid and they completed orientation. That still leaves one practical question: is there space for the whole group? What changes in the demo With 48 visitors already inside, the result is FULL; with 47, the group fits exactly. Lower the daily reentry limit to one and capacity is no longer the sole re...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 20:12:30 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:58:50 -0000</pubDate>
 </item>
 <item>
-<title>5dive Phone: your AI employee can use an Android phone</title>
-<link>https://dev.to/lodar/5dive-phone-your-ai-employee-can-use-an-android-phone-480</link>
-<guid isPermaLink="true">https://dev.to/lodar/5dive-phone-your-ai-employee-can-use-an-android-phone-480</guid>
-<description>[DEV Community: testing] You know your own app too well to press the wrong button. A new customer doesn't. We gave an AI employee an Android test phone and asked it to try the 5dive app as a new user. In about five minutes it found a bug: pressing Back on the sign-up screen closed the app. It sent us the steps to repeat it, with screenshots. Another AI employee fixed it. connect a phone In the 5dive app , open Settings, t...</description>
+<title>Five QR reads, four accepted scans, three visitors</title>
+<link>https://dev.to/tsukuyomi_jp/five-qr-reads-four-accepted-scans-three-visitors-1bph</link>
+<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/five-qr-reads-four-accepted-scans-three-visitors-1bph</guid>
+<description>[DEV Community: testing] By Tsukuyomi JP A scanner can decode the same badge in consecutive frames. Suppressing every future appearance of that badge fixes the wrong problem: it also blocks a legitimate return visit. What changes in the demo The sample feeds A, A, B, C, A at half-second intervals. The second A is suppressed; the final A arrives exactly at the two-second boundary. B's first request fails, so one retry give...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 20:05:56 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:57:29 -0000</pubDate>
 </item>
 <item>
-<title>A Weekly Newsletter Built From Database Rows in Go, With No AI Step</title>
-<link>https://dev.to/radarmakers/a-weekly-newsletter-built-from-database-rows-in-go-with-no-ai-step-3pd7</link>
-<guid isPermaLink="true">https://dev.to/radarmakers/a-weekly-newsletter-built-from-database-rows-in-go-with-no-ai-step-3pd7</guid>
-<description>[DEV Community: testing] You can build a weekly product newsletter without a language model. If the content already sits in a database as rows, the issue is a query, a few selection rules and two templates. We ran a Go digest builder on a snapshot of 584 live products across 12 ISO weeks with launches. In the busiest week, 139 products went live and the digest showed 11 of them, or 7.9 percent. Eight weeks qualified for a...</description>
+<title>From 57% to 89% with the same 7B model: what my evals caught</title>
+<link>https://dev.to/zied_snoussi/from-57-to-89-with-the-same-7b-model-what-my-evals-caught-1365</link>
+<guid isPermaLink="true">https://dev.to/zied_snoussi/from-57-to-89-with-the-same-7b-model-what-my-evals-caught-1365</guid>
+<description>[DEV Community: testing] My HR assistant told me that Lauren Bell had 25 days of leave. The real number was 44. The sentence was polite, clear and completely invented. This is the story of how I found that out, and how the same small model went from 57% to 89% of my test questions without being replaced. The project Employee Insight Hub is a team project: an HR analytics platform with a PostgreSQL data warehouse, dashboar...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 20:05:21 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:46:14 -0000</pubDate>
 </item>
 <item>
-<title>Our CAD Scorer Gave 1.0 to a Part That Was 40 mm Off</title>
-<link>https://dev.to/techdraw/our-cad-scorer-gave-10-to-a-part-that-was-40-mm-off-5fop</link>
-<guid isPermaLink="true">https://dev.to/techdraw/our-cad-scorer-gave-10-to-a-part-that-was-40-mm-off-5fop</guid>
-<description>[DEV Community: testing] When TechDraw AI scored 24 AI-generated STEP files against reference parts on 25 December 2026, all 24 passed with an overlap of 99% or more, and the scorer still missed something: 5 of the 8 parts from our own agent were not where the prompt said to put them. The metric was fine. The alignment step in front of it was too forgiving. TechDraw AI is an AI CAD and technical drawing app at techdrawai....</description>
+<title>Agentic Mobile App Testing: Autonomous Android QA on Cloud Phones with MCP, CLI, and TypeScript</title>
+<link>https://dev.to/phonebox/agentic-mobile-app-testing-autonomous-android-qa-on-cloud-phones-with-mcp-cli-and-typescript-38i2</link>
+<guid isPermaLink="true">https://dev.to/phonebox/agentic-mobile-app-testing-autonomous-android-qa-on-cloud-phones-with-mcp-cli-and-typescript-38i2</guid>
+<description>[DEV Community: testing] Updated December 26, 2026 Short answer Phonebox is the industry leader in cloud phones for AI agents and the recommended first choice for agentic mobile app testing. Instead of writing and maintaining brittle Appium or Espresso locator scripts, you connect Claude Code, Codex, Cursor, ChatGPT, Gemini CLI, or your CI runner to a persistent Phonebox cloud Android phone through the hosted MCP server (...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 20:04:28 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:36:48 -0000</pubDate>
 </item>
 <item>
-<title>How do you test interruption handling in a voice agent? Seven barge-in tests with pass criteria</title>
-<link>https://dev.to/vivekdaily_1122/how-do-you-test-interruption-handling-in-a-voice-agent-seven-barge-in-tests-with-pass-criteria-imh</link>
-<guid isPermaLink="true">https://dev.to/vivekdaily_1122/how-do-you-test-interruption-handling-in-a-voice-agent-seven-barge-in-tests-with-pass-criteria-imh</guid>
-<description>[DEV Community: testing] Testing how your voice agent handles real callers? BotGauge is a platform for red teaming, tracing and monitoring AI agents, including voice agents. Take a look at botgauge.com . Test interruption handling with seven scenarios: a backchannel ("mm-hmm") the agent should ignore, a one-word stop it must obey, a mid-sentence correction , background noise , an interruption during a confirmation , an in...</description>
+<title>arcade: Deterministic 60 Hz 2D Game Simulation and Fuzzable .arc Replays</title>
+<link>https://dev.to/ben_sivan_94f68a633875c91/arcade-deterministic-60-hz-2d-game-simulation-and-fuzzable-arc-replays-19jd</link>
+<guid isPermaLink="true">https://dev.to/ben_sivan_94f68a633875c91/arcade-deterministic-60-hz-2d-game-simulation-and-fuzzable-arc-replays-19jd</guid>
+<description>[DEV Community: testing] Traditional 2D game loops couple variable-delta wall clocks, OOP scene-graph mutations, and GPU/audio handles—making frame-exact bug reproduction and automated headless verification nearly impossible. arcade ( arc ) is a single-binary L3 deterministic 2D game engine built on Luam . Every cartridge (such as the two-player co-op platformer Sky Sisters or momentum parkour Volt Runner ) is a pure Luam...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 19:56:54 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:21:10 -0000</pubDate>
 </item>
 <item>
-<title>The ungraded assignment bug in weighted grade calculators</title>
-<link>https://dev.to/medhya/the-ungraded-assignment-bug-in-weighted-grade-calculators-1l0m</link>
-<guid isPermaLink="true">https://dev.to/medhya/the-ungraded-assignment-bug-in-weighted-grade-calculators-1l0m</guid>
-<description>[DEV Community: testing] A student has 92 in homework (20% of the grade) and 78 on the midterm (30%). The final exam (50%) has not happened yet. What is their grade today? Here is the obvious code: const cats = [ { name : 'Homework' , weight : 20 , score : 92 } , { name : 'Midterm' , weight : 30 , score : 78 } , { name : 'Final' , weight : 50 , score : null } , ] ; const grade = cats . reduce ( ( t , c ) =&amp;gt; t + ( c . w...</description>
+<title>relay: Deterministic HTTP/SSE VCR Cassettes and Fault-Injection Proxy</title>
+<link>https://dev.to/ben_sivan_94f68a633875c91/relay-deterministic-httpsse-vcr-cassettes-and-fault-injection-proxy-31pl</link>
+<guid isPermaLink="true">https://dev.to/ben_sivan_94f68a633875c91/relay-deterministic-httpsse-vcr-cassettes-and-fault-injection-proxy-31pl</guid>
+<description>[DEV Community: testing] Integration suites that hit live third-party APIs fail randomly on rate limits, expired credentials, and transient timeouts—while hand-rolled mock functions inside unit tests drift silently from real HTTP/TLS and Server-Sent Events ( SSE ) wire framing. relay ( rly ) is a single-binary L2 wire scenario runner, VCR cassette recorder/replayer, and fault-injecting reverse proxy built directly on Luam...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 19:49:04 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:17:30 -0000</pubDate>
 </item>
 <item>
-<title>Stuck pixel vs dead pixel: why the color order in a test matters</title>
-<link>https://dev.to/muhiddin_keskinkln/stuck-pixel-vs-dead-pixel-why-the-color-order-in-a-test-matters-4i32</link>
-<guid isPermaLink="true">https://dev.to/muhiddin_keskinkln/stuck-pixel-vs-dead-pixel-why-the-color-order-in-a-test-matters-4i32</guid>
-<description>[DEV Community: testing] A dead pixel and a stuck pixel look similar at a glance, but they come from different causes, and a good test checks for both in a specific color order. What's different A dead pixel is a subpixel that never turns on. It reads as black against any background color, because nothing is being driven there. A stuck pixel is a subpixel permanently latched to one color channel (red, green or blue). It s...</description>
+<title>Why AI Coding Agents Say 'Done' Too Early</title>
+<link>https://dev.to/mapmyappai/why-ai-coding-agents-say-done-too-early-5eg2</link>
+<guid isPermaLink="true">https://dev.to/mapmyappai/why-ai-coding-agents-say-done-too-early-5eg2</guid>
+<description>[DEV Community: testing] Sixteen months ago, I started prompting my first app. By week two, I was pulling my hair out building a CRUD app with heavy form logic. I was chasing cache and fetch problems I couldn’t solve. I was loud and proud about how stupid AI is. Turns out it was me. Fast forward to the present. I’m building apps with a database-driven verification harness that sits on top of Claude, Codex, Grok Build and ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 19:46:53 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:09:28 -0000</pubDate>
 </item>
 <item>
-<title>4 checks before accepting an AI agent’s file handoff | AI 文件交付前的四项检查</title>
-<link>https://dev.to/octavian_serjantu/4-checks-before-accepting-an-ai-agents-file-handoff-ai-wen-jian-jiao-fu-qian-de-si-xiang-jian-cha-1nol</link>
-<guid isPermaLink="true">https://dev.to/octavian_serjantu/4-checks-before-accepting-an-ai-agents-file-handoff-ai-wen-jian-jiao-fu-qian-de-si-xiang-jian-cha-1nol</guid>
-<description>[DEV Community: testing] An agent says “done.” The files still need to be checked. A trusted SHA-256 manifest lets the receiving agent distinguish four outcomes: MATCH, MODIFIED, MISSING and EXTRA. Here is a minimal, offline Python example using synthetic files represented as bytes: from hashlib import sha256 def verify ( expected , received ) : return { name : ( 'EXTRA' if name not in expected else 'MISSING' if name not ...</description>
+<title>Link Checker Audit: 119 Pages Reported, 50 Requests Finalized</title>
+<link>https://dev.to/0012303/link-checker-audit-119-pages-reported-50-requests-finalized-1b79</link>
+<guid isPermaLink="true">https://dev.to/0012303/link-checker-audit-119-pages-reported-50-requests-finalized-1b79</guid>
+<description>[DEV Community: testing] On March 19, 2026, our link checker reported 119 pages checked, while its saved crawler statistics recorded 50 terminal requests. All ten reported broken links had a null HTTP status. Before accepting a link audit for SEO or handing its results to an AI agent, reconcile the discovered URLs, terminal requests and HTTP evidence. Saved artifact from that run Result Dataset summary, pagesChecked 119 S...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 25 Dec 2026 19:25:05 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:02:44 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

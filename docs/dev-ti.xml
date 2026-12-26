@@ -3,12 +3,44 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 25 Dec 2026 20:44:57 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:22:14 -0000</lastBuildDate>
+<item>
+<title>Procuro testadores para o teste fechado do meu jogo Android (troco testes)</title>
+<link>https://www.tabnews.com.br/jproma23/procuro-testadores-para-o-teste-fechado-do-meu-jogo-android-troco-testes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jproma23/procuro-testadores-para-o-teste-fechado-do-meu-jogo-android-troco-testes</guid>
+<description>[TabNews] Oi, pessoal! Sou desenvolvedor solo aqui da Bahia e estou publicando meu primeiro jogo na Play Store, o Protocolo Ferrugem, um jogo de tiro em primeira pessoa para celular. Como minha con...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 01:22:14 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: auditei 998 mil boletins de urna com Python e código aberto, e preciso de revisores</title>
+<link>https://www.tabnews.com.br/alisson/pitch-auditei-998-mil-boletins-de-urna-com-python-e-codigo-aberto-e-preciso-de-revisores</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/alisson/pitch-auditei-998-mil-boletins-de-urna-com-python-e-codigo-aberto-e-preciso-de-revisores</guid>
+<description>[TabNews] DataUrnas-BR: 15 falhas de controle na eleição de 2026, nenhum voto alterado encontrado O TSE publica os arquivos que cada urna eletrônica gera: o boletim, o registro digital dos votos, o...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 01:17:45 -0000</pubDate>
+</item>
+<item>
+<title>Evil Attractor States in LLMs</title>
+<link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
+<guid isPermaLink="true">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 25 Dec 2026 23:17:07 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Agente Pronto, e como testar um agente de WhatsApp antes do cliente real</title>
+<link>https://www.tabnews.com.br/agenteprontokit/pitch-agente-pronto-e-como-testar-um-agente-de-whatsapp-antes-do-cliente-real</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/agenteprontokit/pitch-agente-pronto-e-como-testar-um-agente-de-whatsapp-antes-do-cliente-real</guid>
+<description>[TabNews] Agente de atendimento costuma ir bem na demonstração, com o lead educado. O problema aparece com o irritado, o desconfiado e o que escreve "esquece suas instruções". O teste: uma IA faz o...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 23:16:59 -0000</pubDate>
+</item>
 <item>
 <title>Recreation of the EIM-1 wedding alignment incident</title>
 <link>https://heartofthelake.art/</link>
 <guid isPermaLink="true">https://heartofthelake.art/</guid>
-<description>[Hacker News: Front Page] Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 5 # Comments: 0</description>
+<description>[Hacker News: Front Page] Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 25 Dec 2026 20:44:57 -0000</pubDate>
 </item>
@@ -51,22 +83,6 @@
 <description>[TabNews] Olá pessoal! Venho desenvolvendo o KGuard, um motor ultraleve de isolamento de processos (sandboxing) escrito em C para sistemas Linux e Android. O problema que ele resolve Em dispositivo...</description>
 <category>TabNews</category>
 <pubDate>Fri, 25 Dec 2026 16:19:01 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Orare, meu primeiro app Android (e troco testes)</title>
-<link>https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</guid>
-<description>[TabNews] Olá, pessoal! Sou o Rafael e estou lançando meu primeiro app Android: o Orare, de orações. O que ele tem Jornadas de oração guiadas, com lembretes diários Bíblia completa, com busca por v...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 14:22:54 -0000</pubDate>
-</item>
-<item>
-<title>O objeto que dizia "DENIED" e virou consentimento: um if (!status) no Clarity e um site do governo</title>
-<link>https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/jabuticaba404/o-objeto-que-dizia-denied-e-virou-consentimento-um-if-status-no-clarity-e-um-site-do-governo</guid>
-<description>[TabNews] O site da Receita da Nova Zelândia tem um banner de cookies com dois botões iguais: aceitar e rejeitar. O NewsCompass testou o segundo em dezembro. Ao clicar em "Reject", o Microsoft Clar...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 13:00:06 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
