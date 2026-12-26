@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 03:35:52 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 14:12:35 -0000</lastBuildDate>
+<item>
+<title>Pitch — Flashroom e o desafio de salvar quatro fotos num quadrado</title>
+<link>https://www.tabnews.com.br/FlashroomByJuste/pitch-flashroom-e-o-desafio-de-salvar-quatro-fotos-num-quadrado</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/FlashroomByJuste/pitch-flashroom-e-o-desafio-de-salvar-quatro-fotos-num-quadrado</guid>
+<description>[TabNews] Um jeito de testar uma cabine de fotos sem reunir quatro amigos é levantar um dedo na primeira foto, dois na segunda, três na terceira e quatro na última. Depois, abra o arquivo salvo na...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 14:12:35 -0000</pubDate>
+</item>
+<item>
+<title>Ask HN: Why are phone networks not compromised yet?</title>
+<link>https://news.ycombinator.com/item?id=51061126</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51061126</guid>
+<description>[Hacker News: Front Page] Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 6 # Comments: 7</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 26 Dec 2026 14:04:54 -0000</pubDate>
+</item>
+<item>
+<title>Abandonment of safe medical advice by LLMs under patient resistance</title>
+<link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
+<guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 116 # Comments: 132</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 26 Dec 2026 06:21:09 -0000</pubDate>
+</item>
 <item>
 <title>O Intl.DateTimeFormat pode devolver 24:15. O Date.UTC entende outra coisa</title>
 <link>https://www.tabnews.com.br/CommonRadar/o-intl-datetimeformat-pode-devolver-2415-o-date-utc-entende-outra-coisa</link>
@@ -13,44 +37,12 @@
 <pubDate>Sat, 26 Dec 2026 03:35:52 -0000</pubDate>
 </item>
 <item>
-<title>Qual a melhor CLI para o Google Drive? Comparamos o conector do Claude, gws, rclone e co gdrive</title>
-<link>https://www.tabnews.com.br/connectonion/qual-a-melhor-cli-para-o-google-drive-comparamos-o-conector-do-claude-gws-rclone-e-co-gdrive</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/connectonion/qual-a-melhor-cli-para-o-google-drive-comparamos-o-conector-do-claude-gws-rclone-e-co-gdrive</guid>
-<description>[TabNews] Já pediu a um assistente de IA para salvar um arquivo no Google Drive e esbarrou no limite de tamanho? Foi o que aconteceu quando testamos o Claude Duet aqui na ConnectOnion. Tentamos sub...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 02:58:54 -0000</pubDate>
-</item>
-<item>
 <title>Pitch: auditei 998 mil boletins de urna com Python e código aberto, e preciso de revisores</title>
 <link>https://www.tabnews.com.br/alisson/pitch-auditei-998-mil-boletins-de-urna-com-python-e-codigo-aberto-e-preciso-de-revisores</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/alisson/pitch-auditei-998-mil-boletins-de-urna-com-python-e-codigo-aberto-e-preciso-de-revisores</guid>
 <description>[TabNews] DataUrnas-BR: 15 falhas de controle na eleição de 2026, nenhum voto alterado encontrado O TSE publica os arquivos que cada urna eletrônica gera: o boletim, o registro digital dos votos, o...</description>
 <category>TabNews</category>
 <pubDate>Sat, 26 Dec 2026 01:17:45 -0000</pubDate>
-</item>
-<item>
-<title>Evil Attractor States in LLMs</title>
-<link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
-<guid isPermaLink="true">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 167 # Comments: 105</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 23:17:07 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Agente Pronto, e como testar um agente de WhatsApp antes do cliente real</title>
-<link>https://www.tabnews.com.br/agenteprontokit/pitch-agente-pronto-e-como-testar-um-agente-de-whatsapp-antes-do-cliente-real</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/agenteprontokit/pitch-agente-pronto-e-como-testar-um-agente-de-whatsapp-antes-do-cliente-real</guid>
-<description>[TabNews] Agente de atendimento costuma ir bem na demonstração, com o lead educado. O problema aparece com o irritado, o desconfiado e o que escreve "esquece suas instruções". O teste: uma IA faz o...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 23:16:59 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Anwei, uma camada de segurança e aprovação humana para agentes de IA</title>
-<link>https://www.tabnews.com.br/anwei/pitch-anwei-uma-camada-de-seguranca-e-aprovacao-humana-para-agentes-de-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/anwei/pitch-anwei-uma-camada-de-seguranca-e-aprovacao-humana-para-agentes-de-ia</guid>
-<description>[TabNews] Cada vez mais pessoas, profissionais e empresas estão conectando agentes de IA (Claude, Cursor, ChatGPT, MCP e automações) ao e-mail, arquivos, ferramentas internas e dados sensíveis. O p...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 19:43:40 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: meu analisador de currículo dava notas diferentes para a mesma vaga. Foi assim que arrumamos</title>
@@ -69,12 +61,20 @@
 <pubDate>Fri, 25 Dec 2026 17:46:29 -0000</pubDate>
 </item>
 <item>
-<title>NFS-e no Delphi: 5 testes antes de culpar a prefeitura</title>
-<link>https://www.tabnews.com.br/ZaptVupt/nfs-e-no-delphi-5-testes-antes-de-culpar-a-prefeitura</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/ZaptVupt/nfs-e-no-delphi-5-testes-antes-de-culpar-a-prefeitura</guid>
-<description>[TabNews] Quando a NFS-e falha, a primeira suspeita costuma ser a prefeitura. Na prática, boa parte dos erros nasce antes do envio, dentro do próprio sistema. Cinco testes simples separam problema...</description>
+<title>Pitch: KGuard: criei um motor de segurança em C (~8 KB) para Linux/Android usando Seccomp-BPF e Landlock VFS</title>
+<link>https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</guid>
+<description>[TabNews] Olá pessoal! Venho desenvolvendo o KGuard, um motor ultraleve de isolamento de processos (sandboxing) escrito em C para sistemas Linux e Android. O problema que ele resolve Em dispositivo...</description>
 <category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 17:44:49 -0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 16:19:01 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Orare, meu primeiro app Android (e troco testes)</title>
+<link>https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</guid>
+<description>[TabNews] Olá, pessoal! Sou o Rafael e estou lançando meu primeiro app Android: o Orare, de orações. O que ele tem Jornadas de oração guiadas, com lembretes diários Bíblia completa, com busca por v...</description>
+<category>TabNews</category>
+<pubDate>Fri, 25 Dec 2026 14:22:54 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

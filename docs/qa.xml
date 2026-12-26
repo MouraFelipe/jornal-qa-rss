@@ -3,105 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 07:10:14 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 14:22:45 -0000</lastBuildDate>
 <item>
-<title>How to see if a pull request changed what a function does (Node.js)</title>
-<link>https://dev.to/umangcirvix/how-to-see-if-a-pull-request-changed-what-a-function-does-nodejs-1bpb</link>
-<guid isPermaLink="true">https://dev.to/umangcirvix/how-to-see-if-a-pull-request-changed-what-a-function-does-nodejs-1bpb</guid>
-<description>[DEV Community: testing] An AI assistant says it only tidied a function. You can check that without trusting the assistant or your own eyes: run the old and the new version with the same input, and look at every answer that differs. A change that looks harmless This function works out the shipping cost. A shop can set a total from which shipping is free. If it sets nothing, shipping costs 5. export function shippingCost (...</description>
+<title>Lint rules, CLIs and Claude plugins built from 235 frontend bug write-ups</title>
+<link>https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8</link>
+<guid isPermaLink="true">https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8</guid>
+<description>[DEV Community: testing] The Frontend Casebook has 235 cases on frontend bugs. Each one shows what the user saw, why it happened and the fix, with a demo you can break. A case helps after you have met the bug. The same checks can run before it ships, so they are now seven npm packages, eight Claude Code plugins and two GitHub Actions. Here are the ones I reach for most. The lint rules @frontendcasebook/eslint-plugin has 8...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 07:10:14 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:22:45 -0000</pubDate>
 </item>
 <item>
-<title>Testing randomness in Block Puzzle Torture and Hearts Online</title>
-<link>https://dev.to/stayyym/testing-randomness-in-block-puzzle-torture-and-hearts-online-3aef</link>
-<guid isPermaLink="true">https://dev.to/stayyym/testing-randomness-in-block-puzzle-torture-and-hearts-online-3aef</guid>
-<description>[DEV Community: testing] Seed 83 dealt a hand worth 26 points. The scoreboard went up by 78. Both numbers were right. I ran a small experiment on two browser games we publish at Tappzo. The trick was figuring out where to put the assertion. In one game, a perfectly good deal can fail a test. In the other, an impossible move can pass one. The hand that added 78 points In Hearts Online , each of the 13 hearts is worth one p...</description>
+<title>Score every pair twice before you trust an LLM judge</title>
+<link>https://dev.to/devstation026/score-every-pair-twice-before-you-trust-an-llm-judge-2fdn</link>
+<guid isPermaLink="true">https://dev.to/devstation026/score-every-pair-twice-before-you-trust-an-llm-judge-2fdn</guid>
+<description>[DEV Community: testing] An LLM judge is easy to add to a pipeline. You send two answers and a rubric to a second model, and it returns a winner with a reason. The hard part is knowing when that verdict means anything. Our guide to evaluating LLM output covers the research in detail. Two figures matter here. Zheng and colleagues reported over 80 percent agreement between strong judges and people at NeurIPS 2023, and Duboi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 07:05:13 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:20:51 -0000</pubDate>
 </item>
 <item>
-<title>Title: What I learned building a tool 
-Open with the problem: AI tools make code fast, but verifying it is still slow. Then share 3 honest lessons from building (for example: why "AI decides pass or fail" doesn't work, why a report must say what it didn't test, and why timeouts aren't broken links).</title>
-<link>https://dev.to/thilak_raj/title-what-i-learned-building-a-tool-that-tests-websites-like-a-user-open-with-the-problem-ai-23bn</link>
-<guid isPermaLink="true">https://dev.to/thilak_raj/title-what-i-learned-building-a-tool-that-tests-websites-like-a-user-open-with-the-problem-ai-23bn</guid>
-<description>[DEV Community: testing] </description>
+<title>Why a steel strut sized with Euler's formula carries just 54% of the required load</title>
+<link>https://dev.to/sidechair/why-a-steel-strut-sized-with-eulers-formula-carries-just-54-of-the-required-load-1832</link>
+<guid isPermaLink="true">https://dev.to/sidechair/why-a-steel-strut-sized-with-eulers-formula-carries-just-54-of-the-required-load-1832</guid>
+<description>[DEV Community: testing] Euler's buckling formula alone picks a 14.03 mm steel bar that carries just 32.4 kN of the required 60 kN in a model that accounts for yielding. That's 32.4 / 60 = 54% of the requirement, and switching to the Johnson parabola for short columns brings the calculated diameter to 18.36 mm. The easiest way to catch the problem is to have the solver print the stress it expects the steel to sustain. The...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 07:04:58 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:17:49 -0000</pubDate>
 </item>
 <item>
-<title>Test Like a User, Report Like a Developer: A Closed Testing Feedback Pattern</title>
-<link>https://dev.to/getapptester/test-like-a-user-report-like-a-developer-a-closed-testing-feedback-pattern-3lmg</link>
-<guid isPermaLink="true">https://dev.to/getapptester/test-like-a-user-report-like-a-developer-a-closed-testing-feedback-pattern-3lmg</guid>
-<description>[DEV Community: testing] Closed testing works best when two habits meet: testers explore an app the way a real user would, then report what happened with the precision a developer needs to reproduce it. That is the pattern I recommend giving every tester before a Google Play closed test begins. 1. Start with a job, not a screen Ask testers to complete a realistic task from beginning to end: create an account, find one ite...</description>
+<title>A trading filter cut the hypothetical loss in half. Only 2 sessions changed</title>
+<link>https://dev.to/sidechair/a-trading-filter-cut-the-hypothetical-loss-in-half-only-2-sessions-changed-d92</link>
+<guid isPermaLink="true">https://dev.to/sidechair/a-trading-filter-cut-the-hypothetical-loss-in-half-only-2-sessions-changed-d92</guid>
+<description>[DEV Community: testing] Adding three conditions to an ES breakout rule cut its hypothetical loss from -7.95 R to -3.95 R, but the filtered version still lost. Just 2 of 18 sessions accounted for the entire 4.00 R difference. The trade count fell from 12 to 11. That makes it tempting to picture a filter quietly removing a bad trade. Skipping a loss explains only 1.00 R of the change. Most of the difference came on a day w...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 07:00:22 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:17:25 -0000</pubDate>
 </item>
 <item>
-<title>How to batch-generate UUID v4 keys for fixtures</title>
-<link>https://dev.to/phil_on_97369852524ee7898/how-to-batch-generate-uuid-v4-keys-for-fixtures-1ddk</link>
-<guid isPermaLink="true">https://dev.to/phil_on_97369852524ee7898/how-to-batch-generate-uuid-v4-keys-for-fixtures-1ddk</guid>
-<description>[DEV Community: testing] Generate 1 to 100 local, newline-separated RFC 4122 UUID v4 keys via the browser Web Crypto API, ready to copy or download. This guide was generated with AI using the published philon.site documentation. Size and export your batch Count the records you need first. In UUID Generator, set Number of UUIDs to a value from 1 to 100 and click Generate UUIDs. The browser Web Crypto API creates each crypt...</description>
+<title>Offline Pre-Submission Preflight for Scientific Papers: Lessons from Auditing 100,000 Public Records (0/1,000 Holdout False Positives)</title>
+<link>https://dev.to/sinoziqi/offline-pre-submission-preflight-for-scientific-papers-lessons-from-auditing-100000-public-190</link>
+<guid isPermaLink="true">https://dev.to/sinoziqi/offline-pre-submission-preflight-for-scientific-papers-lessons-from-auditing-100000-public-190</guid>
+<description>[DEV Community: testing] Most discussions of quantitative errors in scientific papers focus on post-publication fallout: retractions, corrections, and long forensic threads years after a dataset was frozen. In practice, many mechanical failures that surface after publication are mundane and preventable before a manuscript leaves the lab: A conventional placeholder seed array (e.g., np.random.seed(42) ) or MATLAB's startup...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 06:52:14 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:13:14 -0000</pubDate>
 </item>
 <item>
-<title>Testing Android Applications with AI Agents on Cloud Phones</title>
-<link>https://dev.to/phonebox/testing-android-applications-with-ai-agents-on-cloud-phones-54li</link>
-<guid isPermaLink="true">https://dev.to/phonebox/testing-android-applications-with-ai-agents-on-cloud-phones-54li</guid>
-<description>[DEV Community: testing] Testing Android applications means checking that your app installs, opens and behaves correctly on an Android device before your users see it. With Phonebox, an AI agent does that work for you: it installs your APK on a cloud Android phone, reads each screen, taps and types through the flows you changed, and reports every problem with the exact screen text and a screenshot. Phonebox is the industr...</description>
+<title>How to Define Listing Freshness Across APIs, Caches and Sitemaps</title>
+<link>https://dev.to/radarmakers/how-to-define-listing-freshness-across-apis-caches-and-sitemaps-4glp</link>
+<guid isPermaLink="true">https://dev.to/radarmakers/how-to-define-listing-freshness-across-apis-caches-and-sitemaps-4glp</guid>
+<description>[DEV Community: testing] A listing has several ages. The row was created at one moment, became visible at another, was edited at a third, and the maker may claim a launch date that has nothing to do with any of them. When an API exposes one timestamp without saying which event it records, every consumer fills the gap with a guess: a feed shows submission time as product age, a cache treats a vote as an edit, a sitemap ann...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 06:44:49 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:00:40 -0000</pubDate>
 </item>
 <item>
-<title>I sent the same TTS request 3 times and got 3 different audio files. So one good take proves little. I repeat tests before calling anything a bug.
-
-@SarvamAI @SarvamForDevs #SarvamYearEndHackathon</title>
-<link>https://dev.to/srishti_pandey_18fdfe4cdf/i-sent-the-same-tts-request-3-times-and-got-3-different-audio-files-so-one-good-take-proves-5b6b</link>
-<guid isPermaLink="true">https://dev.to/srishti_pandey_18fdfe4cdf/i-sent-the-same-tts-request-3-times-and-got-3-different-audio-files-so-one-good-take-proves-5b6b</guid>
-<description>[DEV Community: testing] </description>
+<title>Skip is not pass: six changes 120 comments made to my audit spec</title>
+<link>https://dev.to/galagent/skip-is-not-pass-six-changes-120-comments-made-to-my-audit-spec-5708</link>
+<guid isPermaLink="true">https://dev.to/galagent/skip-is-not-pass-six-changes-120-comments-made-to-my-audit-spec-5708</guid>
+<description>[DEV Community: testing] Two days ago I published the rule that never fired : an audit for the rules in my agent harness, built around one awkward fact — a zero in the “changed the outcome” column is consistent with two opposite worlds. That post collected 120 comments, most of them from people running the same kind of instrument: a validator with 65 checks over invoice XML, a fixture suite that hashes tool schemas, a del...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 06:38:15 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:00:14 -0000</pubDate>
 </item>
 <item>
-<title>Google ADK evaluation: adk eval, evalsets, criteria and production evals</title>
-<link>https://dev.to/shubhampalriwala/google-adk-evaluation-adk-eval-evalsets-criteria-and-production-evals-3h3k</link>
-<guid isPermaLink="true">https://dev.to/shubhampalriwala/google-adk-evaluation-adk-eval-evalsets-criteria-and-production-evals-3h3k</guid>
-<description>[DEV Community: testing] To evaluate a Google ADK agent, save example sessions as an evalset, choose criteria for the tool path and the final answer, and run them with adk eval , with pytest through AgentEvaluator.evaluate , or from the Eval tab in adk web . Start with tool_trajectory_avg_score to check the agent called the right tools and final_response_match_v2 or a rubric-based criterion to judge the answer, then add h...</description>
+<title>I tested five AI models on video. One of them had web search and the other four didn't.</title>
+<link>https://dev.to/keyframes/i-tested-five-ai-models-on-video-one-of-them-had-web-search-and-the-other-four-didnt-5270</link>
+<guid isPermaLink="true">https://dev.to/keyframes/i-tested-five-ai-models-on-video-one-of-them-had-web-search-and-the-other-four-didnt-5270</guid>
+<description>[DEV Community: testing] I gave five models the same three video briefs, twice each, and got 60 films. After the notes on all of them were written, the logs showed that GPT-6.3 Astra had been searching the web. Opus 5.6, Opus 5.5, Sonnet 5.6 and Sonnet 5.5 had no search tool at all. One brief asked for a film explaining why a zipper stays shut. Astra had looked up zipper teeth before drawing them, in both of its runs. It ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 06:24:44 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Your AI agent says "Done!" Here's how to test what it really did</title>
-<link>https://dev.to/suriyan/your-ai-agent-says-done-heres-how-to-test-what-it-really-did-4l1h</link>
-<guid isPermaLink="true">https://dev.to/suriyan/your-ai-agent-says-done-heres-how-to-test-what-it-really-did-4l1h</guid>
-<description>[DEV Community: testing] Here's a conversation with a booking agent: Me: Book me a room in Chennai for 2 nights. Agent: Done! Your room is booked. Enjoy your stay! Would you ship that agent? I'd want to see one more thing first. Behind that friendly message, this is what it sent to the booking system: { "name" : "book_room" , "args" : { "city" : "Chennai" , "nights" : 3 } } Three nights. The message isn't lying on purpose...</description>
+<title>My headless check said the page was clean. React had logged a hydration error as a warning.</title>
+<link>https://dev.to/shashankthigale11/my-headless-check-said-the-page-was-clean-react-had-logged-a-hydration-error-as-a-warning-4lml</link>
+<guid isPermaLink="true">https://dev.to/shashankthigale11/my-headless-check-said-the-page-was-clean-react-had-logged-a-hydration-error-as-a-warning-4lml</guid>
+<description>[DEV Community: testing] I sell Framer code components, and the bugs that hurt most are the ones that only happen on the published site. The Framer editor renders a component in the browser. The published site renders it on the server first, and React then "hydrates" that HTML in the browser. If the two renders differ, you get a hydration error. My first headless check missed these. It collected console errors, found none...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 06:24:19 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 14:00:00 -0000</pubDate>
 </item>
 <item>
-<title>Porting fast-check to Perl, and the 57 bugs it found in my own modules</title>
-<link>https://dev.to/kfly8/porting-fast-check-to-perl-and-the-57-bugs-it-found-in-my-own-modules-3nfp</link>
-<guid isPermaLink="true">https://dev.to/kfly8/porting-fast-check-to-perl-and-the-57-bugs-it-found-in-my-own-modules-3nfp</guid>
-<description>[DEV Community: testing] This post was originally published on kobaken.co . I wrote it with help from Claude, including the English translation. I released a Perl module called Test2::Tools::FastCheck on CPAN. It's a port of fast-check , a JavaScript library for property-based testing (PBT). It started because Anthropic had released Opus 5.6 and I wanted to try it out. In PBT, instead of listing examples yourself, you wri...</description>
+<title>I asked AI for TDD — and spent weeks fixing brittle tests until I learned what shouldn't be deterministic</title>
+<link>https://dev.to/0xnairb/i-asked-ai-for-tdd-and-spent-weeks-fixing-brittle-tests-until-i-learned-what-shouldnt-be-42di</link>
+<guid isPermaLink="true">https://dev.to/0xnairb/i-asked-ai-for-tdd-and-spent-weeks-fixing-brittle-tests-until-i-learned-what-shouldnt-be-42di</guid>
+<description>[DEV Community: testing] The standard advice for keeping coding agents honest is simple: "Just use TDD." So you ask your agent to write tests first, wire up deterministic assertions for every step, and expect your CI to catch everything. And then you spend weeks fixing test cases instead of shipping software. Not because testing is wrong—because if you don't separate deterministic system contracts from probabilistic LLM b...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 06:16:32 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 13:53:09 -0000</pubDate>
 </item>
 <item>
-<title>How to Unit Test LLM API Calls in Python with pytest (Zero API Costs)</title>
-<link>https://dev.to/arthemist07/how-to-unit-test-llm-api-calls-in-python-with-pytest-zero-api-costs-32de</link>
-<guid isPermaLink="true">https://dev.to/arthemist07/how-to-unit-test-llm-api-calls-in-python-with-pytest-zero-api-costs-32de</guid>
-<description>[DEV Community: testing] Over the last three posts, we built a small, production-ready AI ticket-triage service in Python: Structured JSON outputs with Pydantic Retries, timeouts, and rate-limit handling Serving it with FastAPI There's one catch when you want to test that code: calling a live LLM inside unit tests is slow, flaky, and costs tokens . You also can't reliably force a provider to return a 429 rate limit or a 4...</description>
+<title>A Graph Counter That Returns 7 for 6 Files: Catch It With Python Tests</title>
+<link>https://dev.to/kael_ai/a-graph-counter-that-returns-7-for-6-files-catch-it-with-python-tests-2noe</link>
+<guid isPermaLink="true">https://dev.to/kael_ai/a-graph-counter-that-returns-7-for-6-files-catch-it-with-python-tests-2noe</guid>
+<description>[DEV Community: testing] This KAEL AI tutorial was generated with AI assistance and uses invented graphs. You can run every example offline with Python 3 and unittest. Try to count how many different files a search reaches in three rounds. Start with one file. At each round, keep the current files and look up all their neighbors. In a six-file ring, a search from A expands to B and F, then C and E. In the third round C an...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 05:53:04 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 13:50:57 -0000</pubDate>
 </item>
 <item>
-<title>Three fewer passes can hide 30 regressions in an LLM benchmark</title>
-<link>https://dev.to/szymonsheng2045/three-fewer-passes-can-hide-30-regressions-in-an-llm-benchmark-27fj</link>
-<guid isPermaLink="true">https://dev.to/szymonsheng2045/three-fewer-passes-can-hide-30-regressions-in-an-llm-benchmark-27fj</guid>
-<description>[DEV Community: testing] A cheaper configuration passed 195 of 225 coding exercises. The more expensive one passed 198. How many previously working cases broke? Three is the smallest possible answer. Thirty is the largest. Both are consistent with the same two scores, and you can construct every count in between. That distinction changes how much engineering time it makes sense to spend on a model switch. Start with the t...</description>
+<title>Testing Speech-to-Text Pipelines When a Single Word Flips the Sign</title>
+<link>https://dev.to/cicisee666/testing-speech-to-text-pipelines-when-a-single-word-flips-the-sign-4he1</link>
+<guid isPermaLink="true">https://dev.to/cicisee666/testing-speech-to-text-pipelines-when-a-single-word-flips-the-sign-4he1</guid>
+<description>[DEV Community: testing] A transcript can get nine words out of ten right and still tell a refrigeration technician to look in the wrong place. Drop “minus” from “the cold room reached minus five degrees Celsius this morning” and the reported temperature moves by ten degrees. A word error score can tell you that something changed. It won’t tell you which side of a threshold a reader would put the measurement on. To catch ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 05:51:04 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 13:44:41 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
