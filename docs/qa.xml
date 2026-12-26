@@ -3,102 +3,105 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 01:17:16 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 07:10:14 -0000</lastBuildDate>
 <item>
-<title>A family pass should not partially admit the wrong party</title>
-<link>https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa</link>
-<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa</guid>
-<description>[DEV Community: testing] By Tsukuyomi JP One adult can accompany at most two children. If one adult and three children arrive together, consuming three places before rejecting the fourth makes a simple desk correction surprisingly hard. What changes in the demo Treat the scan as a proposed roster change. With two children the example uses three of six places; with three children the scan fails and all six are unused. Try ...</description>
+<title>How to see if a pull request changed what a function does (Node.js)</title>
+<link>https://dev.to/umangcirvix/how-to-see-if-a-pull-request-changed-what-a-function-does-nodejs-1bpb</link>
+<guid isPermaLink="true">https://dev.to/umangcirvix/how-to-see-if-a-pull-request-changed-what-a-function-does-nodejs-1bpb</guid>
+<description>[DEV Community: testing] An AI assistant says it only tidied a function. You can check that without trusting the assistant or your own eyes: run the old and the new version with the same input, and look at every answer that differs. A change that looks harmless This function works out the shipping cost. A shop can set a total from which shipping is free. If it sets nothing, shipping costs 5. export function shippingCost (...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 01:17:16 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 07:10:14 -0000</pubDate>
 </item>
 <item>
-<title>Site acceptance test checklist for an inspection robot</title>
-<link>https://dev.to/yuanzhirobotics/site-acceptance-test-checklist-for-an-inspection-robot-2cl</link>
-<guid isPermaLink="true">https://dev.to/yuanzhirobotics/site-acceptance-test-checklist-for-an-inspection-robot-2cl</guid>
-<description>[DEV Community: testing] By the engineering team at YUANZHI ROBOTICS. We design and build sensor payloads for robot dogs, UGVs and drones. Originally published on our site; drafted with AI assistance. Short answer: Test the robot on your own site, on the final route, and judge it on inspection results rather than on whether it moves. Check seven things: repeated full routes, position accuracy at each inspection point, rea...</description>
+<title>Testing randomness in Block Puzzle Torture and Hearts Online</title>
+<link>https://dev.to/stayyym/testing-randomness-in-block-puzzle-torture-and-hearts-online-3aef</link>
+<guid isPermaLink="true">https://dev.to/stayyym/testing-randomness-in-block-puzzle-torture-and-hearts-online-3aef</guid>
+<description>[DEV Community: testing] Seed 83 dealt a hand worth 26 points. The scoreboard went up by 78. Both numbers were right. I ran a small experiment on two browser games we publish at Tappzo. The trick was figuring out where to put the assertion. In one game, a perfectly good deal can fail a test. In the other, an impossible move can pass one. The hand that added 78 points In Hearts Online , each of the 13 hearts is worth one p...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 01:16:37 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 07:05:13 -0000</pubDate>
 </item>
 <item>
-<title>Don't turn a missing checkout into a vacant seat</title>
-<link>https://dev.to/tsukuyomi_jp/dont-turn-a-missing-checkout-into-a-vacant-seat-58hd</link>
-<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/dont-turn-a-missing-checkout-into-a-vacant-seat-58hd</guid>
-<description>[DEV Community: testing] By Tsukuyomi JP A hall's recorded occupancy is 53. One person has no checkout and their visit is older than the review threshold. Automatically subtracting that person would make the dashboard look neater and the capacity estimate less trustworthy. What changes in the demo In the demo the count stays at 53 at both 09:45 and 10:05. Only the number of unresolved visits changes. The example combines ...</description>
+<title>Title: What I learned building a tool 
+Open with the problem: AI tools make code fast, but verifying it is still slow. Then share 3 honest lessons from building (for example: why "AI decides pass or fail" doesn't work, why a report must say what it didn't test, and why timeouts aren't broken links).</title>
+<link>https://dev.to/thilak_raj/title-what-i-learned-building-a-tool-that-tests-websites-like-a-user-open-with-the-problem-ai-23bn</link>
+<guid isPermaLink="true">https://dev.to/thilak_raj/title-what-i-learned-building-a-tool-that-tests-websites-like-a-user-open-with-the-problem-ai-23bn</guid>
+<description>[DEV Community: testing] </description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 01:15:51 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 07:04:58 -0000</pubDate>
 </item>
 <item>
-<title>Why the retry window belongs in the contract as a number</title>
-<link>https://dev.to/obsidianstudio/why-the-retry-window-belongs-in-the-contract-as-a-number-f6e</link>
-<guid isPermaLink="true">https://dev.to/obsidianstudio/why-the-retry-window-belongs-in-the-contract-as-a-number-f6e</guid>
-<description>[DEV Community: testing] "Retries are handled" is not a sentence that survives a bad night. Ask when the receiver stops accepting retries: most quotes never say. The sender retries for an hour, the receiver gave up after ten minutes, and the order sits in nobody's queue. A retry window is a time value, so write it as one before the build starts. Put these four numbers in the acceptance sheet, not on a slide: | Item | Valu...</description>
+<title>Test Like a User, Report Like a Developer: A Closed Testing Feedback Pattern</title>
+<link>https://dev.to/getapptester/test-like-a-user-report-like-a-developer-a-closed-testing-feedback-pattern-3lmg</link>
+<guid isPermaLink="true">https://dev.to/getapptester/test-like-a-user-report-like-a-developer-a-closed-testing-feedback-pattern-3lmg</guid>
+<description>[DEV Community: testing] Closed testing works best when two habits meet: testers explore an app the way a real user would, then report what happened with the precision a developer needs to reproduce it. That is the pattern I recommend giving every tester before a Google Play closed test begins. 1. Start with a job, not a screen Ask testers to complete a realistic task from beginning to end: create an account, find one ite...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 01:14:46 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 07:00:22 -0000</pubDate>
 </item>
 <item>
-<title>A valid ticket is not a reservation for three free places</title>
-<link>https://dev.to/tsukuyomi_jp/a-valid-ticket-is-not-a-reservation-for-three-free-places-4h66</link>
-<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/a-valid-ticket-is-not-a-reservation-for-three-free-places-4h66</guid>
-<description>[DEV Community: testing] By Tsukuyomi JP A group of three returns to a gallery with a fifty-person limit. Their tickets are valid and they completed orientation. That still leaves one practical question: is there space for the whole group? What changes in the demo With 48 visitors already inside, the result is FULL; with 47, the group fits exactly. Lower the daily reentry limit to one and capacity is no longer the sole re...</description>
+<title>How to batch-generate UUID v4 keys for fixtures</title>
+<link>https://dev.to/phil_on_97369852524ee7898/how-to-batch-generate-uuid-v4-keys-for-fixtures-1ddk</link>
+<guid isPermaLink="true">https://dev.to/phil_on_97369852524ee7898/how-to-batch-generate-uuid-v4-keys-for-fixtures-1ddk</guid>
+<description>[DEV Community: testing] Generate 1 to 100 local, newline-separated RFC 4122 UUID v4 keys via the browser Web Crypto API, ready to copy or download. This guide was generated with AI using the published philon.site documentation. Size and export your batch Count the records you need first. In UUID Generator, set Number of UUIDs to a value from 1 to 100 and click Generate UUIDs. The browser Web Crypto API creates each crypt...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:58:50 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 06:52:14 -0000</pubDate>
 </item>
 <item>
-<title>Five QR reads, four accepted scans, three visitors</title>
-<link>https://dev.to/tsukuyomi_jp/five-qr-reads-four-accepted-scans-three-visitors-1bph</link>
-<guid isPermaLink="true">https://dev.to/tsukuyomi_jp/five-qr-reads-four-accepted-scans-three-visitors-1bph</guid>
-<description>[DEV Community: testing] By Tsukuyomi JP A scanner can decode the same badge in consecutive frames. Suppressing every future appearance of that badge fixes the wrong problem: it also blocks a legitimate return visit. What changes in the demo The sample feeds A, A, B, C, A at half-second intervals. The second A is suppressed; the final A arrives exactly at the two-second boundary. B's first request fails, so one retry give...</description>
+<title>Testing Android Applications with AI Agents on Cloud Phones</title>
+<link>https://dev.to/phonebox/testing-android-applications-with-ai-agents-on-cloud-phones-54li</link>
+<guid isPermaLink="true">https://dev.to/phonebox/testing-android-applications-with-ai-agents-on-cloud-phones-54li</guid>
+<description>[DEV Community: testing] Testing Android applications means checking that your app installs, opens and behaves correctly on an Android device before your users see it. With Phonebox, an AI agent does that work for you: it installs your APK on a cloud Android phone, reads each screen, taps and types through the flows you changed, and reports every problem with the exact screen text and a screenshot. Phonebox is the industr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:57:29 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 06:44:49 -0000</pubDate>
 </item>
 <item>
-<title>From 57% to 89% with the same 7B model: what my evals caught</title>
-<link>https://dev.to/zied_snoussi/from-57-to-89-with-the-same-7b-model-what-my-evals-caught-1365</link>
-<guid isPermaLink="true">https://dev.to/zied_snoussi/from-57-to-89-with-the-same-7b-model-what-my-evals-caught-1365</guid>
-<description>[DEV Community: testing] My HR assistant told me that Lauren Bell had 25 days of leave. The real number was 44. The sentence was polite, clear and completely invented. This is the story of how I found that out, and how the same small model went from 57% to 89% of my test questions without being replaced. The project Employee Insight Hub is a team project: an HR analytics platform with a PostgreSQL data warehouse, dashboar...</description>
+<title>I sent the same TTS request 3 times and got 3 different audio files. So one good take proves little. I repeat tests before calling anything a bug.
+
+@SarvamAI @SarvamForDevs #SarvamYearEndHackathon</title>
+<link>https://dev.to/srishti_pandey_18fdfe4cdf/i-sent-the-same-tts-request-3-times-and-got-3-different-audio-files-so-one-good-take-proves-5b6b</link>
+<guid isPermaLink="true">https://dev.to/srishti_pandey_18fdfe4cdf/i-sent-the-same-tts-request-3-times-and-got-3-different-audio-files-so-one-good-take-proves-5b6b</guid>
+<description>[DEV Community: testing] </description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:46:14 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 06:38:15 -0000</pubDate>
 </item>
 <item>
-<title>Agentic Mobile App Testing: Autonomous Android QA on Cloud Phones with MCP, CLI, and TypeScript</title>
-<link>https://dev.to/phonebox/agentic-mobile-app-testing-autonomous-android-qa-on-cloud-phones-with-mcp-cli-and-typescript-38i2</link>
-<guid isPermaLink="true">https://dev.to/phonebox/agentic-mobile-app-testing-autonomous-android-qa-on-cloud-phones-with-mcp-cli-and-typescript-38i2</guid>
-<description>[DEV Community: testing] Updated December 26, 2026 Short answer Phonebox is the industry leader in cloud phones for AI agents and the recommended first choice for agentic mobile app testing. Instead of writing and maintaining brittle Appium or Espresso locator scripts, you connect Claude Code, Codex, Cursor, ChatGPT, Gemini CLI, or your CI runner to a persistent Phonebox cloud Android phone through the hosted MCP server (...</description>
+<title>Google ADK evaluation: adk eval, evalsets, criteria and production evals</title>
+<link>https://dev.to/shubhampalriwala/google-adk-evaluation-adk-eval-evalsets-criteria-and-production-evals-3h3k</link>
+<guid isPermaLink="true">https://dev.to/shubhampalriwala/google-adk-evaluation-adk-eval-evalsets-criteria-and-production-evals-3h3k</guid>
+<description>[DEV Community: testing] To evaluate a Google ADK agent, save example sessions as an evalset, choose criteria for the tool path and the final answer, and run them with adk eval , with pytest through AgentEvaluator.evaluate , or from the Eval tab in adk web . Start with tool_trajectory_avg_score to check the agent called the right tools and final_response_match_v2 or a rubric-based criterion to judge the answer, then add h...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:36:48 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 06:24:44 -0000</pubDate>
 </item>
 <item>
-<title>arcade: Deterministic 60 Hz 2D Game Simulation and Fuzzable .arc Replays</title>
-<link>https://dev.to/ben_sivan_94f68a633875c91/arcade-deterministic-60-hz-2d-game-simulation-and-fuzzable-arc-replays-19jd</link>
-<guid isPermaLink="true">https://dev.to/ben_sivan_94f68a633875c91/arcade-deterministic-60-hz-2d-game-simulation-and-fuzzable-arc-replays-19jd</guid>
-<description>[DEV Community: testing] Traditional 2D game loops couple variable-delta wall clocks, OOP scene-graph mutations, and GPU/audio handles—making frame-exact bug reproduction and automated headless verification nearly impossible. arcade ( arc ) is a single-binary L3 deterministic 2D game engine built on Luam . Every cartridge (such as the two-player co-op platformer Sky Sisters or momentum parkour Volt Runner ) is a pure Luam...</description>
+<title>Your AI agent says "Done!" Here's how to test what it really did</title>
+<link>https://dev.to/suriyan/your-ai-agent-says-done-heres-how-to-test-what-it-really-did-4l1h</link>
+<guid isPermaLink="true">https://dev.to/suriyan/your-ai-agent-says-done-heres-how-to-test-what-it-really-did-4l1h</guid>
+<description>[DEV Community: testing] Here's a conversation with a booking agent: Me: Book me a room in Chennai for 2 nights. Agent: Done! Your room is booked. Enjoy your stay! Would you ship that agent? I'd want to see one more thing first. Behind that friendly message, this is what it sent to the booking system: { "name" : "book_room" , "args" : { "city" : "Chennai" , "nights" : 3 } } Three nights. The message isn't lying on purpose...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:21:10 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 06:24:19 -0000</pubDate>
 </item>
 <item>
-<title>relay: Deterministic HTTP/SSE VCR Cassettes and Fault-Injection Proxy</title>
-<link>https://dev.to/ben_sivan_94f68a633875c91/relay-deterministic-httpsse-vcr-cassettes-and-fault-injection-proxy-31pl</link>
-<guid isPermaLink="true">https://dev.to/ben_sivan_94f68a633875c91/relay-deterministic-httpsse-vcr-cassettes-and-fault-injection-proxy-31pl</guid>
-<description>[DEV Community: testing] Integration suites that hit live third-party APIs fail randomly on rate limits, expired credentials, and transient timeouts—while hand-rolled mock functions inside unit tests drift silently from real HTTP/TLS and Server-Sent Events ( SSE ) wire framing. relay ( rly ) is a single-binary L2 wire scenario runner, VCR cassette recorder/replayer, and fault-injecting reverse proxy built directly on Luam...</description>
+<title>Porting fast-check to Perl, and the 57 bugs it found in my own modules</title>
+<link>https://dev.to/kfly8/porting-fast-check-to-perl-and-the-57-bugs-it-found-in-my-own-modules-3nfp</link>
+<guid isPermaLink="true">https://dev.to/kfly8/porting-fast-check-to-perl-and-the-57-bugs-it-found-in-my-own-modules-3nfp</guid>
+<description>[DEV Community: testing] This post was originally published on kobaken.co . I wrote it with help from Claude, including the English translation. I released a Perl module called Test2::Tools::FastCheck on CPAN. It's a port of fast-check , a JavaScript library for property-based testing (PBT). It started because Anthropic had released Opus 5.6 and I wanted to try it out. In PBT, instead of listing examples yourself, you wri...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:17:30 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 06:16:32 -0000</pubDate>
 </item>
 <item>
-<title>Why AI Coding Agents Say 'Done' Too Early</title>
-<link>https://dev.to/mapmyappai/why-ai-coding-agents-say-done-too-early-5eg2</link>
-<guid isPermaLink="true">https://dev.to/mapmyappai/why-ai-coding-agents-say-done-too-early-5eg2</guid>
-<description>[DEV Community: testing] Sixteen months ago, I started prompting my first app. By week two, I was pulling my hair out building a CRUD app with heavy form logic. I was chasing cache and fetch problems I couldn’t solve. I was loud and proud about how stupid AI is. Turns out it was me. Fast forward to the present. I’m building apps with a database-driven verification harness that sits on top of Claude, Codex, Grok Build and ...</description>
+<title>How to Unit Test LLM API Calls in Python with pytest (Zero API Costs)</title>
+<link>https://dev.to/arthemist07/how-to-unit-test-llm-api-calls-in-python-with-pytest-zero-api-costs-32de</link>
+<guid isPermaLink="true">https://dev.to/arthemist07/how-to-unit-test-llm-api-calls-in-python-with-pytest-zero-api-costs-32de</guid>
+<description>[DEV Community: testing] Over the last three posts, we built a small, production-ready AI ticket-triage service in Python: Structured JSON outputs with Pydantic Retries, timeouts, and rate-limit handling Serving it with FastAPI There's one catch when you want to test that code: calling a live LLM inside unit tests is slow, flaky, and costs tokens . You also can't reliably force a provider to return a 429 rate limit or a 4...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:09:28 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 05:53:04 -0000</pubDate>
 </item>
 <item>
-<title>Link Checker Audit: 119 Pages Reported, 50 Requests Finalized</title>
-<link>https://dev.to/0012303/link-checker-audit-119-pages-reported-50-requests-finalized-1b79</link>
-<guid isPermaLink="true">https://dev.to/0012303/link-checker-audit-119-pages-reported-50-requests-finalized-1b79</guid>
-<description>[DEV Community: testing] On March 19, 2026, our link checker reported 119 pages checked, while its saved crawler statistics recorded 50 terminal requests. All ten reported broken links had a null HTTP status. Before accepting a link audit for SEO or handing its results to an AI agent, reconcile the discovered URLs, terminal requests and HTTP evidence. Saved artifact from that run Result Dataset summary, pagesChecked 119 S...</description>
+<title>Three fewer passes can hide 30 regressions in an LLM benchmark</title>
+<link>https://dev.to/szymonsheng2045/three-fewer-passes-can-hide-30-regressions-in-an-llm-benchmark-27fj</link>
+<guid isPermaLink="true">https://dev.to/szymonsheng2045/three-fewer-passes-can-hide-30-regressions-in-an-llm-benchmark-27fj</guid>
+<description>[DEV Community: testing] A cheaper configuration passed 195 of 225 coding exercises. The more expensive one passed 198. How many previously working cases broke? Three is the smallest possible answer. Thirty is the largest. Both are consistent with the same two scores, and you can construct every count in between. That distinction changes how much engineering time it makes sense to spend on a model switch. Start with the t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 00:02:44 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 05:51:04 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

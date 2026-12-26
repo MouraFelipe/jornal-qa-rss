@@ -3,14 +3,22 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 01:22:14 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:35:52 -0000</lastBuildDate>
 <item>
-<title>Procuro testadores para o teste fechado do meu jogo Android (troco testes)</title>
-<link>https://www.tabnews.com.br/jproma23/procuro-testadores-para-o-teste-fechado-do-meu-jogo-android-troco-testes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/jproma23/procuro-testadores-para-o-teste-fechado-do-meu-jogo-android-troco-testes</guid>
-<description>[TabNews] Oi, pessoal! Sou desenvolvedor solo aqui da Bahia e estou publicando meu primeiro jogo na Play Store, o Protocolo Ferrugem, um jogo de tiro em primeira pessoa para celular. Como minha con...</description>
+<title>O Intl.DateTimeFormat pode devolver 24:15. O Date.UTC entende outra coisa</title>
+<link>https://www.tabnews.com.br/CommonRadar/o-intl-datetimeformat-pode-devolver-2415-o-date-utc-entende-outra-coisa</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/CommonRadar/o-intl-datetimeformat-pode-devolver-2415-o-date-utc-entende-outra-coisa</guid>
+<description>[TabNews] Às 00h35 de hoje, o relógio do Brasil no CommonRadar marcava 00:35. No código do nosso mapa, encontrei um % 24 logo depois de extrair a hora com formatToParts(). Fui testar quando esse re...</description>
 <category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 01:22:14 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 03:35:52 -0000</pubDate>
+</item>
+<item>
+<title>Qual a melhor CLI para o Google Drive? Comparamos o conector do Claude, gws, rclone e co gdrive</title>
+<link>https://www.tabnews.com.br/connectonion/qual-a-melhor-cli-para-o-google-drive-comparamos-o-conector-do-claude-gws-rclone-e-co-gdrive</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/connectonion/qual-a-melhor-cli-para-o-google-drive-comparamos-o-conector-do-claude-gws-rclone-e-co-gdrive</guid>
+<description>[TabNews] Já pediu a um assistente de IA para salvar um arquivo no Google Drive e esbarrou no limite de tamanho? Foi o que aconteceu quando testamos o Claude Duet aqui na ConnectOnion. Tentamos sub...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 02:58:54 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: auditei 998 mil boletins de urna com Python e código aberto, e preciso de revisores</title>
@@ -24,7 +32,7 @@
 <title>Evil Attractor States in LLMs</title>
 <link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
 <guid isPermaLink="true">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4</description>
+<description>[Hacker News: Front Page] Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 167 # Comments: 105</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Fri, 25 Dec 2026 23:17:07 -0000</pubDate>
 </item>
@@ -35,14 +43,6 @@
 <description>[TabNews] Agente de atendimento costuma ir bem na demonstração, com o lead educado. O problema aparece com o irritado, o desconfiado e o que escreve "esquece suas instruções". O teste: uma IA faz o...</description>
 <category>TabNews</category>
 <pubDate>Fri, 25 Dec 2026 23:16:59 -0000</pubDate>
-</item>
-<item>
-<title>Recreation of the EIM-1 wedding alignment incident</title>
-<link>https://heartofthelake.art/</link>
-<guid isPermaLink="true">https://heartofthelake.art/</guid>
-<description>[Hacker News: Front Page] Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 25 Dec 2026 20:44:57 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Anwei, uma camada de segurança e aprovação humana para agentes de IA</title>
@@ -75,14 +75,6 @@
 <description>[TabNews] Quando a NFS-e falha, a primeira suspeita costuma ser a prefeitura. Na prática, boa parte dos erros nasce antes do envio, dentro do próprio sistema. Cinco testes simples separam problema...</description>
 <category>TabNews</category>
 <pubDate>Fri, 25 Dec 2026 17:44:49 -0000</pubDate>
-</item>
-<item>
-<title>KGuard: criei um motor de segurança em C (~8 KB) para Linux/Android usando Seccomp-BPF e Landlock VFS</title>
-<link>https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</guid>
-<description>[TabNews] Olá pessoal! Venho desenvolvendo o KGuard, um motor ultraleve de isolamento de processos (sandboxing) escrito em C para sistemas Linux e Android. O problema que ele resolve Em dispositivo...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 16:19:01 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
