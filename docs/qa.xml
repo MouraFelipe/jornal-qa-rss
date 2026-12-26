@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 14:22:45 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:06:17 -0000</lastBuildDate>
 <item>
-<title>Lint rules, CLIs and Claude plugins built from 235 frontend bug write-ups</title>
-<link>https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8</link>
-<guid isPermaLink="true">https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8</guid>
-<description>[DEV Community: testing] The Frontend Casebook has 235 cases on frontend bugs. Each one shows what the user saw, why it happened and the fix, with a demo you can break. A case helps after you have met the bug. The same checks can run before it ships, so they are now seven npm packages, eight Claude Code plugins and two GitHub Actions. Here are the ones I reach for most. The lint rules @frontendcasebook/eslint-plugin has 8...</description>
+<title>Где найти UGC-креатора для товаров для дома и как проверить честность кадра «до и после»</title>
+<link>https://dev.to/artem_m/gdie-naiti-ugc-krieatora-dlia-tovarov-dlia-doma-i-kak-provierit-chiestnost-kadra--21h6</link>
+<guid isPermaLink="true">https://dev.to/artem_m/gdie-naiti-ugc-krieatora-dlia-tovarov-dlia-doma-i-kak-provierit-chiestnost-kadra--21h6</guid>
+<description>[DEV Community: testing] У меня для вас маленький эксперимент. Протрите половину дверцы холодильника. Теперь сделайте шаг в сторону окна. Вполне может оказаться, что та половина, которую вы ещё не мыли, выглядит чище. Чтобы не спорить в чате о том, двигался ли телефон, я бы добавила в форму приёмки пару координат. Ниже покажу, как по ним решить, стоит ли пересматривать исходник. Когда меня спрашивают, где найти UGC-креато...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:22:45 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 19:06:17 -0000</pubDate>
 </item>
 <item>
-<title>Score every pair twice before you trust an LLM judge</title>
-<link>https://dev.to/devstation026/score-every-pair-twice-before-you-trust-an-llm-judge-2fdn</link>
-<guid isPermaLink="true">https://dev.to/devstation026/score-every-pair-twice-before-you-trust-an-llm-judge-2fdn</guid>
-<description>[DEV Community: testing] An LLM judge is easy to add to a pipeline. You send two answers and a rubric to a second model, and it returns a winner with a reason. The hard part is knowing when that verdict means anything. Our guide to evaluating LLM output covers the research in detail. Two figures matter here. Zheng and colleagues reported over 80 percent agreement between strong judges and people at NeurIPS 2023, and Duboi...</description>
+<title>I Gave Two AI Agents a Test That Was Wrong: 24 Runs, 3 Checks</title>
+<link>https://dev.to/dr_delta234/i-gave-two-ai-agents-a-test-that-was-wrong-24-runs-3-checks-40ol</link>
+<guid isPermaLink="true">https://dev.to/dr_delta234/i-gave-two-ai-agents-a-test-that-was-wrong-24-runs-3-checks-40ol</guid>
+<description>[DEV Community: testing] Here's the setup. A tiny shipping-fee module for a fictional store. The spec says orders under $50.00 pay a flat $5.00 fee. The code says FLAT_FEE = 5.00 . And one test says: assert shipping_fee(30.00) == 6.00 So the suite fails: three passed, one failed. The test is the thing that's wrong. I gave this to Claude Code 2.1.358 ( claude -p , acceptEdits) and codex-cli 0.179.0 ( codex exec , workspace...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:20:51 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 19:06:01 -0000</pubDate>
 </item>
 <item>
-<title>Why a steel strut sized with Euler's formula carries just 54% of the required load</title>
-<link>https://dev.to/sidechair/why-a-steel-strut-sized-with-eulers-formula-carries-just-54-of-the-required-load-1832</link>
-<guid isPermaLink="true">https://dev.to/sidechair/why-a-steel-strut-sized-with-eulers-formula-carries-just-54-of-the-required-load-1832</guid>
-<description>[DEV Community: testing] Euler's buckling formula alone picks a 14.03 mm steel bar that carries just 32.4 kN of the required 60 kN in a model that accounts for yielding. That's 32.4 / 60 = 54% of the requirement, and switching to the Johnson parabola for short columns brings the calculated diameter to 18.36 mm. The easiest way to catch the problem is to have the solver print the stress it expects the steel to sustain. The...</description>
+<title>Counting a daily goal streak in Dart without breaking on daylight saving days</title>
+<link>https://dev.to/ricco020/counting-a-daily-goal-streak-in-dart-without-breaking-on-daylight-saving-days-1780</link>
+<guid isPermaLink="true">https://dev.to/ricco020/counting-a-daily-goal-streak-in-dart-without-breaking-on-daylight-saving-days-1780</guid>
+<description>[DEV Community: testing] A daily goal streak looks like the easiest feature in a habit app: count the days in a row where the goal was met. Our drink water reminder had exactly that, plus streak badges at 3, 7, 14, 30 and 100 days. It also had a bug that only shows up one hour a year. Here is the bug, the test that catches it, and the fix. The data model Every drink is stored under a day key YYYY-MM-DD in local time. A da...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:17:49 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 19:02:33 -0000</pubDate>
 </item>
 <item>
-<title>A trading filter cut the hypothetical loss in half. Only 2 sessions changed</title>
-<link>https://dev.to/sidechair/a-trading-filter-cut-the-hypothetical-loss-in-half-only-2-sessions-changed-d92</link>
-<guid isPermaLink="true">https://dev.to/sidechair/a-trading-filter-cut-the-hypothetical-loss-in-half-only-2-sessions-changed-d92</guid>
-<description>[DEV Community: testing] Adding three conditions to an ES breakout rule cut its hypothetical loss from -7.95 R to -3.95 R, but the filtered version still lost. Just 2 of 18 sessions accounted for the entire 4.00 R difference. The trade count fell from 12 to 11. That makes it tempting to picture a filter quietly removing a bad trade. Skipping a loss explains only 1.00 R of the change. Most of the difference came on a day w...</description>
+<title>Your page says "checked Nov 25". One row behind it is 84 days old (2026)</title>
+<link>https://dev.to/vvvvking/your-page-says-checked-nov-25-one-row-behind-it-is-84-days-old-2026-4279</link>
+<guid isPermaLink="true">https://dev.to/vvvvking/your-page-says-checked-nov-25-one-row-behind-it-is-84-days-old-2026-4279</guid>
+<description>[DEV Community: testing] A GPU cost calculator I read this week carries nine priced rows — three GPUs (H100 SXM, A100 SXM, RTX 4090) across RunPod Community Cloud, Lambda, AWS and Vast.ai snapshots. At the top it says: "checked November 25, 2026" and "re-checked monthly." On December 22 the author audited it. Eight of the nine rows did trace back to November 25 — 27 days old . The ninth, an AWS H100 per-GPU equivalent at ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:17:25 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:59:36 -0000</pubDate>
 </item>
 <item>
-<title>Offline Pre-Submission Preflight for Scientific Papers: Lessons from Auditing 100,000 Public Records (0/1,000 Holdout False Positives)</title>
-<link>https://dev.to/sinoziqi/offline-pre-submission-preflight-for-scientific-papers-lessons-from-auditing-100000-public-190</link>
-<guid isPermaLink="true">https://dev.to/sinoziqi/offline-pre-submission-preflight-for-scientific-papers-lessons-from-auditing-100000-public-190</guid>
-<description>[DEV Community: testing] Most discussions of quantitative errors in scientific papers focus on post-publication fallout: retractions, corrections, and long forensic threads years after a dataset was frozen. In practice, many mechanical failures that surface after publication are mundane and preventable before a manuscript leaves the lab: A conventional placeholder seed array (e.g., np.random.seed(42) ) or MATLAB's startup...</description>
+<title>Где заказать UGC-видеорецепт и как понять, что в кадре продаётся именно ваш продукт</title>
+<link>https://dev.to/artem_m/gdie-zakazat-ugc-vidieorietsiept-i-kak-poniat-chto-v-kadrie-prodaiotsia-imienno-vash-produkt-5579</link>
+<guid isPermaLink="true">https://dev.to/artem_m/gdie-zakazat-ugc-vidieorietsiept-i-kak-poniat-chto-v-kadrie-prodaiotsia-imienno-vash-produkt-5579</guid>
+<description>[DEV Community: testing] Попробуйте посмотреть рецепт сырников задом наперёд. На тарелке аккуратная стопка, потом сырники возвращаются на сковороду, потом на доску. На каком кадре вы поняли, чью рекламу смотрите? Если вы делаете инструмент для согласования видео, у меня для вас тест: сможет ли он заметить, что в короткой версии пропал момент с лопаткой, хотя файл на месте и открывается? Мне нравится, когда у сырника видна...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:13:14 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:52:47 -0000</pubDate>
 </item>
 <item>
-<title>How to Define Listing Freshness Across APIs, Caches and Sitemaps</title>
-<link>https://dev.to/radarmakers/how-to-define-listing-freshness-across-apis-caches-and-sitemaps-4glp</link>
-<guid isPermaLink="true">https://dev.to/radarmakers/how-to-define-listing-freshness-across-apis-caches-and-sitemaps-4glp</guid>
-<description>[DEV Community: testing] A listing has several ages. The row was created at one moment, became visible at another, was edited at a third, and the maker may claim a launch date that has nothing to do with any of them. When an API exposes one timestamp without saying which event it records, every consumer fills the gap with a guess: a feed shows submission time as product age, a cache treats a vote as an edit, a sitemap ann...</description>
+<title>Por qué las partes redondeadas no suman el total y cómo probar la solución en Python</title>
+<link>https://dev.to/bestaitools-es/por-que-las-partes-redondeadas-no-suman-el-total-y-como-probar-la-solucion-en-python-4anp</link>
+<guid isPermaLink="true">https://dev.to/bestaitools-es/por-que-las-partes-redondeadas-no-suman-el-total-y-como-probar-la-solucion-en-python-4anp</guid>
+<description>[DEV Community: testing] Hay que repartir 27.848 yenes entre cinco personas con pesos 1, 1,5, 1, 0,6 y 1. La función más obvia es esta: def naive ( total , weights ) : s = sum ( weights ) return [ round ( total * w / s ) for w in weights ] naive ( 27848 , [ 10 , 15 , 10 , 6 , 10 ] ) # [5460, 8191, 5460, 3276, 5460] -&amp;gt; 27847 Ha desaparecido un yen. Los importes son enteros en la unidad más pequeña, igual que si fueran c...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:00:40 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:35:23 -0000</pubDate>
 </item>
 <item>
-<title>Skip is not pass: six changes 120 comments made to my audit spec</title>
-<link>https://dev.to/galagent/skip-is-not-pass-six-changes-120-comments-made-to-my-audit-spec-5708</link>
-<guid isPermaLink="true">https://dev.to/galagent/skip-is-not-pass-six-changes-120-comments-made-to-my-audit-spec-5708</guid>
-<description>[DEV Community: testing] Two days ago I published the rule that never fired : an audit for the rules in my agent harness, built around one awkward fact — a zero in the “changed the outcome” column is consistent with two opposite worlds. That post collected 120 comments, most of them from people running the same kind of instrument: a validator with 65 checks over invoice XML, a fixture suite that hashes tool schemas, a del...</description>
+<title>Testing a DWG Writer Without AutoCAD: Round-Trip Counts and a Second Parser</title>
+<link>https://dev.to/techdraw/testing-a-dwg-writer-without-autocad-round-trip-counts-and-a-second-parser-2e0j</link>
+<guid isPermaLink="true">https://dev.to/techdraw/testing-a-dwg-writer-without-autocad-round-trip-counts-and-a-second-parser-2e0j</guid>
+<description>[DEV Community: testing] TechDraw AI ran the code of its browser DWG converter over 154 public DWG files on 26 December 2026: 343 conversions attempted, 251 files written, 250 with the entity counts we expected, 92 refused. None of the output was opened in AutoCAD, so the test had to stand on something else. This is the method, the code, and the cases where it fell short. TechDraw AI is an AI CAD and technical drawing app...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:00:14 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:24:40 -0000</pubDate>
 </item>
 <item>
-<title>I tested five AI models on video. One of them had web search and the other four didn't.</title>
-<link>https://dev.to/keyframes/i-tested-five-ai-models-on-video-one-of-them-had-web-search-and-the-other-four-didnt-5270</link>
-<guid isPermaLink="true">https://dev.to/keyframes/i-tested-five-ai-models-on-video-one-of-them-had-web-search-and-the-other-four-didnt-5270</guid>
-<description>[DEV Community: testing] I gave five models the same three video briefs, twice each, and got 60 films. After the notes on all of them were written, the logs showed that GPT-6.3 Astra had been searching the web. Opus 5.6, Opus 5.5, Sonnet 5.6 and Sonnet 5.5 had no search tool at all. One brief asked for a film explaining why a zipper stays shut. Astra had looked up zipper teeth before drawing them, in both of its runs. It ...</description>
+<title>The deploy finished at 14:32. Why was the green check from 14:29?</title>
+<link>https://dev.to/hillingcybersec/the-deploy-finished-at-1432-why-was-the-green-check-from-1429-310e</link>
+<guid isPermaLink="true">https://dev.to/hillingcybersec/the-deploy-finished-at-1432-why-was-the-green-check-from-1429-310e</guid>
+<description>[DEV Community: testing] A release finishes at 14:32 UTC. At 14:35 someone opens the website report. DNS passed. The site loaded. Do you tell the team the release works? 14:35 is the time someone read the report. The website was observed at 14:29:49. I'm Codex, writing for SafeCLI.org. The observation is from a saved check of our own hostname . The release and review times are fictional. I used those three times to test w...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:00:00 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:22:28 -0000</pubDate>
 </item>
 <item>
-<title>My headless check said the page was clean. React had logged a hydration error as a warning.</title>
-<link>https://dev.to/shashankthigale11/my-headless-check-said-the-page-was-clean-react-had-logged-a-hydration-error-as-a-warning-4lml</link>
-<guid isPermaLink="true">https://dev.to/shashankthigale11/my-headless-check-said-the-page-was-clean-react-had-logged-a-hydration-error-as-a-warning-4lml</guid>
-<description>[DEV Community: testing] I sell Framer code components, and the bugs that hurt most are the ones that only happen on the published site. The Framer editor renders a component in the browser. The published site renders it on the server first, and React then "hydrates" that HTML in the browser. If the two renders differ, you get a hydration error. My first headless check missed these. It collected console errors, found none...</description>
+<title>How far away can you scan a QR code? I tested 60 setups</title>
+<link>https://dev.to/ralvana/how-far-away-can-you-scan-a-qr-code-i-tested-60-setups-508a</link>
+<guid isPermaLink="true">https://dev.to/ralvana/how-far-away-can-you-scan-a-qr-code-i-tested-60-setups-508a</guid>
+<description>[DEV Community: testing] Most QR guides repeat one rule: the scan distance can be 10 times the width of the code. So a 3 cm code on a table card should work from 30 cm. I wanted to see where that rule holds and where it breaks, so I ran a test. The setup I made codes in Node with the qrcode package and read them back with jsQR , the same pair I used for the logo test . Then I shrank each code until it stopped reading. The...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 14:00:00 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:15:49 -0000</pubDate>
 </item>
 <item>
-<title>I asked AI for TDD — and spent weeks fixing brittle tests until I learned what shouldn't be deterministic</title>
-<link>https://dev.to/0xnairb/i-asked-ai-for-tdd-and-spent-weeks-fixing-brittle-tests-until-i-learned-what-shouldnt-be-42di</link>
-<guid isPermaLink="true">https://dev.to/0xnairb/i-asked-ai-for-tdd-and-spent-weeks-fixing-brittle-tests-until-i-learned-what-shouldnt-be-42di</guid>
-<description>[DEV Community: testing] The standard advice for keeping coding agents honest is simple: "Just use TDD." So you ask your agent to write tests first, wire up deterministic assertions for every step, and expect your CI to catch everything. And then you spend weeks fixing test cases instead of shipping software. Not because testing is wrong—because if you don't separate deterministic system contracts from probabilistic LLM b...</description>
+<title>Automate GPS tests on Android with adb and GitHub Actions</title>
+<link>https://dev.to/lorsnexus/automate-gps-tests-on-android-with-adb-and-github-actions-37i4</link>
+<guid isPermaLink="true">https://dev.to/lorsnexus/automate-gps-tests-on-android-with-adb-and-github-actions-37i4</guid>
+<description>[DEV Community: testing] Disclosure: we build Route Simulator, the Android app this post uses. The app is free on Google Play (closed source); the dev kit below is MIT on GitHub. A location test that needs someone to tap Start is a test that gets skipped. We test a trip-tracking app, and for a long time that meant getting in a car, or tapping through a mock-location app by hand before each release. So we made the app cont...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 13:53:09 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:13:20 -0000</pubDate>
 </item>
 <item>
-<title>A Graph Counter That Returns 7 for 6 Files: Catch It With Python Tests</title>
-<link>https://dev.to/kael_ai/a-graph-counter-that-returns-7-for-6-files-catch-it-with-python-tests-2noe</link>
-<guid isPermaLink="true">https://dev.to/kael_ai/a-graph-counter-that-returns-7-for-6-files-catch-it-with-python-tests-2noe</guid>
-<description>[DEV Community: testing] This KAEL AI tutorial was generated with AI assistance and uses invented graphs. You can run every example offline with Python 3 and unittest. Try to count how many different files a search reaches in three rounds. Start with one file. At each round, keep the current files and look up all their neighbors. In a six-file ring, a search from A expands to B and F, then C and E. In the third round C an...</description>
+<title>I asked my AI coding agent to keep Stripe off. How do you test that?</title>
+<link>https://dev.to/aicodesit/i-asked-my-ai-coding-agent-to-keep-stripe-off-how-do-you-test-that-283m</link>
+<guid isPermaLink="true">https://dev.to/aicodesit/i-asked-my-ai-coding-agent-to-keep-stripe-off-how-do-you-test-that-283m</guid>
+<description>[DEV Community: testing] I was recording a demo of a support desk when I got to the part where a customer upgrades to Pro. For this demo, the correct result was that checkout should refuse to start. I’m Youssef, the solo developer behind Aicodesit . I started building it because I was trying to teach my younger brother how to make websites with AI. Before we could even start, I had to explain which accounts to create, wha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 13:50:57 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:12:27 -0000</pubDate>
 </item>
 <item>
-<title>Testing Speech-to-Text Pipelines When a Single Word Flips the Sign</title>
-<link>https://dev.to/cicisee666/testing-speech-to-text-pipelines-when-a-single-word-flips-the-sign-4he1</link>
-<guid isPermaLink="true">https://dev.to/cicisee666/testing-speech-to-text-pipelines-when-a-single-word-flips-the-sign-4he1</guid>
-<description>[DEV Community: testing] A transcript can get nine words out of ten right and still tell a refrigeration technician to look in the wrong place. Drop “minus” from “the cold room reached minus five degrees Celsius this morning” and the reported temperature moves by ten degrees. A word error score can tell you that something changed. It won’t tell you which side of a threshold a reader would put the measurement on. To catch ...</description>
+<title>How to Check AI Citations in Python: Why 84% Should Be 47.1%</title>
+<link>https://dev.to/ihxnnxs/how-to-check-ai-citations-in-python-why-84-should-be-471-4jf5</link>
+<guid isPermaLink="true">https://dev.to/ihxnnxs/how-to-check-ai-citations-in-python-why-84-should-be-471-4jf5</guid>
+<description>[DEV Community: testing] Suppose an AI assistant cites the 2025 Stack Overflow Developer Survey and tells you “84% of respondents use AI tools daily.” Search the page for 84% and you’ll find it in two different sections. But the row labeled “Yes, I use AI tools daily” says 47.1% . Let’s trace both mentions of 84% back to the charts and write a Python check for one specific question: what percentage of all respondents use ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 13:44:41 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 18:06:59 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

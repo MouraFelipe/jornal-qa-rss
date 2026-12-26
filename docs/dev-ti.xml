@@ -3,30 +3,62 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 14:12:35 -0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:00:45 -0000</lastBuildDate>
 <item>
-<title>Pitch — Flashroom e o desafio de salvar quatro fotos num quadrado</title>
-<link>https://www.tabnews.com.br/FlashroomByJuste/pitch-flashroom-e-o-desafio-de-salvar-quatro-fotos-num-quadrado</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/FlashroomByJuste/pitch-flashroom-e-o-desafio-de-salvar-quatro-fotos-num-quadrado</guid>
-<description>[TabNews] Um jeito de testar uma cabine de fotos sem reunir quatro amigos é levantar um dedo na primeira foto, dois na segunda, três na terceira e quatro na última. Depois, abra o arquivo salvo na...</description>
+<title>Agentes de IA do ARTEX se passaram por coronel da Força Aérea dos EUA para se cadastrar em plataforma do Departamento de Defesa</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-do-artex-se-passaram-por-coronel-da-forca-aerea-dos-eua-para-se-cadastrar-em-plataforma-do-departamento-de-defesa</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-do-artex-se-passaram-por-coronel-da-forca-aerea-dos-eua-para-se-cadastrar-em-plataforma-do-departamento-de-defesa</guid>
+<description>[TabNews] O ARTEX é um framework de código aberto que usa agentes de IA para realizar testes de invasão de forma quase autônoma, e a ação foi revelada pela empresa de segurança SOCRadar. Usando ide...</description>
 <category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 14:12:35 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 19:00:45 -0000</pubDate>
 </item>
 <item>
-<title>Ask HN: Why are phone networks not compromised yet?</title>
-<link>https://news.ycombinator.com/item?id=51061126</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51061126</guid>
-<description>[Hacker News: Front Page] Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 6 # Comments: 7</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 26 Dec 2026 14:04:54 -0000</pubDate>
+<title>Coinbase confirma roubo de fundos corporativos por falha na plataforma</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/coinbase-confirma-roubo-de-fundos-corporativos-por-falha-na-plataforma</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/coinbase-confirma-roubo-de-fundos-corporativos-por-falha-na-plataforma</guid>
+<description>[TabNews] A exchange admitiu que indivíduos exploraram uma vulnerabilidade em sua plataforma de negociação para desviar recursos da própria empresa, mas garante que os ativos dos clientes não foram...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 18:00:45 -0000</pubDate>
 </item>
 <item>
-<title>Abandonment of safe medical advice by LLMs under patient resistance</title>
-<link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-<guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 116 # Comments: 132</description>
+<title>Ask HN: What is with the whole stop reading code posts?</title>
+<link>https://news.ycombinator.com/item?id=51063238</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51063238</guid>
+<description>[Hacker News: Front Page] TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what...</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Sat, 26 Dec 2026 06:21:09 -0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 16:42:17 -0000</pubDate>
+</item>
+<item>
+<title>Global Blackboard service outage due to security incident</title>
+<link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
+<guid isPermaLink="true">https://status.blackboard.com/incidents/c35ypdd8l8zq</guid>
+<description>[Hacker News: Front Page] Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 76 # Comments: 22</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 26 Dec 2026 16:09:16 -0000</pubDate>
+</item>
+<item>
+<title>Coinbase chama de "pequena quantia" o rombo de um bug de depósito que analistas estimam em US$ 80 milhões</title>
+<link>https://www.tabnews.com.br/hebertcisco/coinbase-chama-de-pequena-quantia-o-rombo-de-um-bug-de-deposito-que-analistas-estimam-em-us-80-milhoes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/coinbase-chama-de-pequena-quantia-o-rombo-de-um-bug-de-deposito-que-analistas-estimam-em-us-80-milhoes</guid>
+<description>[TabNews] A Coinbase confirmou no dia de Natal, 25 de dezembro, que um bug no processamento de depósitos foi explorado para tirar dinheiro do caixa da própria empresa. O diretor de segurança, Jeff...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 15:43:10 -0000</pubDate>
+</item>
+<item>
+<title>Amazon testa robôs de entrega que sobem degraus</title>
+<link>https://www.tabnews.com.br/jabuticaba404/amazon-testa-robos-de-entrega-que-sobem-degraus</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jabuticaba404/amazon-testa-robos-de-entrega-que-sobem-degraus</guid>
+<description>[TabNews] Os robôs da RIVR combinam rodas e pernas articuladas para superar degraus e meios-fios. O teste em Austin oferece um caso interessante de navegação na última etapa da entrega. Que desafio...</description>
+<category>TabNews</category>
+<pubDate>Sat, 26 Dec 2026 14:54:58 -0000</pubDate>
+</item>
+<item>
+<title>We are investigating a security incident affecting the Gem platform</title>
+<link>https://status.gem.com</link>
+<guid isPermaLink="true">https://status.gem.com</guid>
+<description>[Hacker News: Front Page] Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 84 # Comments: 46</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sat, 26 Dec 2026 14:28:07 -0000</pubDate>
 </item>
 <item>
 <title>O Intl.DateTimeFormat pode devolver 24:15. O Date.UTC entende outra coisa</title>
@@ -43,38 +75,6 @@
 <description>[TabNews] DataUrnas-BR: 15 falhas de controle na eleição de 2026, nenhum voto alterado encontrado O TSE publica os arquivos que cada urna eletrônica gera: o boletim, o registro digital dos votos, o...</description>
 <category>TabNews</category>
 <pubDate>Sat, 26 Dec 2026 01:17:45 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: meu analisador de currículo dava notas diferentes para a mesma vaga. Foi assim que arrumamos</title>
-<link>https://www.tabnews.com.br/rgoalves/pitch-meu-analisador-de-curriculo-dava-notas-diferentes-para-a-mesma-vaga-foi-assim-que-arrumamos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/rgoalves/pitch-meu-analisador-de-curriculo-dava-notas-diferentes-para-a-mesma-vaga-foi-assim-que-arrumamos</guid>
-<description>[TabNews] Trabalho no PrepaVaga, que compara um currículo com a descrição de uma vaga (Next.js, Supabase e Gemini). Este é um erro que cometemos e que vale para qualquer produto que usa LLM para da...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 18:13:31 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: app-router-audit — CLI zero-dependency que encontra bugs do Next.js App Router em milissegundos (e procuro 1ª contribuição)</title>
-<link>https://www.tabnews.com.br/MkY/pitch-app-router-audit-cli-zero-dependency-que-encontra-bugs-do-next-js-app-router-em-milissegundos-e-procuro-1-contribuicao</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/MkY/pitch-app-router-audit-cli-zero-dependency-que-encontra-bugs-do-next-js-app-router-em-milissegundos-e-procuro-1-contribuicao</guid>
-<description>[TabNews] Criei uma CLI open source em TypeScript chamada app-router-audit para pegar erros comuns do Next.js App Router antes de chegar em produção ou no build de CI. Para testar em qualquer proje...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 17:46:29 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: KGuard: criei um motor de segurança em C (~8 KB) para Linux/Android usando Seccomp-BPF e Landlock VFS</title>
-<link>https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/jggg/kguard-criei-um-motor-de-seguranca-em-c-8-kb-para-linux-android-usando-seccomp-bpf-e-landlock-vfs</guid>
-<description>[TabNews] Olá pessoal! Venho desenvolvendo o KGuard, um motor ultraleve de isolamento de processos (sandboxing) escrito em C para sistemas Linux e Android. O problema que ele resolve Em dispositivo...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 16:19:01 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Orare, meu primeiro app Android (e troco testes)</title>
-<link>https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes</guid>
-<description>[TabNews] Olá, pessoal! Sou o Rafael e estou lançando meu primeiro app Android: o Orare, de orações. O que ele tem Jornadas de oração guiadas, com lembretes diários Bíblia completa, com busca por v...</description>
-<category>TabNews</category>
-<pubDate>Fri, 25 Dec 2026 14:22:54 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
