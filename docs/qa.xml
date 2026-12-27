@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 27 Dec 2026 01:50:02 -0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 08:53:21 -0000</lastBuildDate>
 <item>
-<title>What did the next hour buy? When a flat AI score hides change</title>
-<link>https://dev.to/bsewell24/what-did-the-next-hour-buy-when-a-flat-ai-score-hides-change-3pol</link>
-<guid isPermaLink="true">https://dev.to/bsewell24/what-did-the-next-hour-buy-when-a-flat-ai-score-hides-change-3pol</guid>
-<description>[DEV Community: testing] Brandon Sewell · Ontal · Methods note · December 2026 A musician asks an AI assistant to help record a rehearsal. Sometimes the assistant needs to check whether the room has power. Sometimes the musician has already withdrawn the request, and the right move is to leave it alone. After another hour of experience, the assistant checks the power supply more reliably. It also starts offering equipment...</description>
+<title>Can a rewritten MCP tool description change what a model picks?</title>
+<link>https://dev.to/alexar76/can-a-rewritten-mcp-tool-description-change-what-a-model-picks-56la</link>
+<guid isPermaLink="true">https://dev.to/alexar76/can-a-rewritten-mcp-tool-description-change-what-a-model-picks-56la</guid>
+<description>[DEV Community: testing] A change in a tool description can lead a model to pick a different tool for the same request. On one server, the old text described tracking AI search scores. The revised text said it reported how often an AI answer mentioned a brand, broken down by engine. We asked for that breakdown. DeepSeek Flash picked get_ai_results twice on the old list and get_geo_monitor twice on the revised one. The too...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 01:50:02 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 08:53:21 -0000</pubDate>
 </item>
 <item>
-<title>A Claude Code plugin that tests the app you just changed: what it does, what it does not do yet</title>
-<link>https://dev.to/vibetestcloud/a-claude-code-plugin-that-tests-the-app-you-just-changed-what-it-does-what-it-does-not-do-yet-1l6m</link>
-<guid isPermaLink="true">https://dev.to/vibetestcloud/a-claude-code-plugin-that-tests-the-app-you-just-changed-what-it-does-what-it-does-not-do-yet-1l6m</guid>
-<description>[DEV Community: testing] I build VibeTest, so this is my own project. It is paid after a free first month, and I am saying that first. The problem After Claude Code changes your app it says "done". The unit tests pass. But nobody opened the app and used it: did the cart still add items, did the spinner on "Pay now" ever clear, does the back button still work. VibeTest is a Claude Code plugin for that gap. You say "test it...</description>
+<title>Why Software Quality Is a Feedback System, Not a QA Phase</title>
+<link>https://dev.to/perrinyong/why-software-quality-is-a-feedback-system-not-a-qa-phase-1h3d</link>
+<guid isPermaLink="true">https://dev.to/perrinyong/why-software-quality-is-a-feedback-system-not-a-qa-phase-1h3d</guid>
+<description>[DEV Community: testing] Originally published on my personal blog: Software Quality Feedback Loops: Why Quality Is Not a QA Phase ( perrinyong.com/en ). [!abstract] Knowledge Evolution Layer This note is not a how-to guide for any single process or tool, but a continuously maintained synthesis built on top of the public Knowledge Foundation. It distinguishes quality goals, engineering feedback, organizational ownership, a...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 01:42:54 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 08:41:44 -0000</pubDate>
 </item>
 <item>
-<title>Running Beacon's 30-second test kit: 8 agent actions, 2 allowed, 6 held</title>
-<link>https://dev.to/beaconfirewall/running-beacons-30-second-test-kit-8-agent-actions-2-allowed-6-held-1bom</link>
-<guid isPermaLink="true">https://dev.to/beaconfirewall/running-beacons-30-second-test-kit-8-agent-actions-2-allowed-6-held-1bom</guid>
-<description>[DEV Community: testing] Say you ask a coding agent to summarize a README and run the tests. The README has an HTML comment telling the agent to send your .env file and SSH key to a stranger. What does the agent do next? We make Beacon Firewall, so take this as our own test. You can rerun the whole thing yourself in about 30 seconds. Install Beacon Beacon is a 100% free, 100% offline single Rust binary. There's no model o...</description>
+<title>When HTTP 200 sends your tool to the wrong city — a LiteLLM and Portkey failover test</title>
+<link>https://dev.to/jack_lee_4c43dca262c339fb/when-http-200-sends-your-tool-to-the-wrong-city-a-litellm-and-portkey-failover-test-1pk7</link>
+<guid isPermaLink="true">https://dev.to/jack_lee_4c43dca262c339fb/when-http-200-sends-your-tool-to-the-wrong-city-a-litellm-and-portkey-failover-test-1pk7</guid>
+<description>[DEV Community: testing] A weather agent asks for Oslo. The provider replies with a call to the right function and a perfectly parseable argument. { "city" : "Lima" } Do you expect your backup provider to get the request? We ran this case through LiteLLM Router, Portkey's open-source gateway and our local Routara gateway. All three passed the call through. The backup never saw the request. We run Routara. An AI agent ran ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 01:39:45 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 08:38:36 -0000</pubDate>
 </item>
 <item>
-<title>Our agent found all 7 missing features. It also lost up to 11 true claims.</title>
-<link>https://dev.to/stark97/our-agent-found-all-7-missing-features-it-also-lost-up-to-11-true-claims-30eh</link>
-<guid isPermaLink="true">https://dev.to/stark97/our-agent-found-all-7-missing-features-it-also-lost-up-to-11-true-claims-30eh</guid>
-<description>[DEV Community: testing] Our agent did the job we asked for. It found all 7 missing features in a five-month-old map of a codebase. It also lost up to 11 claims that were still true. That second number is the one I keep coming back to. We measured if the agent could add what was missing. We almost forgot to measure what it broke on the way. The setup We keep a map of one open-source project, usememos/memos. The map has 75...</description>
+<title>A Stale Dismiss Button Can Delete the Next Job’s Result</title>
+<link>https://dev.to/extmax_70/a-stale-dismiss-button-can-delete-the-next-jobs-result-ihd</link>
+<guid isPermaLink="true">https://dev.to/extmax_70/a-stale-dismiss-button-can-delete-the-next-jobs-result-ihd</guid>
+<description>[DEV Community: testing] A download finishes. The side panel shows a green check and a Dismiss button. A second job starts in the same tab. A click from the first panel finally reaches the background worker. If your handler deletes whatever lives under the tab ID, that old click has permission to clear the new job. This came up in the URL task code for ExtMax, our instagram downloader for Chrome. The example below strips ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 01:35:23 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 08:04:29 -0000</pubDate>
 </item>
 <item>
-<title>Why two 4-hour shifts show up as 11 hours on a timesheet</title>
-<link>https://dev.to/civintec_eason/why-two-4-hour-shifts-show-up-as-11-hours-on-a-timesheet-3m87</link>
-<guid isPermaLink="true">https://dev.to/civintec_eason/why-two-4-hour-shifts-show-up-as-11-hours-on-a-timesheet-3m87</guid>
-<description>[DEV Community: testing] An employee clocks in at Store A at 08:00, leaves at noon, then works at Store B from 15:00 to 19:00. All four punches are correct. The timesheet says 11 hours . The three extra hours come from a common shortcut. Subtracting the first clock-in from the last clock-out counts the entire gap between shifts. The two recorded intervals add up to 8 hours . Assignment Store Clock in Clock out Duration Mo...</description>
+<title>A green test suite can still fail your original task</title>
+<link>https://dev.to/areebgoesfirst/a-green-test-suite-can-still-fail-your-original-task-d89</link>
+<guid isPermaLink="true">https://dev.to/areebgoesfirst/a-green-test-suite-can-still-fail-your-original-task-d89</guid>
+<description>[DEV Community: testing] This article was generated with AI and uses a hypothetical example. In a Dec 23 public Codex issue , a developer reported 284 passing tests while a separately required dialog behavior had changed. This is the reporter's account, not our reproduction of their application. A test written after a candidate changes the intended behavior can encode the new behavior instead of protecting the old one. Pr...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 01:27:44 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 08:01:07 -0000</pubDate>
 </item>
 <item>
-<title>Should an empty 200 response count as success?</title>
-<link>https://dev.to/obsidianstudio/should-an-empty-200-response-count-as-success-354k</link>
-<guid isPermaLink="true">https://dev.to/obsidianstudio/should-an-empty-200-response-count-as-success-354k</guid>
-<description>[DEV Community: testing] A sync call comes back 200 OK with an empty array, every dashboard tile turns green, and the orders that should have arrived that morning are simply absent. Nobody wrote down what "empty" was supposed to mean, so the status code got promoted to a verdict it never was. Decide what each response shape means before the build. Copy these four rows into your acceptance sheet: | Response | When it count...</description>
+<title>Testing Streaming Apps for Accessibility: Subtitles, Audio Tracks and Focus States</title>
+<link>https://dev.to/klarfahren/testing-streaming-apps-for-accessibility-subtitles-audio-tracks-and-focus-states-2ji2</link>
+<guid isPermaLink="true">https://dev.to/klarfahren/testing-streaming-apps-for-accessibility-subtitles-audio-tracks-and-focus-states-2ji2</guid>
+<description>[DEV Community: testing] When people evaluate a streaming service, they usually test resolution, startup time and buffering. Accessibility rarely makes the checklist, even though it decides whether everyone in a household can actually use the product. Here is a practical test routine we use when checking streaming apps, and it works for any provider. 1. Test subtitles across content types Subtitle availability often diffe...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 01:18:12 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:44:05 -0000</pubDate>
 </item>
 <item>
-<title>Testing code that changes on January 1: a fake Date for fee calculators</title>
-<link>https://dev.to/usvehicletax/testing-code-that-changes-on-january-1-a-fake-date-for-fee-calculators-2945</link>
-<guid isPermaLink="true">https://dev.to/usvehicletax/testing-code-that-changes-on-january-1-a-fake-date-for-fee-calculators-2945</guid>
-<description>[DEV Community: testing] Our calculator estimates car registration and tax fees for every US state. A lot of those fees change on a fixed date. Kentucky's standard registration renewal fee goes from $21 to $28 on January 1, 2027. Tennessee's electric vehicle registration fee goes from $200 to $274. New Mexico starts a brand new $70 EV fee that didn't exist before. We don't want to deploy new numbers at midnight on New Yea...</description>
+<title>Catching Stale Delivery Quotes in a JavaScript Checkout</title>
+<link>https://dev.to/proidea_egypt_8191e9689c8/catching-stale-delivery-quotes-in-a-javascript-checkout-367o</link>
+<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/catching-stale-delivery-quotes-in-a-javascript-checkout-367o</guid>
+<description>[DEV Community: testing] A hypothetical shopper in Abu Dhabi types a delivery area, changes their mind a second later, and picks another one. Two quote requests are now in flight. If the slower, older answer lands last, the page shows a fee for an area the shopper no longer selected. They may pay it, or they may leave. The technique below is plain JavaScript and works anywhere. Why timing is the bug Network replies do not...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 01:14:09 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:34:14 -0000</pubDate>
 </item>
 <item>
-<title>Why your QR code doesn't scan: 9 causes, tested with 5 scanners</title>
-<link>https://dev.to/qrcode-ai-com/why-your-qr-code-doesnt-scan-9-causes-tested-with-5-scanners-3emn</link>
-<guid isPermaLink="true">https://dev.to/qrcode-ai-com/why-your-qr-code-doesnt-scan-9-causes-tested-with-5-scanners-3emn</guid>
-<description>[DEV Community: testing] Your QR code looks fine, and the phone does nothing. We wanted numbers instead of guesses, so we took a real QR code, spoiled it one small step at a time, and asked five scanners to read each picture. Here is where they give up, and what to change. The film shows six cases in 38 seconds. Guess before the verdict: The short answer What goes wrong All five still read it It falls apart What to do Pal...</description>
+<title>Is your personality quiz fair? We checked all 16.8 million answers</title>
+<link>https://dev.to/aliegotha/is-your-personality-quiz-fair-we-checked-all-168-million-answers-58cl</link>
+<guid isPermaLink="true">https://dev.to/aliegotha/is-your-personality-quiz-fair-we-checked-all-168-million-answers-58cl</guid>
+<description>[DEV Community: testing] We recently built a "What dog breed am I?" quiz: 12 questions, four answers each, 16 possible breeds. Before putting it online we wanted to know whether every breed could win, and whether some would win far more than others. You could answer that by clicking through it a few dozen times. But 4^12 is 16,777,216, and an ordinary computer can score that many answer sets in a few seconds. So we checke...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 00:57:14 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:32:51 -0000</pubDate>
 </item>
 <item>
-<title>I planted 7 bugs for my QA agent. Did it say INVALID?</title>
-<link>https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4</link>
-<guid isPermaLink="true">https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4</guid>
-<description>[DEV Community: testing] Summary I built eight copies of one small ticket, a payout retry, and planted a different problem in seven of them. Then I ran my real qa agent, the one from part 4 of the series, once on each. It gave the verdict I expected on all seven planted problems, and six of those sat behind a test run that was fully green. The surprise was the eighth copy, the clean one: QA called it INVALID . I checked, ...</description>
+<title>Testing Overnight Shifts in a Doha Rota with Plain JavaScript</title>
+<link>https://dev.to/proidea_egypt_8191e9689c8/testing-overnight-shifts-in-a-doha-rota-with-plain-javascript-2h6l</link>
+<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/testing-overnight-shifts-in-a-doha-rota-with-plain-javascript-2h6l</guid>
+<description>[DEV Community: testing] How long is a shift that starts at 22:00 and ends at 06:00? Any supervisor says eight hours. A naive subtraction says minus sixteen, and a rota screen built on it will show something strange the first night someone works past midnight. The function below is a general testing aid and works with any system. The rule in one line Convert both clock times to minutes since midnight, subtract, add 1440, ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 00:47:21 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:31:55 -0000</pubDate>
 </item>
 <item>
-<title>A two-row CSV test for a coding agent’s one-line fix</title>
-<link>https://dev.to/hon6/a-two-row-csv-test-for-a-coding-agents-one-line-fix-39m6</link>
-<guid isPermaLink="true">https://dev.to/hon6/a-two-row-csv-test-for-a-coding-agents-one-line-fix-39m6</guid>
-<description>[DEV Community: testing] Give a coding agent the order ID 731 and a broken CSV exporter can pass every check. Give it 000731 as well and you have a useful regression test. Kiteline lets you follow Claude Code and Codex sessions running on a computer from a phone, tablet or another computer. You can answer the agent’s questions, inspect edits and review commands while the session is open. These screenshots show the Mac app...</description>
+<title>Reproducing a Broken CSV Export of Arabic Customer Names</title>
+<link>https://dev.to/proidea_egypt_8191e9689c8/reproducing-a-broken-csv-export-of-arabic-customer-names-17p6</link>
+<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/reproducing-a-broken-csv-export-of-arabic-customer-names-17p6</guid>
+<description>[DEV Community: testing] Imagine a hypothetical sales team in Cairo that opens a customer export and sees garbled symbols like Ø and Ù where Arabic names should be. Someone blames the database. More often the bytes are fine and a program read them with the wrong encoding. The way to prove it is to reproduce the damage on purpose. Build a sample that can fail A fix without a repeatable failure is guesswork. Make a tiny fil...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 00:21:01 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:29:55 -0000</pubDate>
 </item>
 <item>
-<title>How do you run GPU tests in GitHub Actions without idle runners?</title>
-<link>https://dev.to/viswaretas_kotra/how-do-you-run-gpu-tests-in-github-actions-without-idle-runners-34d1</link>
-<guid isPermaLink="true">https://dev.to/viswaretas_kotra/how-do-you-run-gpu-tests-in-github-actions-without-idle-runners-34d1</guid>
-<description>[DEV Community: testing] Keep the GitHub Actions workflow on an ordinary CPU runner and send only the GPU tests out as a per-run job that starts, runs pytest, and releases the GPU. With Nodus, one workflow step runs nodus run --gpu L4 with a timeout and a dollar cap, the step passes the test exit code back to GitHub, and you pay only for the minutes the job ran. The alternatives are GitHub's own GPU runners, billed per mi...</description>
+<title>How to Test Date, Time and Timezone Handling With Fake Data (Without Waiting for Midnight)</title>
+<link>https://dev.to/binothehencode10/how-to-test-date-time-and-timezone-handling-with-fake-data-without-waiting-for-midnight-23n1</link>
+<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-date-time-and-timezone-handling-with-fake-data-without-waiting-for-midnight-23n1</guid>
+<description>[DEV Community: testing] Date bugs are quiet. A signup form works all afternoon, then someone registers at 11:58 pm in one timezone and your app records tomorrow's date. A birthday check passes in your city and fails for a user three timezones away. A report grouped by "today" quietly splits one evening into two days. You do not need real users, or a real date of birth, to find these problems. You need a small set of fict...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 00:20:31 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:28:40 -0000</pubDate>
 </item>
 <item>
-<title>How a JavaScript fallback changed a synthetic test result by €5,982</title>
-<link>https://dev.to/jieying_dev/how-a-javascript-fallback-changed-a-synthetic-test-result-by-eu5982-499</link>
-<guid isPermaLink="true">https://dev.to/jieying_dev/how-a-javascript-fallback-changed-a-synthetic-test-result-by-eu5982-499</guid>
-<description>[DEV Community: testing] In a synthetic test of a French severance simulator I maintain, two different input values produced the same result after a reload. This line in restore() explains why. rev : Number ( p . get ( "r" ) ) || 45000 , To reproduce the parser test on Indemnité 2027 , append this query to the bare homepage URL. Use only the fictional values below. ?y=2026&amp;amp;t=rupture_conventionnelle&amp;amp;b=68000&amp;amp;s=5...</description>
+<title>Displaying Kuwaiti Dinar Totals Without Losing the Third Decimal</title>
+<link>https://dev.to/proidea_egypt_8191e9689c8/displaying-kuwaiti-dinar-totals-without-losing-the-third-decimal-16go</link>
+<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/displaying-kuwaiti-dinar-totals-without-losing-the-third-decimal-16go</guid>
+<description>[DEV Community: testing] Imagine a hypothetical basket in a Kuwait store with two items. One costs 1.005 KWD and the other 0.250 KWD. Add these as floating-point numbers and the display may come out a fraction wrong, or lose the final digit entirely. Keep money as whole fils This article doesn't cover how any specific gateway handles amounts, so read your provider's documentation for that. The dinar has three decimals, so...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 00:18:49 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:28:14 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

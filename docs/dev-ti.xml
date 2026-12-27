@@ -3,7 +3,39 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 22:16:18 -0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 07:49:12 -0000</lastBuildDate>
+<item>
+<title>[Pitch] CNPJ em JavaScript, 4 sinais opcionais e 14 falsos positivos</title>
+<link>https://www.tabnews.com.br/ZeeshanBashir/pitch-cnpj-em-javascript-4-sinais-opcionais-e-14-falsos-positivos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/ZeeshanBashir/pitch-cnpj-em-javascript-4-sinais-opcionais-e-14-falsos-positivos</guid>
+<description>[TabNews] O seu campo aceitaria 12.ABC345/01DE-35? Falta um ponto depois de ABC. Se a regra do produto permite só o CNPJ limpo ou a máscara completa, essa entrada deveria falhar. Sou responsável pe...</description>
+<category>TabNews</category>
+<pubDate>Sun, 27 Dec 2026 07:49:12 -0000</pubDate>
+</item>
+<item>
+<title>Stryker – What is mutation testing?</title>
+<link>https://stryker-mutator.io/docs/</link>
+<guid isPermaLink="true">https://stryker-mutator.io/docs/</guid>
+<description>[Hacker News: Front Page] Article URL: https://stryker-mutator.io/docs/ Comments URL: https://news.ycombinator.com/item?id=51071138 Points: 33 # Comments: 12</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 27 Dec 2026 06:47:44 -0000</pubDate>
+</item>
+<item>
+<title>Parrot – Find tests that pass without testing anything</title>
+<link>https://github.com/ghassan-gaidi/parrot</link>
+<guid isPermaLink="true">https://github.com/ghassan-gaidi/parrot</guid>
+<description>[Hacker News: Front Page] Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 34 # Comments: 12</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 27 Dec 2026 04:11:48 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: FrameLedger, um diff de texto para screenshots</title>
+<link>https://www.tabnews.com.br/heska22/pitch-frameledger-um-diff-de-texto-para-screenshots</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/heska22/pitch-frameledger-um-diff-de-texto-para-screenshots</guid>
+<description>[TabNews] Testes visuais costumam comparar duas imagens pixel a pixel, na mesma posição. Funciona até alguém inserir um aviso no topo da página: tudo desce, e o diff marca quase a tela inteira. Um...</description>
+<category>TabNews</category>
+<pubDate>Sun, 27 Dec 2026 03:45:32 -0000</pubDate>
+</item>
 <item>
 <title>Às 21h o mês já virou? Um bug no fechamento de pagamentos em Node.js</title>
 <link>https://www.tabnews.com.br/TovaHub/as-21h-o-mes-ja-virou-um-bug-no-fechamento-de-pagamentos-em-node-js</link>
@@ -11,54 +43,6 @@
 <description>[TabNews] No dia 31 de março, uma loja recebeu dois pagamentos em USDC, um de 7 e outro de 11. O extrato mostra 18. O relatório de março mostra só 7. E, quando alguém confere março e abril juntos,...</description>
 <category>TabNews</category>
 <pubDate>Sat, 26 Dec 2026 22:16:18 -0000</pubDate>
-</item>
-<item>
-<title>O limite de três sugestões explica por que meu teste só chega a 129 de 132 aeroportos</title>
-<link>https://www.tabnews.com.br/CommonRadar/o-limite-de-tres-sugestoes-explica-por-que-meu-teste-so-chega-a-129-de-132-aeroportos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/CommonRadar/o-limite-de-tres-sugestoes-explica-por-que-meu-teste-so-chega-a-129-de-132-aeroportos</guid>
-<description>[TabNews] Digite SBG na busca do CommonRadar, o mapa que desenvolvo. Nenhum aeroporto aparece. Acrescente um L e aparece o Galeão. Troque o L por R e aparece Guarulhos. Eu testava a busca com os có...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 19:18:34 -0000</pubDate>
-</item>
-<item>
-<title>Agentes de IA do ARTEX se passaram por coronel da Força Aérea dos EUA para se cadastrar em plataforma do Departamento de Defesa</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-do-artex-se-passaram-por-coronel-da-forca-aerea-dos-eua-para-se-cadastrar-em-plataforma-do-departamento-de-defesa</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-do-artex-se-passaram-por-coronel-da-forca-aerea-dos-eua-para-se-cadastrar-em-plataforma-do-departamento-de-defesa</guid>
-<description>[TabNews] O ARTEX é um framework de código aberto que usa agentes de IA para realizar testes de invasão de forma quase autônoma, e a ação foi revelada pela empresa de segurança SOCRadar. Usando ide...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 19:00:45 -0000</pubDate>
-</item>
-<item>
-<title>Coinbase confirma roubo de fundos corporativos por falha na plataforma</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/coinbase-confirma-roubo-de-fundos-corporativos-por-falha-na-plataforma</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/coinbase-confirma-roubo-de-fundos-corporativos-por-falha-na-plataforma</guid>
-<description>[TabNews] A exchange admitiu que indivíduos exploraram uma vulnerabilidade em sua plataforma de negociação para desviar recursos da própria empresa, mas garante que os ativos dos clientes não foram...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 18:00:45 -0000</pubDate>
-</item>
-<item>
-<title>Coinbase chama de "pequena quantia" o rombo de um bug de depósito que analistas estimam em US$ 80 milhões</title>
-<link>https://www.tabnews.com.br/hebertcisco/coinbase-chama-de-pequena-quantia-o-rombo-de-um-bug-de-deposito-que-analistas-estimam-em-us-80-milhoes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/coinbase-chama-de-pequena-quantia-o-rombo-de-um-bug-de-deposito-que-analistas-estimam-em-us-80-milhoes</guid>
-<description>[TabNews] A Coinbase confirmou no dia de Natal, 25 de dezembro, que um bug no processamento de depósitos foi explorado para tirar dinheiro do caixa da própria empresa. O diretor de segurança, Jeff...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 15:43:10 -0000</pubDate>
-</item>
-<item>
-<title>London's facial recognition cameras blur the lines between security and privacy</title>
-<link>https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</link>
-<guid isPermaLink="true">https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 129 # Comments: 150</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 26 Dec 2026 11:10:31 -0000</pubDate>
-</item>
-<item>
-<title>Abandonment of safe medical advice by LLMs under patient resistance</title>
-<link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-<guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 182 # Comments: 197</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 26 Dec 2026 06:21:09 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
