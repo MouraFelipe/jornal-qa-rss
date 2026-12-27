@@ -3,7 +3,31 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 27 Dec 2026 07:49:12 -0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:29:52 -0000</lastBuildDate>
+<item>
+<title>Rust's LLM policy doesn't work</title>
+<link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link>
+<guid isPermaLink="true">https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</guid>
+<description>[Hacker News: Front Page] Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 16 # Comments: 10</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Sun, 27 Dec 2026 14:29:52 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Transformei o teste MBTI em um JRPG retrô de 15 minutos no navegador (TypeScript + Cloudflare Workers)</title>
+<link>https://www.tabnews.com.br/xviofficial/pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/xviofficial/pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers</guid>
+<description>[TabNews] Resultado grátis / sem cadastro. A jornada completa de 15 minutos e a Character Sheet são totalmente grátis, e não precisa criar conta. Só se você sentir que o resultado combina com você...</description>
+<category>TabNews</category>
+<pubDate>Sun, 27 Dec 2026 13:43:28 -0000</pubDate>
+</item>
+<item>
+<title>Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24</title>
+<link>https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24</guid>
+<description>[TabNews] A Blackboard desligou o próprio LMS, a plataforma onde universidade guarda aula, trabalho e nota, no mundo todo na madrugada de ontem, 26 de dezembro, às 6h47 de Brasília. O motivo, nas p...</description>
+<category>TabNews</category>
+<pubDate>Sun, 27 Dec 2026 13:17:04 -0000</pubDate>
+</item>
 <item>
 <title>[Pitch] CNPJ em JavaScript, 4 sinais opcionais e 14 falsos positivos</title>
 <link>https://www.tabnews.com.br/ZeeshanBashir/pitch-cnpj-em-javascript-4-sinais-opcionais-e-14-falsos-positivos</link>
@@ -11,22 +35,6 @@
 <description>[TabNews] O seu campo aceitaria 12.ABC345/01DE-35? Falta um ponto depois de ABC. Se a regra do produto permite só o CNPJ limpo ou a máscara completa, essa entrada deveria falhar. Sou responsável pe...</description>
 <category>TabNews</category>
 <pubDate>Sun, 27 Dec 2026 07:49:12 -0000</pubDate>
-</item>
-<item>
-<title>Stryker – What is mutation testing?</title>
-<link>https://stryker-mutator.io/docs/</link>
-<guid isPermaLink="true">https://stryker-mutator.io/docs/</guid>
-<description>[Hacker News: Front Page] Article URL: https://stryker-mutator.io/docs/ Comments URL: https://news.ycombinator.com/item?id=51071138 Points: 33 # Comments: 12</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sun, 27 Dec 2026 06:47:44 -0000</pubDate>
-</item>
-<item>
-<title>Parrot – Find tests that pass without testing anything</title>
-<link>https://github.com/ghassan-gaidi/parrot</link>
-<guid isPermaLink="true">https://github.com/ghassan-gaidi/parrot</guid>
-<description>[Hacker News: Front Page] Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 34 # Comments: 12</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sun, 27 Dec 2026 04:11:48 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: FrameLedger, um diff de texto para screenshots</title>

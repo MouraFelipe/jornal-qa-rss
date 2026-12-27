@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 27 Dec 2026 08:53:21 -0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 16:18:23 -0000</lastBuildDate>
 <item>
-<title>Can a rewritten MCP tool description change what a model picks?</title>
-<link>https://dev.to/alexar76/can-a-rewritten-mcp-tool-description-change-what-a-model-picks-56la</link>
-<guid isPermaLink="true">https://dev.to/alexar76/can-a-rewritten-mcp-tool-description-change-what-a-model-picks-56la</guid>
-<description>[DEV Community: testing] A change in a tool description can lead a model to pick a different tool for the same request. On one server, the old text described tracking AI search scores. The revised text said it reported how often an AI answer mentioned a brand, broken down by engine. We asked for that breakdown. DeepSeek Flash picked get_ai_results twice on the old list and get_geo_monitor twice on the revised one. The too...</description>
+<title>I Injected 16 Bugs Into My ML Experiment. The Tests Caught Only 5.</title>
+<link>https://dev.to/necoz/i-injected-16-bugs-into-my-ml-experiment-the-tests-caught-only-5-1nfa</link>
+<guid isPermaLink="true">https://dev.to/necoz/i-injected-16-bugs-into-my-ml-experiment-the-tests-caught-only-5-1nfa</guid>
+<description>[DEV Community: testing] Hello guys!🐱 One mutation changed the denominator of my headline statistic. All 26 checks still passed. The code returned a plausible percentage without crashing. I knew the calculation was wrong because I had planted the change myself. This was code from my machine-learning experiment, where a wrong percentage could change how I read the result. I wanted to see which other mistakes the tests woul...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 08:53:21 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:18:23 -0000</pubDate>
 </item>
 <item>
-<title>Why Software Quality Is a Feedback System, Not a QA Phase</title>
-<link>https://dev.to/perrinyong/why-software-quality-is-a-feedback-system-not-a-qa-phase-1h3d</link>
-<guid isPermaLink="true">https://dev.to/perrinyong/why-software-quality-is-a-feedback-system-not-a-qa-phase-1h3d</guid>
-<description>[DEV Community: testing] Originally published on my personal blog: Software Quality Feedback Loops: Why Quality Is Not a QA Phase ( perrinyong.com/en ). [!abstract] Knowledge Evolution Layer This note is not a how-to guide for any single process or tool, but a continuously maintained synthesis built on top of the public Knowledge Foundation. It distinguishes quality goals, engineering feedback, organizational ownership, a...</description>
+<title>Playwright CI Gates for Next.js SaaS: Catching Focus Loss, WCAG 2.2 AA Regressions, and INP Spikes</title>
+<link>https://dev.to/eduardo_gallegos/playwright-ci-gates-for-nextjs-saas-catching-focus-loss-wcag-22-aa-regressions-and-inp-spikes-2agc</link>
+<guid isPermaLink="true">https://dev.to/eduardo_gallegos/playwright-ci-gates-for-nextjs-saas-catching-focus-loss-wcag-22-aa-regressions-and-inp-spikes-2agc</guid>
+<description>[DEV Community: testing] Most end-to-end test suites for Next.js SaaS apps pass green while users lose keyboard focus mid-keystroke, modals trap screen readers, and hydration spikes Interaction to Next Paint (INP) past 400 ms. The root cause is structural: asserting await expect(locator).toBeVisible() or running a static DOM lint only proves an element exists at a single frame. It does not prove that React preserved the u...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 08:41:44 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:17:53 -0000</pubDate>
 </item>
 <item>
-<title>When HTTP 200 sends your tool to the wrong city — a LiteLLM and Portkey failover test</title>
-<link>https://dev.to/jack_lee_4c43dca262c339fb/when-http-200-sends-your-tool-to-the-wrong-city-a-litellm-and-portkey-failover-test-1pk7</link>
-<guid isPermaLink="true">https://dev.to/jack_lee_4c43dca262c339fb/when-http-200-sends-your-tool-to-the-wrong-city-a-litellm-and-portkey-failover-test-1pk7</guid>
-<description>[DEV Community: testing] A weather agent asks for Oslo. The provider replies with a call to the right function and a perfectly parseable argument. { "city" : "Lima" } Do you expect your backup provider to get the request? We ran this case through LiteLLM Router, Portkey's open-source gateway and our local Routara gateway. All three passed the call through. The backup never saw the request. We run Routara. An AI agent ran ...</description>
+<title>A 14-day lookback could not learn a pattern that recurs every 15 days</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-14-day-lookback-could-not-learn-a-pattern-that-recurs-every-15-days-16g7</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-14-day-lookback-could-not-learn-a-pattern-that-recurs-every-15-days-16g7</guid>
+<description>[DEV Community: testing] Mishe watches a few room sensors and has to tell two events apart that look identical frame by frame: a sensor that has gone blind because its image is near-black and flat; a room that is simply dark at an hour when it is regularly dark. Both produce near-black flat readings. The difference is not in the current frame; it is in the room's retained history. A sustained near-black run stays ok with ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 08:38:36 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:15:50 -0000</pubDate>
 </item>
 <item>
-<title>A Stale Dismiss Button Can Delete the Next Job’s Result</title>
-<link>https://dev.to/extmax_70/a-stale-dismiss-button-can-delete-the-next-jobs-result-ihd</link>
-<guid isPermaLink="true">https://dev.to/extmax_70/a-stale-dismiss-button-can-delete-the-next-jobs-result-ihd</guid>
-<description>[DEV Community: testing] A download finishes. The side panel shows a green check and a Dismiss button. A second job starts in the same tab. A click from the first panel finally reaches the background worker. If your handler deletes whatever lives under the tab ID, that old click has permission to clear the new job. This came up in the URL task code for ExtMax, our instagram downloader for Chrome. The example below strips ...</description>
+<title>YouTube Transcript to Anki Flashcards: A Python Check for Broken Citations and Duplicate Cards</title>
+<link>https://dev.to/david_ghetto_5e1274b3df0a/youtube-transcript-to-anki-flashcards-a-python-check-for-broken-citations-and-duplicate-cards-3dmb</link>
+<guid isPermaLink="true">https://dev.to/david_ghetto_5e1274b3df0a/youtube-transcript-to-anki-flashcards-a-python-check-for-broken-citations-and-duplicate-cards-3dmb</guid>
+<description>[DEV Community: testing] A flashcard can pass an exact quote check and still teach you something the speaker never said. Here's a small experiment you can run in a terminal before importing a generated deck into Anki. I work on Mira. An AI agent wrote this walkthrough and ran the Python checks below on six original sample cards. The test uses local text files and the Python standard library. It doesn't call a model or req...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 08:04:29 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:12:53 -0000</pubDate>
 </item>
 <item>
-<title>A green test suite can still fail your original task</title>
-<link>https://dev.to/areebgoesfirst/a-green-test-suite-can-still-fail-your-original-task-d89</link>
-<guid isPermaLink="true">https://dev.to/areebgoesfirst/a-green-test-suite-can-still-fail-your-original-task-d89</guid>
-<description>[DEV Community: testing] This article was generated with AI and uses a hypothetical example. In a Dec 23 public Codex issue , a developer reported 284 passing tests while a separately required dialog behavior had changed. This is the reporter's account, not our reproduction of their application. A test written after a candidate changes the intended behavior can encode the new behavior instead of protecting the old one. Pr...</description>
+<title>Three wallet problems fixed with a simulated wallet, and one it missed</title>
+<link>https://dev.to/waihungho/three-wallet-problems-fixed-with-a-simulated-wallet-and-one-it-missed-1fof</link>
+<guid isPermaLink="true">https://dev.to/waihungho/three-wallet-problems-fixed-with-a-simulated-wallet-and-one-it-missed-1fof</guid>
+<description>[DEV Community: testing] A web page that uses a browser wallet depends on software it does not control. The user can refuse a request, change network, switch account or have two wallets installed. None of this appears when you test with a local account that approves everything. This article describes four problems in the web page of Private Loan Covenant , a demo loan on BSC testnet. Three were fixed while testing with a ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 08:01:07 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:04:54 -0000</pubDate>
 </item>
 <item>
-<title>Testing Streaming Apps for Accessibility: Subtitles, Audio Tracks and Focus States</title>
-<link>https://dev.to/klarfahren/testing-streaming-apps-for-accessibility-subtitles-audio-tracks-and-focus-states-2ji2</link>
-<guid isPermaLink="true">https://dev.to/klarfahren/testing-streaming-apps-for-accessibility-subtitles-audio-tracks-and-focus-states-2ji2</guid>
-<description>[DEV Community: testing] When people evaluate a streaming service, they usually test resolution, startup time and buffering. Accessibility rarely makes the checklist, even though it decides whether everyone in a household can actually use the product. Here is a practical test routine we use when checking streaming apps, and it works for any provider. 1. Test subtitles across content types Subtitle availability often diffe...</description>
+<title>Why an empty page of GitHub issues can hide the next result</title>
+<link>https://dev.to/harshit_gupta/why-an-empty-page-of-github-issues-can-hide-the-next-result-59jm</link>
+<guid isPermaLink="true">https://dev.to/harshit_gupta/why-an-empty-page-of-github-issues-can-hide-the-next-result-59jm</guid>
+<description>[DEV Community: testing] Imagine a dashboard that lists open issues. GitHub sends two records, your code removes two pull requests, and now you have an empty list. Should you stop? You might still be one request away from the first issue. I maintain Forgestride , a GitHub REST client for JavaScript, TypeScript and Python. Its Blood core handles URL encoding and reads pagination links. I wanted a test that would catch a su...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 07:44:05 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:01:50 -0000</pubDate>
 </item>
 <item>
-<title>Catching Stale Delivery Quotes in a JavaScript Checkout</title>
-<link>https://dev.to/proidea_egypt_8191e9689c8/catching-stale-delivery-quotes-in-a-javascript-checkout-367o</link>
-<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/catching-stale-delivery-quotes-in-a-javascript-checkout-367o</guid>
-<description>[DEV Community: testing] A hypothetical shopper in Abu Dhabi types a delivery area, changes their mind a second later, and picks another one. Two quote requests are now in flight. If the slower, older answer lands last, the page shows a fee for an area the shopper no longer selected. They may pay it, or they may leave. The technique below is plain JavaScript and works anywhere. Why timing is the bug Network replies do not...</description>
+<title>My folder app kept freezing on some Samsung phones because one app is called "Secure Folder"</title>
+<link>https://dev.to/husband_sk/my-folder-app-kept-freezing-on-some-samsung-phones-because-one-app-is-called-secure-folder-342p</link>
+<guid isPermaLink="true">https://dev.to/husband_sk/my-folder-app-kept-freezing-on-some-samsung-phones-because-one-app-is-called-secure-folder-342p</guid>
+<description>[DEV Community: testing] App Drawer sorts the apps on a Samsung phone into real folders on the Apps screen. There is no public API for making those folders, so when you press the button, the app uses Android's accessibility service to do what a person would: select some apps, tap "add to folder", repeat. On some phones it kept stopping halfway with "the screen isn't what I expected". The app that looked like a folder Befo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 07:34:14 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 15:58:30 -0000</pubDate>
 </item>
 <item>
-<title>Is your personality quiz fair? We checked all 16.8 million answers</title>
-<link>https://dev.to/aliegotha/is-your-personality-quiz-fair-we-checked-all-168-million-answers-58cl</link>
-<guid isPermaLink="true">https://dev.to/aliegotha/is-your-personality-quiz-fair-we-checked-all-168-million-answers-58cl</guid>
-<description>[DEV Community: testing] We recently built a "What dog breed am I?" quiz: 12 questions, four answers each, 16 possible breeds. Before putting it online we wanted to know whether every breed could win, and whether some would win far more than others. You could answer that by clicking through it a few dozen times. But 4^12 is 16,777,216, and an ordinary computer can score that many answer sets in a few seconds. So we checke...</description>
+<title>Your OTP tests pass. Can users in other countries still sign up?</title>
+<link>https://dev.to/lotusotp/your-otp-tests-pass-can-users-in-other-countries-still-sign-up-e4f</link>
+<guid isPermaLink="true">https://dev.to/lotusotp/your-otp-tests-pass-can-users-in-other-countries-still-sign-up-e4f</guid>
+<description>[DEV Community: testing] Most teams test phone verification with a mocked SMS provider and a magic code such as 000000. That proves your logic works. It says nothing about whether a message reaches a real phone before the code expires. Split the problem in two Keep fast, mocked tests for everything your own code controls, and run them on every commit: • a valid code is accepted once and rejected the second time; • an expi...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 07:32:51 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 15:43:01 -0000</pubDate>
 </item>
 <item>
-<title>Testing Overnight Shifts in a Doha Rota with Plain JavaScript</title>
-<link>https://dev.to/proidea_egypt_8191e9689c8/testing-overnight-shifts-in-a-doha-rota-with-plain-javascript-2h6l</link>
-<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/testing-overnight-shifts-in-a-doha-rota-with-plain-javascript-2h6l</guid>
-<description>[DEV Community: testing] How long is a shift that starts at 22:00 and ends at 06:00? Any supervisor says eight hours. A naive subtraction says minus sixteen, and a rota screen built on it will show something strange the first night someone works past midnight. The function below is a general testing aid and works with any system. The rule in one line Convert both clock times to minutes since midnight, subtract, add 1440, ...</description>
+<title>The preview is green. Is it even running your commit?</title>
+<link>https://dev.to/barotdeep/the-preview-is-green-is-it-even-running-your-commit-l87</link>
+<guid isPermaLink="true">https://dev.to/barotdeep/the-preview-is-green-is-it-even-running-your-commit-l87</guid>
+<description>[DEV Community: testing] I work on ContextQA's Testing Lab. We made a small exercise around a release check I want a CI job to answer before I trust its test result. Reproduce the false pass Serve two preview fixtures with the same Dashboard heading. Give each response a different build-time revision. Point the smoke test at the older deployment. The smoke test passes. An HTTP 200 and a visible Dashboard do tell you somet...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 07:31:55 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 15:42:21 -0000</pubDate>
 </item>
 <item>
-<title>Reproducing a Broken CSV Export of Arabic Customer Names</title>
-<link>https://dev.to/proidea_egypt_8191e9689c8/reproducing-a-broken-csv-export-of-arabic-customer-names-17p6</link>
-<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/reproducing-a-broken-csv-export-of-arabic-customer-names-17p6</guid>
-<description>[DEV Community: testing] Imagine a hypothetical sales team in Cairo that opens a customer export and sees garbled symbols like Ø and Ù where Arabic names should be. Someone blames the database. More often the bytes are fine and a program read them with the wrong encoding. The way to prove it is to reproduce the damage on purpose. Build a sample that can fail A fix without a repeatable failure is guesswork. Make a tiny fil...</description>
+<title>I let my AI test triager loose on real code. It got 2 of 6 right.</title>
+<link>https://dev.to/asif_naeem_bd5842be56bfcd/i-let-my-ai-test-triager-loose-on-real-code-it-got-2-of-6-right-3n39</link>
+<guid isPermaLink="true">https://dev.to/asif_naeem_bd5842be56bfcd/i-let-my-ai-test-triager-loose-on-real-code-it-got-2-of-6-right-3n39</guid>
+<description>[DEV Community: testing] Part 9 of the Test Failure Analyzer series: an AI agent that triages failed CI runs as product bug, test bug, flaky, environment or infra. For eight posts, every number came from my own lab: a small shop app I break on purpose, with 24 labelled failures. Every check I added was measured there, and most of them were also written there. I said in each post that the real test was code the analyzer ha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 07:29:55 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 15:38:59 -0000</pubDate>
 </item>
 <item>
-<title>How to Test Date, Time and Timezone Handling With Fake Data (Without Waiting for Midnight)</title>
-<link>https://dev.to/binothehencode10/how-to-test-date-time-and-timezone-handling-with-fake-data-without-waiting-for-midnight-23n1</link>
-<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-date-time-and-timezone-handling-with-fake-data-without-waiting-for-midnight-23n1</guid>
-<description>[DEV Community: testing] Date bugs are quiet. A signup form works all afternoon, then someone registers at 11:58 pm in one timezone and your app records tomorrow's date. A birthday check passes in your city and fails for a user three timezones away. A report grouped by "today" quietly splits one evening into two days. You do not need real users, or a real date of birth, to find these problems. You need a small set of fict...</description>
+<title>A short video can pass loudness and still fail its first quarter-second</title>
+<link>https://dev.to/wonderbooks/a-short-video-can-pass-loudness-and-still-fail-its-first-quarter-second-25hh</link>
+<guid isPermaLink="true">https://dev.to/wonderbooks/a-short-video-can-pass-loudness-and-still-fail-its-first-quarter-second-25hh</guid>
+<description>[DEV Community: testing] A useful audio-quality gate for short-form video should answer three separate questions: is the clip audible when it starts, does the full mix have a sensible loudness, and do its peaks leave enough headroom? An audio stream existing in an MP4 is not sufficient evidence of any of these. We encountered this during an illustrated-literature social project at WonderBooks. Our fictional period sketch,...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 07:28:40 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 15:37:51 -0000</pubDate>
 </item>
 <item>
-<title>Displaying Kuwaiti Dinar Totals Without Losing the Third Decimal</title>
-<link>https://dev.to/proidea_egypt_8191e9689c8/displaying-kuwaiti-dinar-totals-without-losing-the-third-decimal-16go</link>
-<guid isPermaLink="true">https://dev.to/proidea_egypt_8191e9689c8/displaying-kuwaiti-dinar-totals-without-losing-the-third-decimal-16go</guid>
-<description>[DEV Community: testing] Imagine a hypothetical basket in a Kuwait store with two items. One costs 1.005 KWD and the other 0.250 KWD. Add these as floating-point numbers and the display may come out a fraction wrong, or lose the final digit entirely. Keep money as whole fils This article doesn't cover how any specific gateway handles amounts, so read your provider's documentation for that. The dinar has three decimals, so...</description>
+<title>A stranger tested my app and found the bug I missed</title>
+<link>https://dev.to/abdul_rehman_3fe7afbbdab5/a-stranger-tested-my-app-and-found-the-bug-i-missed-3l36</link>
+<guid isPermaLink="true">https://dev.to/abdul_rehman_3fe7afbbdab5/a-stranger-tested-my-app-and-found-the-bug-i-missed-3l36</guid>
+<description>[DEV Community: testing] Automated tests are important, but they can't replace watching someone use your app for the first time. Today, a friend tested FREQ., my private family radio app. Recording worked, but listening was confusing. He could only hear his first recording, and didn't understand why later recordings weren't included in today's broadcast. That feedback exposed a design gap: a scheduled daily broadcast shou...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 07:28:14 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 15:34:18 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
