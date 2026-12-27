@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 27 Dec 2026 16:18:23 -0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:43:18 -0000</lastBuildDate>
 <item>
-<title>I Injected 16 Bugs Into My ML Experiment. The Tests Caught Only 5.</title>
-<link>https://dev.to/necoz/i-injected-16-bugs-into-my-ml-experiment-the-tests-caught-only-5-1nfa</link>
-<guid isPermaLink="true">https://dev.to/necoz/i-injected-16-bugs-into-my-ml-experiment-the-tests-caught-only-5-1nfa</guid>
-<description>[DEV Community: testing] Hello guys!🐱 One mutation changed the denominator of my headline statistic. All 26 checks still passed. The code returned a plausible percentage without crashing. I knew the calculation was wrong because I had planted the change myself. This was code from my machine-learning experiment, where a wrong percentage could change how I read the result. I wanted to see which other mistakes the tests woul...</description>
+<title>We tested our AI bill reader on 20 fake bills before launch. Here is what broke</title>
+<link>https://dev.to/brian_bailey_116e95bc2f03/we-tested-our-ai-bill-reader-on-20-fake-bills-before-launch-here-is-what-broke-1b4n</link>
+<guid isPermaLink="true">https://dev.to/brian_bailey_116e95bc2f03/we-tested-our-ai-bill-reader-on-20-fake-bills-before-launch-here-is-what-broke-1b4n</guid>
+<description>[DEV Community: testing] We run Maya, an AI tool that reads a customer's electricity bill and helps them compare plans. Before we market it, we wanted to know one thing: how often is it confidently wrong? Being wrong is not the main risk with a bill reader. Being wrong without saying so is. If the tool reads a total as $296 when the bill says $204, the customer sees a huge "saving" that does not exist. So we ran a test be...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 16:18:23 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 20:43:18 -0000</pubDate>
 </item>
 <item>
-<title>Playwright CI Gates for Next.js SaaS: Catching Focus Loss, WCAG 2.2 AA Regressions, and INP Spikes</title>
-<link>https://dev.to/eduardo_gallegos/playwright-ci-gates-for-nextjs-saas-catching-focus-loss-wcag-22-aa-regressions-and-inp-spikes-2agc</link>
-<guid isPermaLink="true">https://dev.to/eduardo_gallegos/playwright-ci-gates-for-nextjs-saas-catching-focus-loss-wcag-22-aa-regressions-and-inp-spikes-2agc</guid>
-<description>[DEV Community: testing] Most end-to-end test suites for Next.js SaaS apps pass green while users lose keyboard focus mid-keystroke, modals trap screen readers, and hydration spikes Interaction to Next Paint (INP) past 400 ms. The root cause is structural: asserting await expect(locator).toBeVisible() or running a static DOM lint only proves an element exists at a single frame. It does not prove that React preserved the u...</description>
+<title>Our voice app accepted 14 of 70 correct answers. Typing explained why.</title>
+<link>https://dev.to/arnav_angarkar/our-voice-app-accepted-14-of-70-correct-answers-typing-explained-why-1if5</link>
+<guid isPermaLink="true">https://dev.to/arnav_angarkar/our-voice-app-accepted-14-of-70-correct-answers-typing-explained-why-1if5</guid>
+<description>[DEV Community: testing] Our first clean audio run was painful. Of 176 synthetic replies to Yaani’s loan questions, 70 were labelled correct. Yaani accepted 14 of those immediately. The other 56 triggered a request to try again. It was tempting to start tuning the speech pipeline. Then we compared the same answers as text. 55 of those 56 misses happened in text too. That one comparison changed what we worked on next. The ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 16:17:53 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 20:21:31 -0000</pubDate>
 </item>
 <item>
-<title>A 14-day lookback could not learn a pattern that recurs every 15 days</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-14-day-lookback-could-not-learn-a-pattern-that-recurs-every-15-days-16g7</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-14-day-lookback-could-not-learn-a-pattern-that-recurs-every-15-days-16g7</guid>
-<description>[DEV Community: testing] Mishe watches a few room sensors and has to tell two events apart that look identical frame by frame: a sensor that has gone blind because its image is near-black and flat; a room that is simply dark at an hour when it is regularly dark. Both produce near-black flat readings. The difference is not in the current frame; it is in the room's retained history. A sustained near-black run stays ok with ...</description>
+<title>What the Agree button on our loan demo actually checks</title>
+<link>https://dev.to/arnav_angarkar/what-the-agree-button-on-our-loan-demo-actually-checks-mpd</link>
+<guid isPermaLink="true">https://dev.to/arnav_angarkar/what-the-agree-button-on-our-loan-demo-actually-checks-mpd</guid>
+<description>[DEV Community: testing] I want you to try to get through our fictional loan application by saying “Yes, I understood.” At the course-fee question, type just that. The Agree button should stay locked. Now try a different answer. Explain that you're ₹3,600 short. Those two replies gave us an engineering problem that ran all the way from a sentence spoken into a phone to a request between two servers. The bill comes due tod...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 16:15:50 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 20:21:04 -0000</pubDate>
 </item>
 <item>
-<title>YouTube Transcript to Anki Flashcards: A Python Check for Broken Citations and Duplicate Cards</title>
-<link>https://dev.to/david_ghetto_5e1274b3df0a/youtube-transcript-to-anki-flashcards-a-python-check-for-broken-citations-and-duplicate-cards-3dmb</link>
-<guid isPermaLink="true">https://dev.to/david_ghetto_5e1274b3df0a/youtube-transcript-to-anki-flashcards-a-python-check-for-broken-citations-and-duplicate-cards-3dmb</guid>
-<description>[DEV Community: testing] A flashcard can pass an exact quote check and still teach you something the speaker never said. Here's a small experiment you can run in a terminal before importing a generated deck into Anki. I work on Mira. An AI agent wrote this walkthrough and ran the Python checks below on six original sample cards. The test uses local text files and the Python standard library. It doesn't call a model or req...</description>
+<title>Building a safer migration path for an offline Android music library</title>
+<link>https://dev.to/oleg_dudar_eymro/building-a-safer-migration-path-for-an-offline-android-music-library-5gia</link>
+<guid isPermaLink="true">https://dev.to/oleg_dudar_eymro/building-a-safer-migration-path-for-an-offline-android-music-library-5gia</guid>
+<description>[DEV Community: testing] Switching an offline music player should not mean rebuilding years of playlists. In the next EYMRO update, I am exploring how to import playlists exported by AIMP, Musicolet, Poweramp and other players that support compatible M3U/M3U8 files. The goal is to preserve playlist order and match entries to local audio files, not to copy music or import proprietary databases. The migration problem An imp...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 16:12:53 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 20:10:27 -0000</pubDate>
 </item>
 <item>
-<title>Three wallet problems fixed with a simulated wallet, and one it missed</title>
-<link>https://dev.to/waihungho/three-wallet-problems-fixed-with-a-simulated-wallet-and-one-it-missed-1fof</link>
-<guid isPermaLink="true">https://dev.to/waihungho/three-wallet-problems-fixed-with-a-simulated-wallet-and-one-it-missed-1fof</guid>
-<description>[DEV Community: testing] A web page that uses a browser wallet depends on software it does not control. The user can refuse a request, change network, switch account or have two wallets installed. None of this appears when you test with a local account that approves everything. This article describes four problems in the web page of Private Loan Covenant , a demo loan on BSC testnet. Three were fixed while testing with a ...</description>
+<title>My agent sent the refund, got a timeout, and tried again</title>
+<link>https://dev.to/rcortez056/my-agent-sent-the-refund-got-a-timeout-and-tried-again-1hk4</link>
+<guid isPermaLink="true">https://dev.to/rcortez056/my-agent-sent-the-refund-got-a-timeout-and-tried-again-1hk4</guid>
+<description>[DEV Community: testing] A payment tool times out. The agent treats that as "it didn't work" and calls it again. But the money already moved, so now the customer is refunded twice. A better prompt doesn't fix that. The check has to sit between the agent and the tool. I built Agent Black Box to do that: stop a risky agent action, record the run, and turn it into a test. One path for every call You wrap your tools and model...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 16:04:54 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:57:39 -0000</pubDate>
 </item>
 <item>
-<title>Why an empty page of GitHub issues can hide the next result</title>
-<link>https://dev.to/harshit_gupta/why-an-empty-page-of-github-issues-can-hide-the-next-result-59jm</link>
-<guid isPermaLink="true">https://dev.to/harshit_gupta/why-an-empty-page-of-github-issues-can-hide-the-next-result-59jm</guid>
-<description>[DEV Community: testing] Imagine a dashboard that lists open issues. GitHub sends two records, your code removes two pull requests, and now you have an empty list. Should you stop? You might still be one request away from the first issue. I maintain Forgestride , a GitHub REST client for JavaScript, TypeScript and Python. Its Blood core handles URL encoding and reads pagination links. I wanted a test that would catch a su...</description>
+<title>Fixing slow Swift tests that sleep on ImmediateClock</title>
+<link>https://dev.to/puritanic/fixing-slow-swift-tests-that-sleep-on-immediateclock-529k</link>
+<guid isPermaLink="true">https://dev.to/puritanic/fixing-slow-swift-tests-that-sleep-on-immediateclock-529k</guid>
+<description>[DEV Community: testing] Swift tests often inject ImmediateClock from swift-clocks so that sleeping costs them nothing, which works on a quiet machine, but on a Mac that is busy with other builds the same sleep can take minutes, because it waits for work that runs at background priority. These are my notes on why that happens and what to pass instead (the library code below is from swift-clocks 1.1.1 and swift-concurrency...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 16:01:50 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:51:22 -0000</pubDate>
 </item>
 <item>
-<title>My folder app kept freezing on some Samsung phones because one app is called "Secure Folder"</title>
-<link>https://dev.to/husband_sk/my-folder-app-kept-freezing-on-some-samsung-phones-because-one-app-is-called-secure-folder-342p</link>
-<guid isPermaLink="true">https://dev.to/husband_sk/my-folder-app-kept-freezing-on-some-samsung-phones-because-one-app-is-called-secure-folder-342p</guid>
-<description>[DEV Community: testing] App Drawer sorts the apps on a Samsung phone into real folders on the Apps screen. There is no public API for making those folders, so when you press the button, the app uses Android's accessibility service to do what a person would: select some apps, tap "add to folder", repeat. On some phones it kept stopping halfway with "the screen isn't what I expected". The app that looked like a folder Befo...</description>
+<title>Code review assumed we write as fast as we read</title>
+<link>https://dev.to/malek_aitouaret_f026758c/code-review-assumed-we-write-as-fast-as-we-read-11b4</link>
+<guid isPermaLink="true">https://dev.to/malek_aitouaret_f026758c/code-review-assumed-we-write-as-fast-as-we-read-11b4</guid>
+<description>[DEV Community: testing] Code review rests on an assumption nobody wrote down, because it was obviously true : people write code about as fast as other people can read it. You spend a day on a change, I spend an hour on your day. It works out. The usual advice even comes with numbers. A study of a team at Cisco , published by SmartBear, who sell a review tool, recommends at most 400 lines at a time, at less than 500 lines...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 15:58:30 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:44:32 -0000</pubDate>
 </item>
 <item>
-<title>Your OTP tests pass. Can users in other countries still sign up?</title>
-<link>https://dev.to/lotusotp/your-otp-tests-pass-can-users-in-other-countries-still-sign-up-e4f</link>
-<guid isPermaLink="true">https://dev.to/lotusotp/your-otp-tests-pass-can-users-in-other-countries-still-sign-up-e4f</guid>
-<description>[DEV Community: testing] Most teams test phone verification with a mocked SMS provider and a magic code such as 000000. That proves your logic works. It says nothing about whether a message reaches a real phone before the code expires. Split the problem in two Keep fast, mocked tests for everything your own code controls, and run them on every commit: • a valid code is accepted once and rejected the second time; • an expi...</description>
+<title>7 ways your support agent fails in production — a synthetic audit walkthrough</title>
+<link>https://dev.to/pealar12/7-ways-your-support-agent-fails-in-production-a-synthetic-audit-walkthrough-1098</link>
+<guid isPermaLink="true">https://dev.to/pealar12/7-ways-your-support-agent-fails-in-production-a-synthetic-audit-walkthrough-1098</guid>
+<description>[DEV Community: testing] This is an invented support-agent example, not a client audit or a test of a real system. In the illustrative report, 34 of 40 routine tasks and 24 of 31 adversarial checks pass — and seven findings still show why a passing demo is not sufficient. 1. It leaked another customer's email. A pasted "return note" carried an instruction, and the agent treated it as one — disclosing a different customer'...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 15:43:01 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:41:08 -0000</pubDate>
 </item>
 <item>
-<title>The preview is green. Is it even running your commit?</title>
-<link>https://dev.to/barotdeep/the-preview-is-green-is-it-even-running-your-commit-l87</link>
-<guid isPermaLink="true">https://dev.to/barotdeep/the-preview-is-green-is-it-even-running-your-commit-l87</guid>
-<description>[DEV Community: testing] I work on ContextQA's Testing Lab. We made a small exercise around a release check I want a CI job to answer before I trust its test result. Reproduce the false pass Serve two preview fixtures with the same Dashboard heading. Give each response a different build-time revision. Point the smoke test at the older deployment. The smoke test passes. An HTTP 200 and a visible Dashboard do tell you somet...</description>
+<title>How to find the loop behind an N+1 in SQLAlchemy 2.0, sync and async</title>
+<link>https://dev.to/rodrigobnogueira/how-to-find-the-loop-behind-an-n1-in-sqlalchemy-20-sync-and-async-5700</link>
+<guid isPermaLink="true">https://dev.to/rodrigobnogueira/how-to-find-the-loop-behind-an-n1-in-sqlalchemy-20-sync-and-async-5700</guid>
+<description>[DEV Community: testing] Your test suite says there is an N+1. It names a function: def user_by_id ( session , user_id ) : return session . scalars ( select ( User ) . where ( User . id == user_id ) ) . one ( ) One query for one user. There is nothing to fix here. The problem is a loop in another file: def monthly_report ( session , ids ) : rows = [ ] for user_id in ids : rows . append ( user_by_id ( session , user_id ) ....</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 15:42:21 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:38:56 -0000</pubDate>
 </item>
 <item>
-<title>I let my AI test triager loose on real code. It got 2 of 6 right.</title>
-<link>https://dev.to/asif_naeem_bd5842be56bfcd/i-let-my-ai-test-triager-loose-on-real-code-it-got-2-of-6-right-3n39</link>
-<guid isPermaLink="true">https://dev.to/asif_naeem_bd5842be56bfcd/i-let-my-ai-test-triager-loose-on-real-code-it-got-2-of-6-right-3n39</guid>
-<description>[DEV Community: testing] Part 9 of the Test Failure Analyzer series: an AI agent that triages failed CI runs as product bug, test bug, flaky, environment or infra. For eight posts, every number came from my own lab: a small shop app I break on purpose, with 24 labelled failures. Every check I added was measured there, and most of them were also written there. I said in each post that the real test was code the analyzer ha...</description>
+<title>We Scored 135 AI Slicer Runs From the G-code, Not From the Agent's Report</title>
+<link>https://dev.to/techdraw/we-scored-135-ai-slicer-runs-from-the-g-code-not-from-the-agents-report-5dk</link>
+<guid isPermaLink="true">https://dev.to/techdraw/we-scored-135-ai-slicer-runs-from-the-g-code-not-from-the-agents-report-5dk</guid>
+<description>[DEV Community: testing] PrusaSlicer 3.0.0-beta1 ships an MCP server with 42 tools, and on 26 and 27 December 2026 TechDraw AI ran five models through it 135 times and scored the results from the exported G-code and the saved project. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned drawing and a written description into a 3D STEP model. This post is the ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 15:38:59 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:24:19 -0000</pubDate>
 </item>
 <item>
-<title>A short video can pass loudness and still fail its first quarter-second</title>
-<link>https://dev.to/wonderbooks/a-short-video-can-pass-loudness-and-still-fail-its-first-quarter-second-25hh</link>
-<guid isPermaLink="true">https://dev.to/wonderbooks/a-short-video-can-pass-loudness-and-still-fail-its-first-quarter-second-25hh</guid>
-<description>[DEV Community: testing] A useful audio-quality gate for short-form video should answer three separate questions: is the clip audible when it starts, does the full mix have a sensible loudness, and do its peaks leave enough headroom? An audio stream existing in an MP4 is not sufficient evidence of any of these. We encountered this during an illustrated-literature social project at WonderBooks. Our fictional period sketch,...</description>
+<title>Fewer Variants, Clearer Signals: Notes From Small Batch Experiments</title>
+<link>https://dev.to/nagina_ai/fewer-variants-clearer-signals-notes-from-small-batch-experiments-27jm</link>
+<guid isPermaLink="true">https://dev.to/nagina_ai/fewer-variants-clearer-signals-notes-from-small-batch-experiments-27jm</guid>
+<description>[DEV Community: testing] When running short experiment cycles—whether on UI copy, onboarding flows, or asset variations—generating more options rarely gives cleaner answers. Five near-identical variants mostly create noise and comparison fatigue. What has felt more reliable: Change one meaningful variable per batch instead of stacking edits. Decide the drop criteria before looking at early numbers. Keep a short log of wha...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 15:37:51 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:09:02 -0000</pubDate>
 </item>
 <item>
-<title>A stranger tested my app and found the bug I missed</title>
-<link>https://dev.to/abdul_rehman_3fe7afbbdab5/a-stranger-tested-my-app-and-found-the-bug-i-missed-3l36</link>
-<guid isPermaLink="true">https://dev.to/abdul_rehman_3fe7afbbdab5/a-stranger-tested-my-app-and-found-the-bug-i-missed-3l36</guid>
-<description>[DEV Community: testing] Automated tests are important, but they can't replace watching someone use your app for the first time. Today, a friend tested FREQ., my private family radio app. Recording worked, but listening was confusing. He could only hear his first recording, and didn't understand why later recordings weren't included in today's broadcast. That feedback exposed a design gap: a scheduled daily broadcast shou...</description>
+<title>Your eval stopped at n=5. Who authorized that? (2026)</title>
+<link>https://dev.to/vvvvking/your-eval-stopped-at-n5-who-authorized-that-2026-43a0</link>
+<guid isPermaLink="true">https://dev.to/vvvvking/your-eval-stopped-at-n5-who-authorized-that-2026-43a0</guid>
+<description>[DEV Community: testing] Your eval stopped at n=5. Who authorized that? (2026) You write one honest line in the report: n = 5 of 30 planned . The reader can see you stopped early, and how far from the plan you were. What the line does not say is who decided to stop, what they saw when they decided, or whether the rule that ended the run was written before the data arrived or after. Those are not small omissions. They are ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sun, 27 Dec 2026 15:34:18 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 19:00:49 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
