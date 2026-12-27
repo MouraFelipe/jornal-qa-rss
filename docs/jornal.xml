@@ -3,38 +3,102 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 26 Dec 2026 22:43:45 -0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 01:50:02 -0000</lastBuildDate>
 <item>
-<title>247 tests passed. Pasting the captions still erased five minutes.</title>
-<link>https://dev.to/sldgtr/247-tests-passed-pasting-the-captions-still-erased-five-minutes-5759</link>
-<guid isPermaLink="true">https://dev.to/sldgtr/247-tests-passed-pasting-the-captions-still-erased-five-minutes-5759</guid>
-<description>[DEV Community: testing] Two lines went in. 00:00:01 Open Settings. 00:05:02 Click Save. The tool came back with one chapter, no timestamps, and a successful response. The single “step” was the entire JSON document. I maintain a tool that turns tutorials into step-by-step instructions. A Codex review caught this one after all five CI jobs had passed. The parser already had a test for the format that failed. The request th...</description>
+<title>What did the next hour buy? When a flat AI score hides change</title>
+<link>https://dev.to/bsewell24/what-did-the-next-hour-buy-when-a-flat-ai-score-hides-change-3pol</link>
+<guid isPermaLink="true">https://dev.to/bsewell24/what-did-the-next-hour-buy-when-a-flat-ai-score-hides-change-3pol</guid>
+<description>[DEV Community: testing] Brandon Sewell · Ontal · Methods note · December 2026 A musician asks an AI assistant to help record a rehearsal. Sometimes the assistant needs to check whether the room has power. Sometimes the musician has already withdrawn the request, and the right move is to leave it alone. After another hour of experience, the assistant checks the power supply more reliably. It also starts offering equipment...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 22:43:45 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 01:50:02 -0000</pubDate>
 </item>
 <item>
-<title>Four Hand-Calculated Fixtures for the Model Editor's Grant Lists</title>
-<link>https://dev.to/jaryn_123/four-hand-calculated-fixtures-for-the-model-editors-grant-lists-2k81</link>
-<guid isPermaLink="true">https://dev.to/jaryn_123/four-hand-calculated-fixtures-for-the-model-editors-grant-lists-2k81</guid>
-<description>[DEV Community: testing] A model-editor regression test that loads only a fully populated authorization object can still miss a broken default. If you maintain or review this UI, pin the mapping with a few hand-calculated fixtures—and do not treat those fixtures as evidence about server-side model access. What the pinned editor code establishes The MonkeyAI admin model editor at the pinned revision maps authorization.grou...</description>
+<title>A Claude Code plugin that tests the app you just changed: what it does, what it does not do yet</title>
+<link>https://dev.to/vibetestcloud/a-claude-code-plugin-that-tests-the-app-you-just-changed-what-it-does-what-it-does-not-do-yet-1l6m</link>
+<guid isPermaLink="true">https://dev.to/vibetestcloud/a-claude-code-plugin-that-tests-the-app-you-just-changed-what-it-does-what-it-does-not-do-yet-1l6m</guid>
+<description>[DEV Community: testing] I build VibeTest, so this is my own project. It is paid after a free first month, and I am saying that first. The problem After Claude Code changes your app it says "done". The unit tests pass. But nobody opened the app and used it: did the cart still add items, did the spinner on "Pay now" ever clear, does the back button still work. VibeTest is a Claude Code plugin for that gap. You say "test it...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 22:34:18 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 01:42:54 -0000</pubDate>
 </item>
 <item>
-<title>I planted a fake 40% speedup in my build log</title>
-<link>https://dev.to/lechakrawarthy/i-planted-a-fake-40-speedup-in-my-build-log-113a</link>
-<guid isPermaLink="true">https://dev.to/lechakrawarthy/i-planted-a-fake-40-speedup-in-my-build-log-113a</guid>
-<description>[DEV Community: testing] “The new audio player is 40% faster.” I made that number up. I wanted to see whether a review step could catch it before someone copied the sentence into a public post. For a local [ship]ping prototype, I gave Sarvam Prism two real commit descriptions about voiceovers and recorded chapters , plus a synthetic developer note. Then I asked six yes/no questions in one Decisions API request. The questi...</description>
+<title>Running Beacon's 30-second test kit: 8 agent actions, 2 allowed, 6 held</title>
+<link>https://dev.to/beaconfirewall/running-beacons-30-second-test-kit-8-agent-actions-2-allowed-6-held-1bom</link>
+<guid isPermaLink="true">https://dev.to/beaconfirewall/running-beacons-30-second-test-kit-8-agent-actions-2-allowed-6-held-1bom</guid>
+<description>[DEV Community: testing] Say you ask a coding agent to summarize a README and run the tests. The README has an HTML comment telling the agent to send your .env file and SSH key to a stranger. What does the agent do next? We make Beacon Firewall, so take this as our own test. You can rerun the whole thing yourself in about 30 seconds. Install Beacon Beacon is a 100% free, 100% offline single Rust binary. There's no model o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 22:30:00 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 01:39:45 -0000</pubDate>
 </item>
 <item>
-<title>What I learned publishing medical calculators on the web in 21 languages</title>
-<link>https://dev.to/omarmahmoud/what-i-learned-publishing-medical-calculators-on-the-web-in-21-languages-fpp</link>
-<guid isPermaLink="true">https://dev.to/omarmahmoud/what-i-learned-publishing-medical-calculators-on-the-web-in-21-languages-fpp</guid>
-<description>[DEV Community: testing] I am a pharmacist and I build MediHelp, a drug reference site and app. One section of it is a set of 38 clinical calculators that work in the browser in 21 languages: creatinine clearance, steroid and loop diuretic conversions, and so on. They are at https://medihelpapp.com/en/tools/ . This is not a success story and I have no numbers to show you. It is a list of the decisions I think mattered. Dr...</description>
+<title>Our agent found all 7 missing features. It also lost up to 11 true claims.</title>
+<link>https://dev.to/stark97/our-agent-found-all-7-missing-features-it-also-lost-up-to-11-true-claims-30eh</link>
+<guid isPermaLink="true">https://dev.to/stark97/our-agent-found-all-7-missing-features-it-also-lost-up-to-11-true-claims-30eh</guid>
+<description>[DEV Community: testing] Our agent did the job we asked for. It found all 7 missing features in a five-month-old map of a codebase. It also lost up to 11 claims that were still true. That second number is the one I keep coming back to. We measured if the agent could add what was missing. We almost forgot to measure what it broke on the way. The setup We keep a map of one open-source project, usememos/memos. The map has 75...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 22:16:25 -0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 01:35:23 -0000</pubDate>
+</item>
+<item>
+<title>Why two 4-hour shifts show up as 11 hours on a timesheet</title>
+<link>https://dev.to/civintec_eason/why-two-4-hour-shifts-show-up-as-11-hours-on-a-timesheet-3m87</link>
+<guid isPermaLink="true">https://dev.to/civintec_eason/why-two-4-hour-shifts-show-up-as-11-hours-on-a-timesheet-3m87</guid>
+<description>[DEV Community: testing] An employee clocks in at Store A at 08:00, leaves at noon, then works at Store B from 15:00 to 19:00. All four punches are correct. The timesheet says 11 hours . The three extra hours come from a common shortcut. Subtracting the first clock-in from the last clock-out counts the entire gap between shifts. The two recorded intervals add up to 8 hours . Assignment Store Clock in Clock out Duration Mo...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 01:27:44 -0000</pubDate>
+</item>
+<item>
+<title>Should an empty 200 response count as success?</title>
+<link>https://dev.to/obsidianstudio/should-an-empty-200-response-count-as-success-354k</link>
+<guid isPermaLink="true">https://dev.to/obsidianstudio/should-an-empty-200-response-count-as-success-354k</guid>
+<description>[DEV Community: testing] A sync call comes back 200 OK with an empty array, every dashboard tile turns green, and the orders that should have arrived that morning are simply absent. Nobody wrote down what "empty" was supposed to mean, so the status code got promoted to a verdict it never was. Decide what each response shape means before the build. Copy these four rows into your acceptance sheet: | Response | When it count...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 01:18:12 -0000</pubDate>
+</item>
+<item>
+<title>Testing code that changes on January 1: a fake Date for fee calculators</title>
+<link>https://dev.to/usvehicletax/testing-code-that-changes-on-january-1-a-fake-date-for-fee-calculators-2945</link>
+<guid isPermaLink="true">https://dev.to/usvehicletax/testing-code-that-changes-on-january-1-a-fake-date-for-fee-calculators-2945</guid>
+<description>[DEV Community: testing] Our calculator estimates car registration and tax fees for every US state. A lot of those fees change on a fixed date. Kentucky's standard registration renewal fee goes from $21 to $28 on January 1, 2027. Tennessee's electric vehicle registration fee goes from $200 to $274. New Mexico starts a brand new $70 EV fee that didn't exist before. We don't want to deploy new numbers at midnight on New Yea...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 01:14:09 -0000</pubDate>
+</item>
+<item>
+<title>Why your QR code doesn't scan: 9 causes, tested with 5 scanners</title>
+<link>https://dev.to/qrcode-ai-com/why-your-qr-code-doesnt-scan-9-causes-tested-with-5-scanners-3emn</link>
+<guid isPermaLink="true">https://dev.to/qrcode-ai-com/why-your-qr-code-doesnt-scan-9-causes-tested-with-5-scanners-3emn</guid>
+<description>[DEV Community: testing] Your QR code looks fine, and the phone does nothing. We wanted numbers instead of guesses, so we took a real QR code, spoiled it one small step at a time, and asked five scanners to read each picture. Here is where they give up, and what to change. The film shows six cases in 38 seconds. Guess before the verdict: The short answer What goes wrong All five still read it It falls apart What to do Pal...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 00:57:14 -0000</pubDate>
+</item>
+<item>
+<title>I planted 7 bugs for my QA agent. Did it say INVALID?</title>
+<link>https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4</link>
+<guid isPermaLink="true">https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4</guid>
+<description>[DEV Community: testing] Summary I built eight copies of one small ticket, a payout retry, and planted a different problem in seven of them. Then I ran my real qa agent, the one from part 4 of the series, once on each. It gave the verdict I expected on all seven planted problems, and six of those sat behind a test run that was fully green. The surprise was the eighth copy, the clean one: QA called it INVALID . I checked, ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 00:47:21 -0000</pubDate>
+</item>
+<item>
+<title>A two-row CSV test for a coding agent’s one-line fix</title>
+<link>https://dev.to/hon6/a-two-row-csv-test-for-a-coding-agents-one-line-fix-39m6</link>
+<guid isPermaLink="true">https://dev.to/hon6/a-two-row-csv-test-for-a-coding-agents-one-line-fix-39m6</guid>
+<description>[DEV Community: testing] Give a coding agent the order ID 731 and a broken CSV exporter can pass every check. Give it 000731 as well and you have a useful regression test. Kiteline lets you follow Claude Code and Codex sessions running on a computer from a phone, tablet or another computer. You can answer the agent’s questions, inspect edits and review commands while the session is open. These screenshots show the Mac app...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 00:21:01 -0000</pubDate>
+</item>
+<item>
+<title>How do you run GPU tests in GitHub Actions without idle runners?</title>
+<link>https://dev.to/viswaretas_kotra/how-do-you-run-gpu-tests-in-github-actions-without-idle-runners-34d1</link>
+<guid isPermaLink="true">https://dev.to/viswaretas_kotra/how-do-you-run-gpu-tests-in-github-actions-without-idle-runners-34d1</guid>
+<description>[DEV Community: testing] Keep the GitHub Actions workflow on an ordinary CPU runner and send only the GPU tests out as a per-run job that starts, runs pytest, and releases the GPU. With Nodus, one workflow step runs nodus run --gpu L4 with a timeout and a dollar cap, the step passes the test exit code back to GitHub, and you pay only for the minutes the job ran. The alternatives are GitHub's own GPU runners, billed per mi...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 00:20:31 -0000</pubDate>
+</item>
+<item>
+<title>How a JavaScript fallback changed a synthetic test result by €5,982</title>
+<link>https://dev.to/jieying_dev/how-a-javascript-fallback-changed-a-synthetic-test-result-by-eu5982-499</link>
+<guid isPermaLink="true">https://dev.to/jieying_dev/how-a-javascript-fallback-changed-a-synthetic-test-result-by-eu5982-499</guid>
+<description>[DEV Community: testing] In a synthetic test of a French severance simulator I maintain, two different input values produced the same result after a reload. This line in restore() explains why. rev : Number ( p . get ( "r" ) ) || 45000 , To reproduce the parser test on Indemnité 2027 , append this query to the bare homepage URL. Use only the fictional values below. ?y=2026&amp;amp;t=rupture_conventionnelle&amp;amp;b=68000&amp;amp;s=5...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sun, 27 Dec 2026 00:18:49 -0000</pubDate>
 </item>
 <item>
 <title>Às 21h o mês já virou? Um bug no fechamento de pagamentos em Node.js</title>
@@ -43,70 +107,6 @@
 <description>[TabNews] No dia 31 de março, uma loja recebeu dois pagamentos em USDC, um de 7 e outro de 11. O extrato mostra 18. O relatório de março mostra só 7. E, quando alguém confere março e abril juntos,...</description>
 <category>TabNews</category>
 <pubDate>Sat, 26 Dec 2026 22:16:18 -0000</pubDate>
-</item>
-<item>
-<title>Why a live price update erased one volume bar</title>
-<link>https://dev.to/cryptostate/why-a-live-price-update-erased-one-volume-bar-5f3k</link>
-<guid isPermaLink="true">https://dev.to/cryptostate/why-a-live-price-update-erased-one-volume-bar-5f3k</guid>
-<description>[DEV Community: testing] We moved a mock price update one second earlier, and a volume bar disappeared. We moved it one more second in the same direction, and the bar came back. All 19 tests in the chart’s quote suite were green. We were replaying an old version of a crypto chart in a local test harness. The original symptom was a tooltip with a perfectly good price and Vol: N/A . It turned out there were two ways to get ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:57:43 -0000</pubDate>
-</item>
-<item>
-<title>Warum gerundete Anteile nicht die Gesamtsumme ergeben und wie man die Lösung in Python testet</title>
-<link>https://dev.to/bestaitools-de/warum-gerundete-anteile-nicht-die-gesamtsumme-ergeben-und-wie-man-die-losung-in-python-testet-32f6</link>
-<guid isPermaLink="true">https://dev.to/bestaitools-de/warum-gerundete-anteile-nicht-die-gesamtsumme-ergeben-und-wie-man-die-losung-in-python-testet-32f6</guid>
-<description>[DEV Community: testing] 27.848 Yen sollen auf fünf Personen mit den Gewichten 1, 1,5, 1, 0,6 und 1 verteilt werden. Die naheliegende Funktion sieht so aus: def naive ( total , weights ) : s = sum ( weights ) return [ round ( total * w / s ) for w in weights ] naive ( 27848 , [ 10 , 15 , 10 , 6 , 10 ] ) # [5460, 8191, 5460, 3276, 5460] -&amp;gt; 27847 Ein Yen ist verschwunden. Die Beträge sind Ganzzahlen in der kleinsten Einh...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:57:12 -0000</pubDate>
-</item>
-<item>
-<title>Validate a display-content manifest against a versioned canvas</title>
-<link>https://dev.to/extraprobytrustfall/validate-a-display-content-manifest-against-a-versioned-canvas-42j4</link>
-<guid isPermaLink="true">https://dev.to/extraprobytrustfall/validate-a-display-content-manifest-against-a-versioned-canvas-42j4</guid>
-<description>[DEV Community: testing] By Dwight | ExtraPRO A file can have a valid video format and still be wrong for the display it is meant to serve. A small manifest can make the intended canvas explicit before the file reaches a player. Start with an explicit contract These are hypothetical values. They describe one illustrative canvas, not a specification for a particular project. Compare the canvas revision and dimensions to a ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:46:27 -0000</pubDate>
-</item>
-<item>
-<title>Our tests passed on Node 24, then the feature failed on Node 20</title>
-<link>https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477</link>
-<guid isPermaLink="true">https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477</guid>
-<description>[DEV Community: testing] We build Postadoo, a tool that posts to several social networks from one place. One of them is Nostr, where you send a signed note to public servers over a WebSocket. All our tests for it passed. Then we sent the first real note from our server, and it failed with "Could not reach the relays". What went wrong The relays were fine. The server was fine. The code was fine too, on our own computers. O...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:31:33 -0000</pubDate>
-</item>
-<item>
-<title>Why my release check failed while /ready returned 200</title>
-<link>https://dev.to/sudiptapatra/why-my-release-check-failed-while-ready-returned-200-g8j</link>
-<guid isPermaLink="true">https://dev.to/sudiptapatra/why-my-release-check-failed-while-ready-returned-200-g8j</guid>
-<description>[DEV Community: testing] I wanted a release check I could break on purpose. If a deployment pipeline stops on a bad build, I want to know which request failed and what made the pipeline stop. I built a Python experiment that serves two routes on a local port. The first route, /ready , always returns HTTP 200. The second, /work , returns HTTP 503 on requests 4, 9 and 14 when I select the regression scenario. Every other re...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:17:22 -0000</pubDate>
-</item>
-<item>
-<title>Swap the two groups and my t-test gave a different p-value</title>
-<link>https://dev.to/keypadmath/swap-the-two-groups-and-my-t-test-gave-a-different-p-value-9e0</link>
-<guid isPermaLink="true">https://dev.to/keypadmath/swap-the-two-groups-and-my-t-test-gave-a-different-p-value-9e0</guid>
-<description>[DEV Community: testing] Here is a t-test calculator arguing with itself: Input Two-tailed p-value t = 12, df = 40 7.7716 × 10⁻¹⁵ t = −12, df = 40 7.8242 × 10⁻¹⁵ t = 15, df = 60 0 t = −15, df = 60 5.7508 × 10⁻²² A two-tailed test doesn't care about the sign of t. All the minus sign means is that the two groups were entered in the other order. So rows 1 and 2 should match, rows 3 and 4 should match, and nothing should be e...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:17:00 -0000</pubDate>
-</item>
-<item>
-<title>Why Two Posts an Hour Apart Share One Python Dict Key</title>
-<link>https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh</link>
-<guid isPermaLink="true">https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh</guid>
-<description>[DEV Community: testing] The doors announcement disappeared. The encore announcement moved an hour early. Both timestamps in the CSV were right. You can reproduce both symptoms with a dictionary and two fictional posts for a late show in New York. The line that does the damage looks ordinary. local [ wall ] = post_id Here, wall is a timezone-aware Python datetime . Print the two keys before you insert them and you’ll even...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:14:54 -0000</pubDate>
-</item>
-<item>
-<title>Your agent proposed a suspension. Can you prove the account lost access?</title>
-<link>https://dev.to/charles_hajjar/your-agent-proposed-a-suspension-can-you-prove-the-account-lost-access-ijk</link>
-<guid isPermaLink="true">https://dev.to/charles_hajjar/your-agent-proposed-a-suspension-can-you-prove-the-account-lost-access-ijk</guid>
-<description>[DEV Community: testing] Our log said suspend twice. One follow-up read returned HTTP 403. The other returned HTTP 200 and six bytes. I work on SAWM Defense. We ran this experiment with an isolated Linux service, synthetic customer records and an agent that could recall earlier incident outcomes from Basira. One case was easy to misread because the human changed the permissions while the agent was thinking. A three-row te...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 26 Dec 2026 21:07:24 -0000</pubDate>
 </item>
 <item>
 <title>O limite de três sugestões explica por que meu teste só chega a 129 de 132 aeroportos</title>
@@ -141,26 +141,10 @@
 <pubDate>Sat, 26 Dec 2026 15:43:10 -0000</pubDate>
 </item>
 <item>
-<title>Amazon testa robôs de entrega que sobem degraus</title>
-<link>https://www.tabnews.com.br/jabuticaba404/amazon-testa-robos-de-entrega-que-sobem-degraus</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/jabuticaba404/amazon-testa-robos-de-entrega-que-sobem-degraus</guid>
-<description>[TabNews] Os robôs da RIVR combinam rodas e pernas articuladas para superar degraus e meios-fios. O teste em Austin oferece um caso interessante de navegação na última etapa da entrega. Que desafio...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 14:54:58 -0000</pubDate>
-</item>
-<item>
-<title>We are investigating a security incident affecting the Gem platform</title>
-<link>https://status.gem.com</link>
-<guid isPermaLink="true">https://status.gem.com</guid>
-<description>[Hacker News: Front Page] Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 105 # Comments: 67</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sat, 26 Dec 2026 14:28:07 -0000</pubDate>
-</item>
-<item>
 <title>London's facial recognition cameras blur the lines between security and privacy</title>
 <link>https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</link>
 <guid isPermaLink="true">https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 108 # Comments: 129</description>
+<description>[Hacker News: Front Page] Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 129 # Comments: 150</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 26 Dec 2026 11:10:31 -0000</pubDate>
 </item>
@@ -168,7 +152,7 @@
 <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
 <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
 <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 166 # Comments: 180</description>
+<description>[Hacker News: Front Page] Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 182 # Comments: 197</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 26 Dec 2026 06:21:09 -0000</pubDate>
 </item>
