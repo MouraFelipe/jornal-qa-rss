@@ -3,7 +3,55 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 27 Dec 2026 21:14:00 -0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 05:03:21 -0000</lastBuildDate>
+<item>
+<title>Seu AGENTS.md é um bilhete na geladeira. E o agente tá cagando pra ele.</title>
+<link>https://www.tabnews.com.br/maoliofc/seu-agents-md-e-um-bilhete-na-geladeira-e-o-agente-ta-cagando-pra-ele</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/maoliofc/seu-agents-md-e-um-bilhete-na-geladeira-e-o-agente-ta-cagando-pra-ele</guid>
+<description>[TabNews] Faz o teste aí, leva 5 minutos. Pega um projeto onde você já decidiu alguma coisa importante e escreveu no AGENTS.md ou no CLAUDE.md. Tipo: "não usar X", "esse módulo não importa daquela...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 05:03:21 -0000</pubDate>
+</item>
+<item>
+<title>[ PITCH ] XRAVM13 ::: OSINT por username 💚</title>
+<link>https://www.tabnews.com.br/RavenaStar/pitch-xravm13-osint-por-username</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/RavenaStar/pitch-xravm13-osint-por-username</guid>
+<description>[TabNews] A XRAVM13 está em fase inicial de testes e melhorias e não aceita contribuições. Sugestões são bem-vindas pelo e-mail xravm13@xrav.win, mas atenção: nós só recebemos as sugestões, não res...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 04:45:02 -0000</pubDate>
+</item>
+<item>
+<title>University of Arizona Systems Down After Cybersecurity Incident</title>
+<link>https://it.arizona.edu/incident</link>
+<guid isPermaLink="true">https://it.arizona.edu/incident</guid>
+<description>[Hacker News: Front Page] Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 57 # Comments: 4</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 28 Dec 2026 03:45:35 -0000</pubDate>
+</item>
+<item>
+<title>Como testar a ordem dos bytes de um sensor sem ter o sensor na bancada</title>
+<link>https://www.tabnews.com.br/SuperSmileTech/como-testar-a-ordem-dos-bytes-de-um-sensor-sem-ter-o-sensor-na-bancada</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/SuperSmileTech/como-testar-a-ordem-dos-bytes-de-um-sensor-sem-ter-o-sensor-na-bancada</guid>
+<description>[TabNews] Um sensor diz que a peça está a 1,0 mm. O painel insiste em mostrar 256,0 mm. O curioso é que, quando a peça encosta na referência de zero, os dois voltam a concordar. Para reproduzir ess...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 03:01:38 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: como meu app de gastos lê a notificação do banco sem mandar os gastos para fora</title>
+<link>https://www.tabnews.com.br/visiomatik/pitch-como-meu-app-de-gastos-le-a-notificacao-do-banco-sem-mandar-os-gastos-para-fora</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/visiomatik/pitch-como-meu-app-de-gastos-le-a-notificacao-do-banco-sem-mandar-os-gastos-para-fora</guid>
+<description>[TabNews] Sou designer no Rio e fiz o MoneyShort, um app de controle de gastos para Android 12 ou mais novo. Quero ser direto sobre como ele foi feito: o Claude Code escreveu todo o código, os test...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 01:30:11 -0000</pubDate>
+</item>
+<item>
+<title>Ask HN: What are you building in your Christmas holidays?</title>
+<link>https://news.ycombinator.com/item?id=51080177</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51080177</guid>
+<description>[Hacker News: Front Page] I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christmas everyone! Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 82 # Comments: 181</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 28 Dec 2026 01:14:56 -0000</pubDate>
+</item>
 <item>
 <title>Medir também serve para decidir não migrar</title>
 <link>https://www.tabnews.com.br/felipeobm/medir-tambem-serve-para-decidir-nao-migrar</link>
@@ -11,38 +59,6 @@
 <description>[TabNews] Um microbenchmark nosso mostrou 73,1% de ganho de tempo. Na suíte de testes, foram 7,8%. Na OBM, fizemos um spike em novembro de 2026 para avaliar alternativas às nossas verificações em n...</description>
 <category>TabNews</category>
 <pubDate>Sun, 27 Dec 2026 21:14:00 -0000</pubDate>
-</item>
-<item>
-<title>New stool test detects 90% of colorectal cancer cases</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
-<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 225 # Comments: 87</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Sun, 27 Dec 2026 18:46:34 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Transformei o teste MBTI em um JRPG retrô de 15 minutos no navegador (TypeScript + Cloudflare Workers)</title>
-<link>https://www.tabnews.com.br/xviofficial/pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/xviofficial/pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers</guid>
-<description>[TabNews] Resultado grátis / sem cadastro. A jornada completa de 15 minutos e a Character Sheet são totalmente grátis, e não precisa criar conta. Só se você sentir que o resultado combina com você...</description>
-<category>TabNews</category>
-<pubDate>Sun, 27 Dec 2026 13:43:28 -0000</pubDate>
-</item>
-<item>
-<title>Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24</title>
-<link>https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24</guid>
-<description>[TabNews] A Blackboard desligou o próprio LMS, a plataforma onde universidade guarda aula, trabalho e nota, no mundo todo na madrugada de ontem, 26 de dezembro, às 6h47 de Brasília. O motivo, nas p...</description>
-<category>TabNews</category>
-<pubDate>Sun, 27 Dec 2026 13:17:04 -0000</pubDate>
-</item>
-<item>
-<title>[Pitch] CNPJ em JavaScript, 4 sinais opcionais e 14 falsos positivos</title>
-<link>https://www.tabnews.com.br/ZeeshanBashir/pitch-cnpj-em-javascript-4-sinais-opcionais-e-14-falsos-positivos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/ZeeshanBashir/pitch-cnpj-em-javascript-4-sinais-opcionais-e-14-falsos-positivos</guid>
-<description>[TabNews] O seu campo aceitaria 12.ABC345/01DE-35? Falta um ponto depois de ABC. Se a regra do produto permite só o CNPJ limpo ou a máscara completa, essa entrada deveria falhar. Sou responsável pe...</description>
-<category>TabNews</category>
-<pubDate>Sun, 27 Dec 2026 07:49:12 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
