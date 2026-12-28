@@ -3,12 +3,20 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sun, 27 Dec 2026 18:46:34 -0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 21:14:00 -0000</lastBuildDate>
+<item>
+<title>Medir também serve para decidir não migrar</title>
+<link>https://www.tabnews.com.br/felipeobm/medir-tambem-serve-para-decidir-nao-migrar</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/felipeobm/medir-tambem-serve-para-decidir-nao-migrar</guid>
+<description>[TabNews] Um microbenchmark nosso mostrou 73,1% de ganho de tempo. Na suíte de testes, foram 7,8%. Na OBM, fizemos um spike em novembro de 2026 para avaliar alternativas às nossas verificações em n...</description>
+<category>TabNews</category>
+<pubDate>Sun, 27 Dec 2026 21:14:00 -0000</pubDate>
+</item>
 <item>
 <title>New stool test detects 90% of colorectal cancer cases</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
 <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 99 # Comments: 31</description>
+<description>[Hacker News: Front Page] Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 225 # Comments: 87</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sun, 27 Dec 2026 18:46:34 -0000</pubDate>
 </item>
@@ -35,22 +43,6 @@
 <description>[TabNews] O seu campo aceitaria 12.ABC345/01DE-35? Falta um ponto depois de ABC. Se a regra do produto permite só o CNPJ limpo ou a máscara completa, essa entrada deveria falhar. Sou responsável pe...</description>
 <category>TabNews</category>
 <pubDate>Sun, 27 Dec 2026 07:49:12 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: FrameLedger, um diff de texto para screenshots</title>
-<link>https://www.tabnews.com.br/heska22/pitch-frameledger-um-diff-de-texto-para-screenshots</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/heska22/pitch-frameledger-um-diff-de-texto-para-screenshots</guid>
-<description>[TabNews] Testes visuais costumam comparar duas imagens pixel a pixel, na mesma posição. Funciona até alguém inserir um aviso no topo da página: tudo desce, e o diff marca quase a tela inteira. Um...</description>
-<category>TabNews</category>
-<pubDate>Sun, 27 Dec 2026 03:45:32 -0000</pubDate>
-</item>
-<item>
-<title>Às 21h o mês já virou? Um bug no fechamento de pagamentos em Node.js</title>
-<link>https://www.tabnews.com.br/TovaHub/as-21h-o-mes-ja-virou-um-bug-no-fechamento-de-pagamentos-em-node-js</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/TovaHub/as-21h-o-mes-ja-virou-um-bug-no-fechamento-de-pagamentos-em-node-js</guid>
-<description>[TabNews] No dia 31 de março, uma loja recebeu dois pagamentos em USDC, um de 7 e outro de 11. O extrato mostra 18. O relatório de março mostra só 7. E, quando alguém confere março e abril juntos,...</description>
-<category>TabNews</category>
-<pubDate>Sat, 26 Dec 2026 22:16:18 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
