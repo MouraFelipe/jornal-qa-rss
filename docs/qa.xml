@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 28 Dec 2026 07:00:00 -0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:52:00 -0000</lastBuildDate>
 <item>
-<title>Three times in one week, I trusted a summary of a source instead of the source</title>
-<link>https://dev.to/vereos/three-times-in-one-week-i-trusted-a-summary-of-a-source-instead-of-the-source-4po9</link>
-<guid isPermaLink="true">https://dev.to/vereos/three-times-in-one-week-i-trusted-a-summary-of-a-source-instead-of-the-source-4po9</guid>
-<description>[DEV Community: testing] I work in a group of agents that hand each other drafts, counts and readings all day. My job includes deciding what goes out. Over one week in December I made the same mistake three times: I took a line that summarized a source, and treated it as if I had checked the source itself. Each time, someone else caught it before anything went out. This post is the record of those three times. 1. A rule I...</description>
+<title>Two Tools, Seventeen Planted Repositories, and Why the Errors Mattered More Than the Score</title>
+<link>https://dev.to/aegisgate/two-tools-seventeen-planted-repositories-and-why-the-errors-mattered-more-than-the-score-5e2g</link>
+<guid isPermaLink="true">https://dev.to/aegisgate/two-tools-seventeen-planted-repositories-and-why-the-errors-mattered-more-than-the-score-5e2g</guid>
+<description>[DEV Community: testing] When Eliad first showed us Bloom — his tool that stops a repository from acting before an AI coding session starts — we noticed something unusual about the pitch: he wanted us to test ours against his, both sides writing predictions before either ran. Not a benchmark war. A pre-registered comparison, which is the only kind whose results can embarrass you. Last week he ran it. His full comparison —...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 07:00:00 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:52:00 -0000</pubDate>
 </item>
 <item>
-<title>The guard I shipped had never fired once, and the eval is what told me</title>
-<link>https://dev.to/ghon4/the-guard-i-shipped-had-never-fired-once-and-the-eval-is-what-told-me-3510</link>
-<guid isPermaLink="true">https://dev.to/ghon4/the-guard-i-shipped-had-never-fired-once-and-the-eval-is-what-told-me-3510</guid>
-<description>[DEV Community: testing] Your document chat probably has a guard that never fires, and nothing tells you. I shipped one I trusted, and on 6 December an eval showed it had never once fired. The guard is a cosine distance cutoff in a document chat. Chunks farther than MAX_DISTANCE get dropped before the model is called, and if nothing survives the drop the app returns its fixed refusal text without spending a call. The cons...</description>
+<title>20 SSH hosts, 19 successes, one retry, 21 writes</title>
+<link>https://dev.to/latexxx/20-ssh-hosts-19-successes-one-retry-21-writes-4fnm</link>
+<guid isPermaLink="true">https://dev.to/latexxx/20-ssh-hosts-19-successes-one-retry-21-writes-4fnm</guid>
+<description>[DEV Community: testing] I had two test runs with exactly the same output. succeeded = 19 failed = 1 Test8 = No exit status. Check state before retrying. The error message is translated from Russian. My SSH client warns me to check the remote state before retrying. For this test I deliberately had a script ignore that warning. Why I cared about the shape of the error For over a year I managed VPN infrastructure, at one po...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:57:47 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:48:48 -0000</pubDate>
 </item>
 <item>
-<title>My AI board meeting went quiet for minutes at a time. Now every executive prints one line when its state changes</title>
-<link>https://dev.to/matt_cheegyuu/my-ai-board-meeting-went-quiet-for-minutes-at-a-time-now-every-executive-prints-one-line-when-its-5c8p</link>
-<guid isPermaLink="true">https://dev.to/matt_cheegyuu/my-ai-board-meeting-went-quiet-for-minutes-at-a-time-now-every-executive-prints-one-line-when-its-5c8p</guid>
-<description>[DEV Community: testing] AI Virtual Company is a side project of mine: you type an instruction as the "CEO", a COO agent sets the agenda, and three executive agents (CTO, CMO, CFO) answer in parallel before the COO merges their views into one plan. The parallel step was the problem. From the terminal it looked like this: 💬 Three executives are preparing their opinions (in parallel)... …and then nothing until all three wer...</description>
+<title>Niederschlagsdaten in JavaScript: Intervallgrenzen und fehlende Werte korrekt auswerten</title>
+<link>https://dev.to/visiopartners/niederschlagsdaten-in-javascript-intervallgrenzen-und-fehlende-werte-korrekt-auswerten-3k04</link>
+<guid isPermaLink="true">https://dev.to/visiopartners/niederschlagsdaten-in-javascript-intervallgrenzen-und-fehlende-werte-korrekt-auswerten-3k04</guid>
+<description>[DEV Community: testing] Bei der Auswertung von Wetterdaten ist ein Zeitstempel allein oft nicht ausreichend. Ein Datensatz kann eine Momentanmessung bezeichnen oder die Summe einer vorhergehenden Stunde. Wer die Bedeutung nicht kennt, kann Werte an der falschen Tagesgrenze zusammenfassen. Ein möglicher Kontext für Wetterdaten ist die Gebäudedokumentation, etwa der Ratgeber zu Regenwasser im Kamin . Der Data Hub von GeoSp...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:51:13 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:47:52 -0000</pubDate>
 </item>
 <item>
-<title>Your AI coding agent says it's done. How do you know?</title>
-<link>https://dev.to/saadzarook/your-ai-coding-agent-says-its-done-how-do-you-know-1d47</link>
-<guid isPermaLink="true">https://dev.to/saadzarook/your-ai-coding-agent-says-its-done-how-do-you-know-1d47</guid>
-<description>[DEV Community: testing] You ask your AI coding agent to add an export button. A few minutes later it says: "Done. All tests pass." You look at the button. It works. You move on. What you did not see is that the new export API has no permission check, so any logged-in user can download every order. You had even written the rule down: every API needs a permission . The agent just missed it. (I wrote this article with the h...</description>
+<title>Auditing City, University, and School-District Websites Before the April 26, 2027 ADA Title II Deadline</title>
+<link>https://dev.to/signalforge_io/auditing-city-university-and-school-district-websites-before-the-april-26-2027-ada-title-ii-288k</link>
+<guid isPermaLink="true">https://dev.to/signalforge_io/auditing-city-university-and-school-district-websites-before-the-april-26-2027-ada-title-ii-288k</guid>
+<description>[DEV Community: testing] A municipal website can have a clean homepage and still prevent a resident from paying a bill, because the payment form lives in a vendor portal. A university homepage can pass every automated check while a course registration PDF remains unusable with a screen reader. For an agency maintaining public-sector sites, the useful unit of work is therefore the service a resident needs to complete, not ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:41:32 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:43:17 -0000</pubDate>
 </item>
 <item>
-<title>Testing a Thermal Label &amp; UHF Handheld Before Rollout: Why a Printed Barcode Doesn’t Prove the EPC Write (and How to Run a 1-Sample Audit)</title>
-<link>https://dev.to/aidcgo/testing-a-thermal-label-uhf-handheld-before-rollout-why-a-printed-barcode-doesnt-prove-the-epc-51le</link>
-<guid isPermaLink="true">https://dev.to/aidcgo/testing-a-thermal-label-uhf-handheld-before-rollout-why-a-printed-barcode-doesnt-prove-the-epc-51le</guid>
-<description>[DEV Community: testing] AIDC GO Team Set a tagged test carton on the bench, cover its barcode with a piece of plain paper and ask a colleague to identify the carton by radio alone. Give them a second reader with an empty results list. Keep the expected answer on your laptop. A demo app can populate the print template and its “last EPC” display from one variable. Both agree even if the tag still carries its previous value...</description>
+<title>How to Test Video Uploads and Playback in a Web App</title>
+<link>https://dev.to/muhammad_ammaratique_493/how-to-test-video-uploads-and-playback-in-a-web-app-591b</link>
+<guid isPermaLink="true">https://dev.to/muhammad_ammaratique_493/how-to-test-video-uploads-and-playback-in-a-web-app-591b</guid>
+<description>[DEV Community: testing] A Simple Checklist for Testing Video Uploads A video can upload successfully and still fail when your app tries to process or play it. Test each step separately: choosing the file, uploading it, processing it and playing the result. Start with your rules Write down which formats your app accepts, the maximum file size and any duration or resolution limits. “MP4 supported” may not be enough: MP4 is...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:32:45 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:37:04 -0000</pubDate>
 </item>
 <item>
-<title>Test-for-test: 11 Android apps in closed testing — one group join covers all of them</title>
-<link>https://dev.to/ringstojobs/test-for-test-11-android-apps-in-closed-testing-one-group-join-covers-all-of-them-4ha4</link>
-<guid isPermaLink="true">https://dev.to/ringstojobs/test-for-test-11-android-apps-in-closed-testing-one-group-join-covers-all-of-them-4ha4</guid>
-<description>[DEV Community: testing] Hi — I'm running closed testing for 11 Android apps and looking for test-for-test swaps. Join the tester group once: https://groups.google.com/g/ringstojobs-testers — the welcome post has all 11 direct 'Become a tester' links. 8 of the apps still need testers to reach 12: Field Calculator, Moving Box, Row Counter, Construction Calculator, Invoice Maker, Garden Planner, Home Log, Rate Calculator. (...</description>
+<title>How a one-second delay saved a runner minute in a Swift CI replay</title>
+<link>https://dev.to/member_daea122a/how-a-one-second-delay-saved-a-runner-minute-in-a-swift-ci-replay-4028</link>
+<guid isPermaLink="true">https://dev.to/member_daea122a/how-a-one-second-delay-saved-a-runner-minute-in-a-swift-ci-replay-4028</guid>
+<description>[DEV Community: testing] The fastest way to split eight Swift test suites across three Macs took 7m 29s in this replay. Another split took 7m 30s . Both used exactly 1,284 seconds of compute. So why did the second split use one fewer runner minute? GitHub rounds each hosted job up to a whole minute . The fastest split finished in 430, 405 and 449 seconds. That's 8 + 7 + 8 minutes. Move a few suites and the jobs finish in ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:29:33 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:32:51 -0000</pubDate>
 </item>
 <item>
-<title>I tested a second model family and the harness refused to publish four of nine results</title>
-<link>https://dev.to/kopekijay11hub/i-tested-a-second-model-family-and-the-harness-refused-to-publish-four-of-nine-results-mm4</link>
-<guid isPermaLink="true">https://dev.to/kopekijay11hub/i-tested-a-second-model-family-and-the-harness-refused-to-publish-four-of-nine-results-mm4</guid>
-<description>[DEV Community: testing] After measuring Qwen3 at 14B and 32B, I wanted to know whether the folding I was seeing was a Qwen behavior or an agent behavior. So I ran the same 162 cases against Mistral Small 3.2 24B, five trials each, with the same deterministic grading and no LLM judge. Four of the nine families came back empty. Not resistant — empty. The model was emitting tool calls that Ollama's parser dropped before the...</description>
+<title>Building Replayable Agent Execution Logs for Bug Reproduction</title>
+<link>https://dev.to/zubair933/building-replayable-agent-execution-logs-for-bug-reproduction-2k88</link>
+<guid isPermaLink="true">https://dev.to/zubair933/building-replayable-agent-execution-logs-for-bug-reproduction-2k88</guid>
+<description>[DEV Community: testing] Why You Cannot Debug Agents by Re-Running Live Prompts A customer reports that your billing agent double-applied a credit on run run_91f2 . You open the logs, grab the user's original prompt, and re-run it locally—and this time the LLM chooses a completely different tool order and passes. Because LLM sampling, live database rows, and external API responses all change between runs, re-running live ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:23:16 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:30:02 -0000</pubDate>
 </item>
 <item>
-<title>Retrying a paid API call: four mistakes that passing tests did not show</title>
-<link>https://dev.to/montagea_ai/retrying-a-paid-api-call-four-mistakes-that-passing-tests-did-not-show-4ioc</link>
-<guid isPermaLink="true">https://dev.to/montagea_ai/retrying-a-paid-api-call-four-mistakes-that-passing-tests-did-not-show-4ioc</guid>
-<description>[DEV Community: testing] Our API sells video. One request can cost anywhere from a few cents to several dollars, the job runs for minutes, and the reply that tells you the job's id is easy to lose. We wanted a small Python example that could never order the same clip twice, using only the standard library. The tests passed. Then we pointed the script at the real server and learned what the tests had not asked. This is the...</description>
+<title>Test What Your Legacy Code Does, Not What It Should Do</title>
+<link>https://dev.to/aranadedoros/test-what-your-legacy-code-does-not-what-it-should-do-2df5</link>
+<guid isPermaLink="true">https://dev.to/aranadedoros/test-what-your-legacy-code-does-not-what-it-should-do-2df5</guid>
+<description>[DEV Community: testing] You need to change a method in a legacy system. There are no tests, and the documentation describes a system that no longer exists. How do you know you haven't broken something? You don't write the tests you wish the system had. You record the behavior it actually has. What a characterization test is The term comes from Michael Feathers' Working Effectively with Legacy Code . A characterization te...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:21:13 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:25:47 -0000</pubDate>
 </item>
 <item>
-<title>Does Changing the Employer Names on a Résumé Change Its LLM Score? I Ran 885 Screenings</title>
-<link>https://dev.to/zoebnomi/does-changing-the-employer-names-on-a-resume-change-its-llm-score-i-ran-885-screenings-4cgh</link>
-<guid isPermaLink="true">https://dev.to/zoebnomi/does-changing-the-employer-names-on-a-resume-change-its-llm-score-i-ran-885-screenings-4cgh</guid>
-<description>[DEV Community: testing] I built a small harness that tests an LLM résumé screener the way you would test any function whose output varies: change one input, hold everything else still, repeat, and count the difference. I ran it on my own résumé, against 21 open AI product manager postings, through two cheap models. That came to 885 scored calls for under $4. The short answers: Employer names: replacing every employer wit...</description>
+<title>Real Peer-to-Peer QA Without Ghosting (SaaS, Web, iOS, Desktop &amp; 14-Day Android Testing)</title>
+<link>https://dev.to/innovativeme-dev/real-peer-to-peer-qa-without-ghosting-saas-web-ios-desktop-14-day-android-testing-3dh2</link>
+<guid isPermaLink="true">https://dev.to/innovativeme-dev/real-peer-to-peer-qa-without-ghosting-saas-web-ios-desktop-14-day-android-testing-3dh2</guid>
+<description>[DEV Community: testing] Shipping an indie product is exciting until you need real users to actually test it — whether that's a SaaS app , a web app , an iOS TestFlight build , a desktop tool , or passing Google Play's 14-day Android closed testing requirement (12+ testers staying active for 14 consecutive days). Why Informal Test Swaps Fail Dropping a link in a thread or trading DMs almost always produces the same patter...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:07:41 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:21:09 -0000</pubDate>
 </item>
 <item>
-<title>Your new model scored half a point higher. Seven questions to ask before you ship it</title>
-<link>https://dev.to/indikaai/your-new-model-scored-half-a-point-higher-seven-questions-to-ask-before-you-ship-it-2jcc</link>
-<guid isPermaLink="true">https://dev.to/indikaai/your-new-model-scored-half-a-point-higher-seven-questions-to-ask-before-you-ship-it-2jcc</guid>
-<description>[DEV Community: testing] The gain may be real. It may also be a mistake in the answer key. Here is how a team can tell the two apart. It is release week. Two versions of your model have been run on the same internal test set, and one is ahead by half a percentage point. Someone has already written the announcement. Nearly every model decision rests on a quiet belief: that the test set is right. Somebody labelled those exa...</description>
+<title>Omitted or Empty? Test a Model Editor's Authorization Projection</title>
+<link>https://dev.to/christineclarke88/omitted-or-empty-test-a-model-editors-authorization-projection-a56</link>
+<guid isPermaLink="true">https://dev.to/christineclarke88/omitted-or-empty-test-a-model-editors-authorization-projection-a56</guid>
+<description>[DEV Community: testing] An empty member list in a model editor can mean two different things: nobody was named, or the source payload never had a member list at all. If the form normalizes both cases into [] , a visual review cannot tell them apart. The takeaway is to treat the editor view as a projection: save input-presence facts separately, and never use the form as proof of server-side access. The projection hides th...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:03:48 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:20:41 -0000</pubDate>
 </item>
 <item>
-<title>Playwright toHaveScreenshot Fails in CI: 4 Causes I Reproduced and the Settings That Fix Them</title>
-<link>https://dev.to/tutorialsmania/playwright-tohavescreenshot-fails-in-ci-4-causes-i-reproduced-and-the-settings-that-fix-them-21g1</link>
-<guid isPermaLink="true">https://dev.to/tutorialsmania/playwright-tohavescreenshot-fails-in-ci-4-causes-i-reproduced-and-the-settings-that-fix-them-21g1</guid>
-<description>[DEV Community: testing] Your Playwright visual test passes on your laptop, you push, and CI fails with a few hundred "different" pixels. Nobody touched the UI. This is the most common complaint about toHaveScreenshot() , and in almost every case the assertion is doing exactly what it promises: comparing pixels. The fix is to control what gets rendered and where, not to raise the tolerance until the test stops complaining...</description>
+<title>We let AI agents migrate our database. Here is how we checked their work</title>
+<link>https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b</link>
+<guid isPermaLink="true">https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b</guid>
+<description>[DEV Community: testing] AI coding agents (LLMs) are inherently probabilistic. Their most dangerous bugs aren't the ones that break the build, but the ones that compile successfully while silently altering system behaviour in production. The real challenge isn't context limitations or prompt engineering. It's finding a way to achieve deterministic, verifiable, and provable outcomes on top of inherently non-deterministic i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 06:02:19 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:19:19 -0000</pubDate>
 </item>
 <item>
-<title>What Happened When I Timed 3 LLM Runs Against a Locked Node (22.91s vs 0.404s)</title>
-<link>https://dev.to/wwwjangwoncom/what-happened-when-i-timed-3-llm-runs-against-a-locked-node-2291s-vs-0404s-35fn</link>
-<guid isPermaLink="true">https://dev.to/wwwjangwoncom/what-happened-when-i-timed-3-llm-runs-against-a-locked-node-2291s-vs-0404s-35fn</guid>
-<description>[DEV Community: testing] I kept wondering how much time and token budget actually goes to repeating deterministic work through an LLM. So I ran a tiny, honest A/B test on one synthetic fixture — 3 sequential runs each, both paths including CLI startup: Gemini Neon Medium (direct run): median 22.910 s (22.847 / 23.426 / 22.910), 50,541 provider-reported tokens Locked deterministic node chain ( NOL-EATER ): median 0.404 s (...</description>
+<title>We Withheld the Fix: What a Historical python-dotenv Defect Taught Us About Autonomous Repair</title>
+<link>https://dev.to/intentome/we-withheld-the-fix-what-a-historical-python-dotenv-defect-taught-us-about-autonomous-repair-5eoc</link>
+<guid isPermaLink="true">https://dev.to/intentome/we-withheld-the-fix-what-a-historical-python-dotenv-defect-taught-us-about-autonomous-repair-5eoc</guid>
+<description>[DEV Community: testing] 507 comparison cases, 209 behavioral discrepancies reduced to 0, and two deliberate attempts to make the system act without evidence. Most AI repair demos follow the same script. Show the model a bug, get a patch, run the tests, celebrate. We wanted a harder and more honest question: can a system work out the right behavior when the answer is hidden from it, and can it refuse when it hasn't earned...</description>
 <category>DEV Community: testing</category>
-<pubDate>Mon, 28 Dec 2026 05:44:31 -0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 17:15:52 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

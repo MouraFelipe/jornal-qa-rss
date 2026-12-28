@@ -3,7 +3,55 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Mon, 28 Dec 2026 05:03:21 -0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:00:54 -0000</lastBuildDate>
+<item>
+<title>Major Breach of Ansible's Official Registry</title>
+<link>https://lava.security/blog/ansible-galaxy-compromise</link>
+<guid isPermaLink="true">https://lava.security/blog/ansible-galaxy-compromise</guid>
+<description>[Hacker News: Front Page] Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 12 # Comments: 2</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 28 Dec 2026 17:00:54 -0000</pubDate>
+</item>
+<item>
+<title>Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account</title>
+<link>https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</link>
+<guid isPermaLink="true">https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</guid>
+<description>[Hacker News: Front Page] Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 22 # Comments: 1</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Mon, 28 Dec 2026 13:38:58 -0000</pubDate>
+</item>
+<item>
+<title>Um backdoor no anacron ficou 371 dias nos pacotes do Debian rodando 4 KiB como root (CVE-2026-159651)</title>
+<link>https://www.tabnews.com.br/jarbasgouveia/um-backdoor-no-anacron-ficou-371-dias-nos-pacotes-do-debian-rodando-4-kib-como-root-cve-2026-159651</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/jarbasgouveia/um-backdoor-no-anacron-ficou-371-dias-nos-pacotes-do-debian-rodando-4-kib-como-root-cve-2026-159651</guid>
+<description>[TabNews] Em 24 de dezembro de 2026, Charlie Schaezlein, da Google Security, publicou na lista oss-security um aviso seco sobre um backdoor encontrado no pacote anacron do Debian. O código malicios...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 12:23:25 -0000</pubDate>
+</item>
+<item>
+<title>O teste que a IA gera sem contexto passa, e tem 6 problemas. Como um CLAUDE.md resolve</title>
+<link>https://www.tabnews.com.br/samuelmmjr/o-teste-que-a-ia-gera-sem-contexto-passa-e-tem-6-problemas-como-um-claude-md-resolve</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/samuelmmjr/o-teste-que-a-ia-gera-sem-contexto-passa-e-tem-6-problemas-como-um-claude-md-resolve</guid>
+<description>[TabNews] Peça para um assistente "escrever testes Playwright para esta página" e você recebe código que roda. O problema aparece semanas depois: o teste quebra quando muda uma classe CSS, demora p...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 12:03:09 -0000</pubDate>
+</item>
+<item>
+<title>ServiceNow confirma que falha foi explorada antes da correção: o que conferir na sua instância</title>
+<link>https://www.tabnews.com.br/mnzailabs/servicenow-confirma-que-falha-foi-explorada-antes-da-correcao-o-que-conferir-na-sua-instancia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/servicenow-confirma-que-falha-foi-explorada-antes-da-correcao-o-que-conferir-na-sua-instancia</guid>
+<description>[TabNews] A ServiceNow confirmou exploração limitada da CVE-2026-138442 antes da correção. Segundo o registro da CVE, a falha na ServiceNow AI Platform permitia que alguém sem conta executasse códi...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 11:37:03 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: LiWD v0.3.0 Linux in Windows Desktop agora na Microsoft Store, com Linux Mint 27</title>
+<link>https://www.tabnews.com.br/TitenQ/pitch-liwd-v0-3-0-linux-in-windows-desktop-agora-na-microsoft-store-com-linux-mint-27</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/TitenQ/pitch-liwd-v0-3-0-linux-in-windows-desktop-agora-na-microsoft-store-com-linux-mint-27</guid>
+<description>[TabNews] Pra quem quer testar o Linux mas não quer fazer dual boot ou instalar e configurar uma máquina virtual, pode instalar o LiWD: Linux in Windows Desktop. É só baixar, instalar, escolher a d...</description>
+<category>TabNews</category>
+<pubDate>Mon, 28 Dec 2026 10:28:23 -0000</pubDate>
+</item>
 <item>
 <title>Seu AGENTS.md é um bilhete na geladeira. E o agente tá cagando pra ele.</title>
 <link>https://www.tabnews.com.br/maoliofc/seu-agents-md-e-um-bilhete-na-geladeira-e-o-agente-ta-cagando-pra-ele</link>
@@ -13,52 +61,12 @@
 <pubDate>Mon, 28 Dec 2026 05:03:21 -0000</pubDate>
 </item>
 <item>
-<title>[ PITCH ] XRAVM13 ::: OSINT por username 💚</title>
-<link>https://www.tabnews.com.br/RavenaStar/pitch-xravm13-osint-por-username</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/RavenaStar/pitch-xravm13-osint-por-username</guid>
-<description>[TabNews] A XRAVM13 está em fase inicial de testes e melhorias e não aceita contribuições. Sugestões são bem-vindas pelo e-mail xravm13@xrav.win, mas atenção: nós só recebemos as sugestões, não res...</description>
-<category>TabNews</category>
-<pubDate>Mon, 28 Dec 2026 04:45:02 -0000</pubDate>
-</item>
-<item>
 <title>University of Arizona Systems Down After Cybersecurity Incident</title>
 <link>https://it.arizona.edu/incident</link>
 <guid isPermaLink="true">https://it.arizona.edu/incident</guid>
-<description>[Hacker News: Front Page] Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 57 # Comments: 4</description>
+<description>[Hacker News: Front Page] Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 205 # Comments: 21</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Mon, 28 Dec 2026 03:45:35 -0000</pubDate>
-</item>
-<item>
-<title>Como testar a ordem dos bytes de um sensor sem ter o sensor na bancada</title>
-<link>https://www.tabnews.com.br/SuperSmileTech/como-testar-a-ordem-dos-bytes-de-um-sensor-sem-ter-o-sensor-na-bancada</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/SuperSmileTech/como-testar-a-ordem-dos-bytes-de-um-sensor-sem-ter-o-sensor-na-bancada</guid>
-<description>[TabNews] Um sensor diz que a peça está a 1,0 mm. O painel insiste em mostrar 256,0 mm. O curioso é que, quando a peça encosta na referência de zero, os dois voltam a concordar. Para reproduzir ess...</description>
-<category>TabNews</category>
-<pubDate>Mon, 28 Dec 2026 03:01:38 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: como meu app de gastos lê a notificação do banco sem mandar os gastos para fora</title>
-<link>https://www.tabnews.com.br/visiomatik/pitch-como-meu-app-de-gastos-le-a-notificacao-do-banco-sem-mandar-os-gastos-para-fora</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/visiomatik/pitch-como-meu-app-de-gastos-le-a-notificacao-do-banco-sem-mandar-os-gastos-para-fora</guid>
-<description>[TabNews] Sou designer no Rio e fiz o MoneyShort, um app de controle de gastos para Android 12 ou mais novo. Quero ser direto sobre como ele foi feito: o Claude Code escreveu todo o código, os test...</description>
-<category>TabNews</category>
-<pubDate>Mon, 28 Dec 2026 01:30:11 -0000</pubDate>
-</item>
-<item>
-<title>Ask HN: What are you building in your Christmas holidays?</title>
-<link>https://news.ycombinator.com/item?id=51080177</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51080177</guid>
-<description>[Hacker News: Front Page] I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christmas everyone! Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 82 # Comments: 181</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 28 Dec 2026 01:14:56 -0000</pubDate>
-</item>
-<item>
-<title>Medir também serve para decidir não migrar</title>
-<link>https://www.tabnews.com.br/felipeobm/medir-tambem-serve-para-decidir-nao-migrar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/felipeobm/medir-tambem-serve-para-decidir-nao-migrar</guid>
-<description>[TabNews] Um microbenchmark nosso mostrou 73,1% de ganho de tempo. Na suíte de testes, foram 7,8%. Na OBM, fizemos um spike em novembro de 2026 para avaliar alternativas às nossas verificações em n...</description>
-<category>TabNews</category>
-<pubDate>Sun, 27 Dec 2026 21:14:00 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
