@@ -3,7 +3,47 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 29 Dec 2026 15:36:46 -0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 20:17:47 -0000</lastBuildDate>
+<item>
+<title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
+<link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 83 # Comments: 13</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 20:17:47 -0000</pubDate>
+</item>
+<item>
+<title>A 26-year-old glibc bug that gives you root without a password</title>
+<link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+<guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
+<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 379 # Comments: 106</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 20:01:30 -0000</pubDate>
+</item>
+<item>
+<title>Troomi: "Military-grade security" for kids, zero-grade security in practice</title>
+<link>https://pentester.ca/blog/troomi</link>
+<guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
+<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 29 # Comments: 6</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 19:11:52 -0000</pubDate>
+</item>
+<item>
+<title>Por que prompts defensivos falham em sessões longas de agentes (dados da Anthropic, Stripe e OpenAI)</title>
+<link>https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</guid>
+<description>[TabNews] Empilhar avisos em caixa alta no CLAUDE.md (IMPORTANT, NEVER, MUST) costumava parecer suficiente quando agentes rodavam turnos curtos com um humano aprovando quase toda chamada. Em sessõe...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 17:11:59 -0000</pubDate>
+</item>
+<item>
+<title>Google sofre invasão e tem código de dois modelos Gemini copiado de ambiente de testes</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</guid>
+<description>[TabNews] O incidente ocorreu nos dias 24 e 25 de dezembro, quando um invasor acessou um ambiente de testes isolado na nuvem que hospedava modelos Gemini. Para isso, o atacante explorou uma vulnera...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 17:07:37 -0000</pubDate>
+</item>
 <item>
 <title>PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro</title>
 <link>https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro</link>
@@ -13,76 +53,12 @@
 <pubDate>Tue, 29 Dec 2026 15:36:46 -0000</pubDate>
 </item>
 <item>
-<title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
-<link>https://kantiai.com/</link>
-<guid isPermaLink="true">https://kantiai.com/</guid>
-<description>[Hacker News: Front Page] Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 14:34:56 -0000</pubDate>
-</item>
-<item>
-<title>Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?</title>
-<link>https://news.ycombinator.com/item?id=51104172</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51104172</guid>
-<description>[Hacker News: Front Page] with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile &amp; cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort &amp; has friction, only some have access, shar...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 14:28:09 -0000</pubDate>
-</item>
-<item>
-<title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+<title>Unauthorized exfiltration from a testing environment</title>
 <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 640 # Comments: 361</description>
+<description>[Hacker News: Front Page] https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1399 # Comments: 727</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 14:16:35 -0000</pubDate>
-</item>
-<item>
-<title>O ataque à Redis passou pelo CI, não pelo banco: o que conferir no seu pipeline</title>
-<link>https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</guid>
-<description>[TabNews] Em 13/12, um atacante entrou num serviço que a Redis usa para guardar resultados de testes. Ninguém precisou tocar na produção para chegar a dado de cliente. Pelo comunicado da empresa, a...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 13:02:11 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Como construí um pipeline modular em Python para gerar vídeos curtos com IA, Edge-TTS, legendas dinâmicas e audio ducking</title>
-<link>https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</guid>
-<description>[TabNews] Quem já tentou automatizar produção de vídeos curtos (Shorts, Reels, TikTok/Kwai) sabe que o código costuma virar um monólito difícil de manter rapidamente: chamada de LLM misturada com T...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 12:58:37 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Como estruturei ledger, idempotência e webhooks em FastAPI (e os 38 testes que provam)</title>
-<link>https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</guid>
-<description>[TabNews] O bug mais caro de um produto financeiro não é o que quebra a tela. É o que credita duas vezes. Quando um produto começa a movimentar saldo, três problemas aparecem rápido: a mesma requis...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 08:02:49 -0000</pubDate>
-</item>
-<item>
-<title>Do Alerta à Remediação Autônoma: Como Conectar um Agente SRE ao Sensu Go Sem Loops Infinitos</title>
-<link>https://www.tabnews.com.br/andradee/do-alerta-a-remediacao-autonoma-como-conectar-um-agente-sre-ao-sensu-go-sem-loops-infinitos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andradee/do-alerta-a-remediacao-autonoma-como-conectar-um-agente-sre-ao-sensu-go-sem-loops-infinitos</guid>
-<description>[TabNews] Como conectamos um agente SRE autônomo ao Sensu Go para triar 1.378+ incidentes em 77 checks — e as travas determinísticas que evitaram loops infinitos, falsos positivos de backup e tempe...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 07:31:01 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: GFIT, app de treino com 201 exercícios em 3D no navegador. Troco teste fechado da Play Store</title>
-<link>https://www.tabnews.com.br/cruelgama/pitch-gfit-app-de-treino-com-201-exercicios-em-3d-no-navegador-troco-teste-fechado-da-play-store</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/cruelgama/pitch-gfit-app-de-treino-com-201-exercicios-em-3d-no-navegador-troco-teste-fechado-da-play-store</guid>
-<description>[TabNews] O GFIT é um app de treino em português para quem treina e para personal trainers. Cada exercício aparece em 3D, com o músculo que trabalha aceso, e dá para girar o boneco e ver em câmera...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 01:50:49 -0000</pubDate>
-</item>
-<item>
-<title>Removing a fraud prevention test from Claude</title>
-<link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-<guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-<description>[Hacker News: Front Page] Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 995 # Comments: 694</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 01:18:53 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

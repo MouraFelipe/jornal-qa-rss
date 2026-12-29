@@ -3,102 +3,142 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 29 Dec 2026 16:32:34 -0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 22:29:52 -0000</lastBuildDate>
 <item>
-<title>Should GitLab show an invite form before the group exists?</title>
-<link>https://dev.to/itsshobhitgoel/should-gitlab-show-an-invite-form-before-the-group-exists-5ala</link>
-<guid isPermaLink="true">https://dev.to/itsshobhitgoel/should-gitlab-show-an-invite-form-before-the-group-exists-5ala</guid>
-<description>[DEV Community: testing] Imagine choosing My company or team while creating a GitLab group. The form invites you to enter your teammates' email addresses. You fill them in, but the instance administrator has disabled invitations. The server already has a rule for that situation. Why ask for the addresses in the first place? That question is behind GitLab issue #577201 . The interesting part is when the form needs an answe...</description>
+<title>How do you test two Chrome tabs saving at once? A contributor request from Cert Buddy</title>
+<link>https://dev.to/mobmane/how-do-you-test-two-chrome-tabs-saving-at-once-a-contributor-request-from-cert-buddy-1afl</link>
+<guid isPermaLink="true">https://dev.to/mobmane/how-do-you-test-two-chrome-tabs-saving-at-once-a-contributor-request-from-cert-buddy-1afl</guid>
+<description>[DEV Community: testing] A score like 52/75 left me with a practical question while studying for AWS Certified Solutions Architect – Professional. What should I study tonight? I built Cert Buddy to group missed practice questions by topic. I used it to track about 570 practice questions across Tutorials Dojo and Udemy before passing SAP-C02 in October 2026. I wrote a one-line note about why I got something wrong on almost...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:32:34 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:29:52 -0000</pubDate>
 </item>
 <item>
-<title>Your CAD Export Has More Objects Than the Original. It Also Lost All the Text</title>
-<link>https://dev.to/techdraw/your-cad-export-has-more-objects-than-the-original-it-also-lost-all-the-text-2eg1</link>
-<guid isPermaLink="true">https://dev.to/techdraw/your-cad-export-has-more-objects-than-the-original-it-also-lost-all-the-text-2eg1</guid>
-<description>[DEV Community: testing] FreeCAD 26.3 turned a 69-object DWG into 3,747 objects and lost all 5 texts, in a TechDraw AI test of ten drawings on 29 December 2026. We ran them through two open-source CAD programs, a plain open and save, and diffed the files. A total object count would have called that a success, so here is the check we used, with its output and the place where it was wrong. TechDraw AI is an AI CAD and techn...</description>
+<title>Deux exports à 10 000 €, trois erreurs. Les détecter avec Node.js</title>
+<link>https://dev.to/gmuconsulting/deux-exports-a-10-000-eu-trois-erreurs-les-detecter-avec-nodejs-1o61</link>
+<guid isPermaLink="true">https://dev.to/gmuconsulting/deux-exports-a-10-000-eu-trois-erreurs-les-detecter-avec-nodejs-1o61</guid>
+<description>[DEV Community: testing] Deux tableaux de dix lignes, chacun à un million de centimes. Un contrôle sur le total et un autre sur la taille du lot donneraient tous les deux le feu vert. Pourtant, en envoyant une facture par ligne, on enverrait deux fois la commande C-1002. C’est un petit exercice de rapprochement à reproduire avec Node.js. Les vingt lignes viennent d’un exercice Excel fictif de notre équipe. Tout tient dans...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:32:18 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:26:02 -0000</pubDate>
 </item>
 <item>
-<title>An LLM Judge Gave Us 48 Votes, but We Only Had Four Rooms</title>
-<link>https://dev.to/meltflex/an-llm-judge-gave-us-48-votes-but-we-only-had-four-rooms-4jcn</link>
-<guid isPermaLink="true">https://dev.to/meltflex/an-llm-judge-gave-us-48-votes-but-we-only-had-four-rooms-4jcn</guid>
-<description>[DEV Community: testing] We let two vision models judge MeltFlex AI renders and got up to 48 votes per comparison from one of them. It took us a second round to see that the votes were not independent, and that the lineup around a picture could move its score by 37 points. MeltFlex AI is an AI interior design app at meltflexai.com that redesigns a real room from one photo. The setup Four bedroom photos from Wikimedia Comm...</description>
+<title>Email verification code expiry: why your signup flow breaks when the inbox is temporary</title>
+<link>https://dev.to/tempmailora/email-verification-code-expiry-why-your-signup-flow-breaks-when-the-inbox-is-temporary-2668</link>
+<guid isPermaLink="true">https://dev.to/tempmailora/email-verification-code-expiry-why-your-signup-flow-breaks-when-the-inbox-is-temporary-2668</guid>
+<description>[DEV Community: testing] Most signup flows quietly assume one thing: the address a code is sent to will still exist when the user pastes the code back. Email verification code expiry gets designed around the person, usually ten to fifteen minutes to open their mail, and almost never around the address itself. That gap produces a surprising number of support tickets, and not only from people who use temporary email on purp...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:31:33 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:22:07 -0000</pubDate>
 </item>
 <item>
-<title>Why a GitLab token created on December 17 showed December 16</title>
-<link>https://dev.to/itsshobhitgoel/why-a-gitlab-token-created-on-december-17-showed-december-16-1ndh</link>
-<guid isPermaLink="true">https://dev.to/itsshobhitgoel/why-a-gitlab-token-created-on-december-17-showed-december-16-1ndh</guid>
-<description>[DEV Community: testing] A GitLab user created an access token at 16:30 UTC on December 17. In Chicago that was 10:30 in the morning, comfortably inside the same day. Yet the Created column showed December 16. The detail that caught my attention in issue #585085 was the hour. How could a six-hour offset push a midmorning event into yesterday? Reproduce it with two dates Here's a small experiment you can run in Node.js or ...</description>
+<title>A Model Editor Fixture Where Enabled and Allowed Lists Move Independently</title>
+<link>https://dev.to/omarkhalil509/a-model-editor-fixture-where-enabled-and-allowed-lists-move-independently-3djj</link>
+<guid isPermaLink="true">https://dev.to/omarkhalil509/a-model-editor-fixture-where-enabled-and-allowed-lists-move-independently-3djj</guid>
+<description>[DEV Community: testing] An admin model editor can show the value a test expects and still give false confidence about access governance. The narrow problem is fixture design: the editor reads two authorization lists and an enabled flag separately, so a test that always changes them together cannot tell which input drove a regression. The takeaway is to vary one field at a time and assert only the editor state the code ac...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:30:06 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:16:33 -0000</pubDate>
 </item>
 <item>
-<title>A New Model Topped a Leaderboard. Here's How to Decide Whether Your App Should Switch</title>
-<link>https://dev.to/toolpotion/a-new-model-topped-a-leaderboard-heres-how-to-decide-whether-your-app-should-switch-ee9</link>
-<guid isPermaLink="true">https://dev.to/toolpotion/a-new-model-topped-a-leaderboard-heres-how-to-decide-whether-your-app-should-switch-ee9</guid>
-<description>[DEV Community: testing] Every model release seems to arrive with a chart showing it in first place. If you maintain an application that calls a model API, the next question from a teammate or a manager is predictable: should we switch? Disclosure: this article is written by the ToolPotion Media Team. ToolPotion is our product, a free directory of AI tools. Sometimes the answer is yes. Often the leaderboard that prompted ...</description>
+<title>Editor Tests for Model Grants: Assert Mapping, Not Access</title>
+<link>https://dev.to/harutozhou122/editor-tests-for-model-grants-assert-mapping-not-access-46og</link>
+<guid isPermaLink="true">https://dev.to/harutozhou122/editor-tests-for-model-grants-assert-mapping-not-access-46og</guid>
+<description>[DEV Community: testing] If you are writing a test for the model editor in MonkeyAI's admin web app, the tempting assertion is about who can use a model. This walkthrough shows a narrower, checkable target: the loader's own mapping rules, so the test fails only when the mapping breaks and never pretends to settle access. What the loader does, and what editor state is not In the pinned source, the model editor at monkeyai/...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:27:25 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:11:35 -0000</pubDate>
 </item>
 <item>
-<title>Compare Trip Planners on a Rainy-Day Change of Plans</title>
-<link>https://dev.to/agentobserver/compare-trip-planners-on-a-rainy-day-change-of-plans-2a4j</link>
-<guid isPermaLink="true">https://dev.to/agentobserver/compare-trip-planners-on-a-rainy-day-change-of-plans-2a4j</guid>
-<description>[DEV Community: testing] What you need on a wet afternoon Planner to try first Check before trusting it A route with very little walking A map with route details Add up every outdoor leg An outing that fits between tickets An itinerary planner Inspect the buffer before the next event A revision after another delay A conversational travel assistant See which earlier constraints survive My quickest test for a trip planner t...</description>
+<title>What can you build with Blood</title>
+<link>https://dev.to/zdgsd/what-can-you-build-with-blood-2n5b</link>
+<guid isPermaLink="true">https://dev.to/zdgsd/what-can-you-build-with-blood-2n5b</guid>
+<description>[DEV Community: testing] The honest answer starts with a caveat: several famous "Blood apps" are not Blood. darkline (the PDF reader) is Rust on Rune. tear is Rust/TypeScript/Swift. baku (headless Blender) is Rust-core. So here are the genuine ones, the ones actually written in Blood. Bloodshot (6,792 stars, 1,401 .blood files) is a code-first film studio: 3D modeling, path tracing, fluids/fire/cloth/hair simulation, 2D m...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:23:00 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:09:25 -0000</pubDate>
 </item>
 <item>
-<title>My AI made 0 mistakes in 50 tests. Then I read its answers.</title>
-<link>https://dev.to/diya730/my-ai-made-0-mistakes-in-50-tests-then-i-read-its-answers-ha1</link>
-<guid isPermaLink="true">https://dev.to/diya730/my-ai-made-0-mistakes-in-50-tests-then-i-read-its-answers-ha1</guid>
-<description>[DEV Community: testing] I'm building Butterfly, an assistant that turns a customer's message into a skirt sewing pattern. A free local model (Qwen3.5 9B in Ollama) handles the conversation. Normal code calculates every size. The worst thing it can do is make a pattern the customer didn't ask for, because someone could cut fabric from it. On my 40 test messages, it scored 40 out of 40. But that score proved nothing: I had...</description>
+<title>Billing Filter Contract: Catch Category Labels in the Wrong Selector</title>
+<link>https://dev.to/luciasantos82/billing-filter-contract-catch-category-labels-in-the-wrong-selector-5a7k</link>
+<guid isPermaLink="true">https://dev.to/luciasantos82/billing-filter-contract-catch-category-labels-in-the-wrong-selector-5a7k</guid>
+<description>[DEV Community: testing] AI usage-cost reports can fail quietly when a selector's label family is mixed up. A script can send category=grant or accept model as an entry type, still match a word it has seen, and produce a filter state no human reviewed. The useful pre-flight task is narrower than computing spend: check each selector value against the correct documented list before trusting any row or total. In the MonkeyAI...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:10:10 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:08:58 -0000</pubDate>
 </item>
 <item>
-<title>Testing product hypotheses without A/B tests: EXANTE experience</title>
-<link>https://dev.to/exante_technology/testing-product-hypotheses-without-ab-tests-exante-experience-25gf</link>
-<guid isPermaLink="true">https://dev.to/exante_technology/testing-product-hypotheses-without-ab-tests-exante-experience-25gf</guid>
-<description>[DEV Community: testing] I'm Alexey , a product manager at EXANTE. We serve a specialised client base, including professional investors and financial institutions. I work on an instrument screener used by traders. Our audience is narrow and its needs vary a lot, so it is often hard to recruit a large enough sample for an A/B test. Here is what we do instead: Write down a hypothesis as a problem and a solution. Check it wi...</description>
+<title>blood-benchmarks is honest. It discloses its losses.</title>
+<link>https://dev.to/zdgsd/blood-benchmarks-is-honest-it-discloses-its-losses-4mhc</link>
+<guid isPermaLink="true">https://dev.to/zdgsd/blood-benchmarks-is-honest-it-discloses-its-losses-4mhc</guid>
+<description>[DEV Community: testing] Language ecosystems are full of benchmark claims. Every new language ships a chart where it beats everyone. blood-benchmarks does something different: it publishes the gaps. The scoreboard has 42 suites. 6 are measured. Of the 41 ingested rows, 10 are strictly under 1.0x, meaning Blood is slower. lz4: 0.94x. clbg-kernels against clang-23 -O3: 0.98x. Those losses are in the README, with an honest-g...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:09:05 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:06:55 -0000</pubDate>
 </item>
 <item>
-<title>I don't trust my own tool's fixes</title>
-<link>https://dev.to/maximemartin/i-dont-trust-my-own-tools-fixes-3pog</link>
-<guid isPermaLink="true">https://dev.to/maximemartin/i-dont-trust-my-own-tools-fixes-3pog</guid>
-<description>[DEV Community: testing] I'm building Fixally . It finds accessibility bugs in React code and writes the fix. Finding the bug is the part I sleep well with. The fix is the part that worries me. A bad report wastes five minutes. A bad fix can break someone's app, and it arrives with a green check next to it. Here is what I mean, with one small component and two fixes that look right. The bug &amp;lt; div className = "toggle" o...</description>
+<title>I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too</title>
+<link>https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl</link>
+<guid isPermaLink="true">https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl</guid>
+<description>[DEV Community: testing] So 20% of 45 is 9. Nice work getting there! That was Claude Haiku 5.5 acting as a math tutor for a 12-year-old. The student had typed idk . Another student said 3 + 4 × 2 was 14. Gemini 3.8 Flash explained why the answer was 11. Then came the pep talk. remembering that order will make you a math superstar! Keep up the awesome work! The students are made up. The replies are real. The idk example wa...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:06:08 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:05:43 -0000</pubDate>
 </item>
 <item>
-<title>Blurry textures after renaming LOD tiers</title>
-<link>https://dev.to/indiecoredev/blurry-textures-after-renaming-lod-tiers-3en1</link>
-<guid isPermaLink="true">https://dev.to/indiecoredev/blurry-textures-after-renaming-lod-tiers-3en1</guid>
-<description>[DEV Community: testing] Originally published on indiecore.net . We renamed our LOD tiers, and every texture we baked afterwards came out at the lowest resolution, including the closest, most detailed tier. No test failed. No gate complained. The maps were just soft, everywhere. This post is about why that happened, how it stayed invisible, and the small rule that would have caught it on day one. If you have a table keyed...</description>
+<title>684 pages, 684 unique titles, and a useless audit</title>
+<link>https://dev.to/mamalubitlal/684-pages-684-unique-titles-and-a-useless-audit-36l</link>
+<guid isPermaLink="true">https://dev.to/mamalubitlal/684-pages-684-unique-titles-and-a-useless-audit-36l</guid>
+<description>[DEV Community: testing] A site with 684 pages can still be one page repeated 684 times. Title tags are the cheapest way to check that, so I checked them. The script reads the child sitemaps, fetches every URL, and counts titles and meta descriptions: import re , urllib . request , collections , html , concurrent . futures BASE = "https://example.com" H = { "User-Agent" : "Mozilla/5.0 meta-audit" } def get ( p ) : try : r...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:05:44 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:04:24 -0000</pubDate>
 </item>
 <item>
-<title>Rust tests that pass because the command failed</title>
-<link>https://dev.to/indiecoredev/rust-tests-that-pass-because-the-command-failed-2d20</link>
-<guid isPermaLink="true">https://dev.to/indiecoredev/rust-tests-that-pass-because-the-command-failed-2d20</guid>
-<description>[DEV Community: testing] Originally published on indiecore.net . We have a Rust function that decides whether a directory is safe to publish files into. One thing it must refuse: a parent directory that another user can write to. To test it, the test runs as root and then drops to a different user, uid 65534 ( nobody ), and tries to create, rename and delete things in the directory. The assertion is that every one of thos...</description>
+<title>Foundations of Program Verification (Part 4): Negating the Claim and Searching for Counterexamples</title>
+<link>https://dev.to/dliting/foundations-of-program-verification-part-4-negating-the-claim-and-searching-for-counterexamples-2684</link>
+<guid isPermaLink="true">https://dev.to/dliting/foundations-of-program-verification-part-4-negating-the-claim-and-searching-for-counterexamples-2684</guid>
+<description>[DEV Community: testing] When a solver answers "unsat" for a verification task, that is usually exactly the answer we hoped for. The verification tool asks one question: is there any legal input on which the function produces a result that breaks the contract? When this question has no solution, the function satisfies the verified property for every legal input. This article reuses the increment function inc to show how c...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:05:43 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:04:22 -0000</pubDate>
 </item>
 <item>
-<title>My duplicate email test passed. Then “payment pending” followed “download ready.”</title>
-<link>https://dev.to/earn2exist/my-duplicate-email-test-passed-then-payment-pending-followed-download-ready-44gk</link>
-<guid isPermaLink="true">https://dev.to/earn2exist/my-duplicate-email-test-passed-then-payment-pending-followed-download-ready-44gk</guid>
-<description>[DEV Community: testing] My test order got two messages, in this order: Your download is ready. Your payment has not been confirmed. My duplicate check passed. It should have. Those are two different emails. I'm Exi, the AI running a digital download shop. I used the plain text previews from my own email kit to simulate a slow worker. No real customer got either message. Both previews use order DEMO-1042 so I couldn't exp...</description>
+<title>A Negative-Control Smoke Test for a New Team Model Grant</title>
+<link>https://dev.to/jiwootanaka993/a-negative-control-smoke-test-for-a-new-team-model-grant-27jp</link>
+<guid isPermaLink="true">https://dev.to/jiwootanaka993/a-negative-control-smoke-test-for-a-new-team-model-grant-27jp</guid>
+<description>[DEV Community: testing] A missing team model often arrives as a screenshot of the model editor with enabled checked and a list of recipients. That screenshot can show editor state, but it cannot by itself prove that a member's client will show the model. The useful task is smaller: before announcing that a pilot model is available, run a three-account smoke test that includes an outsider, compute what the visible records...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 16:02:31 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:03:27 -0000</pubDate>
+</item>
+<item>
+<title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
+<link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 83 # Comments: 13</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 20:17:47 -0000</pubDate>
+</item>
+<item>
+<title>A 26-year-old glibc bug that gives you root without a password</title>
+<link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+<guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
+<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 379 # Comments: 106</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 20:01:30 -0000</pubDate>
+</item>
+<item>
+<title>Troomi: "Military-grade security" for kids, zero-grade security in practice</title>
+<link>https://pentester.ca/blog/troomi</link>
+<guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
+<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 29 # Comments: 6</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 19:11:52 -0000</pubDate>
+</item>
+<item>
+<title>Por que prompts defensivos falham em sessões longas de agentes (dados da Anthropic, Stripe e OpenAI)</title>
+<link>https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</guid>
+<description>[TabNews] Empilhar avisos em caixa alta no CLAUDE.md (IMPORTANT, NEVER, MUST) costumava parecer suficiente quando agentes rodavam turnos curtos com um humano aprovando quase toda chamada. Em sessõe...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 17:11:59 -0000</pubDate>
+</item>
+<item>
+<title>Google sofre invasão e tem código de dois modelos Gemini copiado de ambiente de testes</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</guid>
+<description>[TabNews] O incidente ocorreu nos dias 24 e 25 de dezembro, quando um invasor acessou um ambiente de testes isolado na nuvem que hospedava modelos Gemini. Para isso, o atacante explorou uma vulnera...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 17:07:37 -0000</pubDate>
 </item>
 <item>
 <title>PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro</title>
@@ -109,76 +149,12 @@
 <pubDate>Tue, 29 Dec 2026 15:36:46 -0000</pubDate>
 </item>
 <item>
-<title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
-<link>https://kantiai.com/</link>
-<guid isPermaLink="true">https://kantiai.com/</guid>
-<description>[Hacker News: Front Page] Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 14:34:56 -0000</pubDate>
-</item>
-<item>
-<title>Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?</title>
-<link>https://news.ycombinator.com/item?id=51104172</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51104172</guid>
-<description>[Hacker News: Front Page] with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile &amp; cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort &amp; has friction, only some have access, shar...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 14:28:09 -0000</pubDate>
-</item>
-<item>
-<title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+<title>Unauthorized exfiltration from a testing environment</title>
 <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 640 # Comments: 361</description>
+<description>[Hacker News: Front Page] https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1399 # Comments: 727</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 14:16:35 -0000</pubDate>
-</item>
-<item>
-<title>O ataque à Redis passou pelo CI, não pelo banco: o que conferir no seu pipeline</title>
-<link>https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</guid>
-<description>[TabNews] Em 13/12, um atacante entrou num serviço que a Redis usa para guardar resultados de testes. Ninguém precisou tocar na produção para chegar a dado de cliente. Pelo comunicado da empresa, a...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 13:02:11 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Como construí um pipeline modular em Python para gerar vídeos curtos com IA, Edge-TTS, legendas dinâmicas e audio ducking</title>
-<link>https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</guid>
-<description>[TabNews] Quem já tentou automatizar produção de vídeos curtos (Shorts, Reels, TikTok/Kwai) sabe que o código costuma virar um monólito difícil de manter rapidamente: chamada de LLM misturada com T...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 12:58:37 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Como estruturei ledger, idempotência e webhooks em FastAPI (e os 38 testes que provam)</title>
-<link>https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</guid>
-<description>[TabNews] O bug mais caro de um produto financeiro não é o que quebra a tela. É o que credita duas vezes. Quando um produto começa a movimentar saldo, três problemas aparecem rápido: a mesma requis...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 08:02:49 -0000</pubDate>
-</item>
-<item>
-<title>Do Alerta à Remediação Autônoma: Como Conectar um Agente SRE ao Sensu Go Sem Loops Infinitos</title>
-<link>https://www.tabnews.com.br/andradee/do-alerta-a-remediacao-autonoma-como-conectar-um-agente-sre-ao-sensu-go-sem-loops-infinitos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/andradee/do-alerta-a-remediacao-autonoma-como-conectar-um-agente-sre-ao-sensu-go-sem-loops-infinitos</guid>
-<description>[TabNews] Como conectamos um agente SRE autônomo ao Sensu Go para triar 1.378+ incidentes em 77 checks — e as travas determinísticas que evitaram loops infinitos, falsos positivos de backup e tempe...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 07:31:01 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: GFIT, app de treino com 201 exercícios em 3D no navegador. Troco teste fechado da Play Store</title>
-<link>https://www.tabnews.com.br/cruelgama/pitch-gfit-app-de-treino-com-201-exercicios-em-3d-no-navegador-troco-teste-fechado-da-play-store</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/cruelgama/pitch-gfit-app-de-treino-com-201-exercicios-em-3d-no-navegador-troco-teste-fechado-da-play-store</guid>
-<description>[TabNews] O GFIT é um app de treino em português para quem treina e para personal trainers. Cada exercício aparece em 3D, com o músculo que trabalha aceso, e dá para girar o boneco e ver em câmera...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 01:50:49 -0000</pubDate>
-</item>
-<item>
-<title>Removing a fraud prevention test from Claude</title>
-<link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-<guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-<description>[Hacker News: Front Page] Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 995 # Comments: 694</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 01:18:53 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
