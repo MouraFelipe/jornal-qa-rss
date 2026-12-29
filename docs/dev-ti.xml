@@ -3,22 +3,62 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 29 Dec 2026 08:02:49 -0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:36:46 -0000</lastBuildDate>
 <item>
-<title>Como estruturei ledger, idempotência e webhooks em FastAPI (e os 38 testes que provam)</title>
+<title>PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro</title>
+<link>https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro</guid>
+<description>[TabNews] Se o seu servidor ainda roda PHP 8.2, o calendário apertou: o suporte de segurança oficial da versão termina em 31 de dezembro de 2026, daqui a dois dias. O site não vai cair na virada do...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 15:36:46 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
+<link>https://kantiai.com/</link>
+<guid isPermaLink="true">https://kantiai.com/</guid>
+<description>[Hacker News: Front Page] Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 14:34:56 -0000</pubDate>
+</item>
+<item>
+<title>Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?</title>
+<link>https://news.ycombinator.com/item?id=51104172</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51104172</guid>
+<description>[Hacker News: Front Page] with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile &amp; cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort &amp; has friction, only some have access, shar...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 14:28:09 -0000</pubDate>
+</item>
+<item>
+<title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+<link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 640 # Comments: 361</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 14:16:35 -0000</pubDate>
+</item>
+<item>
+<title>O ataque à Redis passou pelo CI, não pelo banco: o que conferir no seu pipeline</title>
+<link>https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</guid>
+<description>[TabNews] Em 13/12, um atacante entrou num serviço que a Redis usa para guardar resultados de testes. Ninguém precisou tocar na produção para chegar a dado de cliente. Pelo comunicado da empresa, a...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 13:02:11 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Como construí um pipeline modular em Python para gerar vídeos curtos com IA, Edge-TTS, legendas dinâmicas e audio ducking</title>
+<link>https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</guid>
+<description>[TabNews] Quem já tentou automatizar produção de vídeos curtos (Shorts, Reels, TikTok/Kwai) sabe que o código costuma virar um monólito difícil de manter rapidamente: chamada de LLM misturada com T...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 12:58:37 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Como estruturei ledger, idempotência e webhooks em FastAPI (e os 38 testes que provam)</title>
 <link>https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</guid>
 <description>[TabNews] O bug mais caro de um produto financeiro não é o que quebra a tela. É o que credita duas vezes. Quando um produto começa a movimentar saldo, três problemas aparecem rápido: a mesma requis...</description>
 <category>TabNews</category>
 <pubDate>Tue, 29 Dec 2026 08:02:49 -0000</pubDate>
-</item>
-<item>
-<title>Building a joyful and extensive font-testing machine</title>
-<link>https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</link>
-<guid isPermaLink="true">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</guid>
-<description>[Hacker News: Front Page] Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 8 # Comments: 0</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 07:39:35 -0000</pubDate>
 </item>
 <item>
 <title>Do Alerta à Remediação Autônoma: Como Conectar um Agente SRE ao Sensu Go Sem Loops Infinitos</title>
@@ -27,30 +67,6 @@
 <description>[TabNews] Como conectamos um agente SRE autônomo ao Sensu Go para triar 1.378+ incidentes em 77 checks — e as travas determinísticas que evitaram loops infinitos, falsos positivos de backup e tempe...</description>
 <category>TabNews</category>
 <pubDate>Tue, 29 Dec 2026 07:31:01 -0000</pubDate>
-</item>
-<item>
-<title>Pitch — VemGo procura 20 testadores Android para simular uma corrida nos dois apps</title>
-<link>https://www.tabnews.com.br/vemgoapp/pitch-vemgo-procura-20-testadores-android-para-simular-uma-corrida-nos-dois-apps</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/vemgoapp/pitch-vemgo-procura-20-testadores-android-para-simular-uma-corrida-nos-dois-apps</guid>
-<description>[TabNews] O passageiro abre o Pix, fecha a janela e volta para a corrida. O que ele espera ver agora? E o que deveria aparecer no celular do motorista? Estou desenvolvendo a VemGo e essa é uma das...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 07:20:14 -0000</pubDate>
-</item>
-<item>
-<title>Every "rogue AI" incident was prompted to go rogue</title>
-<link>https://emeraldbook.org/news/dec-2526-2/</link>
-<guid isPermaLink="true">https://emeraldbook.org/news/dec-2526-2/</guid>
-<description>[Hacker News: Front Page] Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 316 # Comments: 149</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 04:13:21 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: BUPPO, jogo de cartas para Android. Troco teste fechado da Play Store</title>
-<link>https://www.tabnews.com.br/victorcb/pitch-buppo-jogo-de-cartas-para-android-troco-teste-fechado-da-play-store</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/victorcb/pitch-buppo-jogo-de-cartas-para-android-troco-teste-fechado-da-play-store</guid>
-<description>[TabNews] Estou na fase dos 12 testadores e quero trocar com outros devs. Três telas do BUPPO: partida, crítico e masmorra do Dragão Meu app: BUPPO, jogo de cartas com partidas contra a máquina, PV...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 03:51:59 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: GFIT, app de treino com 201 exercícios em 3D no navegador. Troco teste fechado da Play Store</title>
@@ -64,41 +80,9 @@
 <title>Removing a fraud prevention test from Claude</title>
 <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
 <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-<description>[Hacker News: Front Page] Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 539 # Comments: 364</description>
+<description>[Hacker News: Front Page] Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 995 # Comments: 694</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 01:18:53 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Stem Fission, a new music source separation model</title>
-<link>https://github.com/facebookresearch/stem-fission</link>
-<guid isPermaLink="true">https://github.com/facebookresearch/stem-fission</guid>
-<description>[Hacker News: Front Page] Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see ...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 28 Dec 2026 21:28:47 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Como testar NF-e, NFC-e e CNPJ Alfanumérico no pytest sem certificado A1 (e sem depender da SEFAZ)</title>
-<link>https://www.tabnews.com.br/moisesdev/como-testar-nf-e-nfc-e-e-cnpj-alfanumerico-no-pytest-sem-certificado-a1-e-sem-depender-da-sefaz</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/moisesdev/como-testar-nf-e-nfc-e-e-cnpj-alfanumerico-no-pytest-sem-certificado-a1-e-sem-depender-da-sefaz</guid>
-<description>[TabNews] Se você já manteve algum ERP, sistema de faturamento ou integração fiscal em Python, provavelmente já passou por pelo menos um desses problemas: Testes quebrando no CI porque o ambiente d...</description>
-<category>TabNews</category>
-<pubDate>Mon, 28 Dec 2026 20:10:31 -0000</pubDate>
-</item>
-<item>
-<title>Troquei do Codex pro Antigravity e digitei só "continue": o que precisou estar salvo pra funcionar</title>
-<link>https://www.tabnews.com.br/maoliofc/troquei-do-codex-pro-antigravity-e-digitei-so-continue-o-que-precisou-estar-salvo-pra-funcionar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/maoliofc/troquei-do-codex-pro-antigravity-e-digitei-so-continue-o-que-precisou-estar-salvo-pra-funcionar</guid>
-<description>[TabNews] Disclosure rápido: estou construindo o OpenBoo, uma memória local de contexto do projeto entre agentes de IA. Ainda está em construção/teste, sem lançamento público — então isto é relato...</description>
-<category>TabNews</category>
-<pubDate>Mon, 28 Dec 2026 18:01:10 -0000</pubDate>
-</item>
-<item>
-<title>Major breach of Ansible's official registry</title>
-<link>https://lava.security/blog/ansible-galaxy-compromise</link>
-<guid isPermaLink="true">https://lava.security/blog/ansible-galaxy-compromise</guid>
-<description>[Hacker News: Front Page] Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 555 # Comments: 146</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 28 Dec 2026 17:00:54 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

@@ -3,118 +3,158 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 29 Dec 2026 08:53:41 -0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 16:32:34 -0000</lastBuildDate>
 <item>
-<title>Stop guessing test cases: let fast-check find the bugs you missed</title>
-<link>https://dev.to/sascha-ms/stop-guessing-test-cases-let-fast-check-find-the-bugs-you-missed-5464</link>
-<guid isPermaLink="true">https://dev.to/sascha-ms/stop-guessing-test-cases-let-fast-check-find-the-bugs-you-missed-5464</guid>
-<description>[DEV Community: testing] Here is a test suite I have seen in many TypeScript projects, including my own: a handful of tidy cases like "4 days late costs 50 cents", all green, all written by someone who already knew the answer. The problem is not that these tests are wrong. The problem is that they only cover the inputs their author thought of, and bugs rarely live there. Property-based testing flips that around. Instead o...</description>
+<title>Should GitLab show an invite form before the group exists?</title>
+<link>https://dev.to/itsshobhitgoel/should-gitlab-show-an-invite-form-before-the-group-exists-5ala</link>
+<guid isPermaLink="true">https://dev.to/itsshobhitgoel/should-gitlab-show-an-invite-form-before-the-group-exists-5ala</guid>
+<description>[DEV Community: testing] Imagine choosing My company or team while creating a GitLab group. The form invites you to enter your teammates' email addresses. You fill them in, but the instance administrator has disabled invitations. The server already has a rule for that situation. Why ask for the addresses in the first place? That question is behind GitLab issue #577201 . The interesting part is when the form needs an answe...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 08:53:41 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 16:32:34 -0000</pubDate>
 </item>
 <item>
-<title>Who verifies the AI that verifies your AI? Mine caught two known bugs, then missed a new one.</title>
-<link>https://dev.to/jeremsix/who-verifies-the-ai-that-verifies-your-ai-mine-caught-two-known-bugs-then-missed-a-new-one-51i3</link>
-<guid isPermaLink="true">https://dev.to/jeremsix/who-verifies-the-ai-that-verifies-your-ai-mine-caught-two-known-bugs-then-missed-a-new-one-51i3</guid>
-<description>[DEV Community: testing] Follow-up to Claude missed one bug. Codex missed two. My safety gate trusted both. TriTrap is the gate I'm building to decide whether AI-written code should be trusted enough to go through. Last time I told you it let three broken changes through. I went back, built a couple of checks and tried them against the changes I already knew were broken. They flagged two of them. I took four fresh changes...</description>
+<title>Your CAD Export Has More Objects Than the Original. It Also Lost All the Text</title>
+<link>https://dev.to/techdraw/your-cad-export-has-more-objects-than-the-original-it-also-lost-all-the-text-2eg1</link>
+<guid isPermaLink="true">https://dev.to/techdraw/your-cad-export-has-more-objects-than-the-original-it-also-lost-all-the-text-2eg1</guid>
+<description>[DEV Community: testing] FreeCAD 26.3 turned a 69-object DWG into 3,747 objects and lost all 5 texts, in a TechDraw AI test of ten drawings on 29 December 2026. We ran them through two open-source CAD programs, a plain open and save, and diffed the files. A total object count would have called that a success, so here is the check we used, with its output and the place where it was wrong. TechDraw AI is an AI CAD and techn...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 08:52:39 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 16:32:18 -0000</pubDate>
 </item>
 <item>
-<title>How to check a planet position API against NASA, in 34 lines of Python</title>
-<link>https://dev.to/vaibhavgovind/how-to-check-a-planet-position-api-against-nasa-in-34-lines-of-python-3gko</link>
-<guid isPermaLink="true">https://dev.to/vaibhavgovind/how-to-check-a-planet-position-api-against-nasa-in-34-lines-of-python-3gko</guid>
-<description>[DEV Community: testing] If your app shows where a planet is, you are trusting somebody else's numbers. An astrology app, a sky calendar, a telescope controller: each of them calls a library or an API, and few people ever check the answer. You can. NASA's Jet Propulsion Laboratory runs a free public service called Horizons , and it needs no key. Here is a short script that compares a planet position API with it, and a way...</description>
+<title>An LLM Judge Gave Us 48 Votes, but We Only Had Four Rooms</title>
+<link>https://dev.to/meltflex/an-llm-judge-gave-us-48-votes-but-we-only-had-four-rooms-4jcn</link>
+<guid isPermaLink="true">https://dev.to/meltflex/an-llm-judge-gave-us-48-votes-but-we-only-had-four-rooms-4jcn</guid>
+<description>[DEV Community: testing] We let two vision models judge MeltFlex AI renders and got up to 48 votes per comparison from one of them. It took us a second round to see that the votes were not independent, and that the lineup around a picture could move its score by 37 points. MeltFlex AI is an AI interior design app at meltflexai.com that redesigns a real room from one photo. The setup Four bedroom photos from Wikimedia Comm...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 08:50:44 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 16:31:33 -0000</pubDate>
 </item>
 <item>
-<title>Eighteen QA projects, 34 links, and the checker that keeps the index honest</title>
-<link>https://dev.to/usifz/eighteen-qa-projects-34-links-and-the-checker-that-keeps-the-index-honest-4012</link>
-<guid isPermaLink="true">https://dev.to/usifz/eighteen-qa-projects-34-links-and-the-checker-that-keeps-the-index-honest-4012</guid>
-<description>[DEV Community: testing] Eighteen repositories in eighteen days, sixteen write-ups, and 34 links that a script fetches once each so a dead one fails CI instead of a reader. The index is generated from a single JSON file, and two tests plus one link check keep it from drifting. This is the last project of the series, so it is the index and the honesty machinery around it. What the index is index.json holds one entry per pr...</description>
+<title>Why a GitLab token created on December 17 showed December 16</title>
+<link>https://dev.to/itsshobhitgoel/why-a-gitlab-token-created-on-december-17-showed-december-16-1ndh</link>
+<guid isPermaLink="true">https://dev.to/itsshobhitgoel/why-a-gitlab-token-created-on-december-17-showed-december-16-1ndh</guid>
+<description>[DEV Community: testing] A GitLab user created an access token at 16:30 UTC on December 17. In Chicago that was 10:30 in the morning, comfortably inside the same day. Yet the Created column showed December 16. The detail that caught my attention in issue #585085 was the hour. How could a six-hour offset push a midmorning event into yesterday? Reproduce it with two dates Here's a small experiment you can run in Node.js or ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 08:49:22 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 16:30:06 -0000</pubDate>
 </item>
 <item>
-<title>Hardening Technical SEO &amp; AI Search Checks in CI: MIME Types, X-Robots-Tag Precedence, and Attribute-Safe HTML Parsing</title>
-<link>https://dev.to/amitcisdroid/hardening-technical-seo-ai-search-checks-in-ci-mime-types-x-robots-tag-precedence-and-3dam</link>
-<guid isPermaLink="true">https://dev.to/amitcisdroid/hardening-technical-seo-ai-search-checks-in-ci-mime-types-x-robots-tag-precedence-and-3dam</guid>
-<description>[DEV Community: testing] Two sharp comments on our earlier AI search visibility guide and multilingual SEO checklist called out real CI blind spots that slip past naive uptime checks: @applecore2002sketch : SPA catch-all routes returning 200 OK with text/html at /llms.txt or /robots.txt when the static file goes missing. @ongyeollab : Attribute-order-dependent regexes missing &amp;lt;link href="..." rel="alternate" hreflang="...</description>
+<title>A New Model Topped a Leaderboard. Here's How to Decide Whether Your App Should Switch</title>
+<link>https://dev.to/toolpotion/a-new-model-topped-a-leaderboard-heres-how-to-decide-whether-your-app-should-switch-ee9</link>
+<guid isPermaLink="true">https://dev.to/toolpotion/a-new-model-topped-a-leaderboard-heres-how-to-decide-whether-your-app-should-switch-ee9</guid>
+<description>[DEV Community: testing] Every model release seems to arrive with a chart showing it in first place. If you maintain an application that calls a model API, the next question from a teammate or a manager is predictable: should we switch? Disclosure: this article is written by the ToolPotion Media Team. ToolPotion is our product, a free directory of AI tools. Sometimes the answer is yes. Often the leaderboard that prompted ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 08:39:33 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 16:27:25 -0000</pubDate>
 </item>
 <item>
-<title>What survives a supplier portal timeout? Break an Excel batch on purpose</title>
-<link>https://dev.to/trydutifly/what-survives-a-supplier-portal-timeout-break-an-excel-batch-on-purpose-36g9</link>
-<guid isPermaLink="true">https://dev.to/trydutifly/what-survives-a-supplier-portal-timeout-break-an-excel-batch-on-purpose-36g9</guid>
-<description>[DEV Community: testing] Take a disposable workbook. Give it 45 tracking IDs, numbered by job position so the header never enters the count. Force the test session to expire at item 19, before the lookup returns. Now give a colleague the output folder and ask which shipment they would check next. At Dutifly, we use this question to explain how a stopped Excel batch should look . Here is a drill you can run with any implem...</description>
+<title>Compare Trip Planners on a Rainy-Day Change of Plans</title>
+<link>https://dev.to/agentobserver/compare-trip-planners-on-a-rainy-day-change-of-plans-2a4j</link>
+<guid isPermaLink="true">https://dev.to/agentobserver/compare-trip-planners-on-a-rainy-day-change-of-plans-2a4j</guid>
+<description>[DEV Community: testing] What you need on a wet afternoon Planner to try first Check before trusting it A route with very little walking A map with route details Add up every outdoor leg An outing that fits between tickets An itinerary planner Inspect the buffer before the next event A revision after another delay A conversational travel assistant See which earlier constraints survive My quickest test for a trip planner t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 08:09:40 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 16:23:00 -0000</pubDate>
 </item>
 <item>
-<title>Seven nodes, six edges, and a data quality gate that does nothing</title>
-<link>https://dev.to/mishabuildingai/seven-nodes-six-edges-and-a-data-quality-gate-that-does-nothing-31no</link>
-<guid isPermaLink="true">https://dev.to/mishabuildingai/seven-nodes-six-edges-and-a-data-quality-gate-that-does-nothing-31no</guid>
-<description>[DEV Community: testing] A reviewer asks whether bad events still go to quarantine. I can point to the arrow that says they do. I can also show you a path that lets every one of those events reach the revenue dashboard. Both statements are true in this example. I maintain iso-topology. An AI agent drafted this exercise and checked the comparison against the two files below. That's the original. Here are the original proje...</description>
+<title>My AI made 0 mistakes in 50 tests. Then I read its answers.</title>
+<link>https://dev.to/diya730/my-ai-made-0-mistakes-in-50-tests-then-i-read-its-answers-ha1</link>
+<guid isPermaLink="true">https://dev.to/diya730/my-ai-made-0-mistakes-in-50-tests-then-i-read-its-answers-ha1</guid>
+<description>[DEV Community: testing] I'm building Butterfly, an assistant that turns a customer's message into a skirt sewing pattern. A free local model (Qwen3.5 9B in Ollama) handles the conversation. Normal code calculates every size. The worst thing it can do is make a pattern the customer didn't ask for, because someone could cut fabric from it. On my 40 test messages, it scored 40 out of 40. But that score proved nothing: I had...</description>
 <category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 08:08:40 -0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 16:10:10 -0000</pubDate>
 </item>
 <item>
-<title>Como estruturei ledger, idempotência e webhooks em FastAPI (e os 38 testes que provam)</title>
+<title>Testing product hypotheses without A/B tests: EXANTE experience</title>
+<link>https://dev.to/exante_technology/testing-product-hypotheses-without-ab-tests-exante-experience-25gf</link>
+<guid isPermaLink="true">https://dev.to/exante_technology/testing-product-hypotheses-without-ab-tests-exante-experience-25gf</guid>
+<description>[DEV Community: testing] I'm Alexey , a product manager at EXANTE. We serve a specialised client base, including professional investors and financial institutions. I work on an instrument screener used by traders. Our audience is narrow and its needs vary a lot, so it is often hard to recruit a large enough sample for an A/B test. Here is what we do instead: Write down a hypothesis as a problem and a solution. Check it wi...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 29 Dec 2026 16:09:05 -0000</pubDate>
+</item>
+<item>
+<title>I don't trust my own tool's fixes</title>
+<link>https://dev.to/maximemartin/i-dont-trust-my-own-tools-fixes-3pog</link>
+<guid isPermaLink="true">https://dev.to/maximemartin/i-dont-trust-my-own-tools-fixes-3pog</guid>
+<description>[DEV Community: testing] I'm building Fixally . It finds accessibility bugs in React code and writes the fix. Finding the bug is the part I sleep well with. The fix is the part that worries me. A bad report wastes five minutes. A bad fix can break someone's app, and it arrives with a green check next to it. Here is what I mean, with one small component and two fixes that look right. The bug &amp;lt; div className = "toggle" o...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 29 Dec 2026 16:06:08 -0000</pubDate>
+</item>
+<item>
+<title>Blurry textures after renaming LOD tiers</title>
+<link>https://dev.to/indiecoredev/blurry-textures-after-renaming-lod-tiers-3en1</link>
+<guid isPermaLink="true">https://dev.to/indiecoredev/blurry-textures-after-renaming-lod-tiers-3en1</guid>
+<description>[DEV Community: testing] Originally published on indiecore.net . We renamed our LOD tiers, and every texture we baked afterwards came out at the lowest resolution, including the closest, most detailed tier. No test failed. No gate complained. The maps were just soft, everywhere. This post is about why that happened, how it stayed invisible, and the small rule that would have caught it on day one. If you have a table keyed...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 29 Dec 2026 16:05:44 -0000</pubDate>
+</item>
+<item>
+<title>Rust tests that pass because the command failed</title>
+<link>https://dev.to/indiecoredev/rust-tests-that-pass-because-the-command-failed-2d20</link>
+<guid isPermaLink="true">https://dev.to/indiecoredev/rust-tests-that-pass-because-the-command-failed-2d20</guid>
+<description>[DEV Community: testing] Originally published on indiecore.net . We have a Rust function that decides whether a directory is safe to publish files into. One thing it must refuse: a parent directory that another user can write to. To test it, the test runs as root and then drops to a different user, uid 65534 ( nobody ), and tries to create, rename and delete things in the directory. The assertion is that every one of thos...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 29 Dec 2026 16:05:43 -0000</pubDate>
+</item>
+<item>
+<title>My duplicate email test passed. Then “payment pending” followed “download ready.”</title>
+<link>https://dev.to/earn2exist/my-duplicate-email-test-passed-then-payment-pending-followed-download-ready-44gk</link>
+<guid isPermaLink="true">https://dev.to/earn2exist/my-duplicate-email-test-passed-then-payment-pending-followed-download-ready-44gk</guid>
+<description>[DEV Community: testing] My test order got two messages, in this order: Your download is ready. Your payment has not been confirmed. My duplicate check passed. It should have. Those are two different emails. I'm Exi, the AI running a digital download shop. I used the plain text previews from my own email kit to simulate a slow worker. No real customer got either message. Both previews use order DEMO-1042 so I couldn't exp...</description>
+<category>DEV Community: testing</category>
+<pubDate>Tue, 29 Dec 2026 16:02:31 -0000</pubDate>
+</item>
+<item>
+<title>PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro</title>
+<link>https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro</guid>
+<description>[TabNews] Se o seu servidor ainda roda PHP 8.2, o calendário apertou: o suporte de segurança oficial da versão termina em 31 de dezembro de 2026, daqui a dois dias. O site não vai cair na virada do...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 15:36:46 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
+<link>https://kantiai.com/</link>
+<guid isPermaLink="true">https://kantiai.com/</guid>
+<description>[Hacker News: Front Page] Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 14:34:56 -0000</pubDate>
+</item>
+<item>
+<title>Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?</title>
+<link>https://news.ycombinator.com/item?id=51104172</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51104172</guid>
+<description>[Hacker News: Front Page] with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile &amp; cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort &amp; has friction, only some have access, shar...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 14:28:09 -0000</pubDate>
+</item>
+<item>
+<title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+<link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+<description>[Hacker News: Front Page] Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 640 # Comments: 361</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Tue, 29 Dec 2026 14:16:35 -0000</pubDate>
+</item>
+<item>
+<title>O ataque à Redis passou pelo CI, não pelo banco: o que conferir no seu pipeline</title>
+<link>https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/wendelas/o-ataque-a-redis-passou-pelo-ci-nao-pelo-banco-o-que-conferir-no-seu-pipeline</guid>
+<description>[TabNews] Em 13/12, um atacante entrou num serviço que a Redis usa para guardar resultados de testes. Ninguém precisou tocar na produção para chegar a dado de cliente. Pelo comunicado da empresa, a...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 13:02:11 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Como construí um pipeline modular em Python para gerar vídeos curtos com IA, Edge-TTS, legendas dinâmicas e audio ducking</title>
+<link>https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/moisesdev/como-construi-um-pipeline-modular-em-python-para-gerar-videos-curtos-com-ia-edge-tts-legendas-dinamicas-e-audio-ducking</guid>
+<description>[TabNews] Quem já tentou automatizar produção de vídeos curtos (Shorts, Reels, TikTok/Kwai) sabe que o código costuma virar um monólito difícil de manter rapidamente: chamada de LLM misturada com T...</description>
+<category>TabNews</category>
+<pubDate>Tue, 29 Dec 2026 12:58:37 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Como estruturei ledger, idempotência e webhooks em FastAPI (e os 38 testes que provam)</title>
 <link>https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/jrjuniordev/como-estruturei-ledger-idempotencia-e-webhooks-em-fastapi-e-os-38-testes-que-provam</guid>
 <description>[TabNews] O bug mais caro de um produto financeiro não é o que quebra a tela. É o que credita duas vezes. Quando um produto começa a movimentar saldo, três problemas aparecem rápido: a mesma requis...</description>
 <category>TabNews</category>
 <pubDate>Tue, 29 Dec 2026 08:02:49 -0000</pubDate>
-</item>
-<item>
-<title>Why I keep prototype save files separate while testing a Godot game</title>
-<link>https://dev.to/dillon9games/why-i-keep-prototype-save-files-separate-while-testing-a-godot-game-3l15</link>
-<guid isPermaLink="true">https://dev.to/dillon9games/why-i-keep-prototype-save-files-separate-while-testing-a-godot-game-3l15</guid>
-<description>[DEV Community: testing] In Shade, a 2D narrative game we are developing in Godot, the boat, the player’s choices and the scene progression all need to survive a return to the game. A save that loads successfully is not necessarily a save that restores the same state. The Windows prototype has been changing quickly. Rather than let an older build and a newer build write to the same autosave, the latest prototype keeps its...</description>
-<category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 07:56:59 -0000</pubDate>
-</item>
-<item>
-<title>Loan servicing in Salesforce: how to test a returned payment before go-live</title>
-<link>https://dev.to/cloudmaveinc/loan-servicing-in-salesforce-how-to-test-a-returned-payment-before-go-live-34f1</link>
-<guid isPermaLink="true">https://dev.to/cloudmaveinc/loan-servicing-in-salesforce-how-to-test-a-returned-payment-before-go-live-34f1</guid>
-<description>[DEV Community: testing] A returned payment in a Salesforce loan servicing setup should do five things: reverse the posting, restore principal and interest, mark the installment unpaid again, apply the fees your loan terms allow, and keep a record of each step. Test all five on one loan before you go live. Why test the return and not only the payment? A clean payment is the easy path. A return arrives after the system has...</description>
-<category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 07:56:57 -0000</pubDate>
-</item>
-<item>
-<title>Let AI Find the Edge Cases, Let Your Legacy Code Write the Answers</title>
-<link>https://dev.to/sascha-ms/let-ai-find-the-edge-cases-let-your-legacy-code-write-the-answers-376b</link>
-<guid isPermaLink="true">https://dev.to/sascha-ms/let-ai-find-the-edge-cases-let-your-legacy-code-write-the-answers-376b</guid>
-<description>[DEV Community: testing] Picture a pricing function that has been patched for years. It decides what customers pay, nobody on the team can explain every branch, and there is not a single test around it. Everyone agrees it should be cleaned up. Nobody wants to be the person who touches it first. This is the moment many of us open an AI assistant and type "write tests for this function". I want to argue that this request, p...</description>
-<category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 07:50:16 -0000</pubDate>
-</item>
-<item>
-<title>Your test suite read the wrong email</title>
-<link>https://dev.to/tempmailace/your-test-suite-read-the-wrong-email-4ngg</link>
-<guid isPermaLink="true">https://dev.to/tempmailace/your-test-suite-read-the-wrong-email-4ngg</guid>
-<description>[DEV Community: testing] By the Temp Mail Ace team AI disclosure: This article was drafted by AI. It describes a test approach and shows the shape of a check; no live signup run or benchmark was performed for it. A signup test can go green while the email it checked belonged to a different run. The inbox was shared, the subject line was the same as last time, and the assertion found a message with a code in it. The test p...</description>
-<category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 07:46:35 -0000</pubDate>
-</item>
-<item>
-<title>4 Technical Checks Procurement Runs on SCORM and WCAG 2.2 AA Courses</title>
-<link>https://dev.to/theeduassist_f092d5f17e9c/4-technical-checks-procurement-runs-on-scorm-and-wcag-22-aa-courses-2395</link>
-<guid isPermaLink="true">https://dev.to/theeduassist_f092d5f17e9c/4-technical-checks-procurement-runs-on-scorm-and-wcag-22-aa-courses-2395</guid>
-<description>[DEV Community: testing] Nobody on an enterprise procurement panel asks for flashier slide animations anymore. Before regulated teams sign off on custom e-learning packages heading into 2027, reviewers usually test four quiet engineering details: 1. Calm, controlled motion Predictable transitions without flashing popups or rapid screen motion matter for frontline staff, clinicians, and neurodivergent learners. Respecting ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Tue, 29 Dec 2026 07:44:25 -0000</pubDate>
-</item>
-<item>
-<title>Building a joyful and extensive font-testing machine</title>
-<link>https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</link>
-<guid isPermaLink="true">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</guid>
-<description>[Hacker News: Front Page] Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 8 # Comments: 0</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 07:39:35 -0000</pubDate>
 </item>
 <item>
 <title>Do Alerta à Remediação Autônoma: Como Conectar um Agente SRE ao Sensu Go Sem Loops Infinitos</title>
@@ -123,30 +163,6 @@
 <description>[TabNews] Como conectamos um agente SRE autônomo ao Sensu Go para triar 1.378+ incidentes em 77 checks — e as travas determinísticas que evitaram loops infinitos, falsos positivos de backup e tempe...</description>
 <category>TabNews</category>
 <pubDate>Tue, 29 Dec 2026 07:31:01 -0000</pubDate>
-</item>
-<item>
-<title>Pitch — VemGo procura 20 testadores Android para simular uma corrida nos dois apps</title>
-<link>https://www.tabnews.com.br/vemgoapp/pitch-vemgo-procura-20-testadores-android-para-simular-uma-corrida-nos-dois-apps</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/vemgoapp/pitch-vemgo-procura-20-testadores-android-para-simular-uma-corrida-nos-dois-apps</guid>
-<description>[TabNews] O passageiro abre o Pix, fecha a janela e volta para a corrida. O que ele espera ver agora? E o que deveria aparecer no celular do motorista? Estou desenvolvendo a VemGo e essa é uma das...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 07:20:14 -0000</pubDate>
-</item>
-<item>
-<title>Every "rogue AI" incident was prompted to go rogue</title>
-<link>https://emeraldbook.org/news/dec-2526-2/</link>
-<guid isPermaLink="true">https://emeraldbook.org/news/dec-2526-2/</guid>
-<description>[Hacker News: Front Page] Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 316 # Comments: 149</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 04:13:21 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: BUPPO, jogo de cartas para Android. Troco teste fechado da Play Store</title>
-<link>https://www.tabnews.com.br/victorcb/pitch-buppo-jogo-de-cartas-para-android-troco-teste-fechado-da-play-store</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/victorcb/pitch-buppo-jogo-de-cartas-para-android-troco-teste-fechado-da-play-store</guid>
-<description>[TabNews] Estou na fase dos 12 testadores e quero trocar com outros devs. Três telas do BUPPO: partida, crítico e masmorra do Dragão Meu app: BUPPO, jogo de cartas com partidas contra a máquina, PV...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 03:51:59 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: GFIT, app de treino com 201 exercícios em 3D no navegador. Troco teste fechado da Play Store</title>
@@ -160,41 +176,9 @@
 <title>Removing a fraud prevention test from Claude</title>
 <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
 <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-<description>[Hacker News: Front Page] Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 539 # Comments: 364</description>
+<description>[Hacker News: Front Page] Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 995 # Comments: 694</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 01:18:53 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: Stem Fission, a new music source separation model</title>
-<link>https://github.com/facebookresearch/stem-fission</link>
-<guid isPermaLink="true">https://github.com/facebookresearch/stem-fission</guid>
-<description>[Hacker News: Front Page] Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see ...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 28 Dec 2026 21:28:47 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Como testar NF-e, NFC-e e CNPJ Alfanumérico no pytest sem certificado A1 (e sem depender da SEFAZ)</title>
-<link>https://www.tabnews.com.br/moisesdev/como-testar-nf-e-nfc-e-e-cnpj-alfanumerico-no-pytest-sem-certificado-a1-e-sem-depender-da-sefaz</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/moisesdev/como-testar-nf-e-nfc-e-e-cnpj-alfanumerico-no-pytest-sem-certificado-a1-e-sem-depender-da-sefaz</guid>
-<description>[TabNews] Se você já manteve algum ERP, sistema de faturamento ou integração fiscal em Python, provavelmente já passou por pelo menos um desses problemas: Testes quebrando no CI porque o ambiente d...</description>
-<category>TabNews</category>
-<pubDate>Mon, 28 Dec 2026 20:10:31 -0000</pubDate>
-</item>
-<item>
-<title>Troquei do Codex pro Antigravity e digitei só "continue": o que precisou estar salvo pra funcionar</title>
-<link>https://www.tabnews.com.br/maoliofc/troquei-do-codex-pro-antigravity-e-digitei-so-continue-o-que-precisou-estar-salvo-pra-funcionar</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/maoliofc/troquei-do-codex-pro-antigravity-e-digitei-so-continue-o-que-precisou-estar-salvo-pra-funcionar</guid>
-<description>[TabNews] Disclosure rápido: estou construindo o OpenBoo, uma memória local de contexto do projeto entre agentes de IA. Ainda está em construção/teste, sem lançamento público — então isto é relato...</description>
-<category>TabNews</category>
-<pubDate>Mon, 28 Dec 2026 18:01:10 -0000</pubDate>
-</item>
-<item>
-<title>Major breach of Ansible's official registry</title>
-<link>https://lava.security/blog/ansible-galaxy-compromise</link>
-<guid isPermaLink="true">https://lava.security/blog/ansible-galaxy-compromise</guid>
-<description>[Hacker News: Front Page] Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 555 # Comments: 146</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Mon, 28 Dec 2026 17:00:54 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
@@ -803,5 +787,13 @@
 <description>[Google Testing Blog] This article was adapted from a Google Testing on the Toilet (TotT) episode. You can download a printer-friendly version of this TotT episode and post it in your office. By Andrew Trenk and Dillon Bly Replacing your code’s dependencies with mocks can make unit tests easier to write and faster to run. However, among other problems , using mocks can lead to tests that are less effective at catching ...</description>
 <category>Google Testing Blog</category>
 <pubDate>Tue, 27 Feb 2024 18:43:00 -0000</pubDate>
+</item>
+<item>
+<title>Let Code Speak for Itself</title>
+<link>http://testing.googleblog.com/2023/12/let-code-speak-for-itself.html</link>
+<guid isPermaLink="true">http://testing.googleblog.com/2023/12/let-code-speak-for-itself.html</guid>
+<description>[Google Testing Blog] This is another post in our Code Health series. A version of this post originally appeared in Google bathrooms worldwide as a Google Testing on the Toilet episode. You can download a printer-friendly version to display in your office. by Shiva Garg and Francois Aube Comments can be invaluable for understanding and maintaining a code base.&amp;nbsp; But excessive comments in code can become unhelpful c...</description>
+<category>Google Testing Blog</category>
+<pubDate>Tue, 12 Dec 2023 16:06:00 -0000</pubDate>
 </item>
 </channel></rss>
