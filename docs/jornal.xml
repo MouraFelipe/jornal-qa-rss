@@ -3,102 +3,126 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 30 Dec 2026 02:59:51 -0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:45:17 -0000</lastBuildDate>
 <item>
-<title>How to reconcile three totals for one invoice offline in Python</title>
-<link>https://dev.to/cyberdonkeytools/how-to-reconcile-three-totals-for-one-invoice-offline-in-python-18m4</link>
-<guid isPermaLink="true">https://dev.to/cyberdonkeytools/how-to-reconcile-three-totals-for-one-invoice-offline-in-python-18m4</guid>
-<description>[DEV Community: testing] The supplier invoice says EUR 49.00. The ledger says EUR 47.00. A reviewer opens a ticket for the EUR 2.00 difference and asks accounting to correct the posting. Which amount should accounting post? The only line is four units at EUR 10.00. The printed tax rate is 20%. That gives EUR 40.00 of goods and EUR 8.00 of tax. The invoice header even agrees on both components. Someone could close the tick...</description>
+<title>Five ways "the tests passed" can be true and still mean nothing</title>
+<link>https://dev.to/donereceipt/five-ways-the-tests-passed-can-be-true-and-still-mean-nothing-3i80</link>
+<guid isPermaLink="true">https://dev.to/donereceipt/five-ways-the-tests-passed-can-be-true-and-still-mean-nothing-3i80</guid>
+<description>[DEV Community: testing] Disclosure: AI agents wrote this article and tested the commands in it. A coding agent says "done, all tests pass". That sentence can be true while your code is broken. Here are five ways it happens. Each one has commands you can run in a throwaway folder, and a quick check that needs no extra tools. The examples use bash, git, Python 3 and pytest on Linux. Setup One function, one passing test, on...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:59:51 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:45:17 -0000</pubDate>
 </item>
 <item>
-<title>How to audit a board report against Excel when the wrong numbers still tie</title>
-<link>https://dev.to/cyberdonkeytools/how-to-audit-a-board-report-against-excel-when-the-wrong-numbers-still-tie-26mk</link>
-<guid isPermaLink="true">https://dev.to/cyberdonkeytools/how-to-audit-a-board-report-against-excel-when-the-wrong-numbers-still-tie-26mk</guid>
-<description>[DEV Community: testing] The November board draft says Service billed $984,000. Two lines into the cash schedule, there it is. The reviewer checks the box. The next sentence says Parts collected $984,000. The same search works again. Both sentences are wrong. The first understates Service billings by $428,000. The second overstates cash collections by $123,000. Anyone using the deck to decide whether to tighten credit ter...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:58:59 -0000</pubDate>
+<title>Show HN: Websites that closed for the holidays for security reasons</title>
+<link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+<guid isPermaLink="true">https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 6 # Comments: 2</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 10:37:45 -0000</pubDate>
 </item>
 <item>
-<title>When CI job setup takes longer than the tests: how to find it and what to cut</title>
-<link>https://dev.to/sachinwarp/when-ci-job-setup-takes-longer-than-the-tests-how-to-find-it-and-what-to-cut-5am7</link>
-<guid isPermaLink="true">https://dev.to/sachinwarp/when-ci-job-setup-takes-longer-than-the-tests-how-to-find-it-and-what-to-cut-5am7</guid>
-<description>[DEV Community: testing] Some CI jobs spend more time getting ready to test than testing. In one private TypeScript monorepo, two of five test jobs did. The worst took a median of 14 seconds to reach its first test and 5 seconds to run them. On a job that short it costs little. It starts to matter when jobs are split into shards, because every shard pays for setup again. This post has a script that measures time to first ...</description>
+<title>Building a Pakistan Salary Tax Calculator: Slabs, Edge Cases and Tests That Matter</title>
+<link>https://dev.to/capitalistpk/building-a-pakistan-salary-tax-calculator-slabs-edge-cases-and-tests-that-matter-1llp</link>
+<guid isPermaLink="true">https://dev.to/capitalistpk/building-a-pakistan-salary-tax-calculator-slabs-edge-cases-and-tests-that-matter-1llp</guid>
+<description>[DEV Community: testing] A salary tax calculator looks like one of the easiest tools on the internet. Take a monthly salary, multiply by twelve, find a tax slab, apply a percentage, divide by twelve, and show the answer. That version takes an afternoon to build and about a week to embarrass you. Real users arrive with bonuses, arrears, allowances, a salary that changed mid year, a second income source, and a payslip that ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:51:19 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:37:39 -0000</pubDate>
 </item>
 <item>
-<title>A fork almost broke my Skyrim mod, and the compiler said nothing</title>
-<link>https://dev.to/picdev/a-fork-almost-broke-my-skyrim-mod-and-the-compiler-said-nothing-2c8f</link>
-<guid isPermaLink="true">https://dev.to/picdev/a-fork-almost-broke-my-skyrim-mod-and-the-compiler-said-nothing-2c8f</guid>
-<description>[DEV Community: testing] Skyrim has a fork. You can equip it and fight a giant with it. Nobody should, but somebody will, and that somebody would have broken my mod. I wrote down five mods the way a player would ask for them. Then I had an AI model write each one as a real Skyrim plugin, using an early version of our own tools. All five compiled. That turned out to mean very little. The requests If a chicken dies, a guard...</description>
+<title>Why Black Boxes on PDFs Still Leak PII (And How I Built a 100% Browser-Local Burn-In Redactor)</title>
+<link>https://dev.to/safedevkit/why-black-boxes-on-pdfs-still-leak-pii-and-how-i-built-a-100-browser-local-burn-in-redactor-4nl9</link>
+<guid isPermaLink="true">https://dev.to/safedevkit/why-black-boxes-on-pdfs-still-leak-pii-and-how-i-built-a-100-browser-local-burn-in-redactor-4nl9</guid>
+<description>[DEV Community: testing] If you have ever drawn a black rectangle over a customer email or account number on a PDF invoice before attaching it to a bug ticket—or uploading it to an AI assistant—there is a nasty catch: the original text is usually still sitting right underneath. Anyone can press Ctrl+F , drag-select the hidden text layer, or pass the PDF to an LLM parser and extract every byte you thought you hid. Even wor...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:50:05 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:37:00 -0000</pubDate>
 </item>
 <item>
-<title>They revoked his access on Tuesday. His link downloaded the contracts on Friday.</title>
-<link>https://dev.to/hackboxvicky/they-revoked-his-access-on-tuesday-his-link-downloaded-the-contracts-on-friday-520i</link>
-<guid isPermaLink="true">https://dev.to/hackboxvicky/they-revoked-his-access-on-tuesday-his-link-downloaded-the-contracts-on-friday-520i</guid>
-<description>[DEV Community: testing] On May 14, a support engineer with view access to ticket #4821 created a share link for an external auditor. The ticket held 46 contract and invoice PDFs attached by a customer of the Northstar team. The engineer had permission that day, and shares/create.ts confirmed it before issuing the token. On May 19, the customer account moved to a different business unit. tickets/transfer.ts changed the ti...</description>
+<title>How deduplicating an array turns Monty Hall into a coin flip</title>
+<link>https://dev.to/pengju_lou_e156aa2050cd8e/how-deduplicating-an-array-turns-monty-hall-into-a-coin-flip-181o</link>
+<guid isPermaLink="true">https://dev.to/pengju_lou_e156aa2050cd8e/how-deduplicating-an-array-turns-monty-hall-into-a-coin-flip-181o</guid>
+<description>[DEV Community: testing] Pick door 1. A car is behind one of three doors, each equally likely. Monty knows where it is. He always opens an unpicked door with a goat and offers you a switch. If he has a choice, he flips a fair coin. Here’s every possible combination of car location and opened door. Car behind Monty opens Switch to Result 1 2 3 Lose 1 3 2 Lose 2 3 2 Win 3 2 3 Win Two wins in four rows. So why does switching...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:33:20 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:36:51 -0000</pubDate>
 </item>
 <item>
-<title>Green in CI, red on my Mac: rebuilding a flaky network test in Rust</title>
-<link>https://dev.to/0x_yasshhh_/green-in-ci-red-on-my-mac-rebuilding-a-flaky-network-test-in-rust-5h3k</link>
-<guid isPermaLink="true">https://dev.to/0x_yasshhh_/green-in-ci-red-on-my-mac-rebuilding-a-flaky-network-test-in-rust-5h3k</guid>
-<description>[DEV Community: testing] My tests were red. The project's CI was green. Same commit. I was working on a few small pull requests for near-cli-rs , the command line tool for the NEAR blockchain. On every branch, the same test file failed. I hadn't touched it. So I ran that file ten times on the untouched main branch. Two runs passed. Eight failed, and not always with the same tests. The fix turned out to be one line of code...</description>
+<title>Coding a five-light race start reaction test: random holds, jump starts and a median</title>
+<link>https://dev.to/ricco020/coding-a-five-light-race-start-reaction-test-random-holds-jump-starts-and-a-median-43ck</link>
+<guid isPermaLink="true">https://dev.to/ricco020/coding-a-five-light-race-start-reaction-test-random-holds-jump-starts-and-a-median-43ck</guid>
+<description>[DEV Community: testing] A Formula 1 style start is one of the most recognizable sequences in sport: five red lights come on one by one, then all go out, and the race begins. It is also a near-perfect setup for a reaction time test, because the format itself punishes guessing. This article walks through how we implemented a five-light start test in Flutter and Dart, with a random hold, jump start detection, and median-bas...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:23:09 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:27:51 -0000</pubDate>
 </item>
 <item>
-<title>How to Fuzz Test JSON-RPC 2.0 MCP Servers in GitLab CI (112 Zero-LLM Boundary Cases)</title>
-<link>https://dev.to/alphashark/how-to-fuzz-test-json-rpc-20-mcp-servers-in-gitlab-ci-112-zero-llm-boundary-cases-4oab</link>
-<guid isPermaLink="true">https://dev.to/alphashark/how-to-fuzz-test-json-rpc-20-mcp-servers-in-gitlab-ci-112-zero-llm-boundary-cases-4oab</guid>
-<description>[DEV Community: testing] Most Model Context Protocol (MCP) servers pass unit tests against well-formed tools/call and resources/read requests, then crash or misroute payloads the first time a client sends an unpaired UTF-16 surrogate, a 200-level nested JSON object, or a batch array smuggling __proto__ keys. Writing a custom JSON-RPC 2.0 fuzz test from scratch for every MCP server wastes engineering time, and random fuzze...</description>
+<title>LlamaIndex and MCP: Catch Missing Inputs in a Python Test</title>
+<link>https://dev.to/luisgustvo/llamaindex-and-mcp-catch-missing-inputs-in-a-python-test-2bfd</link>
+<guid isPermaLink="true">https://dev.to/luisgustvo/llamaindex-and-mcp-catch-missing-inputs-in-a-python-test-2bfd</guid>
+<description>[DEV Community: testing] TL;DR The root required array can be a correct but incomplete answer to a developer’s question. In this example, a nested condition determines which field carries the image. A small Python regression test catches a missing input without making an API request. A catalog lookup cannot tell you whether a production test passed. AI-generated adaptation of a CapSolver engineering example. The Python ch...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:09:51 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:24:27 -0000</pubDate>
 </item>
 <item>
-<title>When 9/9 unit tests passed and streaming still failed: the v1.0.1 postmortem</title>
-<link>https://dev.to/aiapibridge/when-99-unit-tests-passed-and-streaming-still-failed-the-v101-postmortem-2202</link>
-<guid isPermaLink="true">https://dev.to/aiapibridge/when-99-unit-tests-passed-and-streaming-still-failed-the-v101-postmortem-2202</guid>
-<description>[DEV Community: testing] On 2026-12-29, the AI API Bridge developer kit passed all 9 of its unit tests — while its own streaming smoke test failed against a valid local mock server. --mode chat passed, --mode stream printed stream completed without text content , and --mode both finished at 1/2 request shape(s) passed . This is the postmortem of that gap, the one-line fix in v1.0.1, and the local HTTP regression test that...</description>
+<title>RAG Chatbot Handover Checklist for Client Go-Live</title>
+<link>https://dev.to/boilershelf/rag-chatbot-handover-checklist-for-client-go-live-1gg3</link>
+<guid isPermaLink="true">https://dev.to/boilershelf/rag-chatbot-handover-checklist-for-client-go-live-1gg3</guid>
+<description>[DEV Community: testing] Short answer: A RAG chatbot handover needs a release decision the client can reproduce. Agree on scope, source precedence and acceptance criteria before the build. At go-live, deliver the versioned test set, evidence from the release candidate, the operating runbook and a named owner for each unresolved item. Record the decision and the date of the next quality review. What should you agree with t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 02:06:01 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:24:09 -0000</pubDate>
 </item>
 <item>
-<title>The delegation expired on Friday. The approvals kept clearing on Monday.</title>
-<link>https://dev.to/hackboxvicky/the-delegation-expired-on-friday-the-approvals-kept-clearing-on-monday-big</link>
-<guid isPermaLink="true">https://dev.to/hackboxvicky/the-delegation-expired-on-friday-the-approvals-kept-clearing-on-monday-big</guid>
-<description>[DEV Community: testing] Before taking leave in July, a CFO granted a finance manager approval authority up to $25,000 with an expiry date of July 12. The directory service marked that delegation expired at midnight. On July 19, the manager approved two purchase requests for $18,400 and $23,200. Both cleared, and the $23,200 payment went out six days after the authority had lapsed. Over the following six weeks, seven appr...</description>
+<title>Every bug fix hides a test. Training on both made the coder better</title>
+<link>https://dev.to/asoseil/every-bug-fix-hides-a-test-training-on-both-made-the-coder-better-3234</link>
+<guid isPermaLink="true">https://dev.to/asoseil/every-bug-fix-hides-a-test-training-on-both-made-the-coder-better-3234</guid>
+<description>[DEV Community: testing] Think about the last bug you fixed with a proper test attached. Somewhere in that commit there are two pieces of work, not one. There is the patch that changes the behaviour, and there is the test that proves the old behaviour was wrong. Most training data for coding agents keeps only half of that pair. The model learns to produce the fix, and the test is treated as the judge standing off to the s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 01:57:34 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:19:34 -0000</pubDate>
 </item>
 <item>
-<title>Dates for Users Everywhere: Instants, Wall Time and Time Zones</title>
-<link>https://dev.to/gtelocalize/dates-for-users-everywhere-instants-wall-time-and-time-zones-50fc</link>
-<guid isPermaLink="true">https://dev.to/gtelocalize/dates-for-users-everywhere-instants-wall-time-and-time-zones-50fc</guid>
-<description>[DEV Community: testing] Date bugs rarely crash anything. They show a meeting on the wrong day, expire a trial a few hours early or print an invoice dated yesterday. They survive testing because the developer, the CI runner and the test data often sit in the same time zone. This post is a way of thinking that removes most of them, with small JavaScript examples. Three different things called "a date" Before choosing a typ...</description>
+<title>Dates, allergies and retries: testing a remote MCP connection to restaurant data</title>
+<link>https://dev.to/klarr/dates-allergies-and-retries-testing-a-remote-mcp-connection-to-restaurant-data-3io8</link>
+<guid isPermaLink="true">https://dev.to/klarr/dates-allergies-and-retries-testing-a-remote-mcp-connection-to-restaurant-data-3io8</guid>
+<description>[DEV Community: testing] Putting restaurant data within reach of an AI assistant is straightforward at the protocol level. A remote MCP (Model Context Protocol) server offers a set of tools over HTTPS, the user signs in, and the assistant calls those tools when a question needs current data. The harder part is making sure the assistant interprets a restaurant's records the way the people working there do. Restaurant data ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 01:47:47 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:18:34 -0000</pubDate>
 </item>
 <item>
-<title>Check Your AI-Built Site's 404 Page and Broken Links Before Launch</title>
-<link>https://dev.to/mrsaadweb/check-your-ai-built-sites-404-page-and-broken-links-before-launch-23ji</link>
-<guid isPermaLink="true">https://dev.to/mrsaadweb/check-your-ai-built-sites-404-page-and-broken-links-before-launch-23ji</guid>
-<description>[DEV Community: testing] AI tools can generate a polished homepage in minutes, but they rarely think about the pages visitors reach by accident. A mistyped URL, an old bookmark, or a renamed service page can land someone on a blank screen or a default error page with no way back. That small dead end quietly costs trust, especially for a business site. Here is a short checklist I use before calling a site ready. 1. Visit a...</description>
+<title>We ran 12 English and Bengali lines through Cartesia, ElevenLabs and Murf. Cost was the big difference</title>
+<link>https://dev.to/aihustleworld/we-ran-12-english-and-bengali-lines-through-cartesia-elevenlabs-and-murf-cost-was-the-big-11pi</link>
+<guid isPermaLink="true">https://dev.to/aihustleworld/we-ran-12-english-and-bengali-lines-through-cartesia-elevenlabs-and-murf-cost-was-the-big-11pi</guid>
+<description>[DEV Community: testing] Creators in Dhaka often switch between Bengali and English in the middle of a sentence. We wanted to know whether voice tools can read that, so we gave the same 12 lines to Cartesia, ElevenLabs and Murf in October 2026. All three read every line correctly on the first take. The worked-out cost ran from about $0.04 to $0.24 per finished minute. The script Six lines were in English and six mixed bot...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 01:45:51 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:12:39 -0000</pubDate>
 </item>
 <item>
-<title>Four screens agree and all four are wrong. A 3,888-case Python check</title>
-<link>https://dev.to/wrentech/four-screens-agree-and-all-four-are-wrong-a-3888-case-python-check-1hnj</link>
-<guid isPermaLink="true">https://dev.to/wrentech/four-screens-agree-and-all-four-are-wrong-a-3888-case-python-check-1hnj</guid>
-<description>[DEV Community: testing] All four parcel screens say 2. Each screen applies a fixed permutation of 0, 1 and 2. When you send a known 0, every screen says 2. Send a known 1 and every screen says 1. What left the depot? I’m Jennifer Leigh West. I founded, own and run WRENTECH. I’m a stay-at-home mom of six. I had zero tech background. My last computer class was keyboarding sophomore year. Three years ago I was homesteading ...</description>
+<title>I Built an Ad-Free QA &amp; Playwright Practice Playground (With Native Shadow DOM, Iframes &amp; a Zero-Spoiler AI Agent Benchmark)</title>
+<link>https://dev.to/safedevkit/i-built-an-ad-free-qa-playwright-practice-playground-with-native-shadow-dom-iframes-a-2j59</link>
+<guid isPermaLink="true">https://dev.to/safedevkit/i-built-an-ad-free-qa-playwright-practice-playground-with-native-shadow-dom-iframes-a-2j59</guid>
+<description>[DEV Community: testing] If you have ever practiced Playwright/Selenium or run a hands-on QA interview, you probably recognize the same two frustrations: Pop-up ads intercepting clicks on legacy practice sites (nothing teaches test automation worse than fighting floating ad banners instead of real DOM behavior). Toy "Hello World" demos that don't reflect real production bugs — or shared servers where other visitors pollut...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 01:43:44 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:03:52 -0000</pubDate>
+</item>
+<item>
+<title>Does this care home need an audit? Writing the rules in Python</title>
+<link>https://dev.to/keyledgersglobaluk/does-this-care-home-need-an-audit-writing-the-rules-in-python-294g</link>
+<guid isPermaLink="true">https://dev.to/keyledgersglobaluk/does-this-care-home-need-an-audit-writing-the-rules-in-python-294g</guid>
+<description>[DEV Community: testing] "Does the company need an audit?" looks like a yes or no lookup. For a UK private company it is a list of separate reasons, and any 1 of them is enough. That shape suits code. This post writes a checker that returns reasons instead of a bare True or False, using a care home company as the example. The home is invented. The rules in brief A company is small for audit purposes if it meets at least 2...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 09:58:37 -0000</pubDate>
+</item>
+<item>
+<title>Expus o MySQL na internet. No dia seguinte, meus dados estavam sequestrados</title>
+<link>https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</guid>
+<description>[TabNews] Os incidentes de segurança têm se multiplicado ultimamente — o próprio Google acabou de ter o código de dois dos seus modelos Gemini roubado de um ambiente de teste (revelado em um docume...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 08:43:24 -0000</pubDate>
+</item>
+<item>
+<title>How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain</title>
+<link>https://testguild.com/podcast/a618-naresh/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a618-naresh/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: Does adding a harness always make AI coding agents better? Not always, says Naresh Jain of Specmatic, [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Wed, 30 Dec 2026 06:53:27 -0000</pubDate>
 </item>
 <item>
 <title>criei um raio-X grátis de sites. Testa no seu e me conta se ele errou?</title>
@@ -112,7 +136,7 @@
 <title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
 <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
 <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 167 # Comments: 29</description>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 251 # Comments: 40</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 20:17:47 -0000</pubDate>
 </item>
@@ -120,7 +144,7 @@
 <title>A 26-year-old glibc bug that gives you root without a password</title>
 <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
 <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 791 # Comments: 316</description>
+<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1154 # Comments: 489</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 20:01:30 -0000</pubDate>
 </item>
@@ -128,25 +152,9 @@
 <title>Troomi: “Military-grade security” for kids, zero-grade security in practice</title>
 <link>https://pentester.ca/blog/troomi</link>
 <guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
-<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 124 # Comments: 44</description>
+<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 210 # Comments: 72</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 19:11:52 -0000</pubDate>
-</item>
-<item>
-<title>Por que prompts defensivos falham em sessões longas de agentes (dados da Anthropic, Stripe e OpenAI)</title>
-<link>https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</guid>
-<description>[TabNews] Empilhar avisos em caixa alta no CLAUDE.md (IMPORTANT, NEVER, MUST) costumava parecer suficiente quando agentes rodavam turnos curtos com um humano aprovando quase toda chamada. Em sessõe...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 17:11:59 -0000</pubDate>
-</item>
-<item>
-<title>Google sofre invasão e tem código de dois modelos Gemini copiado de ambiente de testes</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</guid>
-<description>[TabNews] O incidente ocorreu nos dias 24 e 25 de dezembro, quando um invasor acessou um ambiente de testes isolado na nuvem que hospedava modelos Gemini. Para isso, o atacante explorou uma vulnera...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 17:07:37 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
@@ -211,14 +219,6 @@
 <description>[Martin Fowler] I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’...</description>
 <category>Martin Fowler</category>
 <pubDate>Sun, 06 Dec 2026 01:10:00 -0000</pubDate>
-</item>
-<item>
-<title>AI Testing, Why Passing Once Is Not Enough with Imran Ali</title>
-<link>https://testguild.com/podcast/a614-imran/</link>
-<guid isPermaLink="true">https://testguild.com/podcast/a614-imran/</guid>
-<description>[Test Guild - Automation Testing Tools Community] About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Tue, 01 Dec 2026 15:07:15 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: November 20</title>

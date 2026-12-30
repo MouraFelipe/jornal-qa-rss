@@ -3,7 +3,23 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 30 Dec 2026 01:03:59 -0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:37:45 -0000</lastBuildDate>
+<item>
+<title>Show HN: Websites that closed for the holidays for security reasons</title>
+<link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+<guid isPermaLink="true">https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 6 # Comments: 2</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 10:37:45 -0000</pubDate>
+</item>
+<item>
+<title>Expus o MySQL na internet. No dia seguinte, meus dados estavam sequestrados</title>
+<link>https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</guid>
+<description>[TabNews] Os incidentes de segurança têm se multiplicado ultimamente — o próprio Google acabou de ter o código de dois dos seus modelos Gemini roubado de um ambiente de teste (revelado em um docume...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 08:43:24 -0000</pubDate>
+</item>
 <item>
 <title>criei um raio-X grátis de sites. Testa no seu e me conta se ele errou?</title>
 <link>https://www.tabnews.com.br/NayaraMartins/criei-um-raio-x-gratis-de-sites-testa-no-seu-e-me-conta-se-ele-errou</link>
@@ -16,7 +32,7 @@
 <title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
 <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
 <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 167 # Comments: 29</description>
+<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 251 # Comments: 40</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 20:17:47 -0000</pubDate>
 </item>
@@ -24,7 +40,7 @@
 <title>A 26-year-old glibc bug that gives you root without a password</title>
 <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
 <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 791 # Comments: 316</description>
+<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1154 # Comments: 489</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 20:01:30 -0000</pubDate>
 </item>
@@ -32,25 +48,9 @@
 <title>Troomi: “Military-grade security” for kids, zero-grade security in practice</title>
 <link>https://pentester.ca/blog/troomi</link>
 <guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
-<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 124 # Comments: 44</description>
+<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 210 # Comments: 72</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 19:11:52 -0000</pubDate>
-</item>
-<item>
-<title>Por que prompts defensivos falham em sessões longas de agentes (dados da Anthropic, Stripe e OpenAI)</title>
-<link>https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/evertonresende/por-que-prompts-defensivos-falham-em-sessoes-longas-de-agentes-dados-da-anthropic-stripe-e-openai</guid>
-<description>[TabNews] Empilhar avisos em caixa alta no CLAUDE.md (IMPORTANT, NEVER, MUST) costumava parecer suficiente quando agentes rodavam turnos curtos com um humano aprovando quase toda chamada. Em sessõe...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 17:11:59 -0000</pubDate>
-</item>
-<item>
-<title>Google sofre invasão e tem código de dois modelos Gemini copiado de ambiente de testes</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/google-sofre-invasao-e-tem-codigo-de-dois-modelos-gemini-copiado-de-ambiente-de-testes</guid>
-<description>[TabNews] O incidente ocorreu nos dias 24 e 25 de dezembro, quando um invasor acessou um ambiente de testes isolado na nuvem que hospedava modelos Gemini. Para isso, o atacante explorou uma vulnera...</description>
-<category>TabNews</category>
-<pubDate>Tue, 29 Dec 2026 17:07:37 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

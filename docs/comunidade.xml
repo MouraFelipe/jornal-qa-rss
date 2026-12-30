@@ -3,7 +3,15 @@
 <title>Jornal QA - Comunidade</title>
 <description>r/QualityAssurance e TestGuild</description>
 <link>https://github.com</link>
-<lastBuildDate>Tue, 22 Dec 2026 16:01:57 -0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:53:27 -0000</lastBuildDate>
+<item>
+<title>How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain</title>
+<link>https://testguild.com/podcast/a618-naresh/</link>
+<guid isPermaLink="true">https://testguild.com/podcast/a618-naresh/</guid>
+<description>[Test Guild - Automation Testing Tools Community] About This Episode: Does adding a harness always make AI coding agents better? Not always, says Naresh Jain of Specmatic, [&amp;hellip;]</description>
+<category>Test Guild - Automation Testing Tools Community</category>
+<pubDate>Wed, 30 Dec 2026 06:53:27 -0000</pubDate>
+</item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
 <link>https://testguild.com/podcast/a617-dave/</link>
@@ -43,14 +51,6 @@
 <description>[Test Guild - Automation Testing Tools Community] About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What [&amp;hellip;]</description>
 <category>Test Guild - Automation Testing Tools Community</category>
 <pubDate>Mon, 07 Dec 2026 21:15:36 -0000</pubDate>
-</item>
-<item>
-<title>AI Testing, Why Passing Once Is Not Enough with Imran Ali</title>
-<link>https://testguild.com/podcast/a614-imran/</link>
-<guid isPermaLink="true">https://testguild.com/podcast/a614-imran/</guid>
-<description>[Test Guild - Automation Testing Tools Community] About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio [&amp;hellip;]</description>
-<category>Test Guild - Automation Testing Tools Community</category>
-<pubDate>Tue, 01 Dec 2026 15:07:15 -0000</pubDate>
 </item>
 <item>
 <title>12 BEST AI Test Automation Tools for 2026 The Third Wave</title>
