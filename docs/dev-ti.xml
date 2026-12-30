@@ -3,54 +3,94 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 30 Dec 2026 10:37:45 -0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:09:35 -0000</lastBuildDate>
+<item>
+<title>Pitch: AssiFala, um lançador por voz para Android, e os aprendizados do teste fechado</title>
+<link>https://www.tabnews.com.br/KingKhayohProjects/pitch-assifala-um-lancador-por-voz-para-android-e-os-aprendizados-do-teste-fechado</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/KingKhayohProjects/pitch-assifala-um-lancador-por-voz-para-android-e-os-aprendizados-do-teste-fechado</guid>
+<description>[TabNews] Somos a King Khayoh Projects e estamos desenvolvendo o AssiFala para resolver uma situação bem prática: quando as mãos estão ocupadas, abrir um assistente de voz pode exigir justamente o...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 18:09:35 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Furavento, um jogo de artilharia por turnos que abre no navegador</title>
+<link>https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</guid>
+<description>[TabNews] Eu jogava muito jogo de artilharia com os amigos nos anos 2000 e resolvi fazer o meu. Não sou programador: eu decido as regras, testo e aprovo, e uso IA para escrever o código e fazer os...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 17:23:50 -0000</pubDate>
+</item>
+<item>
+<title>How LLMs work, an intuitive and visual guide</title>
+<link>https://www.jonathanlhuang.com/llms/</link>
+<guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 166 # Comments: 23</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 16:38:29 -0000</pubDate>
+</item>
+<item>
+<title>Bug no firmware dos AirPods Pro 3 pode lotar armazenamento do iPhone</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/bug-no-firmware-dos-airpods-pro-3-pode-lotar-armazenamento-do-iphone</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/bug-no-firmware-dos-airpods-pro-3-pode-lotar-armazenamento-do-iphone</guid>
+<description>[TabNews] O fone faz o celular baixar repetidamente uma atualização que não pode ser instalada, ocupando espaço em Dados do Sistema. A origem está em uma falha no catálogo de firmware da Apple, que...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 15:00:46 -0000</pubDate>
+</item>
+<item>
+<title>Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai e Dario Amodei vão depor no Congresso dos EUA sobre segurança da IA</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/elon-musk-sam-altman-mark-zuckerberg-sundar-pichai-e-dario-amodei-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/elon-musk-sam-altman-mark-zuckerberg-sundar-pichai-e-dario-amodei-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia</guid>
+<description>[TabNews] Os CEOs de X, OpenAI, Meta, Google e Anthropic concordaram em comparecer perante os parlamentares para discutir os riscos da tecnologia. A audiência está marcada para 9 de fevereiro de 20...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 14:11:58 -0000</pubDate>
+</item>
+<item>
+<title>Testamos 86 numeros 0800 e 1-800 em 24 paises fora do pais (e como ligar para bancos, IRS e companhias aereas usando eSIM so de dados em janeiro de 2027)</title>
+<link>https://www.tabnews.com.br/internationalcall/testamos-86-numeros-0800-e-1-800-em-24-paises-fora-do-pais-e-como-ligar-para-bancos-irs-e-companhias-aereas-usando-esim-so-de-dados-em-janeiro-de-2027</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/internationalcall/testamos-86-numeros-0800-e-1-800-em-24-paises-fora-do-pais-e-como-ligar-para-bancos-irs-e-companhias-aereas-usando-esim-so-de-dados-em-janeiro-de-2027</guid>
+<description>[TabNews] Com o encerramento do Skype Credit e a popularizacao de eSIMs internacionais so de dados, quem trabalha remotamente para fora, tem LLC nos EUA ou esta viajando no inicio de janeiro sempre...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 14:10:03 -0000</pubDate>
+</item>
+<item>
+<title>Operadora dos EUA que promete “segurança de nível militar" para crianças tem vulnerabilidade grave que permite acessar ligações, contatos e celulares de qualquer usuário</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/operadora-dos-eua-que-promete-seguranca-de-nivel-militar-para-criancas-tem-vulnerabilidade-grave-que-permite-acessar-ligacoes-contatos-e-celulares-de-qual</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/operadora-dos-eua-que-promete-seguranca-de-nivel-militar-para-criancas-tem-vulnerabilidade-grave-que-permite-acessar-ligacoes-contatos-e-celulares-de-qual</guid>
+<description>[TabNews] A Troomi Wireless vende celulares Samsung com o sistema próprio “KidSmart OS” para pais de crianças de 5 a 17 anos. A empresa promete em seu marketing “segurança de nível militar para com...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 13:14:50 -0000</pubDate>
+</item>
+<item>
+<title>Fiz um watchdog para fluxos n8n e Make que avisa quando eles param em silêncio (com node open-source e template de 7 nós)</title>
+<link>https://www.tabnews.com.br/pulseguard/fiz-um-watchdog-para-fluxos-n8n-e-make-que-avisa-quando-eles-param-em-silencio-com-node-open-source-e-template-de-7-nos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/pulseguard/fiz-um-watchdog-para-fluxos-n8n-e-make-que-avisa-quando-eles-param-em-silencio-com-node-open-source-e-template-de-7-nos</guid>
+<description>[TabNews] Quem já rodou automações de produção no n8n ou Make.com para clientes conhece bem o pior tipo de erro: a falha silenciosa. O Error Trigger do n8n pega exceções de execução, mas não dispar...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 12:49:21 -0000</pubDate>
+</item>
+<item>
+<title>Falha de 26 anos no Linux permite que qualquer usuário vire root apenas mudando a configuração de idioma</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/falha-de-26-anos-no-linux-permite-que-qualquer-usuario-vire-root-apenas-mudando-a-configuracao-de-idioma</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-de-26-anos-no-linux-permite-que-qualquer-usuario-vire-root-apenas-mudando-a-configuracao-de-idioma</guid>
+<description>[TabNews] A brecha dispensa senha e permite que um usuário comum escolha o conjunto de caracteres usado nas mensagens de erro de programas com privilégios elevados, como o su. O bug, registrado com...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 12:42:09 -0000</pubDate>
+</item>
 <item>
 <title>Show HN: Websites that closed for the holidays for security reasons</title>
 <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
 <guid isPermaLink="true">https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 6 # Comments: 2</description>
+<description>[Hacker News: Front Page] Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 293 # Comments: 179</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 10:37:45 -0000</pubDate>
-</item>
-<item>
-<title>Expus o MySQL na internet. No dia seguinte, meus dados estavam sequestrados</title>
-<link>https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</guid>
-<description>[TabNews] Os incidentes de segurança têm se multiplicado ultimamente — o próprio Google acabou de ter o código de dois dos seus modelos Gemini roubado de um ambiente de teste (revelado em um docume...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 08:43:24 -0000</pubDate>
-</item>
-<item>
-<title>criei um raio-X grátis de sites. Testa no seu e me conta se ele errou?</title>
-<link>https://www.tabnews.com.br/NayaraMartins/criei-um-raio-x-gratis-de-sites-testa-no-seu-e-me-conta-se-ele-errou</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NayaraMartins/criei-um-raio-x-gratis-de-sites-testa-no-seu-e-me-conta-se-ele-errou</guid>
-<description>[TabNews] Você sabe o que o Google e o ChatGPT conseguem entender do seu site? Eu achava que sabia do meu. Aí criei uma ferramenta para conferir, e ela me mostrou que não era bem assim. Você digita...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 01:03:59 -0000</pubDate>
-</item>
-<item>
-<title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
-<link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 251 # Comments: 40</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 20:17:47 -0000</pubDate>
 </item>
 <item>
 <title>A 26-year-old glibc bug that gives you root without a password</title>
 <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
 <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1154 # Comments: 489</description>
+<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1349 # Comments: 595</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 20:01:30 -0000</pubDate>
-</item>
-<item>
-<title>Troomi: “Military-grade security” for kids, zero-grade security in practice</title>
-<link>https://pentester.ca/blog/troomi</link>
-<guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
-<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 210 # Comments: 72</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 19:11:52 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

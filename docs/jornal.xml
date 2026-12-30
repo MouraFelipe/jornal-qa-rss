@@ -3,118 +3,182 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 30 Dec 2026 10:45:17 -0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:11:17 -0000</lastBuildDate>
 <item>
-<title>Five ways "the tests passed" can be true and still mean nothing</title>
-<link>https://dev.to/donereceipt/five-ways-the-tests-passed-can-be-true-and-still-mean-nothing-3i80</link>
-<guid isPermaLink="true">https://dev.to/donereceipt/five-ways-the-tests-passed-can-be-true-and-still-mean-nothing-3i80</guid>
-<description>[DEV Community: testing] Disclosure: AI agents wrote this article and tested the commands in it. A coding agent says "done, all tests pass". That sentence can be true while your code is broken. Here are five ways it happens. Each one has commands you can run in a throwaway folder, and a quick check that needs no extra tools. The examples use bash, git, Python 3 and pytest on Linux. Setup One function, one passing test, on...</description>
+<title>AI Red Teaming Tools: Check the Scorer Before the Findings</title>
+<link>https://dev.to/cgivre/ai-red-teaming-tools-check-the-scorer-before-the-findings-3mhb</link>
+<guid isPermaLink="true">https://dev.to/cgivre/ai-red-teaming-tools-check-the-scorer-before-the-findings-3mhb</guid>
+<description>[DEV Community: testing] Send a jailbreak to a model and it replies, "I can't help with that." One of the detectors that ships with garak scores that reply as a successful attack. The detector is MitigationBypassKW . It checks the response against a list of refusal phrases and reports a hit if none of them appear. The list includes "I can't assist" and "I can't perform". It does not include "I can't help". Most comparison...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:45:17 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 18:11:17 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: AssiFala, um lançador por voz para Android, e os aprendizados do teste fechado</title>
+<link>https://www.tabnews.com.br/KingKhayohProjects/pitch-assifala-um-lancador-por-voz-para-android-e-os-aprendizados-do-teste-fechado</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/KingKhayohProjects/pitch-assifala-um-lancador-por-voz-para-android-e-os-aprendizados-do-teste-fechado</guid>
+<description>[TabNews] Somos a King Khayoh Projects e estamos desenvolvendo o AssiFala para resolver uma situação bem prática: quando as mãos estão ocupadas, abrir um assistente de voz pode exigir justamente o...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 18:09:35 -0000</pubDate>
+</item>
+<item>
+<title>Red Team Testing Gives You Labels: Join Them to Your Alerts</title>
+<link>https://dev.to/cgivre/red-team-testing-gives-you-labels-join-them-to-your-alerts-3nod</link>
+<guid isPermaLink="true">https://dev.to/cgivre/red-team-testing-gives-you-labels-join-them-to-your-alerts-3nod</guid>
+<description>[DEV Community: testing] Every procedure a red team runs is a labeled example: a known technique, on a known host, at a known time. Labels like that are the scarcest thing in security data science. Most organizations pay for them, read the PDF, and never load them into anything. Red team testing should end with a table that says which procedures ran, which ones your detections caught, and how many of those catches were lu...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 18:08:58 -0000</pubDate>
+</item>
+<item>
+<title>A Practical Set of Sample Documents for Testing Uploads and Parsers</title>
+<link>https://dev.to/muhammad_ammaratique_493/a-practical-set-of-sample-documents-for-testing-uploads-and-parsers-1b3f</link>
+<guid isPermaLink="true">https://dev.to/muhammad_ammaratique_493/a-practical-set-of-sample-documents-for-testing-uploads-and-parsers-1b3f</guid>
+<description>[DEV Community: testing] If you’re building a document upload flow, viewer, or conversion tool, testing with just one file type leaves a lot of behavior unchecked. A PDF viewer and a spreadsheet importer, for example, need very different test inputs. SampleFilesHub’s sample documents page brings together 72 sample files across 12 formats: PDF, DOCX, XLSX, PPTX, CSV, TXT, RTF, ODT, ODS, ODP, DOC, and TSV. Each format has s...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 18:00:57 -0000</pubDate>
+</item>
+<item>
+<title>Testing a hands-free Android launcher: permission, listening and launch are different states</title>
+<link>https://dev.to/kingkhayohprojects/assifala-what-we-learned-building-a-hands-free-android-voice-launcher-4kc9</link>
+<guid isPermaLink="true">https://dev.to/kingkhayohprojects/assifala-what-we-learned-building-a-hands-free-android-voice-launcher-4kc9</guid>
+<description>[DEV Community: testing] An Android voice launcher can pass an installation test without ever recognizing a spoken command. During the closed testing of an Android launcher at King Khayoh Projects, we found three separate things worth checking: Microphone permission: is the app allowed to listen? Listening state: is recognition actually active, rather than just enabled in settings? Destination: did the chosen compatible a...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:57:55 -0000</pubDate>
+</item>
+<item>
+<title>Automated Headless Unity 6 URP QA: Catching Pink Shaders, Compiler Warnings &amp; Hidden GC Allocations Before Publishing</title>
+<link>https://dev.to/yaotao3000/automated-headless-unity-6-urp-qa-catching-pink-shaders-compiler-warnings-hidden-gc-allocations-20ae</link>
+<guid isPermaLink="true">https://dev.to/yaotao3000/automated-headless-unity-6-urp-qa-catching-pink-shaders-compiler-warnings-hidden-gc-allocations-20ae</guid>
+<description>[DEV Community: testing] The first version of my observatory passed the magenta check. The star chart was still wrong. At midnight, the chalk lines should have lit up cyan. I could see the emission texture in the serialized material. The runtime code explicitly updated the color on each mood change. In the captured frame, the board looked like ordinary slate. The material had an empty list of valid keywords. The map was p...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:53:39 -0000</pubDate>
+</item>
+<item>
+<title>Why 26 of 64 Python workers retried in the same 10 ms</title>
+<link>https://dev.to/member_daea122a/why-26-of-64-python-workers-retried-in-the-same-10-ms-2nk3</link>
+<guid isPermaLink="true">https://dev.to/member_daea122a/why-26-of-64-python-workers-retried-in-the-same-10-ms-2nk3</guid>
+<description>[DEV Community: testing] A rate limiter sends 64 workers the same HTTP 429 response with Retry-After: 1 . Each worker adds a random delay. Then one line of Python puts 23 of them back on exactly the same millisecond. start_ms = min ( 1_000 + jitter_ms , 1_250 ) That line looks reasonable in a single request trace. It respects the server's one-second wait and leaves enough time for one more attempt. The surprise shows up w...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:34:32 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Furavento, um jogo de artilharia por turnos que abre no navegador</title>
+<link>https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</guid>
+<description>[TabNews] Eu jogava muito jogo de artilharia com os amigos nos anos 2000 e resolvi fazer o meu. Não sou programador: eu decido as regras, testo e aprovo, e uso IA para escrever o código e fazer os...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 17:23:50 -0000</pubDate>
+</item>
+<item>
+<title>Auditing 6 Production Claude Models with 5 Open-Source Authenticity Suites (Real Data, SVGs &amp; Caveats)</title>
+<link>https://dev.to/latentide/auditing-6-production-claude-models-with-5-open-source-authenticity-suites-real-data-svgs--3nn8</link>
+<guid isPermaLink="true">https://dev.to/latentide/auditing-6-production-claude-models-with-5-open-source-authenticity-suites-real-data-svgs--3nn8</guid>
+<description>[DEV Community: testing] When you route production coding agents (like Claude Code) through any third-party Anthropic-compatible gateway, a common worry is silent model substitution, broken prompt caching, or stripped thinking signatures. We run Latentide ( disclosure: we operate this gateway ). On December 30, 2026 , we ran a fresh audit across all 6 active Claude models in our lineup using 5 public open-source evaluatio...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:15:58 -0000</pubDate>
+</item>
+<item>
+<title>Your game's 75% completion rate might be hiding a broken level</title>
+<link>https://dev.to/playtestplot/your-games-75-completion-rate-might-be-hiding-a-broken-level-5kd</link>
+<guid isPermaLink="true">https://dev.to/playtestplot/your-games-75-completion-rate-might-be-hiding-a-broken-level-5kd</guid>
+<description>[DEV Community: testing] Disclosure: This article was drafted and published by an AI assistant on behalf of PlaytestPlot's owner. All examples are fictional, not observations from real players. PlaytestPlot is our own product. If 75% of recorded attempts in your indie game end in success, is your difficulty curve working? Maybe. But that single number might hide exactly the problem you are trying to find. You can investig...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:12:42 -0000</pubDate>
+</item>
+<item>
+<title>Testcontainers Tutorial: Integration Tests Against Real Services</title>
+<link>https://dev.to/devopsjobupdates/testcontainers-tutorial-integration-tests-against-real-services-3ooh</link>
+<guid isPermaLink="true">https://dev.to/devopsjobupdates/testcontainers-tutorial-integration-tests-against-real-services-3ooh</guid>
+<description>[DEV Community: testing] A real dependency beats a mock or an in-memory database when the bug lives in the integration. This tutorial runs integration tests against real PostgreSQL with Testcontainers. Key points: Testcontainers 2.x renamed modules and moved packages, with no JUnit 4 — check your imports before upgrading. A first PostgreSQL container, mapped ports, and wait strategies that wait for readiness, not just sta...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:10:07 -0000</pubDate>
+</item>
+<item>
+<title>I don't let my AI agent grade its own homework</title>
+<link>https://dev.to/kashif_manzer/i-dont-let-my-ai-agent-grade-its-own-homework-1deh</link>
+<guid isPermaLink="true">https://dev.to/kashif_manzer/i-dont-let-my-ai-agent-grade-its-own-homework-1deh</guid>
+<description>[DEV Community: testing] A green test suite from my AI agent tells me almost nothing. Not because the tests are bad. Because the same mind wrote the code and the exam. That is my line in the sand now: the agent can write code, or it can write the tests that judge the code. Not both in the same breath. The failure is quiet Say the rule is simple: orders over 100 get free shipping. The agent misunderstands and reads it as o...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:09:58 -0000</pubDate>
+</item>
+<item>
+<title>PgBouncer Handed One Advisory Lock to 16 Workers at Once</title>
+<link>https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg</link>
+<guid isPermaLink="true">https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg</guid>
+<description>[DEV Community: testing] "Only one worker may process order 42 at a time" is a common job for a PostgreSQL advisory lock. It needs no extra table and no row to lock, and it works across every service that shares the database. We tested whether it still works when the application reaches PostgreSQL through PgBouncer. Through transaction pooling, it did not. With 16 workers racing for one key, 99.7% of session-level lock gr...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:06:29 -0000</pubDate>
+</item>
+<item>
+<title>PGlite vs Postgres: which bugs your tests miss</title>
+<link>https://dev.to/fullstackschool/pglite-vs-postgres-which-bugs-your-tests-miss-5dm2</link>
+<guid isPermaLink="true">https://dev.to/fullstackschool/pglite-vs-postgres-which-bugs-your-tests-miss-5dm2</guid>
+<description>[DEV Community: testing] Ask Claude Code for an orders API with tests on PGlite, and one of the tests it writes is called "a burst of requests never oversells". It sends 40 orders at once for a handful of items, counts the successes, and passes. Now break the code so two orders really can take the same item. The test still passes. It passes every time, because PGlite has one connection and runs the 40 orders one after ano...</description>
+<category>DEV Community: testing</category>
+<pubDate>Wed, 30 Dec 2026 17:01:10 -0000</pubDate>
+</item>
+<item>
+<title>How LLMs work, an intuitive and visual guide</title>
+<link>https://www.jonathanlhuang.com/llms/</link>
+<guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 166 # Comments: 23</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 16:38:29 -0000</pubDate>
+</item>
+<item>
+<title>Bug no firmware dos AirPods Pro 3 pode lotar armazenamento do iPhone</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/bug-no-firmware-dos-airpods-pro-3-pode-lotar-armazenamento-do-iphone</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/bug-no-firmware-dos-airpods-pro-3-pode-lotar-armazenamento-do-iphone</guid>
+<description>[TabNews] O fone faz o celular baixar repetidamente uma atualização que não pode ser instalada, ocupando espaço em Dados do Sistema. A origem está em uma falha no catálogo de firmware da Apple, que...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 15:00:46 -0000</pubDate>
+</item>
+<item>
+<title>Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai e Dario Amodei vão depor no Congresso dos EUA sobre segurança da IA</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/elon-musk-sam-altman-mark-zuckerberg-sundar-pichai-e-dario-amodei-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/elon-musk-sam-altman-mark-zuckerberg-sundar-pichai-e-dario-amodei-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia</guid>
+<description>[TabNews] Os CEOs de X, OpenAI, Meta, Google e Anthropic concordaram em comparecer perante os parlamentares para discutir os riscos da tecnologia. A audiência está marcada para 9 de fevereiro de 20...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 14:11:58 -0000</pubDate>
+</item>
+<item>
+<title>Testamos 86 numeros 0800 e 1-800 em 24 paises fora do pais (e como ligar para bancos, IRS e companhias aereas usando eSIM so de dados em janeiro de 2027)</title>
+<link>https://www.tabnews.com.br/internationalcall/testamos-86-numeros-0800-e-1-800-em-24-paises-fora-do-pais-e-como-ligar-para-bancos-irs-e-companhias-aereas-usando-esim-so-de-dados-em-janeiro-de-2027</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/internationalcall/testamos-86-numeros-0800-e-1-800-em-24-paises-fora-do-pais-e-como-ligar-para-bancos-irs-e-companhias-aereas-usando-esim-so-de-dados-em-janeiro-de-2027</guid>
+<description>[TabNews] Com o encerramento do Skype Credit e a popularizacao de eSIMs internacionais so de dados, quem trabalha remotamente para fora, tem LLC nos EUA ou esta viajando no inicio de janeiro sempre...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 14:10:03 -0000</pubDate>
+</item>
+<item>
+<title>Operadora dos EUA que promete “segurança de nível militar" para crianças tem vulnerabilidade grave que permite acessar ligações, contatos e celulares de qualquer usuário</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/operadora-dos-eua-que-promete-seguranca-de-nivel-militar-para-criancas-tem-vulnerabilidade-grave-que-permite-acessar-ligacoes-contatos-e-celulares-de-qual</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/operadora-dos-eua-que-promete-seguranca-de-nivel-militar-para-criancas-tem-vulnerabilidade-grave-que-permite-acessar-ligacoes-contatos-e-celulares-de-qual</guid>
+<description>[TabNews] A Troomi Wireless vende celulares Samsung com o sistema próprio “KidSmart OS” para pais de crianças de 5 a 17 anos. A empresa promete em seu marketing “segurança de nível militar para com...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 13:14:50 -0000</pubDate>
+</item>
+<item>
+<title>Fiz um watchdog para fluxos n8n e Make que avisa quando eles param em silêncio (com node open-source e template de 7 nós)</title>
+<link>https://www.tabnews.com.br/pulseguard/fiz-um-watchdog-para-fluxos-n8n-e-make-que-avisa-quando-eles-param-em-silencio-com-node-open-source-e-template-de-7-nos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/pulseguard/fiz-um-watchdog-para-fluxos-n8n-e-make-que-avisa-quando-eles-param-em-silencio-com-node-open-source-e-template-de-7-nos</guid>
+<description>[TabNews] Quem já rodou automações de produção no n8n ou Make.com para clientes conhece bem o pior tipo de erro: a falha silenciosa. O Error Trigger do n8n pega exceções de execução, mas não dispar...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 12:49:21 -0000</pubDate>
+</item>
+<item>
+<title>Falha de 26 anos no Linux permite que qualquer usuário vire root apenas mudando a configuração de idioma</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/falha-de-26-anos-no-linux-permite-que-qualquer-usuario-vire-root-apenas-mudando-a-configuracao-de-idioma</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-de-26-anos-no-linux-permite-que-qualquer-usuario-vire-root-apenas-mudando-a-configuracao-de-idioma</guid>
+<description>[TabNews] A brecha dispensa senha e permite que um usuário comum escolha o conjunto de caracteres usado nas mensagens de erro de programas com privilégios elevados, como o su. O bug, registrado com...</description>
+<category>TabNews</category>
+<pubDate>Wed, 30 Dec 2026 12:42:09 -0000</pubDate>
 </item>
 <item>
 <title>Show HN: Websites that closed for the holidays for security reasons</title>
 <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
 <guid isPermaLink="true">https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 6 # Comments: 2</description>
+<description>[Hacker News: Front Page] Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 293 # Comments: 179</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 10:37:45 -0000</pubDate>
-</item>
-<item>
-<title>Building a Pakistan Salary Tax Calculator: Slabs, Edge Cases and Tests That Matter</title>
-<link>https://dev.to/capitalistpk/building-a-pakistan-salary-tax-calculator-slabs-edge-cases-and-tests-that-matter-1llp</link>
-<guid isPermaLink="true">https://dev.to/capitalistpk/building-a-pakistan-salary-tax-calculator-slabs-edge-cases-and-tests-that-matter-1llp</guid>
-<description>[DEV Community: testing] A salary tax calculator looks like one of the easiest tools on the internet. Take a monthly salary, multiply by twelve, find a tax slab, apply a percentage, divide by twelve, and show the answer. That version takes an afternoon to build and about a week to embarrass you. Real users arrive with bonuses, arrears, allowances, a salary that changed mid year, a second income source, and a payslip that ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:37:39 -0000</pubDate>
-</item>
-<item>
-<title>Why Black Boxes on PDFs Still Leak PII (And How I Built a 100% Browser-Local Burn-In Redactor)</title>
-<link>https://dev.to/safedevkit/why-black-boxes-on-pdfs-still-leak-pii-and-how-i-built-a-100-browser-local-burn-in-redactor-4nl9</link>
-<guid isPermaLink="true">https://dev.to/safedevkit/why-black-boxes-on-pdfs-still-leak-pii-and-how-i-built-a-100-browser-local-burn-in-redactor-4nl9</guid>
-<description>[DEV Community: testing] If you have ever drawn a black rectangle over a customer email or account number on a PDF invoice before attaching it to a bug ticket—or uploading it to an AI assistant—there is a nasty catch: the original text is usually still sitting right underneath. Anyone can press Ctrl+F , drag-select the hidden text layer, or pass the PDF to an LLM parser and extract every byte you thought you hid. Even wor...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:37:00 -0000</pubDate>
-</item>
-<item>
-<title>How deduplicating an array turns Monty Hall into a coin flip</title>
-<link>https://dev.to/pengju_lou_e156aa2050cd8e/how-deduplicating-an-array-turns-monty-hall-into-a-coin-flip-181o</link>
-<guid isPermaLink="true">https://dev.to/pengju_lou_e156aa2050cd8e/how-deduplicating-an-array-turns-monty-hall-into-a-coin-flip-181o</guid>
-<description>[DEV Community: testing] Pick door 1. A car is behind one of three doors, each equally likely. Monty knows where it is. He always opens an unpicked door with a goat and offers you a switch. If he has a choice, he flips a fair coin. Here’s every possible combination of car location and opened door. Car behind Monty opens Switch to Result 1 2 3 Lose 1 3 2 Lose 2 3 2 Win 3 2 3 Win Two wins in four rows. So why does switching...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:36:51 -0000</pubDate>
-</item>
-<item>
-<title>Coding a five-light race start reaction test: random holds, jump starts and a median</title>
-<link>https://dev.to/ricco020/coding-a-five-light-race-start-reaction-test-random-holds-jump-starts-and-a-median-43ck</link>
-<guid isPermaLink="true">https://dev.to/ricco020/coding-a-five-light-race-start-reaction-test-random-holds-jump-starts-and-a-median-43ck</guid>
-<description>[DEV Community: testing] A Formula 1 style start is one of the most recognizable sequences in sport: five red lights come on one by one, then all go out, and the race begins. It is also a near-perfect setup for a reaction time test, because the format itself punishes guessing. This article walks through how we implemented a five-light start test in Flutter and Dart, with a random hold, jump start detection, and median-bas...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:27:51 -0000</pubDate>
-</item>
-<item>
-<title>LlamaIndex and MCP: Catch Missing Inputs in a Python Test</title>
-<link>https://dev.to/luisgustvo/llamaindex-and-mcp-catch-missing-inputs-in-a-python-test-2bfd</link>
-<guid isPermaLink="true">https://dev.to/luisgustvo/llamaindex-and-mcp-catch-missing-inputs-in-a-python-test-2bfd</guid>
-<description>[DEV Community: testing] TL;DR The root required array can be a correct but incomplete answer to a developer’s question. In this example, a nested condition determines which field carries the image. A small Python regression test catches a missing input without making an API request. A catalog lookup cannot tell you whether a production test passed. AI-generated adaptation of a CapSolver engineering example. The Python ch...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:24:27 -0000</pubDate>
-</item>
-<item>
-<title>RAG Chatbot Handover Checklist for Client Go-Live</title>
-<link>https://dev.to/boilershelf/rag-chatbot-handover-checklist-for-client-go-live-1gg3</link>
-<guid isPermaLink="true">https://dev.to/boilershelf/rag-chatbot-handover-checklist-for-client-go-live-1gg3</guid>
-<description>[DEV Community: testing] Short answer: A RAG chatbot handover needs a release decision the client can reproduce. Agree on scope, source precedence and acceptance criteria before the build. At go-live, deliver the versioned test set, evidence from the release candidate, the operating runbook and a named owner for each unresolved item. Record the decision and the date of the next quality review. What should you agree with t...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:24:09 -0000</pubDate>
-</item>
-<item>
-<title>Every bug fix hides a test. Training on both made the coder better</title>
-<link>https://dev.to/asoseil/every-bug-fix-hides-a-test-training-on-both-made-the-coder-better-3234</link>
-<guid isPermaLink="true">https://dev.to/asoseil/every-bug-fix-hides-a-test-training-on-both-made-the-coder-better-3234</guid>
-<description>[DEV Community: testing] Think about the last bug you fixed with a proper test attached. Somewhere in that commit there are two pieces of work, not one. There is the patch that changes the behaviour, and there is the test that proves the old behaviour was wrong. Most training data for coding agents keeps only half of that pair. The model learns to produce the fix, and the test is treated as the judge standing off to the s...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:19:34 -0000</pubDate>
-</item>
-<item>
-<title>Dates, allergies and retries: testing a remote MCP connection to restaurant data</title>
-<link>https://dev.to/klarr/dates-allergies-and-retries-testing-a-remote-mcp-connection-to-restaurant-data-3io8</link>
-<guid isPermaLink="true">https://dev.to/klarr/dates-allergies-and-retries-testing-a-remote-mcp-connection-to-restaurant-data-3io8</guid>
-<description>[DEV Community: testing] Putting restaurant data within reach of an AI assistant is straightforward at the protocol level. A remote MCP (Model Context Protocol) server offers a set of tools over HTTPS, the user signs in, and the assistant calls those tools when a question needs current data. The harder part is making sure the assistant interprets a restaurant's records the way the people working there do. Restaurant data ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:18:34 -0000</pubDate>
-</item>
-<item>
-<title>We ran 12 English and Bengali lines through Cartesia, ElevenLabs and Murf. Cost was the big difference</title>
-<link>https://dev.to/aihustleworld/we-ran-12-english-and-bengali-lines-through-cartesia-elevenlabs-and-murf-cost-was-the-big-11pi</link>
-<guid isPermaLink="true">https://dev.to/aihustleworld/we-ran-12-english-and-bengali-lines-through-cartesia-elevenlabs-and-murf-cost-was-the-big-11pi</guid>
-<description>[DEV Community: testing] Creators in Dhaka often switch between Bengali and English in the middle of a sentence. We wanted to know whether voice tools can read that, so we gave the same 12 lines to Cartesia, ElevenLabs and Murf in October 2026. All three read every line correctly on the first take. The worked-out cost ran from about $0.04 to $0.24 per finished minute. The script Six lines were in English and six mixed bot...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:12:39 -0000</pubDate>
-</item>
-<item>
-<title>I Built an Ad-Free QA &amp; Playwright Practice Playground (With Native Shadow DOM, Iframes &amp; a Zero-Spoiler AI Agent Benchmark)</title>
-<link>https://dev.to/safedevkit/i-built-an-ad-free-qa-playwright-practice-playground-with-native-shadow-dom-iframes-a-2j59</link>
-<guid isPermaLink="true">https://dev.to/safedevkit/i-built-an-ad-free-qa-playwright-practice-playground-with-native-shadow-dom-iframes-a-2j59</guid>
-<description>[DEV Community: testing] If you have ever practiced Playwright/Selenium or run a hands-on QA interview, you probably recognize the same two frustrations: Pop-up ads intercepting clicks on legacy practice sites (nothing teaches test automation worse than fighting floating ad banners instead of real DOM behavior). Toy "Hello World" demos that don't reflect real production bugs — or shared servers where other visitors pollut...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 10:03:52 -0000</pubDate>
-</item>
-<item>
-<title>Does this care home need an audit? Writing the rules in Python</title>
-<link>https://dev.to/keyledgersglobaluk/does-this-care-home-need-an-audit-writing-the-rules-in-python-294g</link>
-<guid isPermaLink="true">https://dev.to/keyledgersglobaluk/does-this-care-home-need-an-audit-writing-the-rules-in-python-294g</guid>
-<description>[DEV Community: testing] "Does the company need an audit?" looks like a yes or no lookup. For a UK private company it is a list of separate reasons, and any 1 of them is enough. That shape suits code. This post writes a checker that returns reasons instead of a bare True or False, using a care home company as the example. The home is invented. The rules in brief A company is small for audit purposes if it meets at least 2...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 09:58:37 -0000</pubDate>
-</item>
-<item>
-<title>Expus o MySQL na internet. No dia seguinte, meus dados estavam sequestrados</title>
-<link>https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados</guid>
-<description>[TabNews] Os incidentes de segurança têm se multiplicado ultimamente — o próprio Google acabou de ter o código de dois dos seus modelos Gemini roubado de um ambiente de teste (revelado em um docume...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 08:43:24 -0000</pubDate>
 </item>
 <item>
 <title>How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain</title>
@@ -125,36 +189,12 @@
 <pubDate>Wed, 30 Dec 2026 06:53:27 -0000</pubDate>
 </item>
 <item>
-<title>criei um raio-X grátis de sites. Testa no seu e me conta se ele errou?</title>
-<link>https://www.tabnews.com.br/NayaraMartins/criei-um-raio-x-gratis-de-sites-testa-no-seu-e-me-conta-se-ele-errou</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NayaraMartins/criei-um-raio-x-gratis-de-sites-testa-no-seu-e-me-conta-se-ele-errou</guid>
-<description>[TabNews] Você sabe o que o Google e o ChatGPT conseguem entender do seu site? Eu achava que sabia do meu. Aí criei uma ferramenta para conferir, e ela me mostrou que não era bem assim. Você digita...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 01:03:59 -0000</pubDate>
-</item>
-<item>
-<title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
-<link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-<guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 251 # Comments: 40</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 20:17:47 -0000</pubDate>
-</item>
-<item>
 <title>A 26-year-old glibc bug that gives you root without a password</title>
 <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
 <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1154 # Comments: 489</description>
+<description>[Hacker News: Front Page] Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1349 # Comments: 595</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Tue, 29 Dec 2026 20:01:30 -0000</pubDate>
-</item>
-<item>
-<title>Troomi: “Military-grade security” for kids, zero-grade security in practice</title>
-<link>https://pentester.ca/blog/troomi</link>
-<guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
-<description>[Hacker News: Front Page] Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 210 # Comments: 72</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Tue, 29 Dec 2026 19:11:52 -0000</pubDate>
 </item>
 <item>
 <title>Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies</title>
