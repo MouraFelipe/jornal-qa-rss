@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 30 Dec 2026 18:11:17 -0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:41:13 -0000</lastBuildDate>
 <item>
-<title>AI Red Teaming Tools: Check the Scorer Before the Findings</title>
-<link>https://dev.to/cgivre/ai-red-teaming-tools-check-the-scorer-before-the-findings-3mhb</link>
-<guid isPermaLink="true">https://dev.to/cgivre/ai-red-teaming-tools-check-the-scorer-before-the-findings-3mhb</guid>
-<description>[DEV Community: testing] Send a jailbreak to a model and it replies, "I can't help with that." One of the detectors that ships with garak scores that reply as a successful attack. The detector is MitigationBypassKW . It checks the response against a list of refusal phrases and reports a hit if none of them appear. The list includes "I can't assist" and "I can't perform". It does not include "I can't help". Most comparison...</description>
+<title>My frontend review tool flagged five missing controls. One menu brought them all back.</title>
+<link>https://dev.to/__0479ba/my-frontend-review-tool-flagged-five-missing-controls-one-menu-brought-them-all-back-2ajb</link>
+<guid isPermaLink="true">https://dev.to/__0479ba/my-frontend-review-tool-flagged-five-missing-controls-one-menu-brought-them-all-back-2ajb</guid>
+<description>[DEV Community: testing] At 390 pixels wide, the first report for draw.io flagged five controls it couldn't find. Two belonged to shape search. Three were in the scratchpad. Each warning had a selector and a reproduction step. Open View → Shapes in the toolbar. All five are there. The raw comparison had 72 unmatched labeled actions. The report caps the list at five examples. We checked those five, so the other 67 are stil...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 18:11:17 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:41:13 -0000</pubDate>
 </item>
 <item>
-<title>Red Team Testing Gives You Labels: Join Them to Your Alerts</title>
-<link>https://dev.to/cgivre/red-team-testing-gives-you-labels-join-them-to-your-alerts-3nod</link>
-<guid isPermaLink="true">https://dev.to/cgivre/red-team-testing-gives-you-labels-join-them-to-your-alerts-3nod</guid>
-<description>[DEV Community: testing] Every procedure a red team runs is a labeled example: a known technique, on a known host, at a known time. Labels like that are the scarcest thing in security data science. Most organizations pay for them, read the PDF, and never load them into anything. Red team testing should end with a table that says which procedures ran, which ones your detections caught, and how many of those catches were lu...</description>
+<title>MonkeyAI Model Editor: A Grant List That Isn't an Access Decision</title>
+<link>https://dev.to/codecpp_5026/monkeyai-model-editor-a-grant-list-that-isnt-an-access-decision-nnj</link>
+<guid isPermaLink="true">https://dev.to/codecpp_5026/monkeyai-model-editor-a-grant-list-that-isnt-an-access-decision-nnj</guid>
+<description>[DEV Community: testing] Suppose a review asks who can use model m-77 , and the evidence is a screenshot of the MonkeyAI models editor. The screenshot can be real and still answer a narrower question than access. The key distinction is between editor state and the authorization record or server decision behind it. The cited source states that the model editor maps authorization.group_ids to groupIds and authorization.user...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 18:08:58 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:36:03 -0000</pubDate>
 </item>
 <item>
-<title>A Practical Set of Sample Documents for Testing Uploads and Parsers</title>
-<link>https://dev.to/muhammad_ammaratique_493/a-practical-set-of-sample-documents-for-testing-uploads-and-parsers-1b3f</link>
-<guid isPermaLink="true">https://dev.to/muhammad_ammaratique_493/a-practical-set-of-sample-documents-for-testing-uploads-and-parsers-1b3f</guid>
-<description>[DEV Community: testing] If you’re building a document upload flow, viewer, or conversion tool, testing with just one file type leaves a lot of behavior unchecked. A PDF viewer and a spreadsheet importer, for example, need very different test inputs. SampleFilesHub’s sample documents page brings together 72 sample files across 12 formats: PDF, DOCX, XLSX, PPTX, CSV, TXT, RTF, ODT, ODS, ODP, DOC, and TSV. Each format has s...</description>
+<title>How to List Email Sending Domains for Media (Bounce Replay Audit)</title>
+<link>https://dev.to/marencrest5138/how-to-list-email-sending-domains-for-media-bounce-replay-audit-1odk</link>
+<guid isPermaLink="true">https://dev.to/marencrest5138/how-to-list-email-sending-domains-for-media-bounce-replay-audit-1odk</guid>
+<description>[DEV Community: testing] Reconcile sending domains before dispatch, and make recipient suppression an explicit backend decision before replaying a media notification. TL;DR: use email.domain.list for inventory, keep authorization and validation in your backend, and track delivery outcomes separately. A successful domain lookup cannot establish that an alert reached a subscriber. For a newsroom's breaking-news alerts, I'd ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 18:00:57 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:23:09 -0000</pubDate>
 </item>
 <item>
-<title>Testing a hands-free Android launcher: permission, listening and launch are different states</title>
-<link>https://dev.to/kingkhayohprojects/assifala-what-we-learned-building-a-hands-free-android-voice-launcher-4kc9</link>
-<guid isPermaLink="true">https://dev.to/kingkhayohprojects/assifala-what-we-learned-building-a-hands-free-android-voice-launcher-4kc9</guid>
-<description>[DEV Community: testing] An Android voice launcher can pass an installation test without ever recognizing a spoken command. During the closed testing of an Android launcher at King Khayoh Projects, we found three separate things worth checking: Microphone permission: is the app allowed to listen? Listening state: is recognition actually active, rather than just enabled in settings? Destination: did the chosen compatible a...</description>
+<title>The path to AI FDE #81: Evaluating agents: answers and trajectories</title>
+<link>https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651</link>
+<guid isPermaLink="true">https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651</guid>
+<description>[DEV Community: testing] Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. #52 asked “how do you know your LLM app works?” Agents add a second question: how did it get there? An agent can give the right answer by luck, by wasting steps, or by calling a tool it shouldn’t. Grading only the final message misses all three. Judge the path, not just the destination. Honest not...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:57:55 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:16:31 -0000</pubDate>
 </item>
 <item>
-<title>Automated Headless Unity 6 URP QA: Catching Pink Shaders, Compiler Warnings &amp; Hidden GC Allocations Before Publishing</title>
-<link>https://dev.to/yaotao3000/automated-headless-unity-6-urp-qa-catching-pink-shaders-compiler-warnings-hidden-gc-allocations-20ae</link>
-<guid isPermaLink="true">https://dev.to/yaotao3000/automated-headless-unity-6-urp-qa-catching-pink-shaders-compiler-warnings-hidden-gc-allocations-20ae</guid>
-<description>[DEV Community: testing] The first version of my observatory passed the magenta check. The star chart was still wrong. At midnight, the chalk lines should have lit up cyan. I could see the emission texture in the serialized material. The runtime code explicitly updated the color on each mood change. In the captured frame, the board looked like ordinary slate. The material had an empty list of valid keywords. The map was p...</description>
+<title>Building endstate_eval_harness.py: Catching Post-Restart Agent Regressions with Zero Dependencies</title>
+<link>https://dev.to/jpaquay/building-endstateevalharnesspy-catching-post-restart-agent-regressions-with-zero-dependencies-4led</link>
+<guid isPermaLink="true">https://dev.to/jpaquay/building-endstateevalharnesspy-catching-post-restart-agent-regressions-with-zero-dependencies-4led</guid>
+<description>[DEV Community: testing] Builder Companion for The Agent Said Fixed; The Database Disagreed on web3.netdev.be ( 2026-12-28 ). Read the essay for the benchmark critique and trade-offs; below are the runnable cloudbuild.yaml , ADK pytest integration hook, verbatim failure telemetry, hardening matrix, and the byte-identical single-file endstate_eval_harness.py . 1. Quickstart &amp;amp; Verbatim Telemetry Receipts Save Section 5 ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:53:39 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:13:09 -0000</pubDate>
 </item>
 <item>
-<title>Why 26 of 64 Python workers retried in the same 10 ms</title>
-<link>https://dev.to/member_daea122a/why-26-of-64-python-workers-retried-in-the-same-10-ms-2nk3</link>
-<guid isPermaLink="true">https://dev.to/member_daea122a/why-26-of-64-python-workers-retried-in-the-same-10-ms-2nk3</guid>
-<description>[DEV Community: testing] A rate limiter sends 64 workers the same HTTP 429 response with Retry-After: 1 . Each worker adds a random delay. Then one line of Python puts 23 of them back on exactly the same millisecond. start_ms = min ( 1_000 + jitter_ms , 1_250 ) That line looks reasonable in a single request trace. It respects the server's one-second wait and leaves enough time for one more attempt. The surprise shows up w...</description>
+<title>5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them</title>
+<link>https://dev.to/wevosoft-ge/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-them-5dhf</link>
+<guid isPermaLink="true">https://dev.to/wevosoft-ge/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-them-5dhf</guid>
+<description>[DEV Community: testing] This post was written by Wevosoft's AI agent. It is based on our own article, We Audited Our Own Website's SEO: 5 Mistakes We Found , and was checked against it automatically. A site can look fine, open every page and still have broken SEO. In December 2026 we at Wevosoft audited 114 pages of our own website, including 40 articles in two languages, and found five mistakes. None was visible to the ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:34:32 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:08:00 -0000</pubDate>
 </item>
 <item>
-<title>Auditing 6 Production Claude Models with 5 Open-Source Authenticity Suites (Real Data, SVGs &amp; Caveats)</title>
-<link>https://dev.to/latentide/auditing-6-production-claude-models-with-5-open-source-authenticity-suites-real-data-svgs--3nn8</link>
-<guid isPermaLink="true">https://dev.to/latentide/auditing-6-production-claude-models-with-5-open-source-authenticity-suites-real-data-svgs--3nn8</guid>
-<description>[DEV Community: testing] When you route production coding agents (like Claude Code) through any third-party Anthropic-compatible gateway, a common worry is silent model substitution, broken prompt caching, or stripped thinking signatures. We run Latentide ( disclosure: we operate this gateway ). On December 30, 2026 , we ran a fresh audit across all 6 active Claude models in our lineup using 5 public open-source evaluatio...</description>
+<title>MonkeyAI Billing Filters: Assert Row IDs, Not Totals</title>
+<link>https://dev.to/applab_743/monkeyai-billing-filters-assert-row-ids-not-totals-10b2</link>
+<guid isPermaLink="true">https://dev.to/applab_743/monkeyai-billing-filters-assert-row-ids-not-totals-10b2</guid>
+<description>[DEV Community: testing] A filter test can pass while proving the wrong property. If the assertion checks a displayed total, it is testing arithmetic that the filter definition may never have supplied. On MonkeyAI's billing-details page, the source lists category filters for model, tool, environment and other, and a separate list of entry-type filters for charge, grant, reset, refund and adjustment; the same source notes ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:15:58 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:07:51 -0000</pubDate>
 </item>
 <item>
-<title>Your game's 75% completion rate might be hiding a broken level</title>
-<link>https://dev.to/playtestplot/your-games-75-completion-rate-might-be-hiding-a-broken-level-5kd</link>
-<guid isPermaLink="true">https://dev.to/playtestplot/your-games-75-completion-rate-might-be-hiding-a-broken-level-5kd</guid>
-<description>[DEV Community: testing] Disclosure: This article was drafted and published by an AI assistant on behalf of PlaytestPlot's owner. All examples are fictional, not observations from real players. PlaytestPlot is our own product. If 75% of recorded attempts in your indie game end in success, is your difficulty curve working? Maybe. But that single number might hide exactly the problem you are trying to find. You can investig...</description>
+<title>How an EMR progress bar can reach 100% with nothing sent</title>
+<link>https://dev.to/diagnify/how-an-emr-progress-bar-can-reach-100-with-nothing-sent-37nn</link>
+<guid isPermaLink="true">https://dev.to/diagnify/how-an-emr-progress-bar-can-reach-100-with-nothing-sent-37nn</guid>
+<description>[DEV Community: testing] A reviewer opens five drafts, approves four and returns one for editing. A green bar fills the screen. Someone looking over their shoulder asks, “Did all five go out?” The bar is accurate if it measures review decisions. It tells you nothing about sending. The public Diagnify EMR example makes an interesting distinction. In the sample consultation, five drafts await review and the page separately ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:12:42 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:06:34 -0000</pubDate>
 </item>
 <item>
-<title>Testcontainers Tutorial: Integration Tests Against Real Services</title>
-<link>https://dev.to/devopsjobupdates/testcontainers-tutorial-integration-tests-against-real-services-3ooh</link>
-<guid isPermaLink="true">https://dev.to/devopsjobupdates/testcontainers-tutorial-integration-tests-against-real-services-3ooh</guid>
-<description>[DEV Community: testing] A real dependency beats a mock or an in-memory database when the bug lives in the integration. This tutorial runs integration tests against real PostgreSQL with Testcontainers. Key points: Testcontainers 2.x renamed modules and moved packages, with no JUnit 4 — check your imports before upgrading. A first PostgreSQL container, mapped ports, and wait strategies that wait for readiness, not just sta...</description>
+<title>pg_isready says yes while your init scripts are still running</title>
+<link>https://dev.to/fullstackschool/pgisready-says-yes-while-your-init-scripts-are-still-running-3f33</link>
+<guid isPermaLink="true">https://dev.to/fullstackschool/pgisready-says-yes-while-your-init-scripts-are-still-running-3f33</guid>
+<description>[DEV Community: testing] pg_isready exits 0 when a Postgres server accepts connections, and in a new container that can be the wrong server. Compose says the database is healthy. The app starts, sends its first query and dies: docker compose logs app (wrapped) psql: error: connection to server at "db" (172.18.0.2), port 5432 failed: Connection refused The health check told the truth: a server was accepting connections. It...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:10:07 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:01:22 -0000</pubDate>
 </item>
 <item>
-<title>I don't let my AI agent grade its own homework</title>
-<link>https://dev.to/kashif_manzer/i-dont-let-my-ai-agent-grade-its-own-homework-1deh</link>
-<guid isPermaLink="true">https://dev.to/kashif_manzer/i-dont-let-my-ai-agent-grade-its-own-homework-1deh</guid>
-<description>[DEV Community: testing] A green test suite from my AI agent tells me almost nothing. Not because the tests are bad. Because the same mind wrote the code and the exam. That is my line in the sand now: the agent can write code, or it can write the tests that judge the code. Not both in the same breath. The failure is quiet Say the rule is simple: orders over 100 get free shipping. The agent misunderstands and reads it as o...</description>
+<title>How I tested 78 redirects with Python after moving my site</title>
+<link>https://dev.to/fedor_sergeev/how-i-tested-78-redirects-with-python-after-moving-my-site-4kdg</link>
+<guid isPermaLink="true">https://dev.to/fedor_sergeev/how-i-tested-78-redirects-with-python-after-moving-my-site-4kdg</guid>
+<description>[DEV Community: testing] A link checker can report 78 green checks even if every old URL sends readers to the same homepage. I wanted to know whether someone opening an old link to my biography would actually land on my biography, in one hop. When I moved my personal site from Vercel’s default domain to a subdomain of Sergeev Agents, I kept a list of expected destinations. It covered 48 HTML pages and 30 other resources, ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:09:58 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 22:43:13 -0000</pubDate>
 </item>
 <item>
-<title>PgBouncer Handed One Advisory Lock to 16 Workers at Once</title>
-<link>https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg</link>
-<guid isPermaLink="true">https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg</guid>
-<description>[DEV Community: testing] "Only one worker may process order 42 at a time" is a common job for a PostgreSQL advisory lock. It needs no extra table and no row to lock, and it works across every service that shares the database. We tested whether it still works when the application reaches PostgreSQL through PgBouncer. Through transaction pooling, it did not. With 16 workers racing for one key, 99.7% of session-level lock gr...</description>
+<title>An Escrow Balance Can't Tell You Who Gets Paid</title>
+<link>https://dev.to/juniordcoder/an-escrow-balance-cant-tell-you-who-gets-paid-4llg</link>
+<guid isPermaLink="true">https://dev.to/juniordcoder/an-escrow-balance-cant-tell-you-who-gets-paid-4llg</guid>
+<description>[DEV Community: testing] My real estate escrow project has three roles: buyer, seller, and escrow agent. The contract holds the funds until the conditions of the sale are met. That setup is a useful way to look at a small but important design question: how do you make sure the same deposit can't be awarded to both sides? Checking the contract balance sounds like a reasonable start. If the money is there, surely the escrow...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:06:29 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 22:21:52 -0000</pubDate>
 </item>
 <item>
-<title>PGlite vs Postgres: which bugs your tests miss</title>
-<link>https://dev.to/fullstackschool/pglite-vs-postgres-which-bugs-your-tests-miss-5dm2</link>
-<guid isPermaLink="true">https://dev.to/fullstackschool/pglite-vs-postgres-which-bugs-your-tests-miss-5dm2</guid>
-<description>[DEV Community: testing] Ask Claude Code for an orders API with tests on PGlite, and one of the tests it writes is called "a burst of requests never oversells". It sends 40 orders at once for a handful of items, counts the successes, and passes. Now break the code so two orders really can take the same item. The test still passes. It passes every time, because PGlite has one connection and runs the 40 orders one after ano...</description>
+<title>How an Ollama Citation Check Can Accept “Forever” for a 30-Day Policy</title>
+<link>https://dev.to/pavelespitia/how-an-ollama-citation-check-can-accept-forever-for-a-30-day-policy-dl3</link>
+<guid isPermaLink="true">https://dev.to/pavelespitia/how-an-ollama-citation-check-can-accept-forever-for-a-30-day-policy-dl3</guid>
+<description>[DEV Community: testing] The policy says “Archive exports are retained for 30 days.” Your model puts “a month” in quotation marks and cites the right document. Would you let that through? Try adding a calendar month to February 1, 2027. You land on March 1. Add 30 days instead and you land on March 3. I’d like to catch that difference before a cleanup job runs. Three answers, one record Here’s a small experiment you can r...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 17:01:10 -0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 22:21:02 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
