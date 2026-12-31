@@ -3,54 +3,46 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 31 Dec 2026 01:56:12 -0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:50:31 -0000</lastBuildDate>
 <item>
-<title>O que aprendi escrevendo uma extensão do GNOME que mostra os limites do Claude Code e do Codex na barra superior</title>
+<title>Criei o maestrinho: uma alternativa open source (e sem limite de workspaces) ao Maestri para orquestrar agentes CLI no Windows.</title>
+<link>https://www.tabnews.com.br/PatrikMaltaDev/criei-o-maestrinho-uma-alternativa-open-source-e-sem-limite-de-workspaces-ao-maestri-para-orquestrar-agentes-cli-no-windows</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/PatrikMaltaDev/criei-o-maestrinho-uma-alternativa-open-source-e-sem-limite-de-workspaces-ao-maestri-para-orquestrar-agentes-cli-no-windows</guid>
+<description>[TabNews] Recentemente testei o Maestri e gostei muito da proposta: em vez de ficar caçando abas de terminal enquanto rodo vários agentes de código ao mesmo tempo, você organiza tudo em um canvas 2...</description>
+<category>TabNews</category>
+<pubDate>Thu, 31 Dec 2026 19:50:31 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: LightCanvas AI — como testar se o bico do tucano vai sumir num avatar de 48 px</title>
+<link>https://www.tabnews.com.br/GeorgeLC/pitch-lightcanvas-ai-como-testar-se-o-bico-do-tucano-vai-sumir-num-avatar-de-48-px</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/GeorgeLC/pitch-lightcanvas-ai-como-testar-se-o-bico-do-tucano-vai-sumir-num-avatar-de-48-px</guid>
+<description>[TabNews] A imagem parecia boa no editor. Na miniatura redonda, bastou um pouco de zoom para cortar o bico. O curioso é que o olho continuava bem enquadrado. Então usar só o rosto como referência n...</description>
+<category>TabNews</category>
+<pubDate>Thu, 31 Dec 2026 17:53:12 -0000</pubDate>
+</item>
+<item>
+<title>Falha crítica no Vim permite executar comandos maliciosos no Linux e macOS ao abrir arquivos de texto</title>
+<link>https://www.tabnews.com.br/NewsletterOficial/falha-critica-no-vim-permite-executar-comandos-maliciosos-no-linux-e-macos-ao-abrir-arquivos-de-texto</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-critica-no-vim-permite-executar-comandos-maliciosos-no-linux-e-macos-ao-abrir-arquivos-de-texto</guid>
+<description>[TabNews] A vulnerabilidade CVE-2026-160591 afeta todas as versões do Vim para terminal anteriores à 9.2.1608. A versão gráfica do editor não é afetada. O problema está no recurso modeline, que per...</description>
+<category>TabNews</category>
+<pubDate>Thu, 31 Dec 2026 17:30:46 -0000</pubDate>
+</item>
+<item>
+<title>Claude Sift Beacon Evidence</title>
+<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+<guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+<description>[Hacker News: Front Page] https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 302 # Comments: 478</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 31 Dec 2026 16:22:24 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: O que aprendi escrevendo uma extensão do GNOME que mostra os limites do Claude Code e do Codex na barra superior</title>
 <link>https://www.tabnews.com.br/wilfison/fiz-uma-extensao-do-gnome-que-mostra-os-limites-do-claude-code-e-do-codex-na-barra-superior</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/wilfison/fiz-uma-extensao-do-gnome-que-mostra-os-limites-do-claude-code-e-do-codex-na-barra-superior</guid>
 <description>[TabNews] O agente está no meio de um refactor e a sessão de 5 horas acaba. Ou chega o fim da semana e metade da cota semanal renova sem ter sido usada. Quem programa com Claude Code ou Codex conhe...</description>
 <category>TabNews</category>
 <pubDate>Thu, 31 Dec 2026 01:56:12 -0000</pubDate>
-</item>
-<item>
-<title>CPU e memória livres, mas o Pod não cria processos: olhe os PIDs</title>
-<link>https://www.tabnews.com.br/diegoazevedo/cpu-e-memoria-livres-mas-o-pod-nao-cria-processos-olhe-os-pids</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/diegoazevedo/cpu-e-memoria-livres-mas-o-pod-nao-cria-processos-olhe-os-pids</guid>
-<description>[TabNews] Um contêiner pode ter CPU e memória disponíveis e, ainda assim, não conseguir criar um processo. No Linux, atingir um limite de processos ou threads pode fazer fork() falhar com EAGAIN: a...</description>
-<category>TabNews</category>
-<pubDate>Thu, 31 Dec 2026 01:09:30 -0000</pubDate>
-</item>
-<item>
-<title>Cryptographic Algorithm Transitions</title>
-<link>https://csrc.nist.gov/projects/crypto-transitions</link>
-<guid isPermaLink="true">https://csrc.nist.gov/projects/crypto-transitions</guid>
-<description>[Hacker News: Front Page] https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 624 # Comments: 379</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 30 Dec 2026 22:47:32 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Controle quem usa a sua rede: por que as ferramentas antigas falham com IPv6 e o que fiz a respeito</title>
-<link>https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</guid>
-<description>[TabNews] Quem já usou NetCut ou similar conhece a ideia: você vê quem está na sua rede e corta a internet de um dispositivo específico — um intruso no Wi-Fi, uma TV que não desliga, um aparelho co...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 22:40:45 -0000</pubDate>
-</item>
-<item>
-<title>Vegetables are now half as nutritious than 60 years ago?</title>
-<link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
-<guid isPermaLink="true">https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 407 # Comments: 201</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 30 Dec 2026 16:38:42 -0000</pubDate>
-</item>
-<item>
-<title>How LLMs work, an intuitive and visual guide</title>
-<link>https://www.jonathanlhuang.com/llms/</link>
-<guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 1058 # Comments: 228</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Wed, 30 Dec 2026 16:38:29 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

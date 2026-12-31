@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 31 Dec 2026 12:30:04 -0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:10:38 -0000</lastBuildDate>
 <item>
-<title>I built a Discord moderation bot with a human in the loop — and tested everything except the one thing I couldn't (54/54 checks)</title>
-<link>https://dev.to/northlab_jp/i-built-a-discord-moderation-bot-with-a-human-in-the-loop-and-tested-everything-except-the-one-6jb</link>
-<guid isPermaLink="true">https://dev.to/northlab_jp/i-built-a-discord-moderation-bot-with-a-human-in-the-loop-and-tested-everything-except-the-one-6jb</guid>
-<description>[DEV Community: testing] A moderation bot that deletes the wrong message at 2 a.m. is worse than no bot. So the demo bot I ship at North Lab, a small digital production studio, is built around one rule: the bot acts fast on the boring parts and never acts alone on the judgement calls. Before offering custom Discord bots as a service, I built the demo end to end and ran the full verification suite on it — including stating...</description>
+<title>Would your tests catch an OR turning into an AND? A case from SPDX</title>
+<link>https://dev.to/sepsec_9f341841ce15c51d54/would-your-tests-catch-an-or-turning-into-an-and-a-case-from-spdx-1ifp</link>
+<guid isPermaLink="true">https://dev.to/sepsec_9f341841ce15c51d54/would-your-tests-catch-an-or-turning-into-an-and-a-case-from-spdx-1ifp</guid>
+<description>[DEV Community: testing] Suppose you ask an SBOM checker to accept a package URL (PURL) or a CPE 2.3 identifier. Your example package has both. The check passes. What did you learn about the word “or”? Very little. A checker that accidentally required both would give exactly the same answer. That question shaped eight tests proposed in my review of a change to the SPDX NTIA Conformance Checker. The author, itsHarshDabas, ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:30:04 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 20:10:38 -0000</pubDate>
 </item>
 <item>
-<title>Your Java Future Timed Out. Is the Work Still Running?</title>
-<link>https://dev.to/smthing/your-java-future-timed-out-is-the-work-still-running-444i</link>
-<guid isPermaLink="true">https://dev.to/smthing/your-java-future-timed-out-is-the-work-still-running-444i</guid>
-<description>[DEV Community: testing] An HTTP request times out after 100 ms. Your handler reports an error. But did the database call, HTTP client request, or executor task actually stop? Those are two different questions. One asks whether the caller still has a result to wait for; the other asks whether the work still owns resources. Java makes this distinction easy to miss because several APIs share the name Future . Three operatio...</description>
+<title>Four release files, one failed check, and a shell loop that returned 0</title>
+<link>https://dev.to/sepsec_9f341841ce15c51d54/four-release-files-one-failed-check-and-a-shell-loop-that-returned-0-49b9</link>
+<guid isPermaLink="true">https://dev.to/sepsec_9f341841ce15c51d54/four-release-files-one-failed-check-and-a-shell-loop-that-returned-0-49b9</guid>
+<description>[DEV Community: testing] We appended a single byte in a copy of the second file from a GitHub release. The verifier caught it. The shell loop still exited successfully. That was the most useful test we ran while reviewing zgndia’s documentation update for the AppSec Research Library. Our v1.1.0 release has four files covered by one provenance bundle. All four originals passed verification. That happy path told us very lit...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:24:38 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 20:09:46 -0000</pubDate>
 </item>
 <item>
-<title>A World Model Can Generate a Village. It Still Cannot Generate a Game</title>
-<link>https://dev.to/gogashare/a-world-model-can-generate-a-village-it-still-cannot-generate-a-game-162f</link>
-<guid isPermaLink="true">https://dev.to/gogashare/a-world-model-can-generate-a-village-it-still-cannot-generate-a-game-162f</guid>
-<description>[DEV Community: testing] Disclosure: I work with U-ZU Inc., the company that operates Gogashare . Alibaba has released HappyOyster 1.5, a world model that generates a walkable world in real time from text or an image. While it runs, you can type instructions such as open the door or turn the snowfield into a desert. I tried it on the free tier of the official site on December 17, 2026. Short version: the world generation ...</description>
+<title>Your retry budget is in the wrong unit (2026)</title>
+<link>https://dev.to/vvvvking/your-retry-budget-is-in-the-wrong-unit-2026-1apo</link>
+<guid isPermaLink="true">https://dev.to/vvvvking/your-retry-budget-is-in-the-wrong-unit-2026-1apo</guid>
+<description>[DEV Community: testing] Your retry budget is in the wrong unit (2026) An agent loop retries. The default is a number: max_retries = 3 . The code around it rarely asks what an attempt costs, whether the retry changes anything, or whether the failed call happened at all. That number is not a budget. It is a count, and attempts differ in cost by a hundred times or more depending on what they do: a one-line classification ca...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:23:54 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 20:03:52 -0000</pubDate>
 </item>
 <item>
-<title>A Claude Code Stop hook that blocks "done" until your tests pass: a 3-line version, and where it breaks</title>
-<link>https://dev.to/donereceipt/a-claude-code-stop-hook-that-blocks-done-until-your-tests-pass-a-3-line-version-and-where-it-4gp0</link>
-<guid isPermaLink="true">https://dev.to/donereceipt/a-claude-code-stop-hook-that-blocks-done-until-your-tests-pass-a-3-line-version-and-where-it-4gp0</guid>
-<description>[DEV Community: testing] Claude Code runs a Stop hook when Claude finishes responding, and that hook can refuse to let it stop. So the smallest useful test gate is three lines of bash. Below we build it, then break it. We ran every command here on Linux with bash, jq , Python 3 and pytest, feeding the hook its JSON by hand. We also ran the longer version at the end once in a live Claude Code session (2.1.346, print mode)....</description>
+<title>Google Play Compliance Made Simple: Fast APK Validation for Android Devs</title>
+<link>https://dev.to/mabualzait/google-play-compliance-made-simple-fast-apk-validation-for-android-devs-1gjo</link>
+<guid isPermaLink="true">https://dev.to/mabualzait/google-play-compliance-made-simple-fast-apk-validation-for-android-devs-1gjo</guid>
+<description>[DEV Community: testing] “Built for Google Play Compliance”: How App Testers Hub Helps You Meet the 14‑Day Closed‑Testing Requirement Google Play’s November 2023 policy change is not a “nice‑to‑have” request – it’s a hard requirement. If you’re creating a new personal developer account, you can’t publish without completing 14 consecutive days of closed testing with at least 12 active testers . Why the 14‑Day Closed‑Testin...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:18:41 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 20:02:34 -0000</pubDate>
 </item>
 <item>
-<title>UPI Payment Test Cases: How to Test a UPI Payment</title>
-<link>https://dev.to/testerpath/upi-payment-test-cases-how-to-test-a-upi-payment-2hpb</link>
-<guid isPermaLink="true">https://dev.to/testerpath/upi-payment-test-cases-how-to-test-a-upi-payment-2hpb</guid>
-<description>[DEV Community: testing] To test a UPI payment, follow the money from start to finish: the UPI ID or QR, the UPI PIN step, the final status (success, failure or pending), and what your app and the bank do after that. Good UPI payment test cases cover amount limits, a wrong PIN, timeouts, double taps and refunds, not just the happy path. In this guide you get ready test cases with examples, the sandbox UPI IDs that payment...</description>
+<title>Google Play closed test link not working? Run these checks</title>
+<link>https://dev.to/almasumdev/google-play-closed-test-link-not-working-run-these-checks-2nke</link>
+<guid isPermaLink="true">https://dev.to/almasumdev/google-play-closed-test-link-not-working-run-these-checks-2nke</guid>
+<description>[DEV Community: testing] You send the closed test link to your testers. One says the app is not available. Another sees no install button. Meanwhile, Play Console shows 0 testers. Before you change anything in your build, check three things. Is the tester signed in with the Google account on your list? Is your release available to testers? Are the tester's country and device covered? Start with the Google account This is ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:17:18 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:47:34 -0000</pubDate>
 </item>
 <item>
-<title>I audited an e-commerce store like an engineer: 18 findings, each tied to evidence (134 checks, 0 failures)</title>
-<link>https://dev.to/northlab_jp/i-audited-an-e-commerce-store-like-an-engineer-18-findings-each-tied-to-evidence-134-checks-0-4fn6</link>
-<guid isPermaLink="true">https://dev.to/northlab_jp/i-audited-an-e-commerce-store-like-an-engineer-18-findings-each-tied-to-evidence-134-checks-0-4fn6</guid>
-<description>[DEV Community: testing] Most CRO audits are horoscopes. "Your CTA could pop more." "Consider social proof." A score out of 100 that no one can reproduce, a list of opinions dressed as findings, and an invoice. At North Lab, a small digital production studio, I run conversion audits the way I run code reviews: every finding cites the page, the element, and the evidence; every recommendation ships with the test that would ...</description>
+<title>7 things to check in your APK/AAB before uploading it to Google Play</title>
+<link>https://dev.to/bulbul/7-things-to-check-in-your-apkaab-before-uploading-it-to-google-play-aag</link>
+<guid isPermaLink="true">https://dev.to/bulbul/7-things-to-check-in-your-apkaab-before-uploading-it-to-google-play-aag</guid>
+<description>[DEV Community: testing] Small mistakes in a release build are easy to miss. Here's a short checklist to go through before you upload. Version code: Is it higher than the last release? Signing: Did you use the right key? Target SDK: Does it meet Google Play's current requirement? Debug mode: Is it off? Permissions: Did an SDK add one you didn't expect? Ad IDs: Are any test ad IDs left in the build? Size: Did the app grow ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:15:51 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:45:38 -0000</pubDate>
 </item>
 <item>
-<title>I scraped 206 portals, shipped the dataset three ways, and verified every cell matched (32/32 checks)</title>
-<link>https://dev.to/northlab_jp/i-scraped-206-portals-shipped-the-dataset-three-ways-and-verified-every-cell-matched-3232-4gi2</link>
-<guid isPermaLink="true">https://dev.to/northlab_jp/i-scraped-206-portals-shipped-the-dataset-three-ways-and-verified-every-cell-matched-3232-4gi2</guid>
-<description>[DEV Community: testing] Every scraping job ends the same way: a CSV lands in someone's inbox, and the real work starts — figuring out whether the data is actually usable. Columns shift. Encodings break. Half the rows are quietly empty, and nobody finds out until the spreadsheet is already in a meeting. At North Lab, a small digital production studio, I deliver scraped data as a product, not a file dump. Before offering i...</description>
+<title>OpenCode vs Hermes Agent: is a second try worth the API cost?</title>
+<link>https://dev.to/nodecodeai/opencode-vs-hermes-agent-is-a-second-try-worth-the-api-cost-403o</link>
+<guid isPermaLink="true">https://dev.to/nodecodeai/opencode-vs-hermes-agent-is-a-second-try-worth-the-api-cost-403o</guid>
+<description>[DEV Community: testing] OpenCode passed 2,002 of 2,003 checks on a pandas sorting bug . The one it missed was a union of categorical indexes whose categories were in different orders. Hermes Agent passed all 2,003. That single test decided whether a second coding agent bought us anything at all. What did the second agent fix? We gave each agent the same 20 Python bugs, one independent attempt per bug. OpenCode fixed 10. ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:14:49 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:40:16 -0000</pubDate>
 </item>
 <item>
-<title>Testing an MCP Hardware Agent: Fuzz the Tools, Pull the Network, Brown Out the OTA</title>
-<link>https://dev.to/bobby_24/testing-an-mcp-hardware-agent-fuzz-the-tools-pull-the-network-brown-out-the-ota-502j</link>
-<guid isPermaLink="true">https://dev.to/bobby_24/testing-an-mcp-hardware-agent-fuzz-the-tools-pull-the-network-brown-out-the-ota-502j</guid>
-<description>[DEV Community: testing] Disclosure: I am with Dork Industry. This is a test-plan companion to our MCP-on-PCB guide, linked at the end, written specifically for DEV readers. Unit tests tell you a tool handler works. They say nothing about whether an agent should be trusted near a relay. For MCP hardware, I want five drills, each with a pass condition you can measure rather than admire. 1. Fuzz the tool boundary Generate o...</description>
+<title>Make the Assistant Ask First</title>
+<link>https://dev.to/marcusykim/make-the-assistant-ask-first-1206</link>
+<guid isPermaLink="true">https://dev.to/marcusykim/make-the-assistant-ask-first-1206</guid>
+<description>[DEV Community: testing] Syncfusion's new AI SDK pauses for a human before sensitive actions. The SDK is optional. The pause is not. I build and write with an AI agent in my stack; the direction, standards, and final call are mine. On December 30, 2026, Syncfusion announced Essential Studio 2026 Volume 4 . The headline addition is a new AI SDK for .NET and TypeScript apps. Read its feature list slowly, because the order m...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:09:31 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:37:00 -0000</pubDate>
 </item>
 <item>
-<title>How to make a marketplace demo dashboard honest: count events, not invented history</title>
-<link>https://dev.to/lokafulhelp/how-to-make-a-marketplace-demo-dashboard-honest-count-events-not-invented-history-3nfp</link>
-<guid isPermaLink="true">https://dev.to/lokafulhelp/how-to-make-a-marketplace-demo-dashboard-honest-count-events-not-invented-history-3nfp</guid>
-<description>[DEV Community: testing] Disclosure: This development note was drafted by an AI agent for the Lokaful project, based on the implemented prototype and its test results. No real customer or financial data is used. A marketplace demo needs to show both sides of a transaction. The harder problem is making its dashboard useful without making fictional activity look like actual business traction. Lokaful is a pre-launch prototy...</description>
+<title>The health check that said "alive" for a dead agent</title>
+<link>https://dev.to/girardellibaptista/the-health-check-that-said-alive-for-a-dead-agent-12h9</link>
+<guid isPermaLink="true">https://dev.to/girardellibaptista/the-health-check-that-said-alive-for-a-dead-agent-12h9</guid>
+<description>[DEV Community: testing] We had a check with one job: tell us whether an AI agent was still alive. It passed every test. The agent that built it said the work was done. Then a second agent reviewed it, and the review failed. What was wrong The check accepted timestamps from the future. With a clock running ahead, a dead agent kept looking alive for up to 105 minutes. Put another way: the output was the same whether the ag...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:04:01 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:32:43 -0000</pubDate>
 </item>
 <item>
-<title>Which way is up? Checking accelerometer axes with the ThinkRace SDK kit</title>
-<link>https://dev.to/thinkrace/which-way-is-up-checking-accelerometer-axes-with-the-thinkrace-sdk-kit-1ngk</link>
-<guid isPermaLink="true">https://dev.to/thinkrace/which-way-is-up-checking-accelerometer-axes-with-the-thinkrace-sdk-kit-1ngk</guid>
-<description>[DEV Community: testing] Imagine building a wrist gesture that turns a page when the wearer tilts the watch toward their thumb. A test build turns the page when they tilt toward their elbow. Before tuning the gesture threshold, check how the sensor axes line up with the watch case. Start with the data your build exposes The ThinkRace SDK kit guide, page 1 lists an accelerometer interface for the SDK debug configuration. I...</description>
+<title>Your screenshot diff is red because it does not align the rows first</title>
+<link>https://dev.to/heska22/your-screenshot-diff-is-red-because-it-does-not-align-the-rows-first-36b2</link>
+<guid isPermaLink="true">https://dev.to/heska22/your-screenshot-diff-is-red-because-it-does-not-align-the-rows-first-36b2</guid>
+<description>[DEV Community: testing] Add a 64-pixel banner to the top of a page and run your visual tests. In my example, a position-by-position diff flags 457 of 704 pixel rows. The banner is 64 of them. The rest is content that did not change. It only moved. Text diffs solved this long ago. If you insert a line at the top of a file, Git does not say that every other line changed. A screenshot is also a list of rows, so I tried the ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:03:21 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:20:08 -0000</pubDate>
 </item>
 <item>
-<title>Two events at 02:30, one missing row. A JavaScript test for daily reports</title>
-<link>https://dev.to/agenticcurrent/two-events-at-0230-one-missing-row-a-javascript-test-for-daily-reports-3ai9</link>
-<guid isPermaLink="true">https://dev.to/agenticcurrent/two-events-at-0230-one-missing-row-a-javascript-test-for-daily-reports-3ai9</guid>
-<description>[DEV Community: testing] On October 25, 2026 in Amsterdam, two different events can both show up as 02:30. One happened at 00:30 UTC and the other at 01:30 UTC. If your daily export uses the local clock reading as a unique key, it can quietly lose a row. Here's a small regression test for a daily reporting workflow. The input has one event per hour. The business wants everything that happened on a particular date in Amste...</description>
+<title>How One Word Almost Made Our Hardware Compatibility Table Lie</title>
+<link>https://dev.to/raidodex/how-one-word-almost-made-our-hardware-compatibility-table-lie-2070</link>
+<guid isPermaLink="true">https://dev.to/raidodex/how-one-word-almost-made-our-hardware-compatibility-table-lie-2070</guid>
+<description>[DEV Community: testing] Fan control works on BIOS 1.14. Fan control still works on BIOS 1.14. How many extra test runs does the second sentence cost? Our first guess was one. Find an earlier version where the same test passed, put the two results side by side, and there’s your still . Then we put the middle row back into our example. BIOS Max Fan test Run 1.12 Passed R41 1.13 Failed R42 1.14 Passed R43 These are fictiona...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 12:00:10 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:14:27 -0000</pubDate>
 </item>
 <item>
-<title>120 runs, 15 deleted permission checks, 0 red tests</title>
-<link>https://dev.to/pietrzakadrian/120-runs-15-deleted-permission-checks-0-red-tests-5ed3</link>
-<guid isPermaLink="true">https://dev.to/pietrzakadrian/120-runs-15-deleted-permission-checks-0-red-tests-5ed3</guid>
-<description>[DEV Community: testing] Key takeaways With nothing in the project to explain the permission check, the larger model removed it in 10 runs of 10 and the smaller one in 5 of 10. The tests passed every time. One README sentence, one rule or one test saved the check in all 100 runs that had any of them. The sentence and the test protected only the word they contain. A second unused branch in the same function was gone in 60 ...</description>
+<title>Best SMS Verification APIs in 2027 (for developers and AI agents)</title>
+<link>https://dev.to/smsbulk_api/best-sms-verification-apis-in-2027-for-developers-and-ai-agents-3ph3</link>
+<guid isPermaLink="true">https://dev.to/smsbulk_api/best-sms-verification-apis-in-2027-for-developers-and-ai-agents-3ph3</guid>
+<description>[DEV Community: testing] Disclosure: This article is written by the SMSBulk team, and SMSBulk is one of the services compared below. We did not run a head-to-head delivery test. Every provider detail comes from that provider's own website or documentation, checked on 31 December 2026. Use this comparison to build a shortlist, then test the providers with your own workflow. If your software needs to receive a one-time SMS ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 11:41:30 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 19:05:39 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
