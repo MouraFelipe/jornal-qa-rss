@@ -3,9 +3,25 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 30 Dec 2026 22:40:45 -0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:56:12 -0000</lastBuildDate>
 <item>
-<title>Controle quem usa a sua rede: por que as ferramentas antigas falham com IPv6 e o que fiz a respeito</title>
+<title>O que aprendi escrevendo uma extensão do GNOME que mostra os limites do Claude Code e do Codex na barra superior</title>
+<link>https://www.tabnews.com.br/wilfison/fiz-uma-extensao-do-gnome-que-mostra-os-limites-do-claude-code-e-do-codex-na-barra-superior</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/wilfison/fiz-uma-extensao-do-gnome-que-mostra-os-limites-do-claude-code-e-do-codex-na-barra-superior</guid>
+<description>[TabNews] O agente está no meio de um refactor e a sessão de 5 horas acaba. Ou chega o fim da semana e metade da cota semanal renova sem ter sido usada. Quem programa com Claude Code ou Codex conhe...</description>
+<category>TabNews</category>
+<pubDate>Thu, 31 Dec 2026 01:56:12 -0000</pubDate>
+</item>
+<item>
+<title>CPU e memória livres, mas o Pod não cria processos: olhe os PIDs</title>
+<link>https://www.tabnews.com.br/diegoazevedo/cpu-e-memoria-livres-mas-o-pod-nao-cria-processos-olhe-os-pids</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/diegoazevedo/cpu-e-memoria-livres-mas-o-pod-nao-cria-processos-olhe-os-pids</guid>
+<description>[TabNews] Um contêiner pode ter CPU e memória disponíveis e, ainda assim, não conseguir criar um processo. No Linux, atingir um limite de processos ou threads pode fazer fork() falhar com EAGAIN: a...</description>
+<category>TabNews</category>
+<pubDate>Thu, 31 Dec 2026 01:09:30 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Controle quem usa a sua rede: por que as ferramentas antigas falham com IPv6 e o que fiz a respeito</title>
 <link>https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</guid>
 <description>[TabNews] Quem já usou NetCut ou similar conhece a ideia: você vê quem está na sua rede e corta a internet de um dispositivo específico — um intruso no Wi-Fi, uma TV que não desliga, um aparelho co...</description>
@@ -45,18 +61,18 @@
 <pubDate>Wed, 30 Dec 2026 18:19:40 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Furavento, um jogo de artilharia por turnos que abre no navegador</title>
-<link>https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</guid>
-<description>[TabNews] Eu jogava muito jogo de artilharia com os amigos nos anos 2000 e resolvi fazer o meu. Não sou programador: eu decido as regras, testo e aprovo, e uso IA para escrever o código e fazer os...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 17:23:50 -0000</pubDate>
+<title>Vegetables are now half as nutritious than 60 years ago</title>
+<link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
+<guid isPermaLink="true">https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 235 # Comments: 101</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 16:38:42 -0000</pubDate>
 </item>
 <item>
 <title>How LLMs work, an intuitive and visual guide</title>
 <link>https://www.jonathanlhuang.com/llms/</link>
 <guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 643 # Comments: 134</description>
+<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 832 # Comments: 178</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 16:38:29 -0000</pubDate>
 </item>

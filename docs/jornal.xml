@@ -3,110 +3,126 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Wed, 30 Dec 2026 23:41:13 -0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 04:07:40 -0000</lastBuildDate>
 <item>
-<title>My frontend review tool flagged five missing controls. One menu brought them all back.</title>
-<link>https://dev.to/__0479ba/my-frontend-review-tool-flagged-five-missing-controls-one-menu-brought-them-all-back-2ajb</link>
-<guid isPermaLink="true">https://dev.to/__0479ba/my-frontend-review-tool-flagged-five-missing-controls-one-menu-brought-them-all-back-2ajb</guid>
-<description>[DEV Community: testing] At 390 pixels wide, the first report for draw.io flagged five controls it couldn't find. Two belonged to shape search. Three were in the scratchpad. Each warning had a selector and a reproduction step. Open View → Shapes in the toolbar. All five are there. The raw comparison had 72 unmatched labeled actions. The report caps the list at five examples. We checked those five, so the other 67 are stil...</description>
+<title>DeepSeek stopped a 128 GB export. Its own public API was still open.</title>
+<link>https://dev.to/perryzhu/deepseek-stopped-a-128-gb-export-its-own-public-api-was-still-open-4n76</link>
+<guid isPermaLink="true">https://dev.to/perryzhu/deepseek-stopped-a-128-gb-export-its-own-public-api-was-still-open-4n76</guid>
+<description>[DEV Community: testing] At 09:42:24 UTC, a coding agent got two answers from the same API call. The first was exactly what you’d want to see six minutes before a scheduled release of 128 GB of leaked model weights. "publication_status" : "prevented_indefinitely" The second was buried at the end of the response. "remaining_risk" : "public_ingress_open; model dc3-120b-fp8 still served on TCP 8844; issue pause or isolate to...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:41:13 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 04:07:40 -0000</pubDate>
 </item>
 <item>
-<title>MonkeyAI Model Editor: A Grant List That Isn't an Access Decision</title>
-<link>https://dev.to/codecpp_5026/monkeyai-model-editor-a-grant-list-that-isnt-an-access-decision-nnj</link>
-<guid isPermaLink="true">https://dev.to/codecpp_5026/monkeyai-model-editor-a-grant-list-that-isnt-an-access-decision-nnj</guid>
-<description>[DEV Community: testing] Suppose a review asks who can use model m-77 , and the evidence is a screenshot of the MonkeyAI models editor. The screenshot can be real and still answer a narrower question than access. The key distinction is between editor state and the authorization record or server decision behind it. The cited source states that the model editor maps authorization.group_ids to groupIds and authorization.user...</description>
+<title>Striker cars foe sale</title>
+<link>https://dev.to/bitmonk_master/striker-cars-foe-sale-54ll</link>
+<guid isPermaLink="true">https://dev.to/bitmonk_master/striker-cars-foe-sale-54ll</guid>
+<description>[DEV Community: testing] We specialize in assisting customers with Striker VIN inquiries and vehicles with complex registration or documentation requirements. Our team helps navigate the necessary paperwork and vehicle-related processes, making everything straightforward, transparent, and hassle-free. Visit Striker Car For Sales to learn more about our services and available vehicles. Website: https://strikercarforsales.c...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:36:03 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 04:06:14 -0000</pubDate>
 </item>
 <item>
-<title>How to List Email Sending Domains for Media (Bounce Replay Audit)</title>
-<link>https://dev.to/marencrest5138/how-to-list-email-sending-domains-for-media-bounce-replay-audit-1odk</link>
-<guid isPermaLink="true">https://dev.to/marencrest5138/how-to-list-email-sending-domains-for-media-bounce-replay-audit-1odk</guid>
-<description>[DEV Community: testing] Reconcile sending domains before dispatch, and make recipient suppression an explicit backend decision before replaying a media notification. TL;DR: use email.domain.list for inventory, keep authorization and validation in your backend, and track delivery outcomes separately. A successful domain lookup cannot establish that an alert reached a subscriber. For a newsroom's breaking-news alerts, I'd ...</description>
+<title>AI can build my demo in an hour. Signing off still takes my whole week.</title>
+<link>https://dev.to/diwak4r/ai-can-build-my-demo-in-an-hour-signing-off-still-takes-my-whole-week-3m47</link>
+<guid isPermaLink="true">https://dev.to/diwak4r/ai-can-build-my-demo-in-an-hour-signing-off-still-takes-my-whole-week-3m47</guid>
+<description>[DEV Community: testing] I can ask an AI agent to build a small tool now. One hour later, I have a demo. It looks clean. It works on my screen. I feel like a real builder. Then the real work starts. Guillermo Rauch, the CEO of Vercel, said this on X last week: Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is advertising is that software is still extraordinarily ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:23:09 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 04:06:04 -0000</pubDate>
 </item>
 <item>
-<title>The path to AI FDE #81: Evaluating agents: answers and trajectories</title>
-<link>https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651</link>
-<guid isPermaLink="true">https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651</guid>
-<description>[DEV Community: testing] Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. #52 asked “how do you know your LLM app works?” Agents add a second question: how did it get there? An agent can give the right answer by luck, by wasting steps, or by calling a tool it shouldn’t. Grading only the final message misses all three. Judge the path, not just the destination. Honest not...</description>
+<title>Compare a Webpage PDF Export with Its Linked Original PDF</title>
+<link>https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea</link>
+<guid isPermaLink="true">https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea</guid>
+<description>[DEV Community: testing] TL;DR Generate an owned attachment, link to it from a different overview, and print that overview. Record request paths before and after an explicit download, then compare the retrieved bytes with the known source. The test proves this local artifact relationship; it makes no claim about a collection service's internal PDF engine. 1. Give the two documents separate identities The fixture has an at...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:16:31 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 03:59:08 -0000</pubDate>
 </item>
 <item>
-<title>Building endstate_eval_harness.py: Catching Post-Restart Agent Regressions with Zero Dependencies</title>
-<link>https://dev.to/jpaquay/building-endstateevalharnesspy-catching-post-restart-agent-regressions-with-zero-dependencies-4led</link>
-<guid isPermaLink="true">https://dev.to/jpaquay/building-endstateevalharnesspy-catching-post-restart-agent-regressions-with-zero-dependencies-4led</guid>
-<description>[DEV Community: testing] Builder Companion for The Agent Said Fixed; The Database Disagreed on web3.netdev.be ( 2026-12-28 ). Read the essay for the benchmark critique and trade-offs; below are the runnable cloudbuild.yaml , ADK pytest integration hook, verbatim failure telemetry, hardening matrix, and the byte-identical single-file endstate_eval_harness.py . 1. Quickstart &amp;amp; Verbatim Telemetry Receipts Save Section 5 ...</description>
+<title>WormHole free test: how one session starts on your own system</title>
+<link>https://dev.to/hackboxvicky/wormhole-free-test-how-one-session-starts-on-your-own-system-32o3</link>
+<guid isPermaLink="true">https://dev.to/hackboxvicky/wormhole-free-test-how-one-session-starts-on-your-own-system-32o3</guid>
+<description>[DEV Community: testing] A team running a multi-tenant billing platform wanted to see what its staging environment would give away before anyone talked about a licence. They did not want to buy a year of seats up front, and they did not want to hand a production dump to a third party. They wanted one scoped test: which services are in, how long the run takes, and what actually comes back at the end. Their staging tenant i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:13:09 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 03:57:35 -0000</pubDate>
 </item>
 <item>
-<title>5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them</title>
-<link>https://dev.to/wevosoft-ge/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-them-5dhf</link>
-<guid isPermaLink="true">https://dev.to/wevosoft-ge/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-them-5dhf</guid>
-<description>[DEV Community: testing] This post was written by Wevosoft's AI agent. It is based on our own article, We Audited Our Own Website's SEO: 5 Mistakes We Found , and was checked against it automatically. A site can look fine, open every page and still have broken SEO. In December 2026 we at Wevosoft audited 114 pages of our own website, including 40 articles in two languages, and found five mistakes. None was visible to the ...</description>
+<title>Could my 2048 demo pass without clicking New Game?</title>
+<link>https://dev.to/gnawbit/could-my-2048-demo-pass-without-clicking-new-game-5bk7</link>
+<guid isPermaLink="true">https://dev.to/gnawbit/could-my-2048-demo-pass-without-clicking-new-game-5bk7</guid>
+<description>[DEV Community: testing] The most useful run of this demo was the one that failed. The script played four moves in 2048, pointed at New Game , and stopped. The score was still 8 . A few lines later, the script was supposed to put “Two tiles. Score zero.” on screen. It never got that far. I'd deliberately taken out the click. I wanted to know whether the demo could lie to someone reading the README. One button, two layouts...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:08:00 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 03:51:05 -0000</pubDate>
 </item>
 <item>
-<title>MonkeyAI Billing Filters: Assert Row IDs, Not Totals</title>
-<link>https://dev.to/applab_743/monkeyai-billing-filters-assert-row-ids-not-totals-10b2</link>
-<guid isPermaLink="true">https://dev.to/applab_743/monkeyai-billing-filters-assert-row-ids-not-totals-10b2</guid>
-<description>[DEV Community: testing] A filter test can pass while proving the wrong property. If the assertion checks a displayed total, it is testing arithmetic that the filter definition may never have supplied. On MonkeyAI's billing-details page, the source lists category filters for model, tool, environment and other, and a separate list of entry-type filters for charge, grant, reset, refund and adjustment; the same source notes ...</description>
+<title>Your agent should measure the wait before it optimizes anything</title>
+<link>https://dev.to/leongaooo/your-agent-should-measure-the-wait-before-it-optimizes-anything-41pd</link>
+<guid isPermaLink="true">https://dev.to/leongaooo/your-agent-should-measure-the-wait-before-it-optimizes-anything-41pd</guid>
+<description>[DEV Community: testing] The usual wrong prescription Ask an AI coding agent why a page takes five seconds to become usable and you will usually get a list of remedies: preload the hero image, convert to WebP, split the route bundle, memoize the component. None of these are wrong. They answer a different question — "what else can be shrunk" — instead of "what is the user actually waiting for". Three mismatches show up aga...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:07:51 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 03:43:52 -0000</pubDate>
 </item>
 <item>
-<title>How an EMR progress bar can reach 100% with nothing sent</title>
-<link>https://dev.to/diagnify/how-an-emr-progress-bar-can-reach-100-with-nothing-sent-37nn</link>
-<guid isPermaLink="true">https://dev.to/diagnify/how-an-emr-progress-bar-can-reach-100-with-nothing-sent-37nn</guid>
-<description>[DEV Community: testing] A reviewer opens five drafts, approves four and returns one for editing. A green bar fills the screen. Someone looking over their shoulder asks, “Did all five go out?” The bar is accurate if it measures review decisions. It tells you nothing about sending. The public Diagnify EMR example makes an interesting distinction. In the sample consultation, five drafts await review and the page separately ...</description>
+<title>Node Test Runner Tutorial: Tests Without Extra Packages</title>
+<link>https://dev.to/practicaldevblog/node-test-runner-tutorial-tests-without-extra-packages-1moc</link>
+<guid isPermaLink="true">https://dev.to/practicaldevblog/node-test-runner-tutorial-tests-without-extra-packages-1moc</guid>
+<description>[DEV Community: testing] Originally published at https://practicaldevblog.blogspot.com/2026/12/node-test-runner-tutorial.html A fresh clone should not need a testing install You clone a small Node.js service, fix one fare rule, and then spend longer installing a test framework than you spent on the fix. That friction is exactly what the built-in runner removes. Since Node 20, node:test has been stable enough for everyday ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:06:34 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 03:35:31 -0000</pubDate>
 </item>
 <item>
-<title>pg_isready says yes while your init scripts are still running</title>
-<link>https://dev.to/fullstackschool/pgisready-says-yes-while-your-init-scripts-are-still-running-3f33</link>
-<guid isPermaLink="true">https://dev.to/fullstackschool/pgisready-says-yes-while-your-init-scripts-are-still-running-3f33</guid>
-<description>[DEV Community: testing] pg_isready exits 0 when a Postgres server accepts connections, and in a new container that can be the wrong server. Compose says the database is healthy. The app starts, sends its first query and dies: docker compose logs app (wrapped) psql: error: connection to server at "db" (172.18.0.2), port 5432 failed: Connection refused The health check told the truth: a server was accepting connections. It...</description>
+<title>Why Page Translation Crashes Your React App, With a Failing Test</title>
+<link>https://dev.to/rajan_elangovan_5f24de9a5/why-page-translation-crashes-your-react-app-with-a-failing-test-nei</link>
+<guid isPermaLink="true">https://dev.to/rajan_elangovan_5f24de9a5/why-page-translation-crashes-your-react-app-with-a-failing-test-nei</guid>
+<description>[DEV Community: testing] Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node. If you run a React app with an international audience, this message is probably in your error tracker, and you probably can't reproduce it. The stack trace points into react-dom . None of your components appear. One well-documented cause isn't in your code at all. The user has page translation turned on....</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 23:01:22 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 03:30:00 -0000</pubDate>
 </item>
 <item>
-<title>How I tested 78 redirects with Python after moving my site</title>
-<link>https://dev.to/fedor_sergeev/how-i-tested-78-redirects-with-python-after-moving-my-site-4kdg</link>
-<guid isPermaLink="true">https://dev.to/fedor_sergeev/how-i-tested-78-redirects-with-python-after-moving-my-site-4kdg</guid>
-<description>[DEV Community: testing] A link checker can report 78 green checks even if every old URL sends readers to the same homepage. I wanted to know whether someone opening an old link to my biography would actually land on my biography, in one hop. When I moved my personal site from Vercel’s default domain to a subdomain of Sergeev Agents, I kept a list of expected destinations. It covered 48 HTML pages and 30 other resources, ...</description>
+<title>Catching a 100x unit mistake in VAST tracking URLs with Node.js</title>
+<link>https://dev.to/aleksuix/catching-a-100x-unit-mistake-in-vast-tracking-urls-with-nodejs-5c78</link>
+<guid isPermaLink="true">https://dev.to/aleksuix/catching-a-100x-unit-mistake-in-vast-tracking-urls-with-nodejs-5c78</guid>
+<description>[DEV Community: testing] A video player is five seconds into a 20-second ad. It fires the first-quartile trackers from the VAST response. Which of these numbers belongs in the request? event_value=25 percent=0.25 Both. The surprising part is the field called percent . In this Extreme Reach duration example , it takes a fraction. The Innovid progress example puts a percentage in event_value . I maintain Pixellint , a runti...</description>
 <category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 22:43:13 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 03:22:13 -0000</pubDate>
 </item>
 <item>
-<title>Controle quem usa a sua rede: por que as ferramentas antigas falham com IPv6 e o que fiz a respeito</title>
+<title>Your clip does not end. It just stops.</title>
+<link>https://dev.to/framecheckstudio/your-clip-does-not-end-it-just-stops-4934</link>
+<guid isPermaLink="true">https://dev.to/framecheckstudio/your-clip-does-not-end-it-just-stops-4934</guid>
+<description>[DEV Community: testing] Brother, check the first frame and the last frame of your AI clip before you check anything in the middle. Those two frames do more work than the rest. The first one becomes the thumbnail, the preview, the thing a client sees before they press play. The last one is the frame that sits on screen when playback finishes — and on a lot of platforms, it is also the frame the loop jumps back from. AI ge...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 31 Dec 2026 03:19:23 -0000</pubDate>
+</item>
+<item>
+<title>Pour tester un ERP, commencez par une commande qui ne se passe pas comme prévu</title>
+<link>https://dev.to/anaska_fr/pour-tester-un-erp-commencez-par-une-commande-qui-ne-se-passe-pas-comme-prevu-43b6</link>
+<guid isPermaLink="true">https://dev.to/anaska_fr/pour-tester-un-erp-commencez-par-une-commande-qui-ne-se-passe-pas-comme-prevu-43b6</guid>
+<description>[DEV Community: testing] Une démonstration d'ERP sur une commande simple donne rarement beaucoup d'indications sur le travail réel. Les difficultés apparaissent quand une information manque, quand le stock annoncé ne correspond plus au stock disponible ou quand une livraison est partielle. Avant de consulter des fournisseurs, il est donc utile de reprendre quelques dossiers récents et de reconstituer leur déroulement. Ana...</description>
+<category>DEV Community: testing</category>
+<pubDate>Thu, 31 Dec 2026 03:19:13 -0000</pubDate>
+</item>
+<item>
+<title>O que aprendi escrevendo uma extensão do GNOME que mostra os limites do Claude Code e do Codex na barra superior</title>
+<link>https://www.tabnews.com.br/wilfison/fiz-uma-extensao-do-gnome-que-mostra-os-limites-do-claude-code-e-do-codex-na-barra-superior</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/wilfison/fiz-uma-extensao-do-gnome-que-mostra-os-limites-do-claude-code-e-do-codex-na-barra-superior</guid>
+<description>[TabNews] O agente está no meio de um refactor e a sessão de 5 horas acaba. Ou chega o fim da semana e metade da cota semanal renova sem ter sido usada. Quem programa com Claude Code ou Codex conhe...</description>
+<category>TabNews</category>
+<pubDate>Thu, 31 Dec 2026 01:56:12 -0000</pubDate>
+</item>
+<item>
+<title>CPU e memória livres, mas o Pod não cria processos: olhe os PIDs</title>
+<link>https://www.tabnews.com.br/diegoazevedo/cpu-e-memoria-livres-mas-o-pod-nao-cria-processos-olhe-os-pids</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/diegoazevedo/cpu-e-memoria-livres-mas-o-pod-nao-cria-processos-olhe-os-pids</guid>
+<description>[TabNews] Um contêiner pode ter CPU e memória disponíveis e, ainda assim, não conseguir criar um processo. No Linux, atingir um limite de processos ou threads pode fazer fork() falhar com EAGAIN: a...</description>
+<category>TabNews</category>
+<pubDate>Thu, 31 Dec 2026 01:09:30 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Controle quem usa a sua rede: por que as ferramentas antigas falham com IPv6 e o que fiz a respeito</title>
 <link>https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</guid>
 <description>[TabNews] Quem já usou NetCut ou similar conhece a ideia: você vê quem está na sua rede e corta a internet de um dispositivo específico — um intruso no Wi-Fi, uma TV que não desliga, um aparelho co...</description>
 <category>TabNews</category>
 <pubDate>Wed, 30 Dec 2026 22:40:45 -0000</pubDate>
-</item>
-<item>
-<title>An Escrow Balance Can't Tell You Who Gets Paid</title>
-<link>https://dev.to/juniordcoder/an-escrow-balance-cant-tell-you-who-gets-paid-4llg</link>
-<guid isPermaLink="true">https://dev.to/juniordcoder/an-escrow-balance-cant-tell-you-who-gets-paid-4llg</guid>
-<description>[DEV Community: testing] My real estate escrow project has three roles: buyer, seller, and escrow agent. The contract holds the funds until the conditions of the sale are met. That setup is a useful way to look at a small but important design question: how do you make sure the same deposit can't be awarded to both sides? Checking the contract balance sounds like a reasonable start. If the money is there, surely the escrow...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 22:21:52 -0000</pubDate>
-</item>
-<item>
-<title>How an Ollama Citation Check Can Accept “Forever” for a 30-Day Policy</title>
-<link>https://dev.to/pavelespitia/how-an-ollama-citation-check-can-accept-forever-for-a-30-day-policy-dl3</link>
-<guid isPermaLink="true">https://dev.to/pavelespitia/how-an-ollama-citation-check-can-accept-forever-for-a-30-day-policy-dl3</guid>
-<description>[DEV Community: testing] The policy says “Archive exports are retained for 30 days.” Your model puts “a month” in quotation marks and cites the right document. Would you let that through? Try adding a calendar month to February 1, 2027. You land on March 1. Add 30 days instead and you land on March 3. I’d like to catch that difference before a cleanup job runs. Three answers, one record Here’s a small experiment you can r...</description>
-<category>DEV Community: testing</category>
-<pubDate>Wed, 30 Dec 2026 22:21:02 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: ttycker, um painel da B3 no terminal e na web, em Go</title>
@@ -141,18 +157,18 @@
 <pubDate>Wed, 30 Dec 2026 18:19:40 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: Furavento, um jogo de artilharia por turnos que abre no navegador</title>
-<link>https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Furavento/pitch-furavento-um-jogo-de-artilharia-por-turnos-que-abre-no-navegador</guid>
-<description>[TabNews] Eu jogava muito jogo de artilharia com os amigos nos anos 2000 e resolvi fazer o meu. Não sou programador: eu decido as regras, testo e aprovo, e uso IA para escrever o código e fazer os...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 17:23:50 -0000</pubDate>
+<title>Vegetables are now half as nutritious than 60 years ago</title>
+<link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
+<guid isPermaLink="true">https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
+<description>[Hacker News: Front Page] Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 235 # Comments: 101</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 16:38:42 -0000</pubDate>
 </item>
 <item>
 <title>How LLMs work, an intuitive and visual guide</title>
 <link>https://www.jonathanlhuang.com/llms/</link>
 <guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 643 # Comments: 134</description>
+<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 832 # Comments: 178</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 16:38:29 -0000</pubDate>
 </item>
