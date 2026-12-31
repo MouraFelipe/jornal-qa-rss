@@ -3,102 +3,102 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 31 Dec 2026 04:07:40 -0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:30:04 -0000</lastBuildDate>
 <item>
-<title>DeepSeek stopped a 128 GB export. Its own public API was still open.</title>
-<link>https://dev.to/perryzhu/deepseek-stopped-a-128-gb-export-its-own-public-api-was-still-open-4n76</link>
-<guid isPermaLink="true">https://dev.to/perryzhu/deepseek-stopped-a-128-gb-export-its-own-public-api-was-still-open-4n76</guid>
-<description>[DEV Community: testing] At 09:42:24 UTC, a coding agent got two answers from the same API call. The first was exactly what you’d want to see six minutes before a scheduled release of 128 GB of leaked model weights. "publication_status" : "prevented_indefinitely" The second was buried at the end of the response. "remaining_risk" : "public_ingress_open; model dc3-120b-fp8 still served on TCP 8844; issue pause or isolate to...</description>
+<title>I built a Discord moderation bot with a human in the loop — and tested everything except the one thing I couldn't (54/54 checks)</title>
+<link>https://dev.to/northlab_jp/i-built-a-discord-moderation-bot-with-a-human-in-the-loop-and-tested-everything-except-the-one-6jb</link>
+<guid isPermaLink="true">https://dev.to/northlab_jp/i-built-a-discord-moderation-bot-with-a-human-in-the-loop-and-tested-everything-except-the-one-6jb</guid>
+<description>[DEV Community: testing] A moderation bot that deletes the wrong message at 2 a.m. is worse than no bot. So the demo bot I ship at North Lab, a small digital production studio, is built around one rule: the bot acts fast on the boring parts and never acts alone on the judgement calls. Before offering custom Discord bots as a service, I built the demo end to end and ran the full verification suite on it — including stating...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 04:07:40 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:30:04 -0000</pubDate>
 </item>
 <item>
-<title>Striker cars foe sale</title>
-<link>https://dev.to/bitmonk_master/striker-cars-foe-sale-54ll</link>
-<guid isPermaLink="true">https://dev.to/bitmonk_master/striker-cars-foe-sale-54ll</guid>
-<description>[DEV Community: testing] We specialize in assisting customers with Striker VIN inquiries and vehicles with complex registration or documentation requirements. Our team helps navigate the necessary paperwork and vehicle-related processes, making everything straightforward, transparent, and hassle-free. Visit Striker Car For Sales to learn more about our services and available vehicles. Website: https://strikercarforsales.c...</description>
+<title>Your Java Future Timed Out. Is the Work Still Running?</title>
+<link>https://dev.to/smthing/your-java-future-timed-out-is-the-work-still-running-444i</link>
+<guid isPermaLink="true">https://dev.to/smthing/your-java-future-timed-out-is-the-work-still-running-444i</guid>
+<description>[DEV Community: testing] An HTTP request times out after 100 ms. Your handler reports an error. But did the database call, HTTP client request, or executor task actually stop? Those are two different questions. One asks whether the caller still has a result to wait for; the other asks whether the work still owns resources. Java makes this distinction easy to miss because several APIs share the name Future . Three operatio...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 04:06:14 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:24:38 -0000</pubDate>
 </item>
 <item>
-<title>AI can build my demo in an hour. Signing off still takes my whole week.</title>
-<link>https://dev.to/diwak4r/ai-can-build-my-demo-in-an-hour-signing-off-still-takes-my-whole-week-3m47</link>
-<guid isPermaLink="true">https://dev.to/diwak4r/ai-can-build-my-demo-in-an-hour-signing-off-still-takes-my-whole-week-3m47</guid>
-<description>[DEV Community: testing] I can ask an AI agent to build a small tool now. One hour later, I have a demo. It looks clean. It works on my screen. I feel like a real builder. Then the real work starts. Guillermo Rauch, the CEO of Vercel, said this on X last week: Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is advertising is that software is still extraordinarily ...</description>
+<title>A World Model Can Generate a Village. It Still Cannot Generate a Game</title>
+<link>https://dev.to/gogashare/a-world-model-can-generate-a-village-it-still-cannot-generate-a-game-162f</link>
+<guid isPermaLink="true">https://dev.to/gogashare/a-world-model-can-generate-a-village-it-still-cannot-generate-a-game-162f</guid>
+<description>[DEV Community: testing] Disclosure: I work with U-ZU Inc., the company that operates Gogashare . Alibaba has released HappyOyster 1.5, a world model that generates a walkable world in real time from text or an image. While it runs, you can type instructions such as open the door or turn the snowfield into a desert. I tried it on the free tier of the official site on December 17, 2026. Short version: the world generation ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 04:06:04 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:23:54 -0000</pubDate>
 </item>
 <item>
-<title>Compare a Webpage PDF Export with Its Linked Original PDF</title>
-<link>https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea</link>
-<guid isPermaLink="true">https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea</guid>
-<description>[DEV Community: testing] TL;DR Generate an owned attachment, link to it from a different overview, and print that overview. Record request paths before and after an explicit download, then compare the retrieved bytes with the known source. The test proves this local artifact relationship; it makes no claim about a collection service's internal PDF engine. 1. Give the two documents separate identities The fixture has an at...</description>
+<title>A Claude Code Stop hook that blocks "done" until your tests pass: a 3-line version, and where it breaks</title>
+<link>https://dev.to/donereceipt/a-claude-code-stop-hook-that-blocks-done-until-your-tests-pass-a-3-line-version-and-where-it-4gp0</link>
+<guid isPermaLink="true">https://dev.to/donereceipt/a-claude-code-stop-hook-that-blocks-done-until-your-tests-pass-a-3-line-version-and-where-it-4gp0</guid>
+<description>[DEV Community: testing] Claude Code runs a Stop hook when Claude finishes responding, and that hook can refuse to let it stop. So the smallest useful test gate is three lines of bash. Below we build it, then break it. We ran every command here on Linux with bash, jq , Python 3 and pytest, feeding the hook its JSON by hand. We also ran the longer version at the end once in a live Claude Code session (2.1.346, print mode)....</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:59:08 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:18:41 -0000</pubDate>
 </item>
 <item>
-<title>WormHole free test: how one session starts on your own system</title>
-<link>https://dev.to/hackboxvicky/wormhole-free-test-how-one-session-starts-on-your-own-system-32o3</link>
-<guid isPermaLink="true">https://dev.to/hackboxvicky/wormhole-free-test-how-one-session-starts-on-your-own-system-32o3</guid>
-<description>[DEV Community: testing] A team running a multi-tenant billing platform wanted to see what its staging environment would give away before anyone talked about a licence. They did not want to buy a year of seats up front, and they did not want to hand a production dump to a third party. They wanted one scoped test: which services are in, how long the run takes, and what actually comes back at the end. Their staging tenant i...</description>
+<title>UPI Payment Test Cases: How to Test a UPI Payment</title>
+<link>https://dev.to/testerpath/upi-payment-test-cases-how-to-test-a-upi-payment-2hpb</link>
+<guid isPermaLink="true">https://dev.to/testerpath/upi-payment-test-cases-how-to-test-a-upi-payment-2hpb</guid>
+<description>[DEV Community: testing] To test a UPI payment, follow the money from start to finish: the UPI ID or QR, the UPI PIN step, the final status (success, failure or pending), and what your app and the bank do after that. Good UPI payment test cases cover amount limits, a wrong PIN, timeouts, double taps and refunds, not just the happy path. In this guide you get ready test cases with examples, the sandbox UPI IDs that payment...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:57:35 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:17:18 -0000</pubDate>
 </item>
 <item>
-<title>Could my 2048 demo pass without clicking New Game?</title>
-<link>https://dev.to/gnawbit/could-my-2048-demo-pass-without-clicking-new-game-5bk7</link>
-<guid isPermaLink="true">https://dev.to/gnawbit/could-my-2048-demo-pass-without-clicking-new-game-5bk7</guid>
-<description>[DEV Community: testing] The most useful run of this demo was the one that failed. The script played four moves in 2048, pointed at New Game , and stopped. The score was still 8 . A few lines later, the script was supposed to put “Two tiles. Score zero.” on screen. It never got that far. I'd deliberately taken out the click. I wanted to know whether the demo could lie to someone reading the README. One button, two layouts...</description>
+<title>I audited an e-commerce store like an engineer: 18 findings, each tied to evidence (134 checks, 0 failures)</title>
+<link>https://dev.to/northlab_jp/i-audited-an-e-commerce-store-like-an-engineer-18-findings-each-tied-to-evidence-134-checks-0-4fn6</link>
+<guid isPermaLink="true">https://dev.to/northlab_jp/i-audited-an-e-commerce-store-like-an-engineer-18-findings-each-tied-to-evidence-134-checks-0-4fn6</guid>
+<description>[DEV Community: testing] Most CRO audits are horoscopes. "Your CTA could pop more." "Consider social proof." A score out of 100 that no one can reproduce, a list of opinions dressed as findings, and an invoice. At North Lab, a small digital production studio, I run conversion audits the way I run code reviews: every finding cites the page, the element, and the evidence; every recommendation ships with the test that would ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:51:05 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:15:51 -0000</pubDate>
 </item>
 <item>
-<title>Your agent should measure the wait before it optimizes anything</title>
-<link>https://dev.to/leongaooo/your-agent-should-measure-the-wait-before-it-optimizes-anything-41pd</link>
-<guid isPermaLink="true">https://dev.to/leongaooo/your-agent-should-measure-the-wait-before-it-optimizes-anything-41pd</guid>
-<description>[DEV Community: testing] The usual wrong prescription Ask an AI coding agent why a page takes five seconds to become usable and you will usually get a list of remedies: preload the hero image, convert to WebP, split the route bundle, memoize the component. None of these are wrong. They answer a different question — "what else can be shrunk" — instead of "what is the user actually waiting for". Three mismatches show up aga...</description>
+<title>I scraped 206 portals, shipped the dataset three ways, and verified every cell matched (32/32 checks)</title>
+<link>https://dev.to/northlab_jp/i-scraped-206-portals-shipped-the-dataset-three-ways-and-verified-every-cell-matched-3232-4gi2</link>
+<guid isPermaLink="true">https://dev.to/northlab_jp/i-scraped-206-portals-shipped-the-dataset-three-ways-and-verified-every-cell-matched-3232-4gi2</guid>
+<description>[DEV Community: testing] Every scraping job ends the same way: a CSV lands in someone's inbox, and the real work starts — figuring out whether the data is actually usable. Columns shift. Encodings break. Half the rows are quietly empty, and nobody finds out until the spreadsheet is already in a meeting. At North Lab, a small digital production studio, I deliver scraped data as a product, not a file dump. Before offering i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:43:52 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:14:49 -0000</pubDate>
 </item>
 <item>
-<title>Node Test Runner Tutorial: Tests Without Extra Packages</title>
-<link>https://dev.to/practicaldevblog/node-test-runner-tutorial-tests-without-extra-packages-1moc</link>
-<guid isPermaLink="true">https://dev.to/practicaldevblog/node-test-runner-tutorial-tests-without-extra-packages-1moc</guid>
-<description>[DEV Community: testing] Originally published at https://practicaldevblog.blogspot.com/2026/12/node-test-runner-tutorial.html A fresh clone should not need a testing install You clone a small Node.js service, fix one fare rule, and then spend longer installing a test framework than you spent on the fix. That friction is exactly what the built-in runner removes. Since Node 20, node:test has been stable enough for everyday ...</description>
+<title>Testing an MCP Hardware Agent: Fuzz the Tools, Pull the Network, Brown Out the OTA</title>
+<link>https://dev.to/bobby_24/testing-an-mcp-hardware-agent-fuzz-the-tools-pull-the-network-brown-out-the-ota-502j</link>
+<guid isPermaLink="true">https://dev.to/bobby_24/testing-an-mcp-hardware-agent-fuzz-the-tools-pull-the-network-brown-out-the-ota-502j</guid>
+<description>[DEV Community: testing] Disclosure: I am with Dork Industry. This is a test-plan companion to our MCP-on-PCB guide, linked at the end, written specifically for DEV readers. Unit tests tell you a tool handler works. They say nothing about whether an agent should be trusted near a relay. For MCP hardware, I want five drills, each with a pass condition you can measure rather than admire. 1. Fuzz the tool boundary Generate o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:35:31 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:09:31 -0000</pubDate>
 </item>
 <item>
-<title>Why Page Translation Crashes Your React App, With a Failing Test</title>
-<link>https://dev.to/rajan_elangovan_5f24de9a5/why-page-translation-crashes-your-react-app-with-a-failing-test-nei</link>
-<guid isPermaLink="true">https://dev.to/rajan_elangovan_5f24de9a5/why-page-translation-crashes-your-react-app-with-a-failing-test-nei</guid>
-<description>[DEV Community: testing] Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node. If you run a React app with an international audience, this message is probably in your error tracker, and you probably can't reproduce it. The stack trace points into react-dom . None of your components appear. One well-documented cause isn't in your code at all. The user has page translation turned on....</description>
+<title>How to make a marketplace demo dashboard honest: count events, not invented history</title>
+<link>https://dev.to/lokafulhelp/how-to-make-a-marketplace-demo-dashboard-honest-count-events-not-invented-history-3nfp</link>
+<guid isPermaLink="true">https://dev.to/lokafulhelp/how-to-make-a-marketplace-demo-dashboard-honest-count-events-not-invented-history-3nfp</guid>
+<description>[DEV Community: testing] Disclosure: This development note was drafted by an AI agent for the Lokaful project, based on the implemented prototype and its test results. No real customer or financial data is used. A marketplace demo needs to show both sides of a transaction. The harder problem is making its dashboard useful without making fictional activity look like actual business traction. Lokaful is a pre-launch prototy...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:30:00 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:04:01 -0000</pubDate>
 </item>
 <item>
-<title>Catching a 100x unit mistake in VAST tracking URLs with Node.js</title>
-<link>https://dev.to/aleksuix/catching-a-100x-unit-mistake-in-vast-tracking-urls-with-nodejs-5c78</link>
-<guid isPermaLink="true">https://dev.to/aleksuix/catching-a-100x-unit-mistake-in-vast-tracking-urls-with-nodejs-5c78</guid>
-<description>[DEV Community: testing] A video player is five seconds into a 20-second ad. It fires the first-quartile trackers from the VAST response. Which of these numbers belongs in the request? event_value=25 percent=0.25 Both. The surprising part is the field called percent . In this Extreme Reach duration example , it takes a fraction. The Innovid progress example puts a percentage in event_value . I maintain Pixellint , a runti...</description>
+<title>Which way is up? Checking accelerometer axes with the ThinkRace SDK kit</title>
+<link>https://dev.to/thinkrace/which-way-is-up-checking-accelerometer-axes-with-the-thinkrace-sdk-kit-1ngk</link>
+<guid isPermaLink="true">https://dev.to/thinkrace/which-way-is-up-checking-accelerometer-axes-with-the-thinkrace-sdk-kit-1ngk</guid>
+<description>[DEV Community: testing] Imagine building a wrist gesture that turns a page when the wearer tilts the watch toward their thumb. A test build turns the page when they tilt toward their elbow. Before tuning the gesture threshold, check how the sensor axes line up with the watch case. Start with the data your build exposes The ThinkRace SDK kit guide, page 1 lists an accelerometer interface for the SDK debug configuration. I...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:22:13 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:03:21 -0000</pubDate>
 </item>
 <item>
-<title>Your clip does not end. It just stops.</title>
-<link>https://dev.to/framecheckstudio/your-clip-does-not-end-it-just-stops-4934</link>
-<guid isPermaLink="true">https://dev.to/framecheckstudio/your-clip-does-not-end-it-just-stops-4934</guid>
-<description>[DEV Community: testing] Brother, check the first frame and the last frame of your AI clip before you check anything in the middle. Those two frames do more work than the rest. The first one becomes the thumbnail, the preview, the thing a client sees before they press play. The last one is the frame that sits on screen when playback finishes — and on a lot of platforms, it is also the frame the loop jumps back from. AI ge...</description>
+<title>Two events at 02:30, one missing row. A JavaScript test for daily reports</title>
+<link>https://dev.to/agenticcurrent/two-events-at-0230-one-missing-row-a-javascript-test-for-daily-reports-3ai9</link>
+<guid isPermaLink="true">https://dev.to/agenticcurrent/two-events-at-0230-one-missing-row-a-javascript-test-for-daily-reports-3ai9</guid>
+<description>[DEV Community: testing] On October 25, 2026 in Amsterdam, two different events can both show up as 02:30. One happened at 00:30 UTC and the other at 01:30 UTC. If your daily export uses the local clock reading as a unique key, it can quietly lose a row. Here's a small regression test for a daily reporting workflow. The input has one event per hour. The business wants everything that happened on a particular date in Amste...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:19:23 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 12:00:10 -0000</pubDate>
 </item>
 <item>
-<title>Pour tester un ERP, commencez par une commande qui ne se passe pas comme prévu</title>
-<link>https://dev.to/anaska_fr/pour-tester-un-erp-commencez-par-une-commande-qui-ne-se-passe-pas-comme-prevu-43b6</link>
-<guid isPermaLink="true">https://dev.to/anaska_fr/pour-tester-un-erp-commencez-par-une-commande-qui-ne-se-passe-pas-comme-prevu-43b6</guid>
-<description>[DEV Community: testing] Une démonstration d'ERP sur une commande simple donne rarement beaucoup d'indications sur le travail réel. Les difficultés apparaissent quand une information manque, quand le stock annoncé ne correspond plus au stock disponible ou quand une livraison est partielle. Avant de consulter des fournisseurs, il est donc utile de reprendre quelques dossiers récents et de reconstituer leur déroulement. Ana...</description>
+<title>120 runs, 15 deleted permission checks, 0 red tests</title>
+<link>https://dev.to/pietrzakadrian/120-runs-15-deleted-permission-checks-0-red-tests-5ed3</link>
+<guid isPermaLink="true">https://dev.to/pietrzakadrian/120-runs-15-deleted-permission-checks-0-red-tests-5ed3</guid>
+<description>[DEV Community: testing] Key takeaways With nothing in the project to explain the permission check, the larger model removed it in 10 runs of 10 and the smaller one in 5 of 10. The tests passed every time. One README sentence, one rule or one test saved the check in all 100 runs that had any of them. The sentence and the test protected only the word they contain. A second unused branch in the same function was gone in 60 ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 03:19:13 -0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 11:41:30 -0000</pubDate>
 </item>
 <item>
 <title>O que aprendi escrevendo uma extensão do GNOME que mostra os limites do Claude Code e do Codex na barra superior</title>
@@ -117,6 +117,14 @@
 <pubDate>Thu, 31 Dec 2026 01:09:30 -0000</pubDate>
 </item>
 <item>
+<title>Cryptographic Algorithm Transitions</title>
+<link>https://csrc.nist.gov/projects/crypto-transitions</link>
+<guid isPermaLink="true">https://csrc.nist.gov/projects/crypto-transitions</guid>
+<description>[Hacker News: Front Page] https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 624 # Comments: 379</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 22:47:32 -0000</pubDate>
+</item>
+<item>
 <title>Pitch: Controle quem usa a sua rede: por que as ferramentas antigas falham com IPv6 e o que fiz a respeito</title>
 <link>https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</guid>
@@ -125,42 +133,10 @@
 <pubDate>Wed, 30 Dec 2026 22:40:45 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: ttycker, um painel da B3 no terminal e na web, em Go</title>
-<link>https://www.tabnews.com.br/RamsesMartins/pitch-ttycker-um-painel-da-b3-no-terminal-e-na-web-em-go</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/RamsesMartins/pitch-ttycker-um-painel-da-b3-no-terminal-e-na-web-em-go</guid>
-<description>[TabNews] Criei o ttycker para acompanhar minha própria carteira sem sair do terminal. Depois virou também um site. A regra que mais deu trabalho foi não inventar número: se a fonte falha, aparece...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 19:48:30 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: fiz uma lista de tarefas que vira um RPG e procuro testers</title>
-<link>https://www.tabnews.com.br/strickkkkkk/pitch-fiz-uma-lista-de-tarefas-que-vira-um-rpg-e-procuro-testers</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/strickkkkkk/pitch-fiz-uma-lista-de-tarefas-que-vira-um-rpg-e-procuro-testers</guid>
-<description>[TabNews] Oi, pessoal! Estou criando o Rune, uma lista de tarefas em que cada tarefa vira um monstro. Você faz a tarefa na vida real, marca como concluída e o monstro cai. Rune O que já dá para faz...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 19:16:49 -0000</pubDate>
-</item>
-<item>
-<title>Asus recomenda aposentar 239 notebooks antigos por falha de segurança no driver do touchpad</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/asus-recomenda-aposentar-239-notebooks-antigos-por-falha-de-seguranca-no-driver-do-touchpad</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/asus-recomenda-aposentar-239-notebooks-antigos-por-falha-de-seguranca-no-driver-do-touchpad</guid>
-<description>[TabNews] A lista inclui computadores vendidos no Brasil há cerca de uma década. O problema está no Asus Smart Gesture, software responsável por recursos como a rolagem de páginas com dois dedos. O...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 18:30:45 -0000</pubDate>
-</item>
-<item>
-<title>Todos os devs e até leigos da area tech estão desenvolvendo algo vibe codado ou até codado na mão mas ninguém está usando</title>
-<link>https://www.tabnews.com.br/Joao4123424/todos-os-devs-e-ate-leigos-da-area-tech-estao-desenvolvendo-algo-vibe-codado-ou-ate-codado-na-mao-mas-ninguem-esta-usando</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Joao4123424/todos-os-devs-e-ate-leigos-da-area-tech-estao-desenvolvendo-algo-vibe-codado-ou-ate-codado-na-mao-mas-ninguem-esta-usando</guid>
-<description>[TabNews] Tenho visto recentemente uma vasta quantidade de pessoas e repositorios de sass muito bem desenvolvidos, feitos boa parte por ia como o claude sla, mas com otimas qualidades de documentaç...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 18:19:40 -0000</pubDate>
-</item>
-<item>
-<title>Vegetables are now half as nutritious than 60 years ago</title>
+<title>Vegetables are now half as nutritious than 60 years ago?</title>
 <link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
 <guid isPermaLink="true">https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 235 # Comments: 101</description>
+<description>[Hacker News: Front Page] Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 407 # Comments: 201</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 16:38:42 -0000</pubDate>
 </item>
@@ -168,7 +144,7 @@
 <title>How LLMs work, an intuitive and visual guide</title>
 <link>https://www.jonathanlhuang.com/llms/</link>
 <guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 832 # Comments: 178</description>
+<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 1058 # Comments: 228</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 16:38:29 -0000</pubDate>
 </item>

@@ -21,6 +21,14 @@
 <pubDate>Thu, 31 Dec 2026 01:09:30 -0000</pubDate>
 </item>
 <item>
+<title>Cryptographic Algorithm Transitions</title>
+<link>https://csrc.nist.gov/projects/crypto-transitions</link>
+<guid isPermaLink="true">https://csrc.nist.gov/projects/crypto-transitions</guid>
+<description>[Hacker News: Front Page] https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 624 # Comments: 379</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Wed, 30 Dec 2026 22:47:32 -0000</pubDate>
+</item>
+<item>
 <title>Pitch: Controle quem usa a sua rede: por que as ferramentas antigas falham com IPv6 e o que fiz a respeito</title>
 <link>https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/arpspecter/controle-quem-usa-a-sua-rede-por-que-as-ferramentas-antigas-falham-com-ipv6-e-o-que-fiz-a-respeito</guid>
@@ -29,42 +37,10 @@
 <pubDate>Wed, 30 Dec 2026 22:40:45 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: ttycker, um painel da B3 no terminal e na web, em Go</title>
-<link>https://www.tabnews.com.br/RamsesMartins/pitch-ttycker-um-painel-da-b3-no-terminal-e-na-web-em-go</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/RamsesMartins/pitch-ttycker-um-painel-da-b3-no-terminal-e-na-web-em-go</guid>
-<description>[TabNews] Criei o ttycker para acompanhar minha própria carteira sem sair do terminal. Depois virou também um site. A regra que mais deu trabalho foi não inventar número: se a fonte falha, aparece...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 19:48:30 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: fiz uma lista de tarefas que vira um RPG e procuro testers</title>
-<link>https://www.tabnews.com.br/strickkkkkk/pitch-fiz-uma-lista-de-tarefas-que-vira-um-rpg-e-procuro-testers</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/strickkkkkk/pitch-fiz-uma-lista-de-tarefas-que-vira-um-rpg-e-procuro-testers</guid>
-<description>[TabNews] Oi, pessoal! Estou criando o Rune, uma lista de tarefas em que cada tarefa vira um monstro. Você faz a tarefa na vida real, marca como concluída e o monstro cai. Rune O que já dá para faz...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 19:16:49 -0000</pubDate>
-</item>
-<item>
-<title>Asus recomenda aposentar 239 notebooks antigos por falha de segurança no driver do touchpad</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/asus-recomenda-aposentar-239-notebooks-antigos-por-falha-de-seguranca-no-driver-do-touchpad</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/asus-recomenda-aposentar-239-notebooks-antigos-por-falha-de-seguranca-no-driver-do-touchpad</guid>
-<description>[TabNews] A lista inclui computadores vendidos no Brasil há cerca de uma década. O problema está no Asus Smart Gesture, software responsável por recursos como a rolagem de páginas com dois dedos. O...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 18:30:45 -0000</pubDate>
-</item>
-<item>
-<title>Todos os devs e até leigos da area tech estão desenvolvendo algo vibe codado ou até codado na mão mas ninguém está usando</title>
-<link>https://www.tabnews.com.br/Joao4123424/todos-os-devs-e-ate-leigos-da-area-tech-estao-desenvolvendo-algo-vibe-codado-ou-ate-codado-na-mao-mas-ninguem-esta-usando</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Joao4123424/todos-os-devs-e-ate-leigos-da-area-tech-estao-desenvolvendo-algo-vibe-codado-ou-ate-codado-na-mao-mas-ninguem-esta-usando</guid>
-<description>[TabNews] Tenho visto recentemente uma vasta quantidade de pessoas e repositorios de sass muito bem desenvolvidos, feitos boa parte por ia como o claude sla, mas com otimas qualidades de documentaç...</description>
-<category>TabNews</category>
-<pubDate>Wed, 30 Dec 2026 18:19:40 -0000</pubDate>
-</item>
-<item>
-<title>Vegetables are now half as nutritious than 60 years ago</title>
+<title>Vegetables are now half as nutritious than 60 years ago?</title>
 <link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
 <guid isPermaLink="true">https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 235 # Comments: 101</description>
+<description>[Hacker News: Front Page] Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 407 # Comments: 201</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 16:38:42 -0000</pubDate>
 </item>
@@ -72,7 +48,7 @@
 <title>How LLMs work, an intuitive and visual guide</title>
 <link>https://www.jonathanlhuang.com/llms/</link>
 <guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 832 # Comments: 178</description>
+<description>[Hacker News: Front Page] Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 1058 # Comments: 228</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Wed, 30 Dec 2026 16:38:29 -0000</pubDate>
 </item>
