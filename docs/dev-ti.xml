@@ -3,7 +3,23 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 01:03:05 -0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:17:42 -0000</lastBuildDate>
+<item>
+<title>Meu programa achava que a chave de um app de música era um modelo de IA</title>
+<link>https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</guid>
+<description>[TabNews] Estou fazendo o veribom, uma ferramenta de código aberto que lê um projeto e lista a IA que existe nele: os modelos, as empresas que recebem dados e as licenças. Nos primeiros testes, ele...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 06:17:42 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
+<link>https://henrygetz.github.io/PhotoBomb3D/</link>
+<guid isPermaLink="true">https://henrygetz.github.io/PhotoBomb3D/</guid>
+<description>[Hacker News: Front Page] Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 01 Jan 2027 06:00:27 -0000</pubDate>
+</item>
 <item>
 <title>Criei um scanner que analisa suas dependências sem enviar seu código pra nuvem</title>
 <link>https://www.tabnews.com.br/molosk/criei-um-scanner-que-analisa-suas-dependencias-sem-enviar-seu-codigo-pra-nuvem</link>
@@ -11,14 +27,6 @@
 <description>[TabNews] Fala, pessoal! Sou o Bruce e venho construindo o Molosk (molosk.com), uma ferramenta de segurança para dependências de software. A motivação foi simples: a gente instala dezenas (às vezes...</description>
 <category>TabNews</category>
 <pubDate>Fri, 01 Jan 2027 01:03:05 -0000</pubDate>
-</item>
-<item>
-<title>Plaud – Cybersecurity Incident</title>
-<link>https://security.plaud.ai/notice</link>
-<guid isPermaLink="true">https://security.plaud.ai/notice</guid>
-<description>[Hacker News: Front Page] Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 28 # Comments: 6</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 31 Dec 2026 23:32:05 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Criei o maestrinho: uma alternativa open source (e sem limite de workspaces) ao Maestri para orquestrar agentes CLI no Windows.</title>
@@ -35,6 +43,14 @@
 <description>[TabNews] A vulnerabilidade CVE-2026-160591 afeta todas as versões do Vim para terminal anteriores à 9.2.1608. A versão gráfica do editor não é afetada. O problema está no recurso modeline, que per...</description>
 <category>TabNews</category>
 <pubDate>Thu, 31 Dec 2026 17:30:46 -0000</pubDate>
+</item>
+<item>
+<title>Claude Sift Beacon Evidence</title>
+<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+<guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+<description>[Hacker News: Front Page] https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 31 Dec 2026 16:22:24 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>

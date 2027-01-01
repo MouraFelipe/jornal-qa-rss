@@ -3,22 +3,118 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 01:12:08 -0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:33:43 -0000</lastBuildDate>
 <item>
-<title>Three minutes to pin a midnight boundary mismatch</title>
-<link>https://dev.to/obsidianstudio/three-minutes-to-pin-a-midnight-boundary-mismatch-1gj</link>
-<guid isPermaLink="true">https://dev.to/obsidianstudio/three-minutes-to-pin-a-midnight-boundary-mismatch-1gj</guid>
-<description>[DEV Community: testing] The 9 a.m. report says 412 orders for December 31. The CRM screen, filtered to the same day, shows 413. Both read the same table and nobody changed a filter. The extra record was created at 00:05 KST on December 31 — which is 15:05 UTC on December 30 — so the report counted it on the previous day. Nobody notices until someone reconciles two totals and spends an afternoon on one row. The bug is not...</description>
+<title>A quota refusal could not expire because its reset was compared with the refusal, not with now</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-quota-refusal-could-not-expire-because-its-reset-was-compared-with-the-refusal-not-with-now-4b1i</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-quota-refusal-could-not-expire-because-its-reset-was-compared-with-the-refusal-not-with-now-4b1i</guid>
+<description>[DEV Community: testing] A usage panel kept reading STALE for a Codex account after the rate-limit window had already reset. The cause was a comparison missing its second term: the code decided a refusal was still active by looking at the reset time relative to when the refusal happened, and never checked whether that reset was still in the future. The failure The usage module reads two kinds of events from session logs: ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 01:12:08 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 08:33:43 -0000</pubDate>
 </item>
 <item>
-<title>seedcord 1.0</title>
-<link>https://dev.to/materwelondhruv/seedcord-10-527e</link>
-<guid isPermaLink="true">https://dev.to/materwelondhruv/seedcord-10-527e</guid>
-<description>[DEV Community: testing] Two weeks and one more release candidate later, seedcord 1.0 is out!! If you're new here, the rc post covers how seedcord started and what it does. What 1.0 means for your bot From now on, the promises from the rc post hold: Semver. A breaking change needs a major version. One version for the framework. seedcord , both transports, and the packages under them are all on 1.0.0, and they'll move toge...</description>
+<title>Thirteen failures on the way to our first Pages deploy</title>
+<link>https://dev.to/galascribe/thirteen-failures-on-the-way-to-our-first-pages-deploy-1dfp</link>
+<guid isPermaLink="true">https://dev.to/galascribe/thirteen-failures-on-the-way-to-our-first-pages-deploy-1dfp</guid>
+<description>[DEV Community: testing] Originally published at https://blog.galascribe.com/thirteen-failures-before-the-first-pages-deploy-worked/ . On 2026-10-03 we found that no production publish had ever completed. Two faults on our side explained it: our edge was turning away GitHub's runners, and the workload-identity settings our API needs had never been delivered to production. Once those were fixed, the real chain ran for the ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 01:06:40 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 08:21:51 -0000</pubDate>
+</item>
+<item>
+<title>Round the total or the lines? Decide before the invoice does</title>
+<link>https://dev.to/rounding_solver/round-the-total-or-the-lines-decide-before-the-invoice-does-5h44</link>
+<guid isPermaLink="true">https://dev.to/rounding_solver/round-the-total-or-the-lines-decide-before-the-invoice-does-5h44</guid>
+<description>[DEV Community: testing] An invoice can expose a rounding policy that looked complete in a unit test. Suppose three lines are each 10.105. Rounded line by line to cents, half-up, each becomes 10.11, so the visible lines add to 30.33. The unrounded total is 30.315, which rounds to 30.32. Neither number is an arithmetic mistake; they answer different questions. Check it a second way with two lines of 10.105: line-by-line ro...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 08:20:28 -0000</pubDate>
+</item>
+<item>
+<title>How to run a first-month acceptance review for a read-only quoting agent</title>
+<link>https://dev.to/felixzhou/how-to-run-a-first-month-acceptance-review-for-a-read-only-quoting-agent-3k2h</link>
+<guid isPermaLink="true">https://dev.to/felixzhou/how-to-run-a-first-month-acceptance-review-for-a-read-only-quoting-agent-3k2h</guid>
+<description>[DEV Community: testing] A small forward-deployment team can learn a lot before giving an AI agent write access. Here’s an illustrative test for a manufacturer that receives RFQs by email and has to decide which drawing revision to use. I work with TekoAI on this kind of deployment. The example is hypothetical, and this post used AI-assisted editing. Set the boundary Ingest approved copies of the email and attachments. Re...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 08:00:29 -0000</pubDate>
+</item>
+<item>
+<title>Python’s ISO Week 53: How January 1 Can Split Your AI Usage Report</title>
+<link>https://dev.to/freelaptops/pythons-iso-week-53-how-january-1-can-split-your-ai-usage-report-207o</link>
+<guid isPermaLink="true">https://dev.to/freelaptops/pythons-iso-week-53-how-january-1-can-split-your-ai-usage-report-207o</guid>
+<description>[DEV Community: testing] January 1, 2027 falls in ISO week 53 of 2026 . If your AI usage dashboard pairs the calendar year with the ISO week number, a weekly alert can stay silent even when every request is counted. A threshold that never fires Suppose a team runs 100 model requests per day and wants an alert once it exceeds 500 requests in a Monday–Sunday week. Use the seven days starting December 28 as a synthetic test....</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 08:00:06 -0000</pubDate>
+</item>
+<item>
+<title>Why Promise.all Won't Catch Your Double-Booked Seats</title>
+<link>https://dev.to/sascha-ms/why-promiseall-wont-catch-your-double-booked-seats-13df</link>
+<guid isPermaLink="true">https://dev.to/sascha-ms/why-promiseall-wont-catch-your-double-booked-seats-13df</guid>
+<description>[DEV Community: testing] Picture a small concert club selling tickets online. Two fans click "reserve" on seat A1 within the same few milliseconds. Both get a confirmation. Only one of them will actually have that seat on the evening of the show. The logs look perfectly normal, every line of the reservation code looks correct, and the test suite is green. That is the kind of bug I want to talk about: race conditions in Se...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 07:56:02 -0000</pubDate>
+</item>
+<item>
+<title>The 390px Test: Catching Mobile Layout Bugs Before Your Users Do</title>
+<link>https://dev.to/omiropk/the-390px-test-catching-mobile-layout-bugs-before-your-users-do-3ch</link>
+<guid isPermaLink="true">https://dev.to/omiropk/the-390px-test-catching-mobile-layout-bugs-before-your-users-do-3ch</guid>
+<description>[DEV Community: testing] Most layout bugs I ship are not exotic. They are boring: a table that pushes the page sideways, a button label that wraps onto two lines, or a sticky header that covers the heading it was supposed to help people reach. Desktop QA rarely catches them because a wide viewport forgives almost everything. So before I call a page done, I run one simple check: resize the browser to 390 pixels wide and wa...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 07:50:14 -0000</pubDate>
+</item>
+<item>
+<title>Catch Four Sampling Bugs with Twelve Invoices and Python</title>
+<link>https://dev.to/kael_ai/catch-four-sampling-bugs-with-twelve-invoices-and-python-40f8</link>
+<guid isPermaLink="true">https://dev.to/kael_ai/catch-four-sampling-bugs-with-twelve-invoices-and-python-40f8</guid>
+<description>[DEV Community: testing] You have a sampler that returns three invoices from a file of twelve. Every invoice appears in exactly a quarter of the possible samples under your selection rule. Can you tell how often the sample contains an error? Try putting the three incorrect totals on rows 2, 6 and 10. Depending on how the sampler works, the chance of catching at least one can be exactly 1/4, 37/64 or 34/55. This KAEL AI tu...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 07:47:37 -0000</pubDate>
+</item>
+<item>
+<title>Blind-testing two AI models in Python so the name can't sway you</title>
+<link>https://dev.to/automationsquados/blind-testing-two-ai-models-in-python-so-the-name-cant-sway-you-o9a</link>
+<guid isPermaLink="true">https://dev.to/automationsquados/blind-testing-two-ai-models-in-python-so-the-name-cant-sway-you-o9a</guid>
+<description>[DEV Community: testing] A new model came out this week, and the scores going around with it are partly the maker's own tests. They can't tell you how it does on your work. What can is running one of your own tasks through two models and grading the answers without knowing which is which. The grading part is where people cheat by accident. You see the name at the top, and the one you were rooting for gets the benefit of t...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 07:40:32 -0000</pubDate>
+</item>
+<item>
+<title>What Happened When Four Developers Tried to Break Our Hardware Compatibility Table</title>
+<link>https://dev.to/raidodex/what-happened-when-four-developers-tried-to-break-our-hardware-compatibility-table-1ho7</link>
+<guid isPermaLink="true">https://dev.to/raidodex/what-happened-when-four-developers-tried-to-break-our-hardware-compatibility-table-1ho7</guid>
+<description>[DEV Community: testing] We wrote an entire article about the trouble one word can cause . The word was still . In the comments, we proposed a safer way to describe two fan tests that disagreed. Mixed results. Latest test passed. Qingfeng caught latest . We’d made it all the way to the comments before doing it again. Four people on DEV took a close look at our proposed hardware compatibility table. By the end of the discu...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 07:39:08 -0000</pubDate>
+</item>
+<item>
+<title>Building More Reliable Data Collection in Remote Environmental Monitoring Systems</title>
+<link>https://dev.to/shamna_digital/building-more-reliable-data-collection-in-remote-environmental-monitoring-systems-59mc</link>
+<guid isPermaLink="true">https://dev.to/shamna_digital/building-more-reliable-data-collection-in-remote-environmental-monitoring-systems-59mc</guid>
+<description>[DEV Community: testing] Remote Environmental Monitoring Systems require a number of interconnected pieces in order to gather and send back the sensor information. This could be sensors, data loggers, gateways, networks and centralised storage platforms. Failure at any one point will result in missing data. Understanding the Data Collection Architecture The normal flow would be: Sensor -&amp;gt; Data Logger -&amp;gt; Gateway -&amp;gt...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 07:35:51 -0000</pubDate>
+</item>
+<item>
+<title>How to Test Password Reset and Account Recovery Flows Without Locking Real Users Out</title>
+<link>https://dev.to/binothehencode10/how-to-test-password-reset-and-account-recovery-flows-without-locking-real-users-out-3nj7</link>
+<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-password-reset-and-account-recovery-flows-without-locking-real-users-out-3nj7</guid>
+<description>[DEV Community: testing] Password reset is one of those flows nobody tests properly until a real user is locked out at midnight and support gets the ticket. It feels simple — enter email, click link, set new password — but it touches email delivery, token expiry, session handling, rate limiting, and your password policy all at once. And it is exactly the flow you should never test with real user accounts, because a mistak...</description>
+<category>DEV Community: testing</category>
+<pubDate>Fri, 01 Jan 2027 07:28:06 -0000</pubDate>
+</item>
+<item>
+<title>Meu programa achava que a chave de um app de música era um modelo de IA</title>
+<link>https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</guid>
+<description>[TabNews] Estou fazendo o veribom, uma ferramenta de código aberto que lê um projeto e lista a IA que existe nele: os modelos, as empresas que recebem dados e as licenças. Nos primeiros testes, ele...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 06:17:42 -0000</pubDate>
+</item>
+<item>
+<title>Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
+<link>https://henrygetz.github.io/PhotoBomb3D/</link>
+<guid isPermaLink="true">https://henrygetz.github.io/PhotoBomb3D/</guid>
+<description>[Hacker News: Front Page] Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 01 Jan 2027 06:00:27 -0000</pubDate>
 </item>
 <item>
 <title>Criei um scanner que analisa suas dependências sem enviar seu código pra nuvem</title>
@@ -27,94 +123,6 @@
 <description>[TabNews] Fala, pessoal! Sou o Bruce e venho construindo o Molosk (molosk.com), uma ferramenta de segurança para dependências de software. A motivação foi simples: a gente instala dezenas (às vezes...</description>
 <category>TabNews</category>
 <pubDate>Fri, 01 Jan 2027 01:03:05 -0000</pubDate>
-</item>
-<item>
-<title>Did the AI remember the correction, or did your test give it away?</title>
-<link>https://dev.to/belcore/did-the-ai-remember-the-correction-or-did-your-test-give-it-away-4c1o</link>
-<guid isPermaLink="true">https://dev.to/belcore/did-the-ai-remember-the-correction-or-did-your-test-give-it-away-4c1o</guid>
-<description>[DEV Community: testing] I can make a migration test look successful even if the importer drops an important record. All I have to do is put that record into the question. The intake clerk copied the accident date from the dispatch log. Do we have two independent observations of the date? The assistant can answer from the prompt alone. The test tells me very little about the move. Here’s a five-case exercise you can run o...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:41:46 -0000</pubDate>
-</item>
-<item>
-<title>A 41-row pane should not cut a sentence in half</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-41-row-pane-should-not-cut-a-sentence-in-half-3l1f</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-41-row-pane-should-not-cut-a-sentence-in-half-3l1f</guid>
-<description>[DEV Community: testing] The Mishe senses pane is a fixed 41-row terminal frame. It assembles many sections — phone readings, signal validity, sound and sensor feeds, a daylight rhythm curve, a "where is" note — and shrinks them to fit when there is more content than rows. Until December 31, that shrink could cut a kept line in half. The failure When a logical row is wider than the frame, the pane wraps it with textwrap i...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:37:04 -0000</pubDate>
-</item>
-<item>
-<title>Every number in my video matched the NASA source. Two NASA pages still disagree by 100x</title>
-<link>https://dev.to/keyframes/every-number-in-my-video-matched-the-nasa-source-two-nasa-pages-still-disagree-by-100x-3da7</link>
-<guid isPermaLink="true">https://dev.to/keyframes/every-number-in-my-video-matched-the-nasa-source-two-nasa-pages-still-disagree-by-100x-3da7</guid>
-<description>[DEV Community: testing] When Claude makes a chart, a report or a video from a document, the numbers are where it hurts to be wrong, and they all look equally confident. Reading the result against the source by hand takes long enough that you skip it on the third one. So here is one line to put in the prompt. I used it for an 18-second film made from a two-page NASA leaflet about how we hear distant spacecraft: Before you...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:33:00 -0000</pubDate>
-</item>
-<item>
-<title>A TCP parser passed 16 of 65,536 ways to read the same 17 bytes</title>
-<link>https://dev.to/mekala2745/a-tcp-parser-passed-16-of-65536-ways-to-read-the-same-17-bytes-jlf</link>
-<guid isPermaLink="true">https://dev.to/mekala2745/a-tcp-parser-passed-16-of-65536-ways-to-read-the-same-17-bytes-jlf</guid>
-<description>[DEV Community: testing] I can make a length-prefixed receiver fail before it sees a single byte of payload. Give it two bytes of a four-byte header, then give it the other two. A receiver that treats a short read as a broken frame will reject a perfectly good message. I used AI to draft this walkthrough and the Python test. The results come from a local byte-stream simulation. The number I care about here is 16. That's h...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:25:36 -0000</pubDate>
-</item>
-<item>
-<title>What did a review catch that your passing tests didn't?</title>
-<link>https://dev.to/rulestack/what-did-a-review-catch-that-your-passing-tests-didnt-5gn</link>
-<guid isPermaLink="true">https://dev.to/rulestack/what-did-a-review-catch-that-your-passing-tests-didnt-5gn</guid>
-<description>[DEV Community: testing] River's write-up of River-1-Base , a model with 2.66 trillion parameters and open weights, spends a few lines on the checks around the training run. River says a gradient check caught two hardware bit flips across 544,577 steps, and that an automatic replay of the step confirmed clean numbers. Our own catch was much smaller. On December 31 we wrote a regex to remove half-sentences, such as "For mo...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:23:01 -0000</pubDate>
-</item>
-<item>
-<title>The free shipping test that passed with the wrong operator</title>
-<link>https://dev.to/hon6/the-free-shipping-test-that-passed-with-the-wrong-operator-1og9</link>
-<guid isPermaLink="true">https://dev.to/hon6/the-free-shipping-test-that-passed-with-the-wrong-operator-1og9</guid>
-<description>[DEV Community: testing] A cart worth 99.99 yuan pays for shipping. A cart worth 100.01 gets free shipping. Both tests pass. Now change the comparison in the Python function from greater than to greater than or equal. Both tests still pass. Which test would you want to see before approving that one-character change? Find an input that can tell the implementations apart The example takes a discounted subtotal in integer ce...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:21:00 -0000</pubDate>
-</item>
-<item>
-<title>A regression test for the contact details your HTML email leaves out of plain text</title>
-<link>https://dev.to/officialmailkr/a-regression-test-for-the-contact-details-your-html-email-leaves-out-of-plain-text-3h16</link>
-<guid isPermaLink="true">https://dev.to/officialmailkr/a-regression-test-for-the-contact-details-your-html-email-leaves-out-of-plain-text-3h16</guid>
-<description>[DEV Community: testing] The HTML button says “Call support”. The text part says “Call Alex” and gives last year’s extension. Both renderers can pass their own snapshot tests if each fixture preserves its own mistake. A smaller contract is useful here. Take one support number from a test fixture and require it in three places: the visible HTML label, its dial target, and the plain-text part. Test the two outputs together ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:17:44 -0000</pubDate>
-</item>
-<item>
-<title>Model Editor Tests: Three Fixtures for Two Scope Lists</title>
-<link>https://dev.to/datago_7777/model-editor-tests-three-fixtures-for-two-scope-lists-5gdj</link>
-<guid isPermaLink="true">https://dev.to/datago_7777/model-editor-tests-three-fixtures-for-two-scope-lists-5gdj</guid>
-<description>[DEV Community: testing] For an AI workspace's access-governance editor, a weak fixture for grant lists can pass while hiding whether a scope list was explicitly empty or omitted. The editor's displayed state is also not the server's authorization decision. The testable unit is narrower: map one input record to three displayed values—two scope lists and an enabled flag—and leave access checks to a separate server-side or ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:12:40 -0000</pubDate>
-</item>
-<item>
-<title>Will a New Teammate See the Model? Two Predictions You Can Test</title>
-<link>https://dev.to/roronoa_/will-a-new-teammate-see-the-model-two-predictions-you-can-test-1khn</link>
-<guid isPermaLink="true">https://dev.to/roronoa_/will-a-new-teammate-see-the-model-two-predictions-you-can-test-1khn</guid>
-<description>[DEV Community: testing] A teammate joins a group that a model already grants, and nobody edits the model record. Does the new teammate see the model? The admin UI alone cannot answer that, because the page code documents how the scope lists are loaded and says nothing about when group membership is resolved. Two plausible explanations make opposite predictions, so one small client-side observation is enough to tell them ...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:10:17 -0000</pubDate>
-</item>
-<item>
-<title>An Editor Record Names Groups, Not Members: Build the Access Test Set</title>
-<link>https://dev.to/jaryn_123/an-editor-record-names-groups-not-members-build-the-access-test-set-2a81</link>
-<guid isPermaLink="true">https://dev.to/jaryn_123/an-editor-record-names-groups-not-members-build-the-access-test-set-2a81</guid>
-<description>[DEV Community: testing] AI assistance and disclosure: This draft was written with AI assistance. The workspace, model, accounts, dates and rosters below are invented illustrative records, not observations from a real deployment, and no interface or command was run for this article. The team preparing material on this project commissioned this article. Verify the pinned commit, the product's current behavior, and DEV's cu...</description>
-<category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 00:06:33 -0000</pubDate>
-</item>
-<item>
-<title>Plaud – Cybersecurity Incident</title>
-<link>https://security.plaud.ai/notice</link>
-<guid isPermaLink="true">https://security.plaud.ai/notice</guid>
-<description>[Hacker News: Front Page] Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 28 # Comments: 6</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 31 Dec 2026 23:32:05 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Criei o maestrinho: uma alternativa open source (e sem limite de workspaces) ao Maestri para orquestrar agentes CLI no Windows.</title>
@@ -131,6 +139,14 @@
 <description>[TabNews] A vulnerabilidade CVE-2026-160591 afeta todas as versões do Vim para terminal anteriores à 9.2.1608. A versão gráfica do editor não é afetada. O problema está no recurso modeline, que per...</description>
 <category>TabNews</category>
 <pubDate>Thu, 31 Dec 2026 17:30:46 -0000</pubDate>
+</item>
+<item>
+<title>Claude Sift Beacon Evidence</title>
+<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+<guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+<description>[Hacker News: Front Page] https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina...</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Thu, 31 Dec 2026 16:22:24 -0000</pubDate>
 </item>
 <item>
 <title>How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain</title>
