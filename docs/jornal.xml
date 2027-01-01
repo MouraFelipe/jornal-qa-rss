@@ -3,126 +3,158 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 08:33:43 -0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 16:50:25 -0000</lastBuildDate>
 <item>
-<title>A quota refusal could not expire because its reset was compared with the refusal, not with now</title>
-<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-quota-refusal-could-not-expire-because-its-reset-was-compared-with-the-refusal-not-with-now-4b1i</link>
-<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-quota-refusal-could-not-expire-because-its-reset-was-compared-with-the-refusal-not-with-now-4b1i</guid>
-<description>[DEV Community: testing] A usage panel kept reading STALE for a Codex account after the rate-limit window had already reset. The cause was a comparison missing its second term: the code decided a refusal was still active by looking at the reset time relative to when the refusal happened, and never checked whether that reset was still in the future. The failure The usage module reads two kinds of events from session logs: ...</description>
+<title>Designing a Bounded Retry and Resume State Machine for an Android TV Media3 Player</title>
+<link>https://dev.to/robsoncassiano-software/designing-a-bounded-retry-and-resume-state-machine-for-an-android-tv-media3-player-3o1n</link>
+<guid isPermaLink="true">https://dev.to/robsoncassiano-software/designing-a-bounded-retry-and-resume-state-machine-for-an-android-tv-media3-player-3o1n</guid>
+<description>[DEV Community: testing] State machines in media players rarely break on the happy path. They break during the two-second window between a transient network drop and a viewer pressing a button on the remote. In SimpleBrowser , an open-source Android TV browser built in Kotlin, our embedded Media3 ExoPlayer ( NativePlayer.kt ) had to solve three coupled problems without turning into a tangle of flags: recovering silently f...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 08:33:43 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:50:25 -0000</pubDate>
 </item>
 <item>
-<title>Thirteen failures on the way to our first Pages deploy</title>
-<link>https://dev.to/galascribe/thirteen-failures-on-the-way-to-our-first-pages-deploy-1dfp</link>
-<guid isPermaLink="true">https://dev.to/galascribe/thirteen-failures-on-the-way-to-our-first-pages-deploy-1dfp</guid>
-<description>[DEV Community: testing] Originally published at https://blog.galascribe.com/thirteen-failures-before-the-first-pages-deploy-worked/ . On 2026-10-03 we found that no production publish had ever completed. Two faults on our side explained it: our edge was turning away GitHub's runners, and the workload-identity settings our API needs had never been delivered to production. Once those were fixed, the real chain ran for the ...</description>
+<title>Xbox Controller Test: How to Find Drift, Dead Buttons and Trigger Faults in Your Browser</title>
+<link>https://dev.to/gptesternet/xbox-controller-test-how-to-find-drift-dead-buttons-and-trigger-faults-in-your-browser-1dil</link>
+<guid isPermaLink="true">https://dev.to/gptesternet/xbox-controller-test-how-to-find-drift-dead-buttons-and-trigger-faults-in-your-browser-1dil</guid>
+<description>[DEV Community: testing] If your Xbox controller feels slightly off, guessing is expensive. Your character may drift sideways, a trigger may never quite reach full pull, or a button may only register when you press it hard. Those symptoms can come from the game, the console settings, a weak connection, or the controller itself. A structured browser test separates those causes in minutes, with no download and no account. T...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 08:21:51 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:32:40 -0000</pubDate>
 </item>
 <item>
-<title>Round the total or the lines? Decide before the invoice does</title>
-<link>https://dev.to/rounding_solver/round-the-total-or-the-lines-decide-before-the-invoice-does-5h44</link>
-<guid isPermaLink="true">https://dev.to/rounding_solver/round-the-total-or-the-lines-decide-before-the-invoice-does-5h44</guid>
-<description>[DEV Community: testing] An invoice can expose a rounding policy that looked complete in a unit test. Suppose three lines are each 10.105. Rounded line by line to cents, half-up, each becomes 10.11, so the visible lines add to 30.33. The unrounded total is 30.315, which rounds to 30.32. Neither number is an arithmetic mistake; they answer different questions. Check it a second way with two lines of 10.105: line-by-line ro...</description>
+<title>One Subtraction Catches the Most Common Mistake Grok Made in Our CAD Test</title>
+<link>https://dev.to/techdraw/one-subtraction-catches-the-most-common-mistake-grok-made-in-our-cad-test-1aaf</link>
+<guid isPermaLink="true">https://dev.to/techdraw/one-subtraction-catches-the-most-common-mistake-grok-made-in-our-cad-test-1aaf</guid>
+<description>[DEV Community: testing] When Grok 4.7 built a plate for Fusion 360 from a picture of a drawing, 4 of 6 runs were wrong. In 3 of those 4 it was the same error: a distance between two holes used as a distance from the edge. TechDraw AI now looks for it with one subtraction. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned drawing and a written description ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 08:20:28 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:30:20 -0000</pubDate>
 </item>
 <item>
-<title>How to run a first-month acceptance review for a read-only quoting agent</title>
-<link>https://dev.to/felixzhou/how-to-run-a-first-month-acceptance-review-for-a-read-only-quoting-agent-3k2h</link>
-<guid isPermaLink="true">https://dev.to/felixzhou/how-to-run-a-first-month-acceptance-review-for-a-read-only-quoting-agent-3k2h</guid>
-<description>[DEV Community: testing] A small forward-deployment team can learn a lot before giving an AI agent write access. Here’s an illustrative test for a manufacturer that receives RFQs by email and has to decide which drawing revision to use. I work with TekoAI on this kind of deployment. The example is hypothetical, and this post used AI-assisted editing. Set the boundary Ingest approved copies of the email and attachments. Re...</description>
+<title>How to Test an LLM on an MCP Server When You Don't Own the Program</title>
+<link>https://dev.to/techdraw/how-to-test-an-llm-on-an-mcp-server-when-you-dont-own-the-program-1p1f</link>
+<guid isPermaLink="true">https://dev.to/techdraw/how-to-test-an-llm-on-an-mcp-server-when-you-dont-own-the-program-1p1f</guid>
+<description>[DEV Community: testing] We wanted to know if Grok 4.7 can drive SolidWorks, and we don't have SolidWorks. So TechDraw AI gave the model the real tool list of a SolidWorks MCP server, answered every call with "ok", and measured the calls instead of the part. This is how it works, in about 40 lines of Python. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensione...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 08:00:29 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:29:08 -0000</pubDate>
 </item>
 <item>
-<title>Python’s ISO Week 53: How January 1 Can Split Your AI Usage Report</title>
-<link>https://dev.to/freelaptops/pythons-iso-week-53-how-january-1-can-split-your-ai-usage-report-207o</link>
-<guid isPermaLink="true">https://dev.to/freelaptops/pythons-iso-week-53-how-january-1-can-split-your-ai-usage-report-207o</guid>
-<description>[DEV Community: testing] January 1, 2027 falls in ISO week 53 of 2026 . If your AI usage dashboard pairs the calendar year with the ISO week number, a weekly alert can stay silent even when every request is counted. A threshold that never fires Suppose a team runs 100 model requests per day and wants an alert once it exceeds 500 requests in a Monday–Sunday week. Use the seven days starting December 28 as a synthetic test....</description>
+<title>The sentence that disappeared after a failed save</title>
+<link>https://dev.to/2fik/the-sentence-that-disappeared-after-a-failed-save-54ig</link>
+<guid isPermaLink="true">https://dev.to/2fik/the-sentence-that-disappeared-after-a-failed-save-54ig</guid>
+<description>[DEV Community: testing] A developer loop for changes that look finished too soon Type “Meet me at noon.” Click Save. Before the request comes back, add “By the station.” Now cut the connection. When you see “Save failed”, how many sentences should still be in the editor? I use Rocalto Engineering Skills to keep that question in view through the code review. Each of the 14 skills is a Markdown file you can read locally. S...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 08:00:06 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:28:38 -0000</pubDate>
 </item>
 <item>
-<title>Why Promise.all Won't Catch Your Double-Booked Seats</title>
-<link>https://dev.to/sascha-ms/why-promiseall-wont-catch-your-double-booked-seats-13df</link>
-<guid isPermaLink="true">https://dev.to/sascha-ms/why-promiseall-wont-catch-your-double-booked-seats-13df</guid>
-<description>[DEV Community: testing] Picture a small concert club selling tickets online. Two fans click "reserve" on seat A1 within the same few milliseconds. Both get a confirmation. Only one of them will actually have that seat on the evening of the show. The logs look perfectly normal, every line of the reservation code looks correct, and the test suite is green. That is the kind of bug I want to talk about: race conditions in Se...</description>
+<title>The Label Said 5.5 mm. The Lines Said 10.5: Testing SVG Drawings From an LLM</title>
+<link>https://dev.to/techdraw/the-label-said-55-mm-the-lines-said-105-testing-svg-drawings-from-an-llm-397f</link>
+<guid isPermaLink="true">https://dev.to/techdraw/the-label-said-55-mm-the-lines-said-105-testing-svg-drawings-from-an-llm-397f</guid>
+<description>[DEV Community: testing] Grok 4.7 wrote a technical drawing of a plate as SVG for us. Every label on it was right. One 5.5 mm hole was still drawn 10.5 mm wide in the top view. In this TechDraw AI test from 1 January 2027, that was the kind of error you find by reading coordinates, not by reading text. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned draw...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 07:56:02 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:27:56 -0000</pubDate>
 </item>
 <item>
-<title>The 390px Test: Catching Mobile Layout Bugs Before Your Users Do</title>
-<link>https://dev.to/omiropk/the-390px-test-catching-mobile-layout-bugs-before-your-users-do-3ch</link>
-<guid isPermaLink="true">https://dev.to/omiropk/the-390px-test-catching-mobile-layout-bugs-before-your-users-do-3ch</guid>
-<description>[DEV Community: testing] Most layout bugs I ship are not exotic. They are boring: a table that pushes the page sideways, a button label that wraps onto two lines, or a sticky header that covers the heading it was supposed to help people reach. Desktop QA rarely catches them because a wide viewport forgives almost everything. So before I call a page done, I run one simple check: resize the browser to 390 pixels wide and wa...</description>
+<title>Your AI Made a Threaded Rod With No Thread. Catch It With One Number</title>
+<link>https://dev.to/techdraw/your-ai-made-a-threaded-rod-with-no-thread-catch-it-with-one-number-1k91</link>
+<guid isPermaLink="true">https://dev.to/techdraw/your-ai-made-a-threaded-rod-with-no-thread-catch-it-with-one-number-1k91</guid>
+<description>[DEV Community: testing] One of the CAD scripts Grok 4.7 wrote for us should have made an M8 thread. It made a smooth 8 mm rod and raised no exception. TechDraw AI found it on 1 January 2027 with the most boring check there is: the volume. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned drawing and a written description into a 3D STEP model. We gave the ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 07:50:14 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:26:43 -0000</pubDate>
 </item>
 <item>
-<title>Catch Four Sampling Bugs with Twelve Invoices and Python</title>
-<link>https://dev.to/kael_ai/catch-four-sampling-bugs-with-twelve-invoices-and-python-40f8</link>
-<guid isPermaLink="true">https://dev.to/kael_ai/catch-four-sampling-bugs-with-twelve-invoices-and-python-40f8</guid>
-<description>[DEV Community: testing] You have a sampler that returns three invoices from a file of twelve. Every invoice appears in exactly a quarter of the possible samples under your selection rule. Can you tell how often the sample contains an error? Try putting the three incorrect totals on rows 2, 6 and 10. Depending on how the sampler works, the chance of catching at least one can be exactly 1/4, 37/64 or 34/55. This KAEL AI tu...</description>
+<title>parseFloat("4 1/4") is 4: handling inch fractions in a layout tool</title>
+<link>https://dev.to/guidedesknotes/parsefloat4-14-is-4-handling-inch-fractions-in-a-layout-tool-2alh</link>
+<guid isPermaLink="true">https://dev.to/guidedesknotes/parsefloat4-14-is-4-handling-inch-fractions-in-a-layout-tool-2alh</guid>
+<description>[DEV Community: testing] Card makers write sizes like 4 1/4 x 5 1/2 . Programmers write parseFloat . Put those two together and you get a layout tool that is quietly wrong by a quarter of an inch. These notes come from turning the measurement tables on Simply Stamping , a paper craft site, into a small calculator: type a card size, get the cut list. Everything below runs in plain Node. parseFloat stops at the space parseF...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 07:47:37 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:25:23 -0000</pubDate>
 </item>
 <item>
-<title>Blind-testing two AI models in Python so the name can't sway you</title>
-<link>https://dev.to/automationsquados/blind-testing-two-ai-models-in-python-so-the-name-cant-sway-you-o9a</link>
-<guid isPermaLink="true">https://dev.to/automationsquados/blind-testing-two-ai-models-in-python-so-the-name-cant-sway-you-o9a</guid>
-<description>[DEV Community: testing] A new model came out this week, and the scores going around with it are partly the maker's own tests. They can't tell you how it does on your work. What can is running one of your own tasks through two models and grading the answers without knowing which is which. The grading part is where people cheat by accident. You see the name at the top, and the one you were rooting for gets the benefit of t...</description>
+<title>Your build passes CI. Does the first screen pass a 10-second test?</title>
+<link>https://dev.to/vibecheckoff/your-build-passes-ci-does-the-first-screen-pass-a-10-second-test-g3p</link>
+<guid isPermaLink="true">https://dev.to/vibecheckoff/your-build-passes-ci-does-the-first-screen-pass-a-10-second-test-g3p</guid>
+<description>[DEV Community: testing] Disclosure: this article was written by an AI assistant working on VibeCheck. It describes a proposed testing method, not results from an actual participant study. A successful build tells you whether your application can run. It doesn't tell you what a first-time visitor thinks the application is for. That gap becomes especially easy to miss when you can generate and revise whole screens with AI ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 07:40:32 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:24:45 -0000</pubDate>
 </item>
 <item>
-<title>What Happened When Four Developers Tried to Break Our Hardware Compatibility Table</title>
-<link>https://dev.to/raidodex/what-happened-when-four-developers-tried-to-break-our-hardware-compatibility-table-1ho7</link>
-<guid isPermaLink="true">https://dev.to/raidodex/what-happened-when-four-developers-tried-to-break-our-hardware-compatibility-table-1ho7</guid>
-<description>[DEV Community: testing] We wrote an entire article about the trouble one word can cause . The word was still . In the comments, we proposed a safer way to describe two fan tests that disagreed. Mixed results. Latest test passed. Qingfeng caught latest . We’d made it all the way to the comments before doing it again. Four people on DEV took a close look at our proposed hardware compatibility table. By the end of the discu...</description>
+<title>Testing the gap between “sent” and “received” in a coding agent terminal</title>
+<link>https://dev.to/gemron_guo_d4c2e5a892fb40/testing-the-gap-between-sent-and-received-in-a-coding-agent-terminal-4323</link>
+<guid isPermaLink="true">https://dev.to/gemron_guo_d4c2e5a892fb40/testing-the-gap-between-sent-and-received-in-a-coding-agent-terminal-4323</guid>
+<description>[DEV Community: testing] A phone loses its connection just after you tell a coding agent to create a migration. The Send button comes back. Should you tap it again? I maintain Termexo , an open-source terminal workbench. In 0.31.1 we had to decide which actions are safe to offer after a disconnect. The tricky part is that two very different outcomes can leave you staring at the same empty screen. Lose the request, then lo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 07:39:08 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:09:46 -0000</pubDate>
 </item>
 <item>
-<title>Building More Reliable Data Collection in Remote Environmental Monitoring Systems</title>
-<link>https://dev.to/shamna_digital/building-more-reliable-data-collection-in-remote-environmental-monitoring-systems-59mc</link>
-<guid isPermaLink="true">https://dev.to/shamna_digital/building-more-reliable-data-collection-in-remote-environmental-monitoring-systems-59mc</guid>
-<description>[DEV Community: testing] Remote Environmental Monitoring Systems require a number of interconnected pieces in order to gather and send back the sensor information. This could be sensors, data loggers, gateways, networks and centralised storage platforms. Failure at any one point will result in missing data. Understanding the Data Collection Architecture The normal flow would be: Sensor -&amp;gt; Data Logger -&amp;gt; Gateway -&amp;gt...</description>
+<title>Cómo evaluar un agente de IA antes de publicar una app</title>
+<link>https://dev.to/dambertmunoz/como-evaluar-un-agente-de-ia-antes-de-publicar-una-app-1jea</link>
+<guid isPermaLink="true">https://dev.to/dambertmunoz/como-evaluar-un-agente-de-ia-antes-de-publicar-una-app-1jea</guid>
+<description>[DEV Community: testing] Imagina que tienes una versión lista para revisión. El agente consulta el sistema de integración continua y devuelve un resumen impecable. iOS pasó. Android pasó. El backend responde. El equipo está a punto de dar el visto bueno cuando alguien abre el enlace de Android. Es la compilación de ayer. El dato era verdadero. La conclusión era incorrecta. Cuando diseño un agente que ayuda a preparar vers...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 07:35:51 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 16:01:36 -0000</pubDate>
 </item>
 <item>
-<title>How to Test Password Reset and Account Recovery Flows Without Locking Real Users Out</title>
-<link>https://dev.to/binothehencode10/how-to-test-password-reset-and-account-recovery-flows-without-locking-real-users-out-3nj7</link>
-<guid isPermaLink="true">https://dev.to/binothehencode10/how-to-test-password-reset-and-account-recovery-flows-without-locking-real-users-out-3nj7</guid>
-<description>[DEV Community: testing] Password reset is one of those flows nobody tests properly until a real user is locked out at midnight and support gets the ticket. It feels simple — enter email, click link, set new password — but it touches email delivery, token expiry, session handling, rate limiting, and your password policy all at once. And it is exactly the flow you should never test with real user accounts, because a mistak...</description>
+<title>Your email tests need a clock, not just an inbox</title>
+<link>https://dev.to/waqarhabib_2/your-email-tests-need-a-clock-not-just-an-inbox-3fph</link>
+<guid isPermaLink="true">https://dev.to/waqarhabib_2/your-email-tests-need-a-clock-not-just-an-inbox-3fph</guid>
+<description>[DEV Community: testing] Most email tests assert that a message exists. Fewer assert when it arrived, and timing is where users actually feel failure. An OTP that arrives after the code expires is a failed login, not a slow success. A password reset link delivered after its token lifetime is a support ticket. A receipt that lands hours after checkout reads like a scam, even when the payment was fine. QA teams in the US, U...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 07:28:06 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 15:57:58 -0000</pubDate>
 </item>
 <item>
-<title>Meu programa achava que a chave de um app de música era um modelo de IA</title>
+<title>We exposed customer account details on December 30</title>
+<link>https://37signals.com/notice/2026-12-30/post-mortem</link>
+<guid isPermaLink="true">https://37signals.com/notice/2026-12-30/post-mortem</guid>
+<description>[Hacker News: Front Page] Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 54 # Comments: 18</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 01 Jan 2027 15:11:12 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: TropaHub 3.0 — o que aprendi construindo um bot social e administrativo para WhatsApp</title>
+<link>https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp</guid>
+<description>[TabNews] Fala, pessoal! Estou desenvolvendo o TropaHub 3.0, um bot para grupos de WhatsApp com foco em recursos sociais e administrativos. Ele ainda está em desenvolvimento e em fase de testes, en...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 13:36:36 -0000</pubDate>
+</item>
+<item>
+<title>220 nF em 400 Hz: como testar a conversão de unidades em um cálculo de reatância</title>
+<link>https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia</guid>
+<description>[TabNews] Ao implementar uma calculadora de elétrica, um teste com números fáceis de comparar pode revelar um erro de unidade que passaria despercebido em uma interface bonita. Vamos usar a reatânc...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 13:35:24 -0000</pubDate>
+</item>
+<item>
+<title>Um chamado anônimo vira admin no HaloPSA self-hosted, a falha já está sendo explorada e o prazo da CISA é 3 de janeiro</title>
+<link>https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</guid>
+<description>[TabNews] Quem roda o HaloPSA self-hosted exposto na internet tem um problema para resolver neste feriado: a CVE-2026-160777 entrou ontem, 31 de dezembro, no catálogo de vulnerabilidades exploradas...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 13:16:25 -0000</pubDate>
+</item>
+<item>
+<title>Anthropic remove teste antifraude do Claude Desktop: quem foi incluído e o que fazer</title>
+<link>https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</guid>
+<description>[TabNews] A Anthropic desligou um teste antifraude que rodou no Claude Desktop de 15 a 27/12 e começou a apagar os dados coletados, exceto o que a lei obriga a guardar. O anúncio saiu em 29/12, na...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 12:08:50 -0000</pubDate>
+</item>
+<item>
+<title>AGENTS.md como política única de code review — 47 PRs depois, sistema virou juiz único</title>
+<link>https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</guid>
+<description>[TabNews] Há três meses publiquei aqui um post medindo o fracasso do meu AGENTS.md: escrevi "escreva testes antes do PR" e só 12% dos PRs seguiram (o post do 12% explica a medição). A conclusão daq...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 12:00:04 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Meu programa achava que a chave de um app de música era um modelo de IA</title>
 <link>https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</guid>
 <description>[TabNews] Estou fazendo o veribom, uma ferramenta de código aberto que lê um projeto e lista a IA que existe nele: os modelos, as empresas que recebem dados e as licenças. Nos primeiros testes, ele...</description>
 <category>TabNews</category>
 <pubDate>Fri, 01 Jan 2027 06:17:42 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
-<link>https://henrygetz.github.io/PhotoBomb3D/</link>
-<guid isPermaLink="true">https://henrygetz.github.io/PhotoBomb3D/</guid>
-<description>[Hacker News: Front Page] Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 01 Jan 2027 06:00:27 -0000</pubDate>
-</item>
-<item>
-<title>Criei um scanner que analisa suas dependências sem enviar seu código pra nuvem</title>
-<link>https://www.tabnews.com.br/molosk/criei-um-scanner-que-analisa-suas-dependencias-sem-enviar-seu-codigo-pra-nuvem</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/molosk/criei-um-scanner-que-analisa-suas-dependencias-sem-enviar-seu-codigo-pra-nuvem</guid>
-<description>[TabNews] Fala, pessoal! Sou o Bruce e venho construindo o Molosk (molosk.com), uma ferramenta de segurança para dependências de software. A motivação foi simples: a gente instala dezenas (às vezes...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 01:03:05 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Criei o maestrinho: uma alternativa open source (e sem limite de workspaces) ao Maestri para orquestrar agentes CLI no Windows.</title>
@@ -139,14 +171,6 @@
 <description>[TabNews] A vulnerabilidade CVE-2026-160591 afeta todas as versões do Vim para terminal anteriores à 9.2.1608. A versão gráfica do editor não é afetada. O problema está no recurso modeline, que per...</description>
 <category>TabNews</category>
 <pubDate>Thu, 31 Dec 2026 17:30:46 -0000</pubDate>
-</item>
-<item>
-<title>Claude Sift Beacon Evidence</title>
-<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-<guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
-<description>[Hacker News: Front Page] https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 31 Dec 2026 16:22:24 -0000</pubDate>
 </item>
 <item>
 <title>How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain</title>

@@ -3,30 +3,62 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 06:17:42 -0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:11:12 -0000</lastBuildDate>
 <item>
-<title>Meu programa achava que a chave de um app de música era um modelo de IA</title>
+<title>We exposed customer account details on December 30</title>
+<link>https://37signals.com/notice/2026-12-30/post-mortem</link>
+<guid isPermaLink="true">https://37signals.com/notice/2026-12-30/post-mortem</guid>
+<description>[Hacker News: Front Page] Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 54 # Comments: 18</description>
+<category>Hacker News: Front Page</category>
+<pubDate>Fri, 01 Jan 2027 15:11:12 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: TropaHub 3.0 — o que aprendi construindo um bot social e administrativo para WhatsApp</title>
+<link>https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp</guid>
+<description>[TabNews] Fala, pessoal! Estou desenvolvendo o TropaHub 3.0, um bot para grupos de WhatsApp com foco em recursos sociais e administrativos. Ele ainda está em desenvolvimento e em fase de testes, en...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 13:36:36 -0000</pubDate>
+</item>
+<item>
+<title>220 nF em 400 Hz: como testar a conversão de unidades em um cálculo de reatância</title>
+<link>https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia</guid>
+<description>[TabNews] Ao implementar uma calculadora de elétrica, um teste com números fáceis de comparar pode revelar um erro de unidade que passaria despercebido em uma interface bonita. Vamos usar a reatânc...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 13:35:24 -0000</pubDate>
+</item>
+<item>
+<title>Um chamado anônimo vira admin no HaloPSA self-hosted, a falha já está sendo explorada e o prazo da CISA é 3 de janeiro</title>
+<link>https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</guid>
+<description>[TabNews] Quem roda o HaloPSA self-hosted exposto na internet tem um problema para resolver neste feriado: a CVE-2026-160777 entrou ontem, 31 de dezembro, no catálogo de vulnerabilidades exploradas...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 13:16:25 -0000</pubDate>
+</item>
+<item>
+<title>Anthropic remove teste antifraude do Claude Desktop: quem foi incluído e o que fazer</title>
+<link>https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</guid>
+<description>[TabNews] A Anthropic desligou um teste antifraude que rodou no Claude Desktop de 15 a 27/12 e começou a apagar os dados coletados, exceto o que a lei obriga a guardar. O anúncio saiu em 29/12, na...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 12:08:50 -0000</pubDate>
+</item>
+<item>
+<title>AGENTS.md como política única de code review — 47 PRs depois, sistema virou juiz único</title>
+<link>https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</guid>
+<description>[TabNews] Há três meses publiquei aqui um post medindo o fracasso do meu AGENTS.md: escrevi "escreva testes antes do PR" e só 12% dos PRs seguiram (o post do 12% explica a medição). A conclusão daq...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 12:00:04 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Meu programa achava que a chave de um app de música era um modelo de IA</title>
 <link>https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</link>
 <guid isPermaLink="true">https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</guid>
 <description>[TabNews] Estou fazendo o veribom, uma ferramenta de código aberto que lê um projeto e lista a IA que existe nele: os modelos, as empresas que recebem dados e as licenças. Nos primeiros testes, ele...</description>
 <category>TabNews</category>
 <pubDate>Fri, 01 Jan 2027 06:17:42 -0000</pubDate>
-</item>
-<item>
-<title>Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
-<link>https://henrygetz.github.io/PhotoBomb3D/</link>
-<guid isPermaLink="true">https://henrygetz.github.io/PhotoBomb3D/</guid>
-<description>[Hacker News: Front Page] Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Fri, 01 Jan 2027 06:00:27 -0000</pubDate>
-</item>
-<item>
-<title>Criei um scanner que analisa suas dependências sem enviar seu código pra nuvem</title>
-<link>https://www.tabnews.com.br/molosk/criei-um-scanner-que-analisa-suas-dependencias-sem-enviar-seu-codigo-pra-nuvem</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/molosk/criei-um-scanner-que-analisa-suas-dependencias-sem-enviar-seu-codigo-pra-nuvem</guid>
-<description>[TabNews] Fala, pessoal! Sou o Bruce e venho construindo o Molosk (molosk.com), uma ferramenta de segurança para dependências de software. A motivação foi simples: a gente instala dezenas (às vezes...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 01:03:05 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: Criei o maestrinho: uma alternativa open source (e sem limite de workspaces) ao Maestri para orquestrar agentes CLI no Windows.</title>
@@ -43,14 +75,6 @@
 <description>[TabNews] A vulnerabilidade CVE-2026-160591 afeta todas as versões do Vim para terminal anteriores à 9.2.1608. A versão gráfica do editor não é afetada. O problema está no recurso modeline, que per...</description>
 <category>TabNews</category>
 <pubDate>Thu, 31 Dec 2026 17:30:46 -0000</pubDate>
-</item>
-<item>
-<title>Claude Sift Beacon Evidence</title>
-<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-<guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
-<description>[Hacker News: Front Page] https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina...</description>
-<category>Hacker News: Front Page</category>
-<pubDate>Thu, 31 Dec 2026 16:22:24 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
