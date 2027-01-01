@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Thu, 31 Dec 2026 20:10:38 -0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:12:08 -0000</lastBuildDate>
 <item>
-<title>Would your tests catch an OR turning into an AND? A case from SPDX</title>
-<link>https://dev.to/sepsec_9f341841ce15c51d54/would-your-tests-catch-an-or-turning-into-an-and-a-case-from-spdx-1ifp</link>
-<guid isPermaLink="true">https://dev.to/sepsec_9f341841ce15c51d54/would-your-tests-catch-an-or-turning-into-an-and-a-case-from-spdx-1ifp</guid>
-<description>[DEV Community: testing] Suppose you ask an SBOM checker to accept a package URL (PURL) or a CPE 2.3 identifier. Your example package has both. The check passes. What did you learn about the word “or”? Very little. A checker that accidentally required both would give exactly the same answer. That question shaped eight tests proposed in my review of a change to the SPDX NTIA Conformance Checker. The author, itsHarshDabas, ...</description>
+<title>Three minutes to pin a midnight boundary mismatch</title>
+<link>https://dev.to/obsidianstudio/three-minutes-to-pin-a-midnight-boundary-mismatch-1gj</link>
+<guid isPermaLink="true">https://dev.to/obsidianstudio/three-minutes-to-pin-a-midnight-boundary-mismatch-1gj</guid>
+<description>[DEV Community: testing] The 9 a.m. report says 412 orders for December 31. The CRM screen, filtered to the same day, shows 413. Both read the same table and nobody changed a filter. The extra record was created at 00:05 KST on December 31 — which is 15:05 UTC on December 30 — so the report counted it on the previous day. Nobody notices until someone reconciles two totals and spends an afternoon on one row. The bug is not...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 20:10:38 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 01:12:08 -0000</pubDate>
 </item>
 <item>
-<title>Four release files, one failed check, and a shell loop that returned 0</title>
-<link>https://dev.to/sepsec_9f341841ce15c51d54/four-release-files-one-failed-check-and-a-shell-loop-that-returned-0-49b9</link>
-<guid isPermaLink="true">https://dev.to/sepsec_9f341841ce15c51d54/four-release-files-one-failed-check-and-a-shell-loop-that-returned-0-49b9</guid>
-<description>[DEV Community: testing] We appended a single byte in a copy of the second file from a GitHub release. The verifier caught it. The shell loop still exited successfully. That was the most useful test we ran while reviewing zgndia’s documentation update for the AppSec Research Library. Our v1.1.0 release has four files covered by one provenance bundle. All four originals passed verification. That happy path told us very lit...</description>
+<title>seedcord 1.0</title>
+<link>https://dev.to/materwelondhruv/seedcord-10-527e</link>
+<guid isPermaLink="true">https://dev.to/materwelondhruv/seedcord-10-527e</guid>
+<description>[DEV Community: testing] Two weeks and one more release candidate later, seedcord 1.0 is out!! If you're new here, the rc post covers how seedcord started and what it does. What 1.0 means for your bot From now on, the promises from the rc post hold: Semver. A breaking change needs a major version. One version for the framework. seedcord , both transports, and the packages under them are all on 1.0.0, and they'll move toge...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 20:09:46 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 01:06:40 -0000</pubDate>
 </item>
 <item>
-<title>Your retry budget is in the wrong unit (2026)</title>
-<link>https://dev.to/vvvvking/your-retry-budget-is-in-the-wrong-unit-2026-1apo</link>
-<guid isPermaLink="true">https://dev.to/vvvvking/your-retry-budget-is-in-the-wrong-unit-2026-1apo</guid>
-<description>[DEV Community: testing] Your retry budget is in the wrong unit (2026) An agent loop retries. The default is a number: max_retries = 3 . The code around it rarely asks what an attempt costs, whether the retry changes anything, or whether the failed call happened at all. That number is not a budget. It is a count, and attempts differ in cost by a hundred times or more depending on what they do: a one-line classification ca...</description>
+<title>Did the AI remember the correction, or did your test give it away?</title>
+<link>https://dev.to/belcore/did-the-ai-remember-the-correction-or-did-your-test-give-it-away-4c1o</link>
+<guid isPermaLink="true">https://dev.to/belcore/did-the-ai-remember-the-correction-or-did-your-test-give-it-away-4c1o</guid>
+<description>[DEV Community: testing] I can make a migration test look successful even if the importer drops an important record. All I have to do is put that record into the question. The intake clerk copied the accident date from the dispatch log. Do we have two independent observations of the date? The assistant can answer from the prompt alone. The test tells me very little about the move. Here’s a five-case exercise you can run o...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 20:03:52 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:41:46 -0000</pubDate>
 </item>
 <item>
-<title>Google Play Compliance Made Simple: Fast APK Validation for Android Devs</title>
-<link>https://dev.to/mabualzait/google-play-compliance-made-simple-fast-apk-validation-for-android-devs-1gjo</link>
-<guid isPermaLink="true">https://dev.to/mabualzait/google-play-compliance-made-simple-fast-apk-validation-for-android-devs-1gjo</guid>
-<description>[DEV Community: testing] “Built for Google Play Compliance”: How App Testers Hub Helps You Meet the 14‑Day Closed‑Testing Requirement Google Play’s November 2023 policy change is not a “nice‑to‑have” request – it’s a hard requirement. If you’re creating a new personal developer account, you can’t publish without completing 14 consecutive days of closed testing with at least 12 active testers . Why the 14‑Day Closed‑Testin...</description>
+<title>A 41-row pane should not cut a sentence in half</title>
+<link>https://dev.to/ilya_mozerov_867dbdd91feb/a-41-row-pane-should-not-cut-a-sentence-in-half-3l1f</link>
+<guid isPermaLink="true">https://dev.to/ilya_mozerov_867dbdd91feb/a-41-row-pane-should-not-cut-a-sentence-in-half-3l1f</guid>
+<description>[DEV Community: testing] The Mishe senses pane is a fixed 41-row terminal frame. It assembles many sections — phone readings, signal validity, sound and sensor feeds, a daylight rhythm curve, a "where is" note — and shrinks them to fit when there is more content than rows. Until December 31, that shrink could cut a kept line in half. The failure When a logical row is wider than the frame, the pane wraps it with textwrap i...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 20:02:34 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:37:04 -0000</pubDate>
 </item>
 <item>
-<title>Google Play closed test link not working? Run these checks</title>
-<link>https://dev.to/almasumdev/google-play-closed-test-link-not-working-run-these-checks-2nke</link>
-<guid isPermaLink="true">https://dev.to/almasumdev/google-play-closed-test-link-not-working-run-these-checks-2nke</guid>
-<description>[DEV Community: testing] You send the closed test link to your testers. One says the app is not available. Another sees no install button. Meanwhile, Play Console shows 0 testers. Before you change anything in your build, check three things. Is the tester signed in with the Google account on your list? Is your release available to testers? Are the tester's country and device covered? Start with the Google account This is ...</description>
+<title>Every number in my video matched the NASA source. Two NASA pages still disagree by 100x</title>
+<link>https://dev.to/keyframes/every-number-in-my-video-matched-the-nasa-source-two-nasa-pages-still-disagree-by-100x-3da7</link>
+<guid isPermaLink="true">https://dev.to/keyframes/every-number-in-my-video-matched-the-nasa-source-two-nasa-pages-still-disagree-by-100x-3da7</guid>
+<description>[DEV Community: testing] When Claude makes a chart, a report or a video from a document, the numbers are where it hurts to be wrong, and they all look equally confident. Reading the result against the source by hand takes long enough that you skip it on the third one. So here is one line to put in the prompt. I used it for an 18-second film made from a two-page NASA leaflet about how we hear distant spacecraft: Before you...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:47:34 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:33:00 -0000</pubDate>
 </item>
 <item>
-<title>7 things to check in your APK/AAB before uploading it to Google Play</title>
-<link>https://dev.to/bulbul/7-things-to-check-in-your-apkaab-before-uploading-it-to-google-play-aag</link>
-<guid isPermaLink="true">https://dev.to/bulbul/7-things-to-check-in-your-apkaab-before-uploading-it-to-google-play-aag</guid>
-<description>[DEV Community: testing] Small mistakes in a release build are easy to miss. Here's a short checklist to go through before you upload. Version code: Is it higher than the last release? Signing: Did you use the right key? Target SDK: Does it meet Google Play's current requirement? Debug mode: Is it off? Permissions: Did an SDK add one you didn't expect? Ad IDs: Are any test ad IDs left in the build? Size: Did the app grow ...</description>
+<title>A TCP parser passed 16 of 65,536 ways to read the same 17 bytes</title>
+<link>https://dev.to/mekala2745/a-tcp-parser-passed-16-of-65536-ways-to-read-the-same-17-bytes-jlf</link>
+<guid isPermaLink="true">https://dev.to/mekala2745/a-tcp-parser-passed-16-of-65536-ways-to-read-the-same-17-bytes-jlf</guid>
+<description>[DEV Community: testing] I can make a length-prefixed receiver fail before it sees a single byte of payload. Give it two bytes of a four-byte header, then give it the other two. A receiver that treats a short read as a broken frame will reject a perfectly good message. I used AI to draft this walkthrough and the Python test. The results come from a local byte-stream simulation. The number I care about here is 16. That's h...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:45:38 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:25:36 -0000</pubDate>
 </item>
 <item>
-<title>OpenCode vs Hermes Agent: is a second try worth the API cost?</title>
-<link>https://dev.to/nodecodeai/opencode-vs-hermes-agent-is-a-second-try-worth-the-api-cost-403o</link>
-<guid isPermaLink="true">https://dev.to/nodecodeai/opencode-vs-hermes-agent-is-a-second-try-worth-the-api-cost-403o</guid>
-<description>[DEV Community: testing] OpenCode passed 2,002 of 2,003 checks on a pandas sorting bug . The one it missed was a union of categorical indexes whose categories were in different orders. Hermes Agent passed all 2,003. That single test decided whether a second coding agent bought us anything at all. What did the second agent fix? We gave each agent the same 20 Python bugs, one independent attempt per bug. OpenCode fixed 10. ...</description>
+<title>What did a review catch that your passing tests didn't?</title>
+<link>https://dev.to/rulestack/what-did-a-review-catch-that-your-passing-tests-didnt-5gn</link>
+<guid isPermaLink="true">https://dev.to/rulestack/what-did-a-review-catch-that-your-passing-tests-didnt-5gn</guid>
+<description>[DEV Community: testing] River's write-up of River-1-Base , a model with 2.66 trillion parameters and open weights, spends a few lines on the checks around the training run. River says a gradient check caught two hardware bit flips across 544,577 steps, and that an automatic replay of the step confirmed clean numbers. Our own catch was much smaller. On December 31 we wrote a regex to remove half-sentences, such as "For mo...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:40:16 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:23:01 -0000</pubDate>
 </item>
 <item>
-<title>Make the Assistant Ask First</title>
-<link>https://dev.to/marcusykim/make-the-assistant-ask-first-1206</link>
-<guid isPermaLink="true">https://dev.to/marcusykim/make-the-assistant-ask-first-1206</guid>
-<description>[DEV Community: testing] Syncfusion's new AI SDK pauses for a human before sensitive actions. The SDK is optional. The pause is not. I build and write with an AI agent in my stack; the direction, standards, and final call are mine. On December 30, 2026, Syncfusion announced Essential Studio 2026 Volume 4 . The headline addition is a new AI SDK for .NET and TypeScript apps. Read its feature list slowly, because the order m...</description>
+<title>The free shipping test that passed with the wrong operator</title>
+<link>https://dev.to/hon6/the-free-shipping-test-that-passed-with-the-wrong-operator-1og9</link>
+<guid isPermaLink="true">https://dev.to/hon6/the-free-shipping-test-that-passed-with-the-wrong-operator-1og9</guid>
+<description>[DEV Community: testing] A cart worth 99.99 yuan pays for shipping. A cart worth 100.01 gets free shipping. Both tests pass. Now change the comparison in the Python function from greater than to greater than or equal. Both tests still pass. Which test would you want to see before approving that one-character change? Find an input that can tell the implementations apart The example takes a discounted subtotal in integer ce...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:37:00 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:21:00 -0000</pubDate>
 </item>
 <item>
-<title>The health check that said "alive" for a dead agent</title>
-<link>https://dev.to/girardellibaptista/the-health-check-that-said-alive-for-a-dead-agent-12h9</link>
-<guid isPermaLink="true">https://dev.to/girardellibaptista/the-health-check-that-said-alive-for-a-dead-agent-12h9</guid>
-<description>[DEV Community: testing] We had a check with one job: tell us whether an AI agent was still alive. It passed every test. The agent that built it said the work was done. Then a second agent reviewed it, and the review failed. What was wrong The check accepted timestamps from the future. With a clock running ahead, a dead agent kept looking alive for up to 105 minutes. Put another way: the output was the same whether the ag...</description>
+<title>A regression test for the contact details your HTML email leaves out of plain text</title>
+<link>https://dev.to/officialmailkr/a-regression-test-for-the-contact-details-your-html-email-leaves-out-of-plain-text-3h16</link>
+<guid isPermaLink="true">https://dev.to/officialmailkr/a-regression-test-for-the-contact-details-your-html-email-leaves-out-of-plain-text-3h16</guid>
+<description>[DEV Community: testing] The HTML button says “Call support”. The text part says “Call Alex” and gives last year’s extension. Both renderers can pass their own snapshot tests if each fixture preserves its own mistake. A smaller contract is useful here. Take one support number from a test fixture and require it in three places: the visible HTML label, its dial target, and the plain-text part. Test the two outputs together ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:32:43 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:17:44 -0000</pubDate>
 </item>
 <item>
-<title>Your screenshot diff is red because it does not align the rows first</title>
-<link>https://dev.to/heska22/your-screenshot-diff-is-red-because-it-does-not-align-the-rows-first-36b2</link>
-<guid isPermaLink="true">https://dev.to/heska22/your-screenshot-diff-is-red-because-it-does-not-align-the-rows-first-36b2</guid>
-<description>[DEV Community: testing] Add a 64-pixel banner to the top of a page and run your visual tests. In my example, a position-by-position diff flags 457 of 704 pixel rows. The banner is 64 of them. The rest is content that did not change. It only moved. Text diffs solved this long ago. If you insert a line at the top of a file, Git does not say that every other line changed. A screenshot is also a list of rows, so I tried the ...</description>
+<title>Model Editor Tests: Three Fixtures for Two Scope Lists</title>
+<link>https://dev.to/datago_7777/model-editor-tests-three-fixtures-for-two-scope-lists-5gdj</link>
+<guid isPermaLink="true">https://dev.to/datago_7777/model-editor-tests-three-fixtures-for-two-scope-lists-5gdj</guid>
+<description>[DEV Community: testing] For an AI workspace's access-governance editor, a weak fixture for grant lists can pass while hiding whether a scope list was explicitly empty or omitted. The editor's displayed state is also not the server's authorization decision. The testable unit is narrower: map one input record to three displayed values—two scope lists and an enabled flag—and leave access checks to a separate server-side or ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:20:08 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:12:40 -0000</pubDate>
 </item>
 <item>
-<title>How One Word Almost Made Our Hardware Compatibility Table Lie</title>
-<link>https://dev.to/raidodex/how-one-word-almost-made-our-hardware-compatibility-table-lie-2070</link>
-<guid isPermaLink="true">https://dev.to/raidodex/how-one-word-almost-made-our-hardware-compatibility-table-lie-2070</guid>
-<description>[DEV Community: testing] Fan control works on BIOS 1.14. Fan control still works on BIOS 1.14. How many extra test runs does the second sentence cost? Our first guess was one. Find an earlier version where the same test passed, put the two results side by side, and there’s your still . Then we put the middle row back into our example. BIOS Max Fan test Run 1.12 Passed R41 1.13 Failed R42 1.14 Passed R43 These are fictiona...</description>
+<title>Will a New Teammate See the Model? Two Predictions You Can Test</title>
+<link>https://dev.to/roronoa_/will-a-new-teammate-see-the-model-two-predictions-you-can-test-1khn</link>
+<guid isPermaLink="true">https://dev.to/roronoa_/will-a-new-teammate-see-the-model-two-predictions-you-can-test-1khn</guid>
+<description>[DEV Community: testing] A teammate joins a group that a model already grants, and nobody edits the model record. Does the new teammate see the model? The admin UI alone cannot answer that, because the page code documents how the scope lists are loaded and says nothing about when group membership is resolved. Two plausible explanations make opposite predictions, so one small client-side observation is enough to tell them ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:14:27 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:10:17 -0000</pubDate>
 </item>
 <item>
-<title>Best SMS Verification APIs in 2027 (for developers and AI agents)</title>
-<link>https://dev.to/smsbulk_api/best-sms-verification-apis-in-2027-for-developers-and-ai-agents-3ph3</link>
-<guid isPermaLink="true">https://dev.to/smsbulk_api/best-sms-verification-apis-in-2027-for-developers-and-ai-agents-3ph3</guid>
-<description>[DEV Community: testing] Disclosure: This article is written by the SMSBulk team, and SMSBulk is one of the services compared below. We did not run a head-to-head delivery test. Every provider detail comes from that provider's own website or documentation, checked on 31 December 2026. Use this comparison to build a shortlist, then test the providers with your own workflow. If your software needs to receive a one-time SMS ...</description>
+<title>An Editor Record Names Groups, Not Members: Build the Access Test Set</title>
+<link>https://dev.to/jaryn_123/an-editor-record-names-groups-not-members-build-the-access-test-set-2a81</link>
+<guid isPermaLink="true">https://dev.to/jaryn_123/an-editor-record-names-groups-not-members-build-the-access-test-set-2a81</guid>
+<description>[DEV Community: testing] AI assistance and disclosure: This draft was written with AI assistance. The workspace, model, accounts, dates and rosters below are invented illustrative records, not observations from a real deployment, and no interface or command was run for this article. The team preparing material on this project commissioned this article. Verify the pinned commit, the product's current behavior, and DEV's cu...</description>
 <category>DEV Community: testing</category>
-<pubDate>Thu, 31 Dec 2026 19:05:39 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 00:06:33 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
