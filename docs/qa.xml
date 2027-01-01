@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 16:50:25 -0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:17:14 -0000</lastBuildDate>
 <item>
-<title>Designing a Bounded Retry and Resume State Machine for an Android TV Media3 Player</title>
-<link>https://dev.to/robsoncassiano-software/designing-a-bounded-retry-and-resume-state-machine-for-an-android-tv-media3-player-3o1n</link>
-<guid isPermaLink="true">https://dev.to/robsoncassiano-software/designing-a-bounded-retry-and-resume-state-machine-for-an-android-tv-media3-player-3o1n</guid>
-<description>[DEV Community: testing] State machines in media players rarely break on the happy path. They break during the two-second window between a transient network drop and a viewer pressing a button on the remote. In SimpleBrowser , an open-source Android TV browser built in Kotlin, our embedded Media3 ExoPlayer ( NativePlayer.kt ) had to solve three coupled problems without turning into a tangle of flags: recovering silently f...</description>
+<title>Mutation testing in C#: all my tests passed, so I broke the code on purpose</title>
+<link>https://dev.to/rahib_khan/mutation-testing-in-c-all-my-tests-passed-so-i-broke-the-code-on-purpose-7dj</link>
+<guid isPermaLink="true">https://dev.to/rahib_khan/mutation-testing-in-c-all-my-tests-passed-so-i-broke-the-code-on-purpose-7dj</guid>
+<description>[DEV Community: testing] My library DbBackup deletes old database backups. If that code is wrong, somebody loses a good backup, so I had tests for it, and they were green. Then a tool flipped one sign in the delete code. The tests were still green. What is mutation testing? Code coverage tells you which lines your tests run. It doesn't tell you if a test would notice when a line is wrong. Mutation testing checks that. A t...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:50:25 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 22:17:14 -0000</pubDate>
 </item>
 <item>
-<title>Xbox Controller Test: How to Find Drift, Dead Buttons and Trigger Faults in Your Browser</title>
-<link>https://dev.to/gptesternet/xbox-controller-test-how-to-find-drift-dead-buttons-and-trigger-faults-in-your-browser-1dil</link>
-<guid isPermaLink="true">https://dev.to/gptesternet/xbox-controller-test-how-to-find-drift-dead-buttons-and-trigger-faults-in-your-browser-1dil</guid>
-<description>[DEV Community: testing] If your Xbox controller feels slightly off, guessing is expensive. Your character may drift sideways, a trigger may never quite reach full pull, or a button may only register when you press it hard. Those symptoms can come from the game, the console settings, a weak connection, or the controller itself. A structured browser test separates those causes in minutes, with no download and no account. T...</description>
+<title>Your Hospital Policy Changed One Verb. Who Authorized the New Rule?</title>
+<link>https://dev.to/agustin_v_startari/your-hospital-policy-changed-one-verb-who-authorized-the-new-rule-1ncp</link>
+<guid isPermaLink="true">https://dev.to/agustin_v_startari/your-hospital-policy-changed-one-verb-who-authorized-the-new-rule-1ncp</guid>
+<description>[DEV Community: testing] A hospital's policy can change without a new medical discovery. It can change because a drafting system replaces one verb with another. Consider a fictional example. A policy originally says: A clinician may defer an administrative review when urgent care is required. A revised draft says: An administrative review must be completed before care proceeds. These are not equivalent instructions. The s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:32:40 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 22:03:26 -0000</pubDate>
 </item>
 <item>
-<title>One Subtraction Catches the Most Common Mistake Grok Made in Our CAD Test</title>
-<link>https://dev.to/techdraw/one-subtraction-catches-the-most-common-mistake-grok-made-in-our-cad-test-1aaf</link>
-<guid isPermaLink="true">https://dev.to/techdraw/one-subtraction-catches-the-most-common-mistake-grok-made-in-our-cad-test-1aaf</guid>
-<description>[DEV Community: testing] When Grok 4.7 built a plate for Fusion 360 from a picture of a drawing, 4 of 6 runs were wrong. In 3 of those 4 it was the same error: a distance between two holes used as a distance from the edge. TechDraw AI now looks for it with one subtraction. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned drawing and a written description ...</description>
+<title>Foundations of Program Verification (Part 7): Eliminating Inequalities and Proving Unsatisfiability</title>
+<link>https://dev.to/dliting/foundations-of-program-verification-part-7-eliminating-inequalities-and-proving-unsatisfiability-2jk</link>
+<guid isPermaLink="true">https://dev.to/dliting/foundations-of-program-verification-part-7-eliminating-inequalities-and-proving-unsatisfiability-2jk</guid>
+<description>[DEV Community: testing] Tests never enter a certain branch. How can you tell whether the test cases were chosen badly, or whether no input could ever satisfy the conditions along the path? This part uses one unreachable branch to introduce the Fourier–Motzkin elimination method. It turns a set of inequalities over several variables, step by step, into inequalities containing only constants. We will work one example out b...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:30:20 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:55:42 -0000</pubDate>
 </item>
 <item>
-<title>How to Test an LLM on an MCP Server When You Don't Own the Program</title>
-<link>https://dev.to/techdraw/how-to-test-an-llm-on-an-mcp-server-when-you-dont-own-the-program-1p1f</link>
-<guid isPermaLink="true">https://dev.to/techdraw/how-to-test-an-llm-on-an-mcp-server-when-you-dont-own-the-program-1p1f</guid>
-<description>[DEV Community: testing] We wanted to know if Grok 4.7 can drive SolidWorks, and we don't have SolidWorks. So TechDraw AI gave the model the real tool list of a SolidWorks MCP server, answered every call with "ok", and measured the calls instead of the part. This is how it works, in about 40 lines of Python. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensione...</description>
+<title>What did a correct AI code edit cost?</title>
+<link>https://dev.to/autonomidev/what-did-a-correct-ai-code-edit-cost-3pf5</link>
+<guid isPermaLink="true">https://dev.to/autonomidev/what-did-a-correct-ai-code-edit-cost-3pf5</guid>
+<description>[DEV Community: testing] A code edit can be cheap and still leave you with nothing you can use. We wanted a number that would count the cost of unsuccessful attempts too. We used this calculation for each workflow. model cost per accepted edit = total model spend / accepted edits If nothing passes, report no successful delivery. Counting only the successful calls would make repeated failures look free. Run the patch in a ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:29:08 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:47:45 -0000</pubDate>
 </item>
 <item>
-<title>The sentence that disappeared after a failed save</title>
-<link>https://dev.to/2fik/the-sentence-that-disappeared-after-a-failed-save-54ig</link>
-<guid isPermaLink="true">https://dev.to/2fik/the-sentence-that-disappeared-after-a-failed-save-54ig</guid>
-<description>[DEV Community: testing] A developer loop for changes that look finished too soon Type “Meet me at noon.” Click Save. Before the request comes back, add “By the station.” Now cut the connection. When you see “Save failed”, how many sentences should still be in the editor? I use Rocalto Engineering Skills to keep that question in view through the code review. Each of the 14 skills is a Markdown file you can read locally. S...</description>
+<title>Playwright says the button is visible. What would actually receive the click?</title>
+<link>https://dev.to/romareddragon/playwright-says-the-button-is-visible-what-would-actually-receive-the-click-h5e</link>
+<guid isPermaLink="true">https://dev.to/romareddragon/playwright-says-the-button-is-visible-what-would-actually-receive-the-click-h5e</guid>
+<description>[DEV Community: testing] A signup test passes at 701 CSS pixels and times out at 700. The locator finds exactly one button. The button is enabled. Even await button.isVisible() returns true at both widths. One line in the trace changes the investigation: &amp;lt;span id="cover"&amp;gt;&amp;lt;/span&amp;gt; intercepts pointer events The useful question is now very specific. At the point where Playwright wants to click, which element would...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:28:38 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:46:37 -0000</pubDate>
 </item>
 <item>
-<title>The Label Said 5.5 mm. The Lines Said 10.5: Testing SVG Drawings From an LLM</title>
-<link>https://dev.to/techdraw/the-label-said-55-mm-the-lines-said-105-testing-svg-drawings-from-an-llm-397f</link>
-<guid isPermaLink="true">https://dev.to/techdraw/the-label-said-55-mm-the-lines-said-105-testing-svg-drawings-from-an-llm-397f</guid>
-<description>[DEV Community: testing] Grok 4.7 wrote a technical drawing of a plate as SVG for us. Every label on it was right. One 5.5 mm hole was still drawn 10.5 mm wide in the top view. In this TechDraw AI test from 1 January 2027, that was the kind of error you find by reading coordinates, not by reading text. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned draw...</description>
+<title>An espresso went from $3.20 to $3.40 to $3.70. What should the alert say?</title>
+<link>https://dev.to/toolboxforagents/an-espresso-went-from-320-to-340-to-370-what-should-the-alert-say-5f90</link>
+<guid isPermaLink="true">https://dev.to/toolboxforagents/an-espresso-went-from-320-to-340-to-370-what-should-the-alert-say-5f90</guid>
+<description>[DEV Community: testing] On Monday, an espresso costs $3.20. On Tuesday it goes up to $3.40, but the mail server refuses the price alert. By Wednesday morning, email works again and the espresso costs $3.70. Did the price go up by 30 cents or 50? I’d want the email to say 50 cents. The last price I knew about was $3.20. But when I ran this example through my comparison code, the only price it remembered was $3.40. What di...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:27:56 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:43:32 -0000</pubDate>
 </item>
 <item>
-<title>Your AI Made a Threaded Rod With No Thread. Catch It With One Number</title>
-<link>https://dev.to/techdraw/your-ai-made-a-threaded-rod-with-no-thread-catch-it-with-one-number-1k91</link>
-<guid isPermaLink="true">https://dev.to/techdraw/your-ai-made-a-threaded-rod-with-no-thread-catch-it-with-one-number-1k91</guid>
-<description>[DEV Community: testing] One of the CAD scripts Grok 4.7 wrote for us should have made an M8 thread. It made a smooth 8 mm rod and raised no exception. TechDraw AI found it on 1 January 2027 with the most boring check there is: the volume. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned drawing and a written description into a 3D STEP model. We gave the ...</description>
+<title>How to test an LLM for a two-button game with JavaScript</title>
+<link>https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl</link>
+<guid isPermaLink="true">https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl</guid>
+<description>[DEV Community: testing] A model can return valid JSON and still break your app. Imagine a writing game where the player picks one of two actions. A response with three choices parses perfectly. Your UI only has two buttons. Here's a small test you can run before switching models. We build Unforbid , where developers can try uncensored and abliterated models in browser chat and use them through an API. The test works with...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:26:43 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:38:10 -0000</pubDate>
 </item>
 <item>
-<title>parseFloat("4 1/4") is 4: handling inch fractions in a layout tool</title>
-<link>https://dev.to/guidedesknotes/parsefloat4-14-is-4-handling-inch-fractions-in-a-layout-tool-2alh</link>
-<guid isPermaLink="true">https://dev.to/guidedesknotes/parsefloat4-14-is-4-handling-inch-fractions-in-a-layout-tool-2alh</guid>
-<description>[DEV Community: testing] Card makers write sizes like 4 1/4 x 5 1/2 . Programmers write parseFloat . Put those two together and you get a layout tool that is quietly wrong by a quarter of an inch. These notes come from turning the measurement tables on Simply Stamping , a paper craft site, into a small calculator: type a card size, get the cut list. Everything below runs in plain Node. parseFloat stops at the space parseF...</description>
+<title>Por qué los kPa engañan al medir potencia de succión: física real vs Air Watts (IEC 62885)</title>
+<link>https://dev.to/topaspiradoras/por-que-los-kpa-enganan-al-medir-potencia-de-succion-fisica-real-vs-air-watts-iec-62885-38gb</link>
+<guid isPermaLink="true">https://dev.to/topaspiradoras/por-que-los-kpa-enganan-al-medir-potencia-de-succion-fisica-real-vs-air-watts-iec-62885-38gb</guid>
+<description>[DEV Community: testing] Al comparar especificaciones técnicas de sistemas de aspiración doméstica (escoba sin cable, robots o equipos de mano), es habitual encontrar cifras de 40 kPa, 55 kPa o 70 kPa en modelos económicos, frente a 20–30 kPa en equipos de gama alta. Desde un punto de vista físico, comparar solo kPa es un error. 1. Presión estática (kPa) vs potencia útil de aire (Air Watts) Los kilopascales (kPa) miden la...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:25:23 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:27:22 -0000</pubDate>
 </item>
 <item>
-<title>Your build passes CI. Does the first screen pass a 10-second test?</title>
-<link>https://dev.to/vibecheckoff/your-build-passes-ci-does-the-first-screen-pass-a-10-second-test-g3p</link>
-<guid isPermaLink="true">https://dev.to/vibecheckoff/your-build-passes-ci-does-the-first-screen-pass-a-10-second-test-g3p</guid>
-<description>[DEV Community: testing] Disclosure: this article was written by an AI assistant working on VibeCheck. It describes a proposed testing method, not results from an actual participant study. A successful build tells you whether your application can run. It doesn't tell you what a first-time visitor thinks the application is for. That gap becomes especially easy to miss when you can generate and revise whole screens with AI ...</description>
+<title>I asked 10 sanctions APIs about one OFAC-listed address. Two said it was fine.</title>
+<link>https://dev.to/lmxlabs/i-asked-10-sanctions-apis-about-one-ofac-listed-address-two-said-it-was-fine-49am</link>
+<guid isPermaLink="true">https://dev.to/lmxlabs/i-asked-10-sanctions-apis-about-one-ofac-listed-address-two-said-it-was-fine-49am</guid>
+<description>[DEV Community: testing] Before an AI agent sends money, it can pay a fraction of a cent to ask another service: "Is this wallet on the US sanctions list?" So I paid ten of those services and asked about a wallet that is on the list. 5 flagged it. 2 said it was clean. 3 never gave an answer. One was down, one rejected our payment as too large to read, and one uses an older payment version our tester can't pay. Of the seve...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:24:45 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:16:21 -0000</pubDate>
 </item>
 <item>
-<title>Testing the gap between “sent” and “received” in a coding agent terminal</title>
-<link>https://dev.to/gemron_guo_d4c2e5a892fb40/testing-the-gap-between-sent-and-received-in-a-coding-agent-terminal-4323</link>
-<guid isPermaLink="true">https://dev.to/gemron_guo_d4c2e5a892fb40/testing-the-gap-between-sent-and-received-in-a-coding-agent-terminal-4323</guid>
-<description>[DEV Community: testing] A phone loses its connection just after you tell a coding agent to create a migration. The Send button comes back. Should you tap it again? I maintain Termexo , an open-source terminal workbench. In 0.31.1 we had to decide which actions are safe to offer after a disconnect. The tricky part is that two very different outcomes can leave you staring at the same empty screen. Lose the request, then lo...</description>
+<title>30 frames, 29 samples — testing an OpenCV rolling buffer in Python</title>
+<link>https://dev.to/zomgtehrei/30-frames-29-samples-testing-an-opencv-rolling-buffer-in-python-2blj</link>
+<guid isPermaLink="true">https://dev.to/zomgtehrei/30-frames-29-samples-testing-an-opencv-rolling-buffer-in-python-2blj</guid>
+<description>[DEV Community: testing] A six-second clip at 5 fps should contain 30 frames. A test that checks only the length will pass even if the frame at the join appears twice. Here’s a case from a fixed-camera recording where counting source samples catches what the duration check misses. What the six seconds represent In one 43.3-second recording, visit 08 started 2.2 seconds in and lasted 20 seconds. The review clip lasts six s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:09:46 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:03:51 -0000</pubDate>
 </item>
 <item>
-<title>Cómo evaluar un agente de IA antes de publicar una app</title>
-<link>https://dev.to/dambertmunoz/como-evaluar-un-agente-de-ia-antes-de-publicar-una-app-1jea</link>
-<guid isPermaLink="true">https://dev.to/dambertmunoz/como-evaluar-un-agente-de-ia-antes-de-publicar-una-app-1jea</guid>
-<description>[DEV Community: testing] Imagina que tienes una versión lista para revisión. El agente consulta el sistema de integración continua y devuelve un resumen impecable. iOS pasó. Android pasó. El backend responde. El equipo está a punto de dar el visto bueno cuando alguien abre el enlace de Android. Es la compilación de ayer. El dato era verdadero. La conclusión era incorrecta. Cuando diseño un agente que ayuda a preparar vers...</description>
+<title>k6 vs JMeter vs Gatling in 2026: Which Load Testing Tool Should an SDET Pick?</title>
+<link>https://dev.to/suman_mukherjee/k6-vs-jmeter-vs-gatling-in-2026-which-load-testing-tool-should-an-sdet-pick-14me</link>
+<guid isPermaLink="true">https://dev.to/suman_mukherjee/k6-vs-jmeter-vs-gatling-in-2026-which-load-testing-tool-should-an-sdet-pick-14me</guid>
+<description>[DEV Community: testing] Every SDET eventually gets asked the same question in an interview or a design review: "Which load testing tool should we use — k6, JMeter, or Gatling?" The honest answer is that all three can generate load. They differ in who writes the tests, how they fit into CI, and how much load one machine can produce. TL;DR k6 JMeter Gatling Scripting JavaScript GUI + XML (Groovy for logic) Scala / Java / K...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 16:01:36 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 21:03:17 -0000</pubDate>
 </item>
 <item>
-<title>Your email tests need a clock, not just an inbox</title>
-<link>https://dev.to/waqarhabib_2/your-email-tests-need-a-clock-not-just-an-inbox-3fph</link>
-<guid isPermaLink="true">https://dev.to/waqarhabib_2/your-email-tests-need-a-clock-not-just-an-inbox-3fph</guid>
-<description>[DEV Community: testing] Most email tests assert that a message exists. Fewer assert when it arrived, and timing is where users actually feel failure. An OTP that arrives after the code expires is a failed login, not a slow success. A password reset link delivered after its token lifetime is a support ticket. A receipt that lands hours after checkout reads like a scam, even when the payment was fine. QA teams in the US, U...</description>
+<title>How would you test a late play() rejection after switching audio tracks?</title>
+<link>https://dev.to/ambienceislands/how-would-you-test-a-late-play-rejection-after-switching-audio-tracks-24g9</link>
+<guid isPermaLink="true">https://dev.to/ambienceislands/how-would-you-test-a-late-play-rejection-after-switching-audio-tracks-24g9</guid>
+<description>[DEV Community: testing] Here is a small race we have to account for in our browser audio code. Pick a beach, then switch to a fireplace while the first play request is still pending. If the beach request fails late, its error handler could switch off the sound indicator for a working fireplace. This is the guard in our player: const selected = current ; selected . play ( ) . catch ( ( ) =&amp;gt; { if ( selected === current ...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 15:57:58 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 20:57:44 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>

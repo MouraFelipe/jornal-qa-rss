@@ -3,14 +3,22 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 15:11:12 -0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:07:50 -0000</lastBuildDate>
 <item>
-<title>We exposed customer account details on December 30</title>
-<link>https://37signals.com/notice/2026-12-30/post-mortem</link>
-<guid isPermaLink="true">https://37signals.com/notice/2026-12-30/post-mortem</guid>
-<description>[Hacker News: Front Page] Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 54 # Comments: 18</description>
+<title>Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes</title>
+<link>https://github.com/calebj0seph/yonder</link>
+<guid isPermaLink="true">https://github.com/calebj0seph/yonder</guid>
+<description>[Hacker News: Front Page] I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents offload these tasks to my dev boxes, where they need to sync the changed code on every command. None of the existing tooling for this quite worked for me (rsync not having built-in file watching or good...</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Fri, 01 Jan 2027 15:11:12 -0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 17:07:50 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: A IA MAIS PERIGOSA QUE O ARTEX ACABA DE SURGIR...t</title>
+<link>https://www.tabnews.com.br/JuanMathewsRebelloSantos/pitch-a-ia-mais-perigosa-que-o-artex-acaba-de-surgir-t</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/JuanMathewsRebelloSantos/pitch-a-ia-mais-perigosa-que-o-artex-acaba-de-surgir-t</guid>
+<description>[TabNews] Blacktex: eu construí um agente de pentest que não me recusa Quando comecei a usar modelos de linguagem para segurança ofensiva, o que mais me incomodava não era a resposta errada. Era a...</description>
+<category>TabNews</category>
+<pubDate>Fri, 01 Jan 2027 17:06:00 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: TropaHub 3.0 — o que aprendi construindo um bot social e administrativo para WhatsApp</title>
@@ -59,22 +67,6 @@
 <description>[TabNews] Estou fazendo o veribom, uma ferramenta de código aberto que lê um projeto e lista a IA que existe nele: os modelos, as empresas que recebem dados e as licenças. Nos primeiros testes, ele...</description>
 <category>TabNews</category>
 <pubDate>Fri, 01 Jan 2027 06:17:42 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Criei o maestrinho: uma alternativa open source (e sem limite de workspaces) ao Maestri para orquestrar agentes CLI no Windows.</title>
-<link>https://www.tabnews.com.br/PatrikMaltaDev/criei-o-maestrinho-uma-alternativa-open-source-e-sem-limite-de-workspaces-ao-maestri-para-orquestrar-agentes-cli-no-windows</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/PatrikMaltaDev/criei-o-maestrinho-uma-alternativa-open-source-e-sem-limite-de-workspaces-ao-maestri-para-orquestrar-agentes-cli-no-windows</guid>
-<description>[TabNews] Recentemente testei o Maestri e gostei muito da proposta: em vez de ficar caçando abas de terminal enquanto rodo vários agentes de código ao mesmo tempo, você organiza tudo em um canvas 2...</description>
-<category>TabNews</category>
-<pubDate>Thu, 31 Dec 2026 19:50:31 -0000</pubDate>
-</item>
-<item>
-<title>Falha crítica no Vim permite executar comandos maliciosos no Linux e macOS ao abrir arquivos de texto</title>
-<link>https://www.tabnews.com.br/NewsletterOficial/falha-critica-no-vim-permite-executar-comandos-maliciosos-no-linux-e-macos-ao-abrir-arquivos-de-texto</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/NewsletterOficial/falha-critica-no-vim-permite-executar-comandos-maliciosos-no-linux-e-macos-ao-abrir-arquivos-de-texto</guid>
-<description>[TabNews] A vulnerabilidade CVE-2026-160591 afeta todas as versões do Vim para terminal anteriores à 9.2.1608. A versão gráfica do editor não é afetada. O problema está no recurso modeline, que per...</description>
-<category>TabNews</category>
-<pubDate>Thu, 31 Dec 2026 17:30:46 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
