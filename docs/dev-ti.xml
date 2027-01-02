@@ -3,7 +3,23 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 02 Jan 2027 07:30:44 -0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 13:59:44 -0000</lastBuildDate>
+<item>
+<title>Pitch: meu agente dizia "pronto", então criei um juiz separado para reprovar o pronto</title>
+<link>https://www.tabnews.com.br/SamuelFmedeiros/pitch-meu-agente-dizia-pronto-entao-criei-um-juiz-separado-para-reprovar-o-pronto</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/SamuelFmedeiros/pitch-meu-agente-dizia-pronto-entao-criei-um-juiz-separado-para-reprovar-o-pronto</guid>
+<description>[TabNews] Eu trabalho com agentes de código todos os dias e aprendi uma coisa do jeito chato: o agente que escreveu o código não pode ser o único a dizer que está pronto. Ele compila, roda um teste...</description>
+<category>TabNews</category>
+<pubDate>Sat, 02 Jan 2027 13:59:44 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: 60 imagens (recibos e erros) lidas por IA por US$ 0,0013, com código e dataset abertos</title>
+<link>https://www.tabnews.com.br/oaklm/pitch-60-imagens-recibos-e-erros-lidas-por-ia-por-us-0-0013-com-codigo-e-dataset-abertos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/oaklm/pitch-60-imagens-recibos-e-erros-lidas-por-ia-por-us-0-0013-com-codigo-e-dataset-abertos</guid>
+<description>[TabNews] Na OakLM, queríamos medir quanto custa ler imagens com modelos baratos nos nossos preços, então montamos um teste pequeno que qualquer um pode reproduzir. São 60 imagens: 20 recibos limpo...</description>
+<category>TabNews</category>
+<pubDate>Sat, 02 Jan 2027 12:35:39 -0000</pubDate>
+</item>
 <item>
 <title>Pitch: Ferramentas gratuitas 100% no navegador (JSON-LD, llms.txt, OGP, UTM) + Guia de SEO e LCP no Shopify em Português</title>
 <link>https://www.tabnews.com.br/knowledgehow/pitch-ferramentas-gratuitas-100-por-cento-no-navegador-json-ld-llms-txt-ogp-utm-guia-de-seo-e-lcp-no-shopify-em-portugues</link>
@@ -13,26 +29,10 @@
 <pubDate>Sat, 02 Jan 2027 07:30:44 -0000</pubDate>
 </item>
 <item>
-<title>Pitch: seu sistema aceita CNPJ com letras? 12 linhas de Python para testar (e o robô que mantemos)</title>
-<link>https://www.tabnews.com.br/opengovdata/pitch-seu-sistema-aceita-cnpj-com-letras-12-linhas-de-python-para-testar-e-o-robo-que-mantemos</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/opengovdata/pitch-seu-sistema-aceita-cnpj-com-letras-12-linhas-de-python-para-testar-e-o-robo-que-mantemos</guid>
-<description>[TabNews] Em 31/07/2026 a Receita Federal gerou o primeiro CNPJ com letras: 00.000.000/E08G-12, de uma filial do Banco do Brasil. Os CNPJs antigos continuam valendo, então o sistema precisa aceitar...</description>
-<category>TabNews</category>
-<pubDate>Sat, 02 Jan 2027 03:14:50 -0000</pubDate>
-</item>
-<item>
-<title>Testei a nova linguagem Blood nativamente no Windows (sem Docker): CLI de firewall com 137 KB em 1,59s + 5 bugs reais mapeados</title>
-<link>https://www.tabnews.com.br/DevairFernandes/testei-a-nova-linguagem-blood-nativamente-no-windows-sem-docker-cli-de-firewall-com-137-kb-em-1-59s-5-bugs-reais-mapeados</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/DevairFernandes/testei-a-nova-linguagem-blood-nativamente-no-windows-sem-docker-cli-de-firewall-com-137-kb-em-1-59s-5-bugs-reais-mapeados</guid>
-<description>[TabNews] Fala, pessoal! Resolvi testar na prática a Blood (v0.0.30, ~35,7k stars) — uma linguagem nova em pre-alpha que compila para código nativo e WebAssembly, com segurança de memória sem GC/li...</description>
-<category>TabNews</category>
-<pubDate>Sat, 02 Jan 2027 02:25:59 -0000</pubDate>
-</item>
-<item>
 <title>2026 in LLMs: The year of tools in a loop</title>
 <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
 <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 255 # Comments: 121</description>
+<description>[Hacker News: Front Page] Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 392 # Comments: 194</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 02 Jan 2027 01:14:47 -0000</pubDate>
 </item>
