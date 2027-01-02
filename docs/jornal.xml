@@ -3,46 +3,118 @@
 <title>Jornal QA - Edição completa</title>
 <description>Radar de testes, comunidade e DEV/TI juntos</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 02 Jan 2027 02:57:01 -0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 09:34:52 -0000</lastBuildDate>
 <item>
-<title>How 30 passing Python tests missed a broken PowerShell example</title>
-<link>https://dev.to/mrnoisyboy/how-30-passing-python-tests-missed-a-broken-powershell-example-mdb</link>
-<guid isPermaLink="true">https://dev.to/mrnoisyboy/how-30-passing-python-tests-missed-a-broken-powershell-example-mdb</guid>
-<description>[DEV Community: testing] The first command in the Phish Analyzer README failed on Windows. The test suite was green. The problem showed up before the email parser even saw a message. python - m phishanalyzer . cli samples /* . eml On the Windows machine where we reproduced this, PowerShell passed the literal argument samples/*.eml to Python. The CLI tried to open a file named *.eml . The result was OSError: [Errno 22] Inv...</description>
+<title>How to write a developer resume bullet when you have no metrics</title>
+<link>https://dev.to/diyqiao/how-to-write-a-developer-resume-bullet-when-you-have-no-metrics-3j6e</link>
+<guid isPermaLink="true">https://dev.to/diyqiao/how-to-write-a-developer-resume-bullet-when-you-have-no-metrics-3j6e</guid>
+<description>[DEV Community: testing] “Improved the editor” is hard to picture. “Reduced lost drafts by 40%” is hard to defend if nobody counted them. Open a test you wrote and read the last assertion. If that assertion failed, what would a user notice? One test, two different resumes Try this on the example form . Type a sentence, switch to the example with numbers, then choose Restore my draft . Your sentence should come back. Here’...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:57:01 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 09:34:52 -0000</pubDate>
 </item>
 <item>
-<title>The test-mocking pattern that races</title>
-<link>https://dev.to/phpboyscout/the-test-mocking-pattern-that-races-2h6e</link>
-<guid isPermaLink="true">https://dev.to/phpboyscout/the-test-mocking-pattern-that-races-2h6e</guid>
-<description>[DEV Community: testing] I'm going to tell you about a bug go-tool-base shipped, because it's one of those bugs that's so reasonable-looking you'll find it in textbooks, conference talks, and an awful lot of otherwise excellent Go code. We had it too. It passed every test on my laptop, every single time, and then quietly fell over on CI while blaming an innocent bystander. It's the classic Go trick for mocking a dependenc...</description>
+<title>Testing File Validation with Intentionally Corrupted Samples</title>
+<link>https://dev.to/muhammad_ammaratique_493/testing-file-validation-with-intentionally-corrupted-samples-4a3p</link>
+<guid isPermaLink="true">https://dev.to/muhammad_ammaratique_493/testing-file-validation-with-intentionally-corrupted-samples-4a3p</guid>
+<description>[DEV Community: testing] A useful file-handling test suite should cover more than valid inputs. Your application also needs a predictable response when a file is truncated, has malformed metadata, or fails a format-specific integrity check. SampleFilesHub’s Corrupt Files category provides 21 intentionally damaged samples: three variations each for JPG, PNG, MP4, MP3, PDF, ZIP, and DOCX. These fixtures can help you test: W...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:55:35 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 09:34:48 -0000</pubDate>
 </item>
 <item>
-<title>How to catch silent row shifts in Excel imports with Python</title>
-<link>https://dev.to/fanhhh1103/how-to-catch-silent-row-shifts-in-excel-imports-with-python-1g1p</link>
-<guid isPermaLink="true">https://dev.to/fanhhh1103/how-to-catch-silent-row-shifts-in-excel-imports-with-python-1g1p</guid>
-<description>[DEV Community: testing] An importer reads cell S58 from a public spreadsheet. The sheet name matches, the column heading matches, the value is numeric, and even the sample count is the same as last year. All four checks pass. The importer has just put crab in the salmon record. You can reproduce this with two files from the USDA and ODS-NIH purine database . Download the Excel workbooks for Release 2.0 (March 2025) and R...</description>
+<title>The page said Booked. The database disagreed.</title>
+<link>https://dev.to/smilinrobin/the-page-said-booked-the-database-disagreed-1g58</link>
+<guid isPermaLink="true">https://dev.to/smilinrobin/the-page-said-booked-the-database-disagreed-1g58</guid>
+<description>[DEV Community: testing] What if your tests ran 30% faster than Playwright? With Bloodright, our small open-source browser test driver, one of ours did. The catch is that every run has to open a new browser. On an M4 Pro Mac, p95 was about 240 ms against 365 to 400 for Playwright. On Linux it was about 260 against 650. If you keep the browser open between tests, as most suites do, Playwright is faster: 97 ms against our 2...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:44:39 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 09:23:12 -0000</pubDate>
 </item>
 <item>
-<title>Modeling High-Agreement Traits (Like Amity) Without Collapsing Multi-Axis Personality Quiz Scores</title>
-<link>https://dev.to/z50234/modeling-high-agreement-traits-like-amity-without-collapsing-multi-axis-personality-quiz-scores-1g28</link>
-<guid isPermaLink="true">https://dev.to/z50234/modeling-high-agreement-traits-like-amity-without-collapsing-multi-axis-personality-quiz-scores-1g28</guid>
-<description>[DEV Community: testing] When designing a 5-axis aptitude test such as the Divergent Faction Quiz , one archetype consistently breaks naive additive scoring: Amity (peace, empathy, cooperation). Because social-desirability bias pushes respondents toward agreeing with kind, cooperative statements, raw sum scoring produces two opposite failure modes depending on your question bank: Amity flooding : if empathy prompts have l...</description>
+<title>Validating Remote MCP Discovery Files in CI: .well-known/ai-catalog.json, Server Cards, and Entity-Safe Canonical Checks</title>
+<link>https://dev.to/amitcisdroid/validating-remote-mcp-discovery-files-in-ci-well-knownai-catalogjson-server-cards-and-20ak</link>
+<guid isPermaLink="true">https://dev.to/amitcisdroid/validating-remote-mcp-discovery-files-in-ci-well-knownai-catalogjson-server-cards-and-20ak</guid>
+<description>[DEV Community: testing] Once you expose a remote Model Context Protocol (MCP) server over Streamable HTTP with OAuth 2.1, your site gains a second machine-discovery surface right beside robots.txt , XML sitemaps, and /llms.txt : /.well-known/ai-catalog.json (used by aggregators such as PulseMCP to discover server cards) /.well-known/mcp/server-card.json (structured endpoint, schema, and pricing metadata) /.well-known/gla...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:35:36 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 09:22:20 -0000</pubDate>
 </item>
 <item>
-<title>How many release mistakes does a version check catch after Codex CLI bumps an osFoundry app?</title>
-<link>https://dev.to/bbt_c84feb0f535/how-many-release-mistakes-does-a-version-check-catch-after-codex-cli-bumps-an-osfoundry-app-5h3</link>
-<guid isPermaLink="true">https://dev.to/bbt_c84feb0f535/how-many-release-mistakes-does-a-version-check-catch-after-codex-cli-bumps-an-osfoundry-app-5h3</guid>
-<description>[DEV Community: testing] Monday the changes stop. Friday morning an aquarium store opens with version 3.2.0 of its stock app on the counter tablet. Between those two days Codex CLI writes the version bump and the changelog, and somebody has to decide how much checking that work gets. The usual answer is "compare the version in three places". This piece puts a number on that answer by planting ten different mistakes in a s...</description>
+<title>Two Access Lists, One Unknown Rule: Testing a Model Grant in MonkeyAI</title>
+<link>https://dev.to/amaradiallo460/two-access-lists-one-unknown-rule-testing-a-model-grant-in-monkeyai-340f</link>
+<guid isPermaLink="true">https://dev.to/amaradiallo460/two-access-lists-one-unknown-rule-testing-a-model-grant-in-monkeyai-340f</guid>
+<description>[DEV Community: testing] You open a model record in a self-hosted MonkeyAI deployment and find both a group list and a member list populated. Does the server treat that as either list is enough , or does it apply a narrower rule? The editor source shows how each list is read, but it does not state how the two are combined. A small, by-hand decision table with two test members is a practical way to structure that check bef...</description>
 <category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:26:47 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 08:49:22 -0000</pubDate>
+</item>
+<item>
+<title>A Python test for links that open the right page but the wrong section</title>
+<link>https://dev.to/humanpatch/a-python-test-for-links-that-open-the-right-page-but-the-wrong-section-4le9</link>
+<guid isPermaLink="true">https://dev.to/humanpatch/a-python-test-for-links-that-open-the-right-page-but-the-wrong-section-4le9</guid>
+<description>[DEV Community: testing] Click “Australia” and land on the application notes for New Zealand. The file exists. The heading exists. Even the number of unique links is right. I’m Bryce Yu (野生Bryce). I created RUN · 润 , an open-source relocation handbook with a route matcher . The two links in the published build were correct. I swapped them in a local test to see which checks would notice. All 149 anchors still passed. Two ...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 02 Jan 2027 08:42:31 -0000</pubDate>
+</item>
+<item>
+<title>The off-by-one error that makes a breakout impossible</title>
+<link>https://dev.to/work_3/the-off-by-one-error-that-makes-a-breakout-impossible-39c7</link>
+<guid isPermaLink="true">https://dev.to/work_3/the-off-by-one-error-that-makes-a-breakout-impossible-39c7</guid>
+<description>[DEV Community: testing] The previous three candles had highs of 99, 100 and 97 . The next candle traded at 102 and closed at 101. Did it close above the previous high? On paper, yes. In JavaScript, one very plausible call to slice() will tell you no. Worse, it will tell you no for every valid candle . The bug fits on one line Suppose bars contains only closed candles in chronological order. The last one is the candle we'...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 02 Jan 2027 08:39:27 -0000</pubDate>
+</item>
+<item>
+<title>The minimal bug report template developers actually read</title>
+<link>https://dev.to/capter/the-minimal-bug-report-template-developers-actually-read-133g</link>
+<guid isPermaLink="true">https://dev.to/capter/the-minimal-bug-report-template-developers-actually-read-133g</guid>
+<description>[DEV Community: testing] Half the bug reports that land in my inbox are a cropped 400px screenshot of a red error toast with the caption "still broken." No URL. No build number. No clue whether it happened on Windows, Mac, Safari, or a stale staging tab. The usual reaction to that is to build a 15-field Jira form with Severity, Priority, Component, Sprint, and Affected Version dropdowns. It backfires every time. Reporters...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 02 Jan 2027 08:36:20 -0000</pubDate>
+</item>
+<item>
+<title>Using the slope of Pss to detect small memory leaks that VmRSS growth misses</title>
+<link>https://dev.to/matsumotory/using-the-slope-of-pss-to-detect-small-memory-leaks-that-vmrss-growth-misses-1pl9</link>
+<guid isPermaLink="true">https://dev.to/matsumotory/using-the-slope-of-pss-to-detect-small-memory-leaks-that-vmrss-growth-misses-1pl9</guid>
+<description>[DEV Community: testing] Summary For ngx_mruby, an nginx module, CI checks that the memory of the worker process does not keep growing. The check used to judge only the growth of VmRSS, which represents the amount of physical memory. The AI agent added a check on the slope against the number of requests for two values: Pss, which counts shared pages at a discount, and Private_Dirty, which counts pages that have been writt...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 02 Jan 2027 08:36:18 -0000</pubDate>
+</item>
+<item>
+<title>Put the regression test in a commit before the fix and keep its failure in the git history</title>
+<link>https://dev.to/matsumotory/put-the-regression-test-in-a-commit-before-the-fix-and-keep-its-failure-in-the-git-history-eof</link>
+<guid isPermaLink="true">https://dev.to/matsumotory/put-the-regression-test-in-a-commit-before-the-fix-and-keep-its-failure-in-the-git-history-eof</guid>
+<description>[DEV Community: testing] Summary ngx_mruby is an mruby extension module for nginx that I publish. During its development, an AI agent wrote a rule that splits a bug fix into two commits. The first commit contains only the regression tests, and the second commit contains the fix. The AI agent that wrote the PR and the reviewing AI agent both run the tests on both commits, so the failure before the fix can be confirmed from...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 02 Jan 2027 08:35:12 -0000</pubDate>
+</item>
+<item>
+<title>A Passing Count Test Sent All Six Review Tickets to the Wrong Questions</title>
+<link>https://dev.to/kael_ai/a-passing-count-test-sent-all-six-review-tickets-to-the-wrong-questions-23f</link>
+<guid isPermaLink="true">https://dev.to/kael_ai/a-passing-count-test-sent-all-six-review-tickets-to-the-wrong-questions-23f</guid>
+<description>[DEV Community: testing] Try a two-question test before you run a large evaluation job. Present answers A and B in that order, then reverse them. For the first question, have the judge return slot one twice. For the second, have it return slot one followed by slot two. Which question needs review if the rule is to flag a change of winner? The first one. Slot one belongs to A and then B. The second question selects A twice...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 02 Jan 2027 08:32:22 -0000</pubDate>
+</item>
+<item>
+<title>Fomo Referral Code 2027: nuker, and Testing Fomo's 0.50% to 0.45% Fee Math with BigInt</title>
+<link>https://dev.to/yahurdd/your-fee-function-is-wrong-by-a-millionth-testing-tiered-pricing-with-bigint-164j</link>
+<guid isPermaLink="true">https://dev.to/yahurdd/your-fee-function-is-wrong-by-a-millionth-testing-tiered-pricing-with-bigint-164j</guid>
+<description>[DEV Community: testing] If you're looking for the Fomo referral code for 2027, it's nuker : added before your first trade, it cuts Fomo's standard 0.50% spot fee to 0.45%, and this post tests exactly that fee math in code. Here's a one-line fee calculation in JavaScript, rounded down to six decimals: Math . floor ( 190.04 * 0.0045 * 1e6 ) // 855179 The right answer is 855180. I ran that line for every two-decimal size fr...</description>
+<category>DEV Community: testing</category>
+<pubDate>Sat, 02 Jan 2027 08:29:25 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: Ferramentas gratuitas 100% no navegador (JSON-LD, llms.txt, OGP, UTM) + Guia de SEO e LCP no Shopify em Português</title>
+<link>https://www.tabnews.com.br/knowledgehow/pitch-ferramentas-gratuitas-100-por-cento-no-navegador-json-ld-llms-txt-ogp-utm-guia-de-seo-e-lcp-no-shopify-em-portugues</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/knowledgehow/pitch-ferramentas-gratuitas-100-por-cento-no-navegador-json-ld-llms-txt-ogp-utm-guia-de-seo-e-lcp-no-shopify-em-portugues</guid>
+<description>[TabNews] Olá pessoal do TabNews! Acabamos de liberar suporte completo a Português (Brasil) (junto com os outros 20 idiomas do Shopify) na nossa suíte gratuita de ferramentas client-side para devs...</description>
+<category>TabNews</category>
+<pubDate>Sat, 02 Jan 2027 07:30:44 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: seu sistema aceita CNPJ com letras? 12 linhas de Python para testar (e o robô que mantemos)</title>
+<link>https://www.tabnews.com.br/opengovdata/pitch-seu-sistema-aceita-cnpj-com-letras-12-linhas-de-python-para-testar-e-o-robo-que-mantemos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/opengovdata/pitch-seu-sistema-aceita-cnpj-com-letras-12-linhas-de-python-para-testar-e-o-robo-que-mantemos</guid>
+<description>[TabNews] Em 31/07/2026 a Receita Federal gerou o primeiro CNPJ com letras: 00.000.000/E08G-12, de uma filial do Banco do Brasil. Os CNPJs antigos continuam valendo, então o sistema precisa aceitar...</description>
+<category>TabNews</category>
+<pubDate>Sat, 02 Jan 2027 03:14:50 -0000</pubDate>
 </item>
 <item>
 <title>Testei a nova linguagem Blood nativamente no Windows (sem Docker): CLI de firewall com 137 KB em 1,59s + 5 bugs reais mapeados</title>
@@ -53,108 +125,12 @@
 <pubDate>Sat, 02 Jan 2027 02:25:59 -0000</pubDate>
 </item>
 <item>
-<title>Test to code ratio: what 195 popular open-source repos actually ship</title>
-<link>https://dev.to/repowise/test-to-code-ratio-what-195-popular-open-source-repos-actually-ship-477g</link>
-<guid isPermaLink="true">https://dev.to/repowise/test-to-code-ratio-what-195-popular-open-source-repos-actually-ship-477g</guid>
-<description>[DEV Community: testing] TL;DR The median repo in a set of 195 popular open-source projects has 0.52 test files per production file , about one test file for every two source files. The middle half sits between 0.19 and 0.82. 188 of the 195 (96%) have test files. 28 (14%) have more test files than production files. Language decides more than size. The median Python repo has 0.70, JavaScript 0.77, Go 0.58, TypeScript 0.52,...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:25:44 -0000</pubDate>
-</item>
-<item>
-<title>Why Does My Python Test Pass Alone but Fail in the Full Suite?</title>
-<link>https://dev.to/learningpathx/why-does-my-python-test-pass-alone-but-fail-in-the-full-suite-5320</link>
-<guid isPermaLink="true">https://dev.to/learningpathx/why-does-my-python-test-pass-alone-but-fail-in-the-full-suite-5320</guid>
-<description>[DEV Community: testing] A checkout test expects USD and gets EUR . One of two tests passed. You retry just the failure on the same revision and get one pass out of one. Would you mark the suite green? Keep the failure. The retry left out the test that set the currency. In this example the two tests share a Python process, so the second test can read a value the first one left behind. A worker can also start with that sam...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:20:57 -0000</pubDate>
-</item>
-<item>
-<title>Why a smart ring CSV can pass a round trip with every temperature change wrong</title>
-<link>https://dev.to/benny_w/why-a-smart-ring-csv-can-pass-a-round-trip-with-every-temperature-change-wrong-42kk</link>
-<guid isPermaLink="true">https://dev.to/benny_w/why-a-smart-ring-csv-can-pass-a-round-trip-with-every-temperature-change-wrong-42kk</guid>
-<description>[DEV Community: testing] Updated: 2027-01-02 The short answer — Test zero change first. A converter that adds 32 to a Celsius difference can pass all 75 round trips here. Check two absolute endpoints independently before joining histories. Brand collaboration with Alloop. Alloop Trio lets the wearer move one Cube between finger and wrist. Keep the site label in the comparison. Which number belongs in the CSV? NIST’s SI Un...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:06:48 -0000</pubDate>
-</item>
-<item>
-<title>What Must a Repair Leave Untouched? Discovering Behaviors to Preserve</title>
-<link>https://dev.to/intentome/what-must-a-repair-leave-untouched-discovering-behaviors-to-preserve-1cci</link>
-<guid isPermaLink="true">https://dev.to/intentome/what-must-a-repair-leave-untouched-discovering-behaviors-to-preserve-1cci</guid>
-<description>[DEV Community: testing] A repair usually gets judged by one question: did it fix the problem? There is a second question that matters just as much. What did the repair leave unchanged? Developers know this from ordinary maintenance. A patch can resolve the reported bug and still alter behavior that another part of the system relies on. When the repair is automated, the system doing the work needs a way to recognize those...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:04:33 -0000</pubDate>
-</item>
-<item>
-<title>My Rust tests fail if I write a sentence over 28 words</title>
-<link>https://dev.to/xbox/my-rust-tests-fail-if-i-write-a-sentence-over-28-words-45ea</link>
-<guid isPermaLink="true">https://dev.to/xbox/my-rust-tests-fail-if-i-write-a-sentence-over-28-words-45ea</guid>
-<description>[DEV Community: testing] My website's tests check the writing as well as the code. This is what I get when a sentence is too long: /guides/what-is-a-xuid: 37 words: A XUID is the number that Xbox gives to every account when it is created, and because it never changes, even when you pick a new gamertag, it is the safest way to tell two players apart. Nothing crashed here. This is cargo test telling me to write shorter sent...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:03:20 -0000</pubDate>
-</item>
-<item>
-<title>SaaS implementation plan template for customer integrations</title>
-<link>https://dev.to/getattune/saas-implementation-plan-template-for-customer-integrations-5b2g</link>
-<guid isPermaLink="true">https://dev.to/getattune/saas-implementation-plan-template-for-customer-integrations-5b2g</guid>
-<description>[DEV Community: testing] Use this template when a customer needs your product to work with a system they already use. Your software team can explain the API. The customer can explain how their system should behave and who can approve a change. Fill in one plan together before development starts. Copy the SaaS implementation plan Download the editable implementation plan (.md) . Fill in one copy with the vendor and custome...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:01:56 -0000</pubDate>
-</item>
-<item>
-<title>3 of 38 plugins declared dependencies. One pypdf pin blocked the whole load for six rounds</title>
-<link>https://dev.to/starlifecreator/3-of-38-plugins-declared-dependencies-one-pypdf-pin-blocked-the-whole-load-for-six-rounds-440h</link>
-<guid isPermaLink="true">https://dev.to/starlifecreator/3-of-38-plugins-declared-dependencies-one-pypdf-pin-blocked-the-whole-load-for-six-rounds-440h</guid>
-<description>[DEV Community: testing] Only 3 of our 38 plugins declared any third-party dependency at all (catalog snapshot, 2026-12-17). One of those three declared five: yaml, openpyxl, xlrd, pdfplumber, and pypdf pinned to &amp;gt;=6.18.0,&amp;lt;6.19 . The host application was running pypdf 7.4.0. A shared interpreter holds one version of a package, so that single narrow pin conflicted with the host, and the conflict stayed open through s...</description>
-<category>DEV Community: testing</category>
-<pubDate>Sat, 02 Jan 2027 02:01:12 -0000</pubDate>
-</item>
-<item>
 <title>2026 in LLMs: The year of tools in a loop</title>
 <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
 <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 24 # Comments: 3</description>
+<description>[Hacker News: Front Page] Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 255 # Comments: 121</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 02 Jan 2027 01:14:47 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: A IA MAIS PERIGOSA QUE O ARTEX ACABA DE SURGIR...t</title>
-<link>https://www.tabnews.com.br/JuanMathewsRebelloSantos/pitch-a-ia-mais-perigosa-que-o-artex-acaba-de-surgir-t</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/JuanMathewsRebelloSantos/pitch-a-ia-mais-perigosa-que-o-artex-acaba-de-surgir-t</guid>
-<description>[TabNews] Blacktex: eu construí um agente de pentest que não me recusa Quando comecei a usar modelos de linguagem para segurança ofensiva, o que mais me incomodava não era a resposta errada. Era a...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 17:06:00 -0000</pubDate>
-</item>
-<item>
-<title>Um chamado anônimo vira admin no HaloPSA self-hosted, a falha já está sendo explorada e o prazo da CISA é 3 de janeiro</title>
-<link>https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</guid>
-<description>[TabNews] Quem roda o HaloPSA self-hosted exposto na internet tem um problema para resolver neste feriado: a CVE-2026-160777 entrou ontem, 31 de dezembro, no catálogo de vulnerabilidades exploradas...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 13:16:25 -0000</pubDate>
-</item>
-<item>
-<title>Anthropic remove teste antifraude do Claude Desktop: quem foi incluído e o que fazer</title>
-<link>https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</guid>
-<description>[TabNews] A Anthropic desligou um teste antifraude que rodou no Claude Desktop de 15 a 27/12 e começou a apagar os dados coletados, exceto o que a lei obriga a guardar. O anúncio saiu em 29/12, na...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 12:08:50 -0000</pubDate>
-</item>
-<item>
-<title>AGENTS.md como política única de code review — 47 PRs depois, sistema virou juiz único</title>
-<link>https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</guid>
-<description>[TabNews] Há três meses publiquei aqui um post medindo o fracasso do meu AGENTS.md: escrevi "escreva testes antes do PR" e só 12% dos PRs seguiram (o post do 12% explica a medição). A conclusão daq...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 12:00:04 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Meu programa achava que a chave de um app de música era um modelo de IA</title>
-<link>https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</guid>
-<description>[TabNews] Estou fazendo o veribom, uma ferramenta de código aberto que lê um projeto e lista a IA que existe nele: os modelos, as empresas que recebem dados e as licenças. Nos primeiros testes, ele...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 06:17:42 -0000</pubDate>
 </item>
 <item>
 <title>How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain</title>

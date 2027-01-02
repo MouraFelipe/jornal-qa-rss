@@ -3,7 +3,23 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Sat, 02 Jan 2027 02:25:59 -0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 07:30:44 -0000</lastBuildDate>
+<item>
+<title>Pitch: Ferramentas gratuitas 100% no navegador (JSON-LD, llms.txt, OGP, UTM) + Guia de SEO e LCP no Shopify em Português</title>
+<link>https://www.tabnews.com.br/knowledgehow/pitch-ferramentas-gratuitas-100-por-cento-no-navegador-json-ld-llms-txt-ogp-utm-guia-de-seo-e-lcp-no-shopify-em-portugues</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/knowledgehow/pitch-ferramentas-gratuitas-100-por-cento-no-navegador-json-ld-llms-txt-ogp-utm-guia-de-seo-e-lcp-no-shopify-em-portugues</guid>
+<description>[TabNews] Olá pessoal do TabNews! Acabamos de liberar suporte completo a Português (Brasil) (junto com os outros 20 idiomas do Shopify) na nossa suíte gratuita de ferramentas client-side para devs...</description>
+<category>TabNews</category>
+<pubDate>Sat, 02 Jan 2027 07:30:44 -0000</pubDate>
+</item>
+<item>
+<title>Pitch: seu sistema aceita CNPJ com letras? 12 linhas de Python para testar (e o robô que mantemos)</title>
+<link>https://www.tabnews.com.br/opengovdata/pitch-seu-sistema-aceita-cnpj-com-letras-12-linhas-de-python-para-testar-e-o-robo-que-mantemos</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/opengovdata/pitch-seu-sistema-aceita-cnpj-com-letras-12-linhas-de-python-para-testar-e-o-robo-que-mantemos</guid>
+<description>[TabNews] Em 31/07/2026 a Receita Federal gerou o primeiro CNPJ com letras: 00.000.000/E08G-12, de uma filial do Banco do Brasil. Os CNPJs antigos continuam valendo, então o sistema precisa aceitar...</description>
+<category>TabNews</category>
+<pubDate>Sat, 02 Jan 2027 03:14:50 -0000</pubDate>
+</item>
 <item>
 <title>Testei a nova linguagem Blood nativamente no Windows (sem Docker): CLI de firewall com 137 KB em 1,59s + 5 bugs reais mapeados</title>
 <link>https://www.tabnews.com.br/DevairFernandes/testei-a-nova-linguagem-blood-nativamente-no-windows-sem-docker-cli-de-firewall-com-137-kb-em-1-59s-5-bugs-reais-mapeados</link>
@@ -16,49 +32,9 @@
 <title>2026 in LLMs: The year of tools in a loop</title>
 <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
 <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
-<description>[Hacker News: Front Page] Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 24 # Comments: 3</description>
+<description>[Hacker News: Front Page] Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 255 # Comments: 121</description>
 <category>Hacker News: Front Page</category>
 <pubDate>Sat, 02 Jan 2027 01:14:47 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: A IA MAIS PERIGOSA QUE O ARTEX ACABA DE SURGIR...t</title>
-<link>https://www.tabnews.com.br/JuanMathewsRebelloSantos/pitch-a-ia-mais-perigosa-que-o-artex-acaba-de-surgir-t</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/JuanMathewsRebelloSantos/pitch-a-ia-mais-perigosa-que-o-artex-acaba-de-surgir-t</guid>
-<description>[TabNews] Blacktex: eu construí um agente de pentest que não me recusa Quando comecei a usar modelos de linguagem para segurança ofensiva, o que mais me incomodava não era a resposta errada. Era a...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 17:06:00 -0000</pubDate>
-</item>
-<item>
-<title>Um chamado anônimo vira admin no HaloPSA self-hosted, a falha já está sendo explorada e o prazo da CISA é 3 de janeiro</title>
-<link>https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/hebertcisco/um-chamado-anonimo-vira-admin-no-halopsa-self-hosted-a-falha-ja-esta-sendo-explorada-e-o-prazo-da-cisa-e-3-de-janeiro</guid>
-<description>[TabNews] Quem roda o HaloPSA self-hosted exposto na internet tem um problema para resolver neste feriado: a CVE-2026-160777 entrou ontem, 31 de dezembro, no catálogo de vulnerabilidades exploradas...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 13:16:25 -0000</pubDate>
-</item>
-<item>
-<title>Anthropic remove teste antifraude do Claude Desktop: quem foi incluído e o que fazer</title>
-<link>https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/mnzailabs/anthropic-remove-teste-antifraude-do-claude-desktop-quem-foi-incluido-e-o-que-fazer</guid>
-<description>[TabNews] A Anthropic desligou um teste antifraude que rodou no Claude Desktop de 15 a 27/12 e começou a apagar os dados coletados, exceto o que a lei obriga a guardar. O anúncio saiu em 29/12, na...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 12:08:50 -0000</pubDate>
-</item>
-<item>
-<title>AGENTS.md como política única de code review — 47 PRs depois, sistema virou juiz único</title>
-<link>https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/kenimo49/agents-md-como-politica-unica-de-code-review-47-prs-depois-sistema-virou-juiz-unico</guid>
-<description>[TabNews] Há três meses publiquei aqui um post medindo o fracasso do meu AGENTS.md: escrevi "escreva testes antes do PR" e só 12% dos PRs seguiram (o post do 12% explica a medição). A conclusão daq...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 12:00:04 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: Meu programa achava que a chave de um app de música era um modelo de IA</title>
-<link>https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/DeltaCodec/meu-programa-achava-que-a-chave-de-um-app-de-musica-era-um-modelo-de-ia</guid>
-<description>[TabNews] Estou fazendo o veribom, uma ferramenta de código aberto que lê um projeto e lista a IA que existe nele: os modelos, as empresas que recebem dados e as licenças. Nos primeiros testes, ele...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 06:17:42 -0000</pubDate>
 </item>
 <item>
 <title>Fragments: December 21</title>
