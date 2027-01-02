@@ -3,14 +3,22 @@
 <title>Jornal QA - DEV e TI</title>
 <description>Hacker News, TabNews e Martin Fowler (filtrado por palavras-chave)</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 17:07:50 -0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:25:59 -0000</lastBuildDate>
 <item>
-<title>Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes</title>
-<link>https://github.com/calebj0seph/yonder</link>
-<guid isPermaLink="true">https://github.com/calebj0seph/yonder</guid>
-<description>[Hacker News: Front Page] I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents offload these tasks to my dev boxes, where they need to sync the changed code on every command. None of the existing tooling for this quite worked for me (rsync not having built-in file watching or good...</description>
+<title>Testei a nova linguagem Blood nativamente no Windows (sem Docker): CLI de firewall com 137 KB em 1,59s + 5 bugs reais mapeados</title>
+<link>https://www.tabnews.com.br/DevairFernandes/testei-a-nova-linguagem-blood-nativamente-no-windows-sem-docker-cli-de-firewall-com-137-kb-em-1-59s-5-bugs-reais-mapeados</link>
+<guid isPermaLink="true">https://www.tabnews.com.br/DevairFernandes/testei-a-nova-linguagem-blood-nativamente-no-windows-sem-docker-cli-de-firewall-com-137-kb-em-1-59s-5-bugs-reais-mapeados</guid>
+<description>[TabNews] Fala, pessoal! Resolvi testar na prática a Blood (v0.0.30, ~35,7k stars) — uma linguagem nova em pre-alpha que compila para código nativo e WebAssembly, com segurança de memória sem GC/li...</description>
+<category>TabNews</category>
+<pubDate>Sat, 02 Jan 2027 02:25:59 -0000</pubDate>
+</item>
+<item>
+<title>2026 in LLMs: The year of tools in a loop</title>
+<link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+<guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+<description>[Hacker News: Front Page] Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 24 # Comments: 3</description>
 <category>Hacker News: Front Page</category>
-<pubDate>Fri, 01 Jan 2027 17:07:50 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 01:14:47 -0000</pubDate>
 </item>
 <item>
 <title>Pitch: A IA MAIS PERIGOSA QUE O ARTEX ACABA DE SURGIR...t</title>
@@ -19,22 +27,6 @@
 <description>[TabNews] Blacktex: eu construí um agente de pentest que não me recusa Quando comecei a usar modelos de linguagem para segurança ofensiva, o que mais me incomodava não era a resposta errada. Era a...</description>
 <category>TabNews</category>
 <pubDate>Fri, 01 Jan 2027 17:06:00 -0000</pubDate>
-</item>
-<item>
-<title>Pitch: TropaHub 3.0 — o que aprendi construindo um bot social e administrativo para WhatsApp</title>
-<link>https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp</guid>
-<description>[TabNews] Fala, pessoal! Estou desenvolvendo o TropaHub 3.0, um bot para grupos de WhatsApp com foco em recursos sociais e administrativos. Ele ainda está em desenvolvimento e em fase de testes, en...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 13:36:36 -0000</pubDate>
-</item>
-<item>
-<title>220 nF em 400 Hz: como testar a conversão de unidades em um cálculo de reatância</title>
-<link>https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia</link>
-<guid isPermaLink="true">https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia</guid>
-<description>[TabNews] Ao implementar uma calculadora de elétrica, um teste com números fáceis de comparar pode revelar um erro de unidade que passaria despercebido em uma interface bonita. Vamos usar a reatânc...</description>
-<category>TabNews</category>
-<pubDate>Fri, 01 Jan 2027 13:35:24 -0000</pubDate>
 </item>
 <item>
 <title>Um chamado anônimo vira admin no HaloPSA self-hosted, a falha já está sendo explorada e o prazo da CISA é 3 de janeiro</title>

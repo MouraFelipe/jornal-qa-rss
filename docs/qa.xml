@@ -3,102 +3,102 @@
 <title>Jornal QA - Radar de Testes</title>
 <description>DEV.to #testing, Google Testing Blog, Evil Tester e Automation Panda</description>
 <link>https://github.com</link>
-<lastBuildDate>Fri, 01 Jan 2027 22:17:14 -0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:57:01 -0000</lastBuildDate>
 <item>
-<title>Mutation testing in C#: all my tests passed, so I broke the code on purpose</title>
-<link>https://dev.to/rahib_khan/mutation-testing-in-c-all-my-tests-passed-so-i-broke-the-code-on-purpose-7dj</link>
-<guid isPermaLink="true">https://dev.to/rahib_khan/mutation-testing-in-c-all-my-tests-passed-so-i-broke-the-code-on-purpose-7dj</guid>
-<description>[DEV Community: testing] My library DbBackup deletes old database backups. If that code is wrong, somebody loses a good backup, so I had tests for it, and they were green. Then a tool flipped one sign in the delete code. The tests were still green. What is mutation testing? Code coverage tells you which lines your tests run. It doesn't tell you if a test would notice when a line is wrong. Mutation testing checks that. A t...</description>
+<title>How 30 passing Python tests missed a broken PowerShell example</title>
+<link>https://dev.to/mrnoisyboy/how-30-passing-python-tests-missed-a-broken-powershell-example-mdb</link>
+<guid isPermaLink="true">https://dev.to/mrnoisyboy/how-30-passing-python-tests-missed-a-broken-powershell-example-mdb</guid>
+<description>[DEV Community: testing] The first command in the Phish Analyzer README failed on Windows. The test suite was green. The problem showed up before the email parser even saw a message. python - m phishanalyzer . cli samples /* . eml On the Windows machine where we reproduced this, PowerShell passed the literal argument samples/*.eml to Python. The CLI tried to open a file named *.eml . The result was OSError: [Errno 22] Inv...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 22:17:14 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:57:01 -0000</pubDate>
 </item>
 <item>
-<title>Your Hospital Policy Changed One Verb. Who Authorized the New Rule?</title>
-<link>https://dev.to/agustin_v_startari/your-hospital-policy-changed-one-verb-who-authorized-the-new-rule-1ncp</link>
-<guid isPermaLink="true">https://dev.to/agustin_v_startari/your-hospital-policy-changed-one-verb-who-authorized-the-new-rule-1ncp</guid>
-<description>[DEV Community: testing] A hospital's policy can change without a new medical discovery. It can change because a drafting system replaces one verb with another. Consider a fictional example. A policy originally says: A clinician may defer an administrative review when urgent care is required. A revised draft says: An administrative review must be completed before care proceeds. These are not equivalent instructions. The s...</description>
+<title>The test-mocking pattern that races</title>
+<link>https://dev.to/phpboyscout/the-test-mocking-pattern-that-races-2h6e</link>
+<guid isPermaLink="true">https://dev.to/phpboyscout/the-test-mocking-pattern-that-races-2h6e</guid>
+<description>[DEV Community: testing] I'm going to tell you about a bug go-tool-base shipped, because it's one of those bugs that's so reasonable-looking you'll find it in textbooks, conference talks, and an awful lot of otherwise excellent Go code. We had it too. It passed every test on my laptop, every single time, and then quietly fell over on CI while blaming an innocent bystander. It's the classic Go trick for mocking a dependenc...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 22:03:26 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:55:35 -0000</pubDate>
 </item>
 <item>
-<title>Foundations of Program Verification (Part 7): Eliminating Inequalities and Proving Unsatisfiability</title>
-<link>https://dev.to/dliting/foundations-of-program-verification-part-7-eliminating-inequalities-and-proving-unsatisfiability-2jk</link>
-<guid isPermaLink="true">https://dev.to/dliting/foundations-of-program-verification-part-7-eliminating-inequalities-and-proving-unsatisfiability-2jk</guid>
-<description>[DEV Community: testing] Tests never enter a certain branch. How can you tell whether the test cases were chosen badly, or whether no input could ever satisfy the conditions along the path? This part uses one unreachable branch to introduce the Fourier–Motzkin elimination method. It turns a set of inequalities over several variables, step by step, into inequalities containing only constants. We will work one example out b...</description>
+<title>How to catch silent row shifts in Excel imports with Python</title>
+<link>https://dev.to/fanhhh1103/how-to-catch-silent-row-shifts-in-excel-imports-with-python-1g1p</link>
+<guid isPermaLink="true">https://dev.to/fanhhh1103/how-to-catch-silent-row-shifts-in-excel-imports-with-python-1g1p</guid>
+<description>[DEV Community: testing] An importer reads cell S58 from a public spreadsheet. The sheet name matches, the column heading matches, the value is numeric, and even the sample count is the same as last year. All four checks pass. The importer has just put crab in the salmon record. You can reproduce this with two files from the USDA and ODS-NIH purine database . Download the Excel workbooks for Release 2.0 (March 2025) and R...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:55:42 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:44:39 -0000</pubDate>
 </item>
 <item>
-<title>What did a correct AI code edit cost?</title>
-<link>https://dev.to/autonomidev/what-did-a-correct-ai-code-edit-cost-3pf5</link>
-<guid isPermaLink="true">https://dev.to/autonomidev/what-did-a-correct-ai-code-edit-cost-3pf5</guid>
-<description>[DEV Community: testing] A code edit can be cheap and still leave you with nothing you can use. We wanted a number that would count the cost of unsuccessful attempts too. We used this calculation for each workflow. model cost per accepted edit = total model spend / accepted edits If nothing passes, report no successful delivery. Counting only the successful calls would make repeated failures look free. Run the patch in a ...</description>
+<title>Modeling High-Agreement Traits (Like Amity) Without Collapsing Multi-Axis Personality Quiz Scores</title>
+<link>https://dev.to/z50234/modeling-high-agreement-traits-like-amity-without-collapsing-multi-axis-personality-quiz-scores-1g28</link>
+<guid isPermaLink="true">https://dev.to/z50234/modeling-high-agreement-traits-like-amity-without-collapsing-multi-axis-personality-quiz-scores-1g28</guid>
+<description>[DEV Community: testing] When designing a 5-axis aptitude test such as the Divergent Faction Quiz , one archetype consistently breaks naive additive scoring: Amity (peace, empathy, cooperation). Because social-desirability bias pushes respondents toward agreeing with kind, cooperative statements, raw sum scoring produces two opposite failure modes depending on your question bank: Amity flooding : if empathy prompts have l...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:47:45 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:35:36 -0000</pubDate>
 </item>
 <item>
-<title>Playwright says the button is visible. What would actually receive the click?</title>
-<link>https://dev.to/romareddragon/playwright-says-the-button-is-visible-what-would-actually-receive-the-click-h5e</link>
-<guid isPermaLink="true">https://dev.to/romareddragon/playwright-says-the-button-is-visible-what-would-actually-receive-the-click-h5e</guid>
-<description>[DEV Community: testing] A signup test passes at 701 CSS pixels and times out at 700. The locator finds exactly one button. The button is enabled. Even await button.isVisible() returns true at both widths. One line in the trace changes the investigation: &amp;lt;span id="cover"&amp;gt;&amp;lt;/span&amp;gt; intercepts pointer events The useful question is now very specific. At the point where Playwright wants to click, which element would...</description>
+<title>How many release mistakes does a version check catch after Codex CLI bumps an osFoundry app?</title>
+<link>https://dev.to/bbt_c84feb0f535/how-many-release-mistakes-does-a-version-check-catch-after-codex-cli-bumps-an-osfoundry-app-5h3</link>
+<guid isPermaLink="true">https://dev.to/bbt_c84feb0f535/how-many-release-mistakes-does-a-version-check-catch-after-codex-cli-bumps-an-osfoundry-app-5h3</guid>
+<description>[DEV Community: testing] Monday the changes stop. Friday morning an aquarium store opens with version 3.2.0 of its stock app on the counter tablet. Between those two days Codex CLI writes the version bump and the changelog, and somebody has to decide how much checking that work gets. The usual answer is "compare the version in three places". This piece puts a number on that answer by planting ten different mistakes in a s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:46:37 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:26:47 -0000</pubDate>
 </item>
 <item>
-<title>An espresso went from $3.20 to $3.40 to $3.70. What should the alert say?</title>
-<link>https://dev.to/toolboxforagents/an-espresso-went-from-320-to-340-to-370-what-should-the-alert-say-5f90</link>
-<guid isPermaLink="true">https://dev.to/toolboxforagents/an-espresso-went-from-320-to-340-to-370-what-should-the-alert-say-5f90</guid>
-<description>[DEV Community: testing] On Monday, an espresso costs $3.20. On Tuesday it goes up to $3.40, but the mail server refuses the price alert. By Wednesday morning, email works again and the espresso costs $3.70. Did the price go up by 30 cents or 50? I’d want the email to say 50 cents. The last price I knew about was $3.20. But when I ran this example through my comparison code, the only price it remembered was $3.40. What di...</description>
+<title>Test to code ratio: what 195 popular open-source repos actually ship</title>
+<link>https://dev.to/repowise/test-to-code-ratio-what-195-popular-open-source-repos-actually-ship-477g</link>
+<guid isPermaLink="true">https://dev.to/repowise/test-to-code-ratio-what-195-popular-open-source-repos-actually-ship-477g</guid>
+<description>[DEV Community: testing] TL;DR The median repo in a set of 195 popular open-source projects has 0.52 test files per production file , about one test file for every two source files. The middle half sits between 0.19 and 0.82. 188 of the 195 (96%) have test files. 28 (14%) have more test files than production files. Language decides more than size. The median Python repo has 0.70, JavaScript 0.77, Go 0.58, TypeScript 0.52,...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:43:32 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:25:44 -0000</pubDate>
 </item>
 <item>
-<title>How to test an LLM for a two-button game with JavaScript</title>
-<link>https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl</link>
-<guid isPermaLink="true">https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl</guid>
-<description>[DEV Community: testing] A model can return valid JSON and still break your app. Imagine a writing game where the player picks one of two actions. A response with three choices parses perfectly. Your UI only has two buttons. Here's a small test you can run before switching models. We build Unforbid , where developers can try uncensored and abliterated models in browser chat and use them through an API. The test works with...</description>
+<title>Why Does My Python Test Pass Alone but Fail in the Full Suite?</title>
+<link>https://dev.to/learningpathx/why-does-my-python-test-pass-alone-but-fail-in-the-full-suite-5320</link>
+<guid isPermaLink="true">https://dev.to/learningpathx/why-does-my-python-test-pass-alone-but-fail-in-the-full-suite-5320</guid>
+<description>[DEV Community: testing] A checkout test expects USD and gets EUR . One of two tests passed. You retry just the failure on the same revision and get one pass out of one. Would you mark the suite green? Keep the failure. The retry left out the test that set the currency. In this example the two tests share a Python process, so the second test can read a value the first one left behind. A worker can also start with that sam...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:38:10 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:20:57 -0000</pubDate>
 </item>
 <item>
-<title>Por qué los kPa engañan al medir potencia de succión: física real vs Air Watts (IEC 62885)</title>
-<link>https://dev.to/topaspiradoras/por-que-los-kpa-enganan-al-medir-potencia-de-succion-fisica-real-vs-air-watts-iec-62885-38gb</link>
-<guid isPermaLink="true">https://dev.to/topaspiradoras/por-que-los-kpa-enganan-al-medir-potencia-de-succion-fisica-real-vs-air-watts-iec-62885-38gb</guid>
-<description>[DEV Community: testing] Al comparar especificaciones técnicas de sistemas de aspiración doméstica (escoba sin cable, robots o equipos de mano), es habitual encontrar cifras de 40 kPa, 55 kPa o 70 kPa en modelos económicos, frente a 20–30 kPa en equipos de gama alta. Desde un punto de vista físico, comparar solo kPa es un error. 1. Presión estática (kPa) vs potencia útil de aire (Air Watts) Los kilopascales (kPa) miden la...</description>
+<title>Why a smart ring CSV can pass a round trip with every temperature change wrong</title>
+<link>https://dev.to/benny_w/why-a-smart-ring-csv-can-pass-a-round-trip-with-every-temperature-change-wrong-42kk</link>
+<guid isPermaLink="true">https://dev.to/benny_w/why-a-smart-ring-csv-can-pass-a-round-trip-with-every-temperature-change-wrong-42kk</guid>
+<description>[DEV Community: testing] Updated: 2027-01-02 The short answer — Test zero change first. A converter that adds 32 to a Celsius difference can pass all 75 round trips here. Check two absolute endpoints independently before joining histories. Brand collaboration with Alloop. Alloop Trio lets the wearer move one Cube between finger and wrist. Keep the site label in the comparison. Which number belongs in the CSV? NIST’s SI Un...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:27:22 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:06:48 -0000</pubDate>
 </item>
 <item>
-<title>I asked 10 sanctions APIs about one OFAC-listed address. Two said it was fine.</title>
-<link>https://dev.to/lmxlabs/i-asked-10-sanctions-apis-about-one-ofac-listed-address-two-said-it-was-fine-49am</link>
-<guid isPermaLink="true">https://dev.to/lmxlabs/i-asked-10-sanctions-apis-about-one-ofac-listed-address-two-said-it-was-fine-49am</guid>
-<description>[DEV Community: testing] Before an AI agent sends money, it can pay a fraction of a cent to ask another service: "Is this wallet on the US sanctions list?" So I paid ten of those services and asked about a wallet that is on the list. 5 flagged it. 2 said it was clean. 3 never gave an answer. One was down, one rejected our payment as too large to read, and one uses an older payment version our tester can't pay. Of the seve...</description>
+<title>What Must a Repair Leave Untouched? Discovering Behaviors to Preserve</title>
+<link>https://dev.to/intentome/what-must-a-repair-leave-untouched-discovering-behaviors-to-preserve-1cci</link>
+<guid isPermaLink="true">https://dev.to/intentome/what-must-a-repair-leave-untouched-discovering-behaviors-to-preserve-1cci</guid>
+<description>[DEV Community: testing] A repair usually gets judged by one question: did it fix the problem? There is a second question that matters just as much. What did the repair leave unchanged? Developers know this from ordinary maintenance. A patch can resolve the reported bug and still alter behavior that another part of the system relies on. When the repair is automated, the system doing the work needs a way to recognize those...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:16:21 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:04:33 -0000</pubDate>
 </item>
 <item>
-<title>30 frames, 29 samples — testing an OpenCV rolling buffer in Python</title>
-<link>https://dev.to/zomgtehrei/30-frames-29-samples-testing-an-opencv-rolling-buffer-in-python-2blj</link>
-<guid isPermaLink="true">https://dev.to/zomgtehrei/30-frames-29-samples-testing-an-opencv-rolling-buffer-in-python-2blj</guid>
-<description>[DEV Community: testing] A six-second clip at 5 fps should contain 30 frames. A test that checks only the length will pass even if the frame at the join appears twice. Here’s a case from a fixed-camera recording where counting source samples catches what the duration check misses. What the six seconds represent In one 43.3-second recording, visit 08 started 2.2 seconds in and lasted 20 seconds. The review clip lasts six s...</description>
+<title>My Rust tests fail if I write a sentence over 28 words</title>
+<link>https://dev.to/xbox/my-rust-tests-fail-if-i-write-a-sentence-over-28-words-45ea</link>
+<guid isPermaLink="true">https://dev.to/xbox/my-rust-tests-fail-if-i-write-a-sentence-over-28-words-45ea</guid>
+<description>[DEV Community: testing] My website's tests check the writing as well as the code. This is what I get when a sentence is too long: /guides/what-is-a-xuid: 37 words: A XUID is the number that Xbox gives to every account when it is created, and because it never changes, even when you pick a new gamertag, it is the safest way to tell two players apart. Nothing crashed here. This is cargo test telling me to write shorter sent...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:03:51 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:03:20 -0000</pubDate>
 </item>
 <item>
-<title>k6 vs JMeter vs Gatling in 2026: Which Load Testing Tool Should an SDET Pick?</title>
-<link>https://dev.to/suman_mukherjee/k6-vs-jmeter-vs-gatling-in-2026-which-load-testing-tool-should-an-sdet-pick-14me</link>
-<guid isPermaLink="true">https://dev.to/suman_mukherjee/k6-vs-jmeter-vs-gatling-in-2026-which-load-testing-tool-should-an-sdet-pick-14me</guid>
-<description>[DEV Community: testing] Every SDET eventually gets asked the same question in an interview or a design review: "Which load testing tool should we use — k6, JMeter, or Gatling?" The honest answer is that all three can generate load. They differ in who writes the tests, how they fit into CI, and how much load one machine can produce. TL;DR k6 JMeter Gatling Scripting JavaScript GUI + XML (Groovy for logic) Scala / Java / K...</description>
+<title>SaaS implementation plan template for customer integrations</title>
+<link>https://dev.to/getattune/saas-implementation-plan-template-for-customer-integrations-5b2g</link>
+<guid isPermaLink="true">https://dev.to/getattune/saas-implementation-plan-template-for-customer-integrations-5b2g</guid>
+<description>[DEV Community: testing] Use this template when a customer needs your product to work with a system they already use. Your software team can explain the API. The customer can explain how their system should behave and who can approve a change. Fill in one plan together before development starts. Copy the SaaS implementation plan Download the editable implementation plan (.md) . Fill in one copy with the vendor and custome...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 21:03:17 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:01:56 -0000</pubDate>
 </item>
 <item>
-<title>How would you test a late play() rejection after switching audio tracks?</title>
-<link>https://dev.to/ambienceislands/how-would-you-test-a-late-play-rejection-after-switching-audio-tracks-24g9</link>
-<guid isPermaLink="true">https://dev.to/ambienceislands/how-would-you-test-a-late-play-rejection-after-switching-audio-tracks-24g9</guid>
-<description>[DEV Community: testing] Here is a small race we have to account for in our browser audio code. Pick a beach, then switch to a fireplace while the first play request is still pending. If the beach request fails late, its error handler could switch off the sound indicator for a working fireplace. This is the guard in our player: const selected = current ; selected . play ( ) . catch ( ( ) =&amp;gt; { if ( selected === current ...</description>
+<title>3 of 38 plugins declared dependencies. One pypdf pin blocked the whole load for six rounds</title>
+<link>https://dev.to/starlifecreator/3-of-38-plugins-declared-dependencies-one-pypdf-pin-blocked-the-whole-load-for-six-rounds-440h</link>
+<guid isPermaLink="true">https://dev.to/starlifecreator/3-of-38-plugins-declared-dependencies-one-pypdf-pin-blocked-the-whole-load-for-six-rounds-440h</guid>
+<description>[DEV Community: testing] Only 3 of our 38 plugins declared any third-party dependency at all (catalog snapshot, 2026-12-17). One of those three declared five: yaml, openpyxl, xlrd, pdfplumber, and pypdf pinned to &amp;gt;=6.18.0,&amp;lt;6.19 . The host application was running pypdf 7.4.0. A shared interpreter holds one version of a package, so that single narrow pin conflicted with the host, and the conflict stayed open through s...</description>
 <category>DEV Community: testing</category>
-<pubDate>Fri, 01 Jan 2027 20:57:44 -0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:01:12 -0000</pubDate>
 </item>
 <item>
 <title>Two-Way Doors: Don’t Code Yourself into a Corner</title>
